@@ -1,3 +1,4 @@
+import {pipes} from './lib/pipes.js';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -11,8 +12,10 @@ import scores from './results/baseline/scores.json' with { type: 'json' };
 
 const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/copy.js':'copy.js', '/styles.css':'styles.css', '/mark.svg':'mark.svg' };
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
-Object.assign(files,{'/plate.js':'plate.js','/research.js':'research.js'});
+Object.assign(files,{'/recorder.js':'recorder.js','/plate.js':'plate.js','/research.js':'research.js'});
 const resources = {
+  '/recorder.svg':['docs/recorder.svg','image/svg+xml'],
+  '/recorder.glb':['docs/recorder.glb','model/gltf-binary'],
   '/fonts/Geist-Variable.woff2':['public/fonts/Geist-Variable.woff2','font/woff2'],
   '/fonts/GeistMono-Variable.woff2':['public/fonts/GeistMono-Variable.woff2','font/woff2'],
   '/pump-A.wav':['evals/mimii/p00-normal-0.wav','audio/wav'],
@@ -64,7 +67,7 @@ export function serve(key = '', run = investigate) {
           }
           return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, configured });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, configured });
         if (Object.hasOwn(files,path)) {
           const file = files[path];
           return send(200, await readFile(new URL('./public/' + file, import.meta.url)), types[file.split('.').pop()]);

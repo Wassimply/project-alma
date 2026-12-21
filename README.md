@@ -2,7 +2,7 @@
 
 **Intelligence for a water-secure future.** Born in MENA. Built for the world.
 
-[Conference site](https://wassimply.github.io/project-alma/) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Research](https://wassimply.github.io/project-alma/#research) · [Contribute](CONTRIBUTING.md)
+[Conference site](https://wassimply.github.io/project-alma/) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Research](https://wassimply.github.io/project-alma/#research) · [Recorder](https://wassimply.github.io/project-alma/#recorder) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA is an open-source research initiative starting with irrigation in Tunisia. We ask whether a grower can use less water per hectare while maintaining marketable yield. Our first experiment tests a smaller question. Can a multimodal model identify the checks a grower should make when water readings disagree?
 
@@ -18,8 +18,15 @@ The map is illustrative. The exercise has no live satellite feed, real pump reco
 | --- | --- | --- | --- |
 | 13 synthetic controls | [Farm records, charts and sounds](notebooks/01_evaluation.ipynb) | [Cases](evals/cases.json) · [Scorer](evals/score.py) | [J01–J13](results/baseline/) |
 | 12 industrial comparisons | [Pump audio](notebooks/02_pumps.ipynb) | [Recordings](evals/mimii/) · [Scorer](evals/pump_score.py) | [P01–P12](results/pumps/baseline/) |
+| 40 lab scenarios | [Pipe layout transfer](notebooks/03_pipe_transfer.ipynb) | [280 traces and methods](evals/pipes/) · [Models](evals/pipes/benchmark.py) | [Predictions](results/pipes/scores.json) |
 
 [Evaluation scripts](evals/) · [App tests](test/alma.test.js) · [Research tests](test/test_research.py) · [Automated checks](https://github.com/Wassimply/project-alma/actions/workflows/checks.yml)
+
+### Can leak detection transfer between pipe layouts?
+
+We trained lightweight offline models using [Aghashahi, Sela and Banks’ laboratory dataset](https://doi.org/10.17632/tbrnp6vrnj.1). A six-sensor nearest-neighbour detector found 32 of 32 induced leaks and raised one false alarm in eight intact controls with demand held out. All 40 nearest neighbours came from the same layout as the query. With a different layout the model raised seven false alarms. With both layout and demand held out it raised eight and missed one leak. [Results, limitations and calibration experiments](evals/pipes/README.md).
+
+The [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) feature table combines spectra from pipe accelerometers, hydrophones and dynamic pressure sensors. These are measurements of one rig. The results are separate from the GPT-6.3 Astra evaluations below.
 
 ### Real industrial recordings
 
@@ -42,6 +49,14 @@ In [J01](results/baseline/J01.json) and [J02](results/baseline/J02.json), the da
 - [Evaluation working paper](output/pdf/ALMA-evaluation.pdf) and [proposed field protocol](output/pdf/ALMA-trial.pdf), both conference drafts without peer review
 - [Cairo talk and demo](docs/CAIRO.md)
 - [Raw answers and scores](results/baseline/) and [stimulus construction](evals/fixtures.py)
+
+## Field recorder · design concept
+
+[Explore the interactive 3D model](https://wassimply.github.io/project-alma/#recorder) · [Parts, budget and field protocol](hardware/README.md) · [Download GLB](docs/recorder.glb)
+
+[![ALMA recorder kit with geophone, two boards, and phone](docs/recorder.svg)](https://wassimply.github.io/project-alma/#recorder)
+
+The proposed single-channel recorder pairs a vertical geophone with a Raspberry Pi Zero 2 W, a differential converter and an existing smartphone. The phone would control recording over local Wi-Fi. The website simulates the screen and calculates storage. Hardware assembly, signal conditioning, acquisition software and field validation are still open.
 
 ## Start the app
 
@@ -76,16 +91,18 @@ node evals/run.js
 python3 evals/score.py
 node evals/pumps.js
 python3 evals/pump_score.py
+python3 evals/pipes/benchmark.py
 python3 -m unittest discover -s test
 ```
 
-The runner verifies that the byte representation of each request matches the stored digest. The scorer checks every required field and compares the computed table with the stored scores. To run the executed notebook again, use Python 3.12.
+The runner verifies that the byte representation of each request matches the stored digest. The scorer checks every required field and compares the computed table with the stored scores. To rerun all three notebooks, use Python 3.12.
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/jupyter-execute --inplace notebooks/01_evaluation.ipynb
 .venv/bin/jupyter-execute --inplace notebooks/02_pumps.ipynb
+.venv/bin/jupyter-execute --inplace notebooks/03_pipe_transfer.ipynb
 ```
 
 [Environment snapshot](requirements-lock.txt) records the original macOS notebook packages. Use `requirements.txt` for other systems. To regenerate the PDF drafts, install ReportLab 4.4.10 and run `python evals/papers.py`. Regenerating fixture images with other plotting versions may change the PNG bytes. Use the committed stimuli for exact request checks.
@@ -105,6 +122,7 @@ The separate MIMII run is optional and paid. Use `node evals/pumps.js --live --r
 | --- | --- | --- |
 | `alma-flow` | [Meter and ET calculations](lib/flow.js) | Can locally measured soil storage and rainfall improve short-horizon estimates? |
 | `alma-field` | [Multimodal assistant](lib/astra.js) | When should a model abstain and request another observation? |
+| `alma-acoustics` | [Lab classifiers](evals/pipes/) and [ground recorder concept](hardware/) | Can a geophone distinguish verified leaks from ordinary irrigation noise on an unseen farm? |
 | `alma-earth` | Supplied NDVI and NDMI only | How often do optical and field observations disagree after quality screening? |
 | `alma-mcp` | Proposed | Which read-only observations need tools with explicit provenance? |
 | `alma-robotics` | Future research | How should a grower authorize and independently verify any intervention? |

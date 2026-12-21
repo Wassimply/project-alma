@@ -52,7 +52,7 @@ class ResearchTests(unittest.TestCase):
 
     def test_research_navigation(self):
         html = (ROOT/"docs/index.html").read_text()
-        for notebook in ["notebooks/01_evaluation.ipynb","notebooks/02_pumps.ipynb"]:
+        for notebook in ["notebooks/01_evaluation.ipynb","notebooks/02_pumps.ipynb","notebooks/03_pipe_transfer.ipynb"]:
             self.assertIn("blob/main/"+notebook,html)
             cells = json.loads((ROOT/notebook).read_text())["cells"]
             code = [c for c in cells if c["cell_type"]=="code"]

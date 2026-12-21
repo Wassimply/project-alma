@@ -1,3 +1,4 @@
+import { mountRecorder } from './recorder.js';
 import { mountPlate } from './plate.js';
 import { researchCopy } from './research.js';
 import { cells, paint } from './farm.js';
@@ -23,8 +24,8 @@ const icons = {
 };
 const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
 const demo=globalThis.almaDemo;
-const {farm, history:days, stats:s, configured, sections, sample, scores, pumps} = demo ?? await fetch('/api/farm').then(r=>r.json());
-const last=days.at(-1), pages=['manifesto','research','overview','assistant','about'];
+const {farm, history:days, stats:s, configured, sections, sample, scores, pumps, pipes} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const last=days.at(-1), pages=['manifesto','research','recorder','overview','assistant','about'];
 let lang='en', t={...translate(lang),...researchCopy(lang)}, zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
 const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
@@ -79,10 +80,53 @@ function manifesto(){
     <div class="line"><a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
     <a class="secondary" href="#research">${t.research}</a></div></article>`;
 }
+function kitPage(){
+  return `<article class="instrument">
+    <div class="kit-info"><div class="eyebrow">${t.concept}</div>
+      <h1>${t.kitTitle}</h1><p>${t.kitNote}</p>
+      <div class="line"><a class="primary" href="${repo}/tree/main/hardware" target="_blank" rel="noopener">${t.kitDocs} ↗</a>
+      <a class="secondary" download="ALMA-recorder.glb" href="${demo?.kitModel??'recorder.glb'}">${icon('export',16)} GLB</a></div>
+    </div>
+    <figure class="instrument-art">
+      <div class="between"><span dir="ltr">Fig. 02</span><span>ALMA / 01</span></div>
+      <div class="geometry"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}">
+        <canvas hidden width="1200" height="838" tabindex="0" aria-label="${t.kitAlt}" aria-describedby="orbit-hint"></canvas></div>
+      <figcaption><div class="line">
+        <button id="orbit" class="textLink" aria-pressed="false">${t.rotate}</button>
+        <button id="reset-kit" hidden class="textLink">${t.resetView}</button>
+      </div><span id="orbit-hint">${t.illustration}</span></figcaption>
+    </figure>
+    <section class="payload">
+      <label for="duration">${t.duration}</label>
+      <input id="duration" type="range" min="10" max="180" step="10" value="60">
+      <output for="duration" dir="ltr"></output>
+      <p class="fine">${t.kitCaveat}</p>
+    </section>
+    <section class="kit-field"><h2>${t.kitCost}</h2><div><p>${t.kitDetail}</p>
+      <a class="textLink" href="#research">${t.research}${icon('arrow')}</a></div></section>
+  </article>`;
+}
+function pipeStudy(){
+  return `<section class="recordings pipe-study">
+    <div class="eyebrow">PVC &nbsp; / &nbsp; ${t.pipeBadge} &nbsp; / &nbsp; 1-NN</div>
+    <h2>${t.transfer}</h2><p>${t.pipeIntro}</p>
+    <table><thead><tr>${t.columns.map(k=>`<th scope="col">${k}</th>`).join('')}</tr></thead>
+    <tbody>${pipes.tests.map((r,i)=>`<tr><th scope="row">${t.holdouts[i]}</th>
+      <td><bdi>${r.detected}/${r.leaks}</bdi></td>
+      <td><bdi>${r.false_alarms}/${r.controls}</bdi></td>
+      <td><bdi>${num(100*r.balanced_accuracy)}%</bdi></td></tr>`).join('')}</tbody></table>
+    <p class="fine">${t.pipeNote}</p><p>${t.followUp}</p>
+    <p class="fine source"><a href="https://doi.org/10.17632/tbrnp6vrnj.1" target="_blank" rel="noopener">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
+    <div class="line"><a class="textLink" href="${repo}/blob/main/notebooks/03_pipe_transfer.ipynb" target="_blank" rel="noopener">${t.pipeBook} ↗</a>
+      <a class="textLink" href="${repo}/tree/main/evals/pipes" target="_blank" rel="noopener">${t.paperTrail} ↗</a>
+      <a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a></div>
+  </section>`;
+}
+
 function pumpStudy(){
   const counts=[pumps.paired_correct,pumps.both_orders_correct,pumps.controls_correct];
   return `<section class="recordings"><div class="eyebrow">MIMII &nbsp; / &nbsp; +6 dB &nbsp; / &nbsp; P01</div>
-    <h2>${t.pumps}</h2><p>${t.pumpIntro}</p>
+    <h2>${t.pumps}</h2><p>${t.pumpFinding}</p><p>${t.pumpIntro}</p>
     <div class="clips">${['A','B'].map((k,i)=>`<label><b>${k}</b>
       <audio aria-label="MIMII ${k}" controls preload="metadata" src="${demo?.pumpClips[i]??'/pump-'+k+'.wav'}"></audio></label>`).join('')}</div>
     <details class="cases" id="pumpResults"><summary>${t.show}</summary>
@@ -100,12 +144,12 @@ function pumpStudy(){
 }
 
 function research(){
-  const resources=['blob/main/notebooks/01_evaluation.ipynb','blob/main/notebooks/02_pumps.ipynb','tree/main/results','tree/main/evals','tree/main/test'];
+  const resources=['blob/main/notebooks/03_pipe_transfer.ipynb','blob/main/notebooks/01_evaluation.ipynb','blob/main/notebooks/02_pumps.ipynb','tree/main/results','tree/main/evals','tree/main/test'];
   return `<article class="research">
-    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.1</div>
-    <h1>${t.study}</h1><p class="lead">${t.conclusion}</p>
-    <div class="line resources">${resources.map((path,i)=>`<a class="textLink" href="${repo}/${path}" target="_blank" rel="noopener">${t.resources[i]} ↗</a>`).join('')}</div>
-    ${pumpStudy()}
+    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.2</div>
+    <h1>${t.study}</h1><p class="lead">${t.newStory}</p>
+    <div class="line resources">${resources.map((path,i)=>`<a class="textLink" href="${repo}/${path}" target="_blank" rel="noopener">${[t.pipeBook,...t.resources][i]} ↗</a>`).join('')}</div>
+    ${pipeStudy()}${pumpStudy()}
     <h2>${t.synthetic}</h2><p class="lead">${t.studyDeck}</p>
     ${meterstrip()}<p class="fine">${t.controlLimit}</p>
     <section class="research-row"><h2>${t.modes[0]}</h2><p>${t.compare}</p></section>
@@ -187,10 +231,14 @@ function home(){
     </div>
   </section>
   <section class="case-study"><div><div class="eyebrow">02 &nbsp; / &nbsp; ${t.research}</div><h2>${t.study}</h2>
-    <p>${t.pumpFinding}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
+    <p>${t.newStory}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
     <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.controlLimit}</p></div></section>
+  <section class="case-study kit-home"><div>
+    <div class="eyebrow">03 &nbsp; / &nbsp; ${t.concept}</div><h2>${t.kitTitle}</h2>
+    <p>${t.kitNote}</p><a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a>
+    </div><a href="#recorder"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
   <section class="case-study trial">
-    <div><div class="eyebrow">03 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
+    <div><div class="eyebrow">04 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
     <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
   </section>`;
 }
@@ -457,9 +505,10 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:t.edition;
-  $('#main').innerHTML=({home,overview,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
+  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
   if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
-  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps},null,2),'ALMA-scores.json');
+  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t);
+  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));
   if(page==='overview')startMap();

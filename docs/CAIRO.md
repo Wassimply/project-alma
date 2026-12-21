@@ -23,7 +23,9 @@ We’re looking for a Tunisian grower cooperative and an agronomy team to design
 5. Select **Read the ALMA AI report**. Show the inspection plan and the savings section. The stored English answer came from one real API call on the synthetic data. No farm photos or recordings were supplied.
 6. On **Research**, play the two MIMII recordings before revealing the labels. This is a separate industrial test. ID 00 was the only pump identified correctly in both orders. The model raised two false alarms in four normal-only pairs. These recordings cannot establish irrigation leakage.
 7. Point to the [farm notebook](../notebooks/01_evaluation.ipynb), [pump notebook](../notebooks/02_pumps.ipynb) and [tests](../test/) at the top of **Research**. In J01 and J02 the same rise in daily water use came from two different changes. Ask whether a meter alone can tell them apart.
-8. Close on **Contribute**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
+8. Open the [pipe notebook](../notebooks/03_pipe_transfer.ipynb). Under new demand the nearest-neighbour model flagged one of eight intact cases. When both layout and demand were new, it flagged all eight. The [lab test](../evals/pipes/README.md) shows why we need independent field controls.
+9. Select **Recorder**, choose **Rotate in 3D** and drag the tray. Use the slider to plan 60 seconds of single-channel data, or 360 kB before headers. Show the [parts list](../hardware/README.md). The screen is simulated and the proposed geophone has yet to be built and tested.
+10. Close on **Contribute**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
 
 The conference demo uses no API credits. Visitors can copy a prompt or open **ALMA AI → Use your own API key** for [local instructions](../README.md#use-your-own-api-key). Keep live sessions off shared presentation machines.
 

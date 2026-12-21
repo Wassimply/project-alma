@@ -5,3 +5,6 @@
 *.woff2 binary
 docs/index.html linguist-generated=true
 results/baseline/*.json linguist-generated=true
+*.glb binary
+docs/recorder.svg linguist-generated=true
+results/pipes/scores.json linguist-generated=true
