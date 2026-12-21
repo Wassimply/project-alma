@@ -98,7 +98,7 @@ function orbitKit(canvas,bytes){
   }};
 }
 
-export function mountRecorder(root,asset,words){
+export function mountRecorder(root,asset,words,showModel=false){
   const canvas=root.querySelector('canvas'),image=root.querySelector('img');
   const switcher=root.querySelector('#orbit'),reset=root.querySelector('#reset-kit');
   const duration=root.querySelector('input'),output=root.querySelector('output');
@@ -108,8 +108,7 @@ export function mountRecorder(root,asset,words){
     output.textContent=duration.value+' s  ·  '+samples.toLocaleString(document.documentElement.lang)+' '+words.samples+'  ·  '+samples*3/1000+' kB';
   };
   duration.oninput();
-  switcher.onclick=async()=>{
-    const enable=canvas.hidden;
+  async function setOrbit(enable){
     if(enable&&!orbit){
       switcher.disabled=true;
       try{
@@ -128,7 +127,9 @@ export function mountRecorder(root,asset,words){
     switcher.textContent=enable?words.diagram:words.rotate;
     root.querySelector('#orbit-hint').textContent=enable?words.drag:words.illustration;
     if(enable){orbit.reset();canvas.focus({preventScroll:true});}
-  };
+  }
+  switcher.onclick=()=>setOrbit(canvas.hidden);
   reset.onclick=()=>orbit?.reset();
+  if(showModel)setOrbit(true);
   return ()=>orbit?.stop();
 }

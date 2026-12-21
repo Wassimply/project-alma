@@ -157,6 +157,13 @@ nav a[aria-current]:after{content:'';height:2px;border-radius:2px 3px 0 0;positi
 .meta span+span:before{content:'';width:3px;height:3px;border-radius:50%;background:#99a59f;margin-inline-end:7px}
 .when{margin-top:0;color:#171818;gap:18px;font-weight:500}
 .when span+span{border-inline-start:1px solid #E8E8E8;padding-inline-start:18px;gap:9px}
+.farm-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:12px 22px}
+.farm-recorder{padding:4px 14px 4px 8px;border-color:#d6d9fa;white-space:nowrap}
+.farm-recorder:hover{border-color:var(--accent)}
+@media(max-width:900px){
+  .farm-tools{width:100%;justify-content:space-between}
+  .farm-recorder{padding-block:4px}
+}
 .sun{color:#737474}
 .badge{display:inline-flex;white-space:nowrap;gap:6px;font-weight:550;font-size:12px;line-height:1.35;padding:5px 10px;border-radius:5px;background:var(--tint);color:var(--label)}
 .badge i,.marker i,.key i{border-radius:50%;width:7px;height:7px;flex:none;background:var(--dot)}
@@ -884,6 +891,7 @@ function mountPlate(root) {
 
 const wording = {
   recorder:['Recorder','Enregistreur','المسجّل'],
+  viewRecorder:['View recorder in 3D','Voir l’enregistreur en 3D','عرض المسجّل ثلاثي الأبعاد'],
   kitTitle:['Listen beneath the soil.','Écouter sous la terre.','الاستماع إلى باطن التربة.'],
   kitNote:['A Raspberry Pi would record vibrations from one vertical geophone. Your phone would control each capture over local Wi-Fi and keep field notes.','Un Raspberry Pi enregistrerait les vibrations d’un géophone vertical. Votre téléphone piloterait la capture par Wi-Fi local et conserverait les notes.','تصميم يستخدم حاسوب Raspberry Pi لتسجيل اهتزازات جيوفون رأسي واحد. يتحكم الهاتف في التسجيل عبر شبكة واي فاي محلية ويتيح تدوين الملاحظات.'],
   concept:['Design concept · Unbuilt','Projet de prototype · Non construit','تصميم مقترح · لم يُصنع بعد'],
@@ -1085,7 +1093,7 @@ function orbitKit(canvas,bytes){
   }};
 }
 
-function mountRecorder(root,asset,words){
+function mountRecorder(root,asset,words,showModel=false){
   const canvas=root.querySelector('canvas'),image=root.querySelector('img');
   const switcher=root.querySelector('#orbit'),reset=root.querySelector('#reset-kit');
   const duration=root.querySelector('input'),output=root.querySelector('output');
@@ -1095,8 +1103,7 @@ function mountRecorder(root,asset,words){
     output.textContent=duration.value+' s  ·  '+samples.toLocaleString(document.documentElement.lang)+' '+words.samples+'  ·  '+samples*3/1000+' kB';
   };
   duration.oninput();
-  switcher.onclick=async()=>{
-    const enable=canvas.hidden;
+  async function setOrbit(enable){
     if(enable&&!orbit){
       switcher.disabled=true;
       try{
@@ -1115,8 +1122,10 @@ function mountRecorder(root,asset,words){
     switcher.textContent=enable?words.diagram:words.rotate;
     root.querySelector('#orbit-hint').textContent=enable?words.drag:words.illustration;
     if(enable){orbit.reset();canvas.focus({preventScroll:true});}
-  };
+  }
+  switcher.onclick=()=>setOrbit(canvas.hidden);
   reset.onclick=()=>orbit?.reset();
+  if(showModel)setOrbit(true);
   return ()=>orbit?.stop();
 }
 
@@ -1241,7 +1250,7 @@ function pipeStudy(){
     <p class="fine source"><a href="https://doi.org/10.17632/tbrnp6vrnj.1" target="_blank" rel="noopener">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
     <div class="line"><a class="textLink" href="${repo}/blob/main/notebooks/03_pipe_transfer.ipynb" target="_blank" rel="noopener">${t.pipeBook} ↗</a>
       <a class="textLink" href="${repo}/tree/main/evals/pipes" target="_blank" rel="noopener">${t.paperTrail} ↗</a>
-      <a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a></div>
+      <a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a></div>
   </section>`;
 }
 
@@ -1357,8 +1366,8 @@ function home(){
     <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.controlLimit}</p></div></section>
   <section class="case-study kit-home"><div>
     <div class="eyebrow">03 &nbsp; / &nbsp; ${t.concept}</div><h2>${t.kitTitle}</h2>
-    <p>${t.kitNote}</p><a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a>
-    </div><a href="#recorder"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
+    <p>${t.kitNote}</p><a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
+    </div><a href="#recorder-3d"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
   <section class="case-study trial">
     <div><div class="eyebrow">04 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
     <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
@@ -1369,7 +1378,13 @@ function overview() {
   return `<div class="intro">
     <div><div class="line"><h1>${t.title}</h1>${sim()}</div>
     <div class="meta"><span>${icon('pin',16)}${t.location}</span><span>${t.size}</span><span>${t.crop}</span><span>${t.drip}</span></div></div>
-    <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
+    <div class="farm-tools">
+      <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
+      <a class="secondary farm-recorder" href="#recorder-3d">
+        <img width="60" height="42" src="${demo?.kitArt??'recorder.svg'}" alt="">
+        ${t.viewRecorder}${icon('arrow',16)}
+      </a>
+    </div>
   </div>
   <div class="grid">
     <section class="card map-card">
@@ -1614,7 +1629,9 @@ function startAssistant() {
 let disposePlate;
 function render(){
   disposePlate?.();disposePlate=null;
-  const page=[...pages,'analysis','home','contribute'].includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  const showModel=location.hash==='#recorder-3d';
+  const route=showModel?'recorder':location.hash.slice(1);
+  const page=[...pages,'analysis','home','contribute'].includes(route)?route:'home';
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===page?'aria-current="page"':''}>${p==='assistant'?icon('spark',17):''}${t[p]}</a>`).join('');
@@ -1629,7 +1646,7 @@ function render(){
   $('#foot').textContent=exporting?t.demo:t.edition;
   $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
   if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
-  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t);
+  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t,showModel);
   if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));

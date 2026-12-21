@@ -36,7 +36,9 @@ test('standalone page bundles the checked-in model, drawing and lab results',()=
   assert.ok(html.includes(model.toString('base64')));
   assert.ok(html.includes(svg.toString('base64')));
   assert.ok(html.includes(JSON.stringify(pipes)));
-  assert.ok(html.includes('href="#recorder"'));
+  const overview=html.split('function overview()')[1].split('function startMap()')[0];
+  assert.ok(overview.includes('href="#recorder-3d"'));
+  assert.ok(overview.indexOf('href="#recorder-3d"')<overview.indexOf('id="map"'));
   assert.ok(html.includes('03_pipe_transfer.ipynb'));
   assert.deepEqual(pipes.tests.map(r=>r.false_alarms),[1,7,8]);
 });

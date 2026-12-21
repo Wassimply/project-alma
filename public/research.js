@@ -1,5 +1,6 @@
 const wording = {
   recorder:['Recorder','Enregistreur','المسجّل'],
+  viewRecorder:['View recorder in 3D','Voir l’enregistreur en 3D','عرض المسجّل ثلاثي الأبعاد'],
   kitTitle:['Listen beneath the soil.','Écouter sous la terre.','الاستماع إلى باطن التربة.'],
   kitNote:['A Raspberry Pi would record vibrations from one vertical geophone. Your phone would control each capture over local Wi-Fi and keep field notes.','Un Raspberry Pi enregistrerait les vibrations d’un géophone vertical. Votre téléphone piloterait la capture par Wi-Fi local et conserverait les notes.','تصميم يستخدم حاسوب Raspberry Pi لتسجيل اهتزازات جيوفون رأسي واحد. يتحكم الهاتف في التسجيل عبر شبكة واي فاي محلية ويتيح تدوين الملاحظات.'],
   concept:['Design concept · Unbuilt','Projet de prototype · Non construit','تصميم مقترح · لم يُصنع بعد'],

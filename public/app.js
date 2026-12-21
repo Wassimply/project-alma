@@ -119,7 +119,7 @@ function pipeStudy(){
     <p class="fine source"><a href="https://doi.org/10.17632/tbrnp6vrnj.1" target="_blank" rel="noopener">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
     <div class="line"><a class="textLink" href="${repo}/blob/main/notebooks/03_pipe_transfer.ipynb" target="_blank" rel="noopener">${t.pipeBook} ↗</a>
       <a class="textLink" href="${repo}/tree/main/evals/pipes" target="_blank" rel="noopener">${t.paperTrail} ↗</a>
-      <a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a></div>
+      <a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a></div>
   </section>`;
 }
 
@@ -235,8 +235,8 @@ function home(){
     <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.controlLimit}</p></div></section>
   <section class="case-study kit-home"><div>
     <div class="eyebrow">03 &nbsp; / &nbsp; ${t.concept}</div><h2>${t.kitTitle}</h2>
-    <p>${t.kitNote}</p><a class="textLink" href="#recorder">${t.kitCTA}${icon('arrow')}</a>
-    </div><a href="#recorder"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
+    <p>${t.kitNote}</p><a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
+    </div><a href="#recorder-3d"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
   <section class="case-study trial">
     <div><div class="eyebrow">04 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
     <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
@@ -247,7 +247,13 @@ function overview() {
   return `<div class="intro">
     <div><div class="line"><h1>${t.title}</h1>${sim()}</div>
     <div class="meta"><span>${icon('pin',16)}${t.location}</span><span>${t.size}</span><span>${t.crop}</span><span>${t.drip}</span></div></div>
-    <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
+    <div class="farm-tools">
+      <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
+      <a class="secondary farm-recorder" href="#recorder-3d">
+        <img width="60" height="42" src="${demo?.kitArt??'recorder.svg'}" alt="">
+        ${t.viewRecorder}${icon('arrow',16)}
+      </a>
+    </div>
   </div>
   <div class="grid">
     <section class="card map-card">
@@ -492,7 +498,9 @@ function startAssistant() {
 let disposePlate;
 function render(){
   disposePlate?.();disposePlate=null;
-  const page=[...pages,'analysis','home','contribute'].includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  const showModel=location.hash==='#recorder-3d';
+  const route=showModel?'recorder':location.hash.slice(1);
+  const page=[...pages,'analysis','home','contribute'].includes(route)?route:'home';
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===page?'aria-current="page"':''}>${p==='assistant'?icon('spark',17):''}${t[p]}</a>`).join('');
@@ -507,7 +515,7 @@ function render(){
   $('#foot').textContent=exporting?t.demo:t.edition;
   $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
   if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
-  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t);
+  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t,showModel);
   if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));
