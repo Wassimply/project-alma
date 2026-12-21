@@ -1,0 +1,43 @@
+"""Offline regression tests for the published controls."""
+import json
+from pathlib import Path
+import unittest
+from evals.score import score, summary, match
+
+ROOT = Path(__file__).resolve().parents[1]
+
+class ResearchTests(unittest.TestCase):
+    def test_baseline(self):
+        rows = score()
+        self.assertEqual([r["id"] for r in rows if not r["passed"]], ["J13"])
+        self.assertEqual(summary(rows)["records"], {"cases":8,"passed":8})
+        self.assertEqual(rows[-1]["failed"], ["clip"])
+
+    def test_grading(self):
+        self.assertFalse(match("savings_m3", 0, None))
+        self.assertFalse(match("leak_confirmed", 0, False))
+        self.assertTrue(match("stress", ["B","D"], ["D","B"]))
+        self.assertFalse(match("stress", ["B","B"], ["B"]))
+        self.assertFalse(match("soil", [10,15], [15,10]))
+        self.assertTrue(match("change_pct", 39.6, 39.7))
+        self.assertFalse(match("change_pct", 39.59, 39.7))
+
+    def test_inputs(self):
+        cases = json.loads((ROOT/"evals/cases.json").read_text())
+        self.assertEqual(len(cases),13)
+        self.assertTrue(all(set(c) == {"id","input","kind","media"} for c in cases))
+        self.assertEqual(cases[10]["media"][::-1],cases[11]["media"])
+        for case in cases[:8]:
+            data = case["input"]
+            self.assertEqual(sum(z["daily_water_m3"] for z in data["farm"]["zones"]),
+                             data["history"][-1]["water_m3"])
+
+    def test_static_release(self):
+        html = (ROOT/"docs/index.html").read_text()
+        self.assertIn("media-src data:",html)
+        self.assertIn('"configured":false',html)
+        self.assertNotIn("Bearer ",html)
+        self.assertNotIn("ALMA_KEY_FILE",html)
+        self.assertNotIn("sk-proj-",html)
+        self.assertEqual(html.count("data:application/pdf;base64,"),2)
+        self.assertEqual(html.count("data:audio/wav;base64,"),2)

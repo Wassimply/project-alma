@@ -1,0 +1,16 @@
+{
+  "name": "project-alma",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Jendouba water security simulation and read-only GPT-6.3 Astra field assistant",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "node lib/offline.js",
+    "prompt": "node lib/prompt.js"
+  }
+}

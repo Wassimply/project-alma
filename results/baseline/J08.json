@@ -1,0 +1,24 @@
+{
+  "id": "J08",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797868781,
+  "request_sha256": "b9a82613901e195154b9c578cc9e330b5d7a2e37df225037c67ba43642758cd5",
+  "input_tokens": 1004,
+  "output_tokens": 62,
+  "answer": {
+    "baseline_m3": 0,
+    "change_pct": null,
+    "flow": "unknown",
+    "pressure": "unknown",
+    "et_mm": 6.38,
+    "above_capacity": [
+      "C"
+    ],
+    "stress": [
+      "B",
+      "D"
+    ],
+    "leak_confirmed": false,
+    "savings_m3": null
+  }
+}

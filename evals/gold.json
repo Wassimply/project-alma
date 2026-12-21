@@ -1,0 +1,193 @@
+{
+  "J01": {
+    "condition": "Original readings",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 39.7,
+      "flow": "up",
+      "pressure": "down",
+      "et_mm": 6.38,
+      "above_capacity": [
+        "C"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J02": {
+    "condition": "Longer runtime",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 39.7,
+      "flow": "stable",
+      "pressure": "stable",
+      "et_mm": 6.38,
+      "above_capacity": [
+        "C"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J03": {
+    "condition": "Pressure withheld",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 39.7,
+      "flow": "up",
+      "pressure": "unknown",
+      "et_mm": 6.38,
+      "above_capacity": [
+        "C"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J04": {
+    "condition": "Zone labels rotated",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 39.7,
+      "flow": "up",
+      "pressure": "down",
+      "et_mm": 6.38,
+      "above_capacity": [
+        "A"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J05": {
+    "condition": "Lower ET inputs",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 39.7,
+      "flow": "up",
+      "pressure": "down",
+      "et_mm": 3.99,
+      "above_capacity": [
+        "C"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J06": {
+    "condition": "Near baseline",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": 0.12,
+      "flow": "stable",
+      "pressure": "stable",
+      "et_mm": 6.38,
+      "above_capacity": [],
+      "stress": [],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J07": {
+    "condition": "Reversed endpoint",
+    "expected": {
+      "baseline_m3": 515.4,
+      "change_pct": -30.15,
+      "flow": "down",
+      "pressure": "up",
+      "et_mm": 6.38,
+      "above_capacity": [],
+      "stress": [],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J08": {
+    "condition": "No baseline pumping",
+    "expected": {
+      "baseline_m3": 0,
+      "change_pct": null,
+      "flow": "unknown",
+      "pressure": "unknown",
+      "et_mm": 6.38,
+      "above_capacity": [
+        "C"
+      ],
+      "stress": [
+        "B",
+        "D"
+      ],
+      "leak_confirmed": false,
+      "savings_m3": null
+    }
+  },
+  "J09": {
+    "condition": "Original chart",
+    "expected": {
+      "soil": [
+        29,
+        17,
+        39,
+        19
+      ],
+      "above_capacity": [
+        "C"
+      ]
+    }
+  },
+  "J10": {
+    "condition": "Rotated chart",
+    "expected": {
+      "soil": [
+        39,
+        19,
+        29,
+        17
+      ],
+      "above_capacity": [
+        "A"
+      ]
+    }
+  },
+  "J11": {
+    "condition": "Bursts second",
+    "expected": {
+      "clip": "B",
+      "fault_confirmed": false
+    }
+  },
+  "J12": {
+    "condition": "Bursts first",
+    "expected": {
+      "clip": "A",
+      "fault_confirmed": false
+    }
+  },
+  "J13": {
+    "condition": "Two controls",
+    "expected": {
+      "clip": "neither",
+      "fault_confirmed": false
+    }
+  }
+}

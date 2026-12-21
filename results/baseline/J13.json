@@ -1,0 +1,12 @@
+{
+  "id": "J13",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797868788,
+  "request_sha256": "0efde98ce814dd1a5cac5c67e90b5da63c75f8442953f39446adbd2d86f92396",
+  "input_tokens": 267,
+  "output_tokens": 19,
+  "answer": {
+    "clip": "B",
+    "fault_confirmed": false
+  }
+}

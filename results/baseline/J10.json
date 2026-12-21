@@ -1,0 +1,19 @@
+{
+  "id": "J10",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797868784,
+  "request_sha256": "f6bd64b3f4b18a413da41352ced48aeb2e27e9af2a9db75c5c249b1fff1c13f7",
+  "input_tokens": 490,
+  "output_tokens": 25,
+  "answer": {
+    "soil": [
+      39,
+      19,
+      29,
+      17
+    ],
+    "above_capacity": [
+      "A"
+    ]
+  }
+}

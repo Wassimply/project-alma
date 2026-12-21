@@ -1,0 +1,427 @@
+import { mountPlate } from './plate.js';
+import { researchCopy } from './research.js';
+import { cells, paint } from './farm.js';
+import { translate } from './copy.js';
+
+const $ = s => document.querySelector(s);
+const icons = {
+  globe:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2c-5 5-5 15 0 20 5-5 5-15 0-20Z',
+  export:'M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4',
+  pin:'M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z',
+  calendar:'M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm-2 5h18M7 3v4m10-4v4',
+  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
+  drop:'M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z',
+  layers:'m2 7 10-5 10 5-10 5Z M2 12l10 5 10-5M2 17l10 5 10-5',
+  warn:'M10.2 4.5 2.3 18q-1.2 2.5 1.8 2.5H20q2.7 0 1.6-2.5L13.8 4.5q-1.8-3-3.6 0ZM12 10v4m0 3h.01',
+  arrow:'M4 12h15m-6-6 6 6-6 6',
+  down:'m6 9 6 6 6-6',
+  spark:'M10 4q1.4 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9ZM19 2v6m-3-3h6',
+  clip:'M20 11 11 20a6 6 0 0 1-8-8L13 2a4.3 4.3 0 0 1 6 6l-9 9a2 2 0 1 1-3-3l8-8',
+  copy:'M9 8h11v13H9zM5 15H3V3h11v2',
+  cloud:'M5 16A4 4 0 1 1 6 8a6 6 0 0 1 12 2 3 3 0 0 1 0 6ZM8 19l-1 2m6-2-1 2m6-2-1 2',
+  leaf:'M20 3C15 6 5 3 4 12s9 10 13 5 3-11 3-14ZM3 22l11-11'
+};
+const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
+const demo=globalThis.almaDemo;
+const {farm, history:days, stats:s, configured, sections, sample, scores} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const last=days.at(-1), pages=['manifesto','research','overview','assistant','about'];
+let lang='en', t={...translate(lang),...researchCopy(lang)}, zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
+const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
+const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
+const status = z=>`<span class="badge ${z.flag}"><i></i>${t[z.flag]}</span>`;
+const diff = n=>`${n>0?'+':'−'}${num(Math.abs(n).toFixed(1))}%`;
+const sim = ()=>`<span class="badge sim"><i></i>${t.sim}</span>`;
+const values = z=>({moisture:z.soil_moisture_percent+'%',veg:num(z.ndvi_current),leaf:num(z.ndmi),water:z.daily_water_m3+' m³'});
+function trend() {
+  const x = i=>35+i*41.5;
+  const y = d=>182-(d.water_m3-480)*.58;
+  const p = d=>182-(d.pressure_bar-1.9)*116;
+  const path = f=>days.map((d,i)=>(i?'L':'M')+x(i)+' '+f(d)).join(' ');
+  const dot = (f,k)=>days.map((d,i)=>`<circle cx="${x(i)}" cy="${f(d)}" r="${i===9?5:3.6}" fill="${k}" stroke="white" stroke-width="1.6"/>`).join('');
+  return `<div class="chart" dir="ltr"><svg viewBox="0 0 446 216" role="group" aria-label="${t.chartLabel}">
+    ${[500,550,600,650,700,750].map((v,i)=>`<g transform="translate(0,${y({water_m3:v})})">
+      <text x="1" dy="4">${v}</text><path d="M35 0H410" stroke="#E8E8E8" stroke-dasharray="3 3"/><text x="444" dy="4" text-anchor="end">${(2+i*.25).toFixed(i%2?2:1)}</text></g>`).join('')}
+    <path d="${path(p)}" stroke="#737474" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="${path(y)}" stroke="#2E3AE8" stroke-width="2.7" fill="none" stroke-linejoin="round"/>
+    ${dot(p,'#737474')+dot(y,'#2E3AE8')}
+    ${days.map((d,i)=>`<g tabindex="0" data-index="${i}" aria-label="${d.date}, ${d.water_m3} m³, ${d.pressure_bar} bar">
+        <text x="${x(i)}" y="205" text-anchor="middle">${d.date.slice(-2)}</text>
+        <rect x="${x(i)-20}" y="0" width="41" height="210" fill="transparent"/>
+      </g>`).join('')}
+    </svg><output id="tip" hidden></output></div>`;
+}
+
+function mapContent() {
+  return `<canvas aria-hidden="true"></canvas>${cells.map((cell,i)=>{
+    const z=s.zones[i];
+    return `<button class="plot ${z.flag}" data-zone="${cell.id}" aria-pressed="${zone===z.id}" style="left:${cell.left}%;top:${cell.top}%">
+      <span class="marker"><i></i>${t.zone} ${z.id}<bdi>${values(z)[layer]}</bdi></span></button>`;
+  }).join('')}<small class="illustration">${t.illustration}</small>
+  <svg class="north" viewBox="0 0 30 46" aria-hidden="true"><text x="15" y="12" fill="white" text-anchor="middle" font-size="13" font-weight="600">N</text><path fill="#fff" d="M15 16 5 42l10-6 10 6Z"/><path fill="#aec5bd" d="m15 16 10 26-10-6Z"/></svg>`;
+}
+function inspectZone() {
+  const z=s.zones.find(z=>z.id===zone);
+  $('#inspect').innerHTML=`<div class="between"><div class="line"><h3>${t.zone} ${z.id}</h3>${status(z)}</div><div class="allocation" dir="ltr">${z.daily_water_m3} m³ <span>·</span> ${num(z.area_ha)} ha</div></div>
+    <p>${t[z.id]}</p>`;
+  document.querySelectorAll('[data-zone]').forEach(b=>b.setAttribute('aria-pressed',String(zone===b.dataset.zone)));
+}
+const repo='https://github.com/Wassimply/project-alma';
+function meterstrip(){
+  return `<div class="scores">${Object.entries(scores.summary).map(([,v],i)=>`
+    <div><bdi>${v.passed}<span> / ${v.cases}</span></bdi><p>${t.modes[i]}</p></div>`).join('')}</div>`;
+}
+function manifesto(){
+  return `<article class="reading">
+    <div class="eyebrow">${t.manifesto} &nbsp; / &nbsp; ALMA</div>
+    <h1>${t.commitments}</h1>
+    <p class="lead">${t.belief[0]}</p>
+    ${t.belief.slice(1).map((s,i)=>`<div class="principle"><code>0${i+1}</code><p>${s}</p></div>`).join('')}
+    <div class="line"><a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
+    <a class="secondary" href="#research">${t.research}</a></div></article>`;
+}
+function research(){
+  return `<article class="research">
+    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.1</div>
+    <h1>${t.study}</h1><p class="lead">${t.studyDeck}</p>
+    ${meterstrip()}<p class="fine">${t.limit}</p>
+    <section class="research-row"><h2>${t.findings}</h2><div><p>${t.listen}</p>
+    <div class="clips">${[1,3].map((a,i)=>`<label>${'AB'[i]}<audio aria-label="${'AB'[i]}" controls preload="metadata" src="${demo?.clips[i]??'/s'+a+'.wav'}"></audio></label>`).join('')}</div>
+    </div></section>
+    <section class="research-row"><h2>${t.method}</h2><div><p>${t.methodText}</p>
+      <details class="cases"><summary>J01 — J13 &nbsp; / &nbsp; GPT-6.3 Astra</summary>${scores.rows.map(r=>`<div class="between"><code>${r.id}</code><span lang="en">${r.condition}</span><strong>${r.passed?t.pass:t.fail}</strong></div>`).join('')}</details>
+      <div class="line"><button id="download-scores" class="textLink">${t.scores}${icon('export',16)}</button>
+      <a class="textLink" href="${repo}/blob/main/notebooks/01_evaluation.ipynb" target="_blank" rel="noopener">Notebook ↗</a></div></div>
+    </section>
+    <section class="research-row" id="papers"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
+      <div>${['Testing irrigation reasoning across records, charts and sound','Measuring irrigation savings while preserving tomato yield'].map((title,i)=>{
+        const key=i?'trial':'evaluation';
+        return `<a class="paper" dir="ltr" lang="en" href="${demo?.papers[key]??'/'+key+'.pdf'}" download="ALMA-${key}.pdf"><span><small>0${i+1} &nbsp;/&nbsp; ${i?'Proposed field protocol':'Technical report'} &nbsp; · &nbsp; PDF</small>${title}</span>${icon('export',22)}</a>`;
+      }).join('')}</div>
+    </section>
+    <a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
+  </article>`;
+}
+function contribute(){
+  return `<article class="research">
+    <div class="eyebrow">${t.edition}</div>
+    <h1>${t.join}</h1><p class="lead">${t.invite}</p>
+    <div class="line"><a class="primary" href="${repo}" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">GitHub Issues ↗</a></div>
+    <section class="case-study trial">
+      <div class="topics">${t.topics.map((v,i)=>`<button type="button" data-topic="${i}" aria-pressed="${i===0}"><code>0${i+1}</code>${v}${icon('arrow')}</button>`).join('')}</div>
+      <div class="proposal"><h2 id="topic"></h2><p id="idea"></p>
+        <form id="draft"><label>${t.form}<textarea id="question" maxlength="1800" rows="3"></textarea></label>
+        <p class="fine">${t.policy}</p>
+        <button class="primary" type="submit">${icon('export',16)}${t.file}</button></form>
+      </div>
+    </section>
+  </article>`;
+}
+let topic=0, draft='';
+function startDraft(){
+  const select=i=>{
+    topic=i;
+    $('#topic').textContent=t.topics[i];
+    $('#idea').textContent=t.ideas[i];
+    for(const el of document.querySelectorAll('[data-topic]'))el.setAttribute('aria-pressed',String(Number(el.dataset.topic)===i));
+  };
+  for(const el of document.querySelectorAll('[data-topic]'))el.onclick=()=>select(Number(el.dataset.topic));
+  select(topic);$('#question').value=draft;
+  $('#question').oninput=e=>draft=e.target.value;
+  $('#draft').onsubmit=e=>{
+    e.preventDefault();
+    download([`# ALMA / ${t.topics[topic]}`,t.ideas[topic],`## ${t.form}`,draft,...t.prompts.map(s=>'## '+s+'\n\n'),t.policy,repo+'/issues'].join('\n\n'),'ALMA-proposal.md');
+  };
+}
+
+function home(){
+  return `<section class="hero">
+    <div>
+      <div class="eyebrow">${t.roots}</div>
+      <h1>${t.titleBrief}</h1>
+      <p>${t.hero}</p>
+      <div class="line"><a class="primary" href="#overview">${t.explore}${icon('arrow')}</a>
+        <a class="secondary" href="#about">${t.read}</a></div>
+    </div>
+    <figure class="plate"><div class="art"><canvas width="1300" height="878" aria-hidden="true"></canvas><img hidden src="river.png" width="1536" height="1024" alt=""></div>
+      <figcaption><span>Fig. 01 &nbsp; / &nbsp; ${t.fig}</span>
+      <div class="plate-controls"><button>ASCII</button><button>${t.atlas}</button><button data-play="${t.play}" data-pause="${t.pause}">Ⅱ</button></div></figcaption></figure>
+  </section>
+  <section class="case-study">
+    <div class="case-copy">
+      <div class="eyebrow">01 &nbsp; / &nbsp; ${t.location} &nbsp; · &nbsp; ${t.sim}</div>
+      <h2>${t.question}</h2>
+      <p>${t.hook}</p>
+      <p>${t.decision}</p>
+      <a class="textLink" href="#analysis">${t.saved}${icon('arrow',17)}</a>
+    </div>
+    <div class="case-plot">
+      <div class="between"><h3>${t.trends}</h3><small>${t.days} 2026</small></div>
+      <div class="line"><span class="key water"><i></i>${t.water} (m³)</span><span class="key pressure"><i></i>${t.pressure} (bar)</span></div>
+      ${trend()}
+    </div>
+  </section>
+  <section class="case-study"><div><div class="eyebrow">02 &nbsp; / &nbsp; ${t.research}</div><h2>${t.study}</h2>
+    <p>${t.studyDeck}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
+    <div>${meterstrip()}<p class="fine">${t.limit}</p></div></section>
+  <section class="case-study trial">
+    <div><div class="eyebrow">03 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
+    <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
+  </section>`;
+}
+
+function overview() {
+  return `<div class="intro">
+    <div><div class="line"><h1>${t.title}</h1>${sim()}</div>
+    <div class="meta"><span>${icon('pin',16)}${t.location}</span><span>${t.size}</span><span>${t.crop}</span><span>${t.drip}</span></div></div>
+    <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
+  </div>
+  <div class="grid">
+    <section class="card map-card">
+      <div class="between card-head"><h2>${t.map}</h2>
+        <label class="select">${icon('layers',16)}<select aria-label="${t.layer}" id="layer">${Object.keys(values(s.zones[0])).map(k=>`<option value="${k}" ${k===layer?'selected':''}>${t[k]}</option>`).join('')}</select>${icon('down',15)}</label>
+      </div>
+      <div id="map">${mapContent()}</div>
+      <div id="inspect"></div>
+    </section>
+    <section class="card trend">
+      <div class="between card-head"><h2>${t.trends}</h2><span class="muted">${t.days}</span></div>
+      <div class="metrics">
+        ${[['water',last.water_m3,'m³',s.change],['pressure',num(last.pressure_bar),'bar',s.pressureChange]].map(([k,v,u,c])=>`
+        <div><span class="key ${k}"><i></i>${t[k]}</span><div class="value"><bdi>${v} <small>${u}</small></bdi><bdi class="diff">${diff(c)}</bdi></div></div>`).join('')}
+      </div>
+      <small class="base">${t.base}</small>
+      ${trend()}
+      <div class="alert">${icon('warn',20)}<div><strong>${t.anomaly}</strong><p>${t.alert}</p><a class="textLink" href="#analysis">${t.saved}${icon('arrow',16)}</a></div></div>
+    </section>
+    <section class="card readings">
+      <div class="between card-head"><h2>${t.readings}</h2><span class="muted">${t.each}</span></div>
+      <div class="tablewrap"><table>
+        <thead><tr>${[t.zone,t.moisture,'NDVI','Δ NDVI','NDMI',t.water,t.status].map(k=>`<th scope="col">${k}</th>`).join('')}</tr></thead>
+        <tbody>${s.zones.map(z=>`<tr><th scope="row">${z.id}</th><td>${values(z).moisture}</td><td>${num(z.ndvi_current)}</td><td dir="ltr">${num(z.delta)}</td><td>${num(z.ndmi)}</td><td><bdi>${values(z).water}</bdi></td><td>${status(z)}</td></tr>`).join('')}</tbody>
+      </table></div>
+    </section>
+    <section class="card balance">
+      <div class="between card-head"><h2>${t.balance}</h2>${icon('leaf',22)}</div>
+      <div class="metrics"><div><span class="key">${t.demand}</span><h3>${num(s.etc)} <small>${t.day}</small></h3></div>
+      <div><span class="key">${t.rain}</span><h3>${farm.weather.forecast_rain_48h_mm} mm <small>· ${farm.weather.rain_probability_percent}% ${t.possible}</small></h3></div></div>
+      <p>${t.rainNote}</p>
+      <details><summary>${t.detail}</summary><p><bdi>ET₀ × Kc = 5.8 × 1.1 = ${s.etc} mm → ${s.volume} m³</bdi></p><p>${t.formula}</p><p>${t.flow}</p></details>
+      <a href="#assistant" class="primary investigate">${icon('spark')} ${t.view}${icon('arrow')}</a>
+    </section>
+  </div>`;
+}
+function startMap() {
+  paint($('#map canvas'));
+  inspectZone();
+  $('#map').onclick=e=>{
+    const hit=e.target.closest('[data-zone]');
+    if(hit){zone=hit.dataset.zone;inspectZone();}
+  };
+  $('#layer').onchange=e=>{
+    layer=e.target.value;
+    document.querySelectorAll('.plot bdi').forEach((b,i)=>b.textContent=values(s.zones[i])[layer]);
+  };
+  activateChart();
+  $('.investigate').onclick=()=>focus=zone;
+}
+function activateChart(){
+  for(const el of document.querySelectorAll('[data-index]')){
+    const show=()=>{
+      const i=Number(el.dataset.index), d=days[i];
+      $('#tip').textContent=`${d.date.slice(8)}/06  ·  ${d.water_m3} m³  ·  ${num(d.pressure_bar)} bar`;
+      $('#tip').style.left=(27+i*5)+'%';
+      $('#tip').hidden=false;
+    };
+    el.onmouseenter=el.onfocus=show;
+    el.onmouseleave=el.onblur=()=>$('#tip').hidden=true;
+  }
+}
+
+function assistant() {
+  return `<div class="intro"><div><div class="line"><h1>ALMA AI</h1>${sim()}</div><p>${t.introduce}</p></div></div>
+    <div class="grid assist">
+      <section class="card padded">
+        <div class="between"><h2 class="line">${icon('spark',22)}${t.guide}</h2><span class="badge ${configured?'stable':'sim'}"><i></i>${configured?t.ready:t.local}</span></div>
+        <form>
+          <label>${t.scope}<select id="scope">${['',...s.zones.map(z=>z.id)].map(k=>`<option value="${k}" ${focus===k?'selected':''}>${k?t.zone+' '+k:t.all}</option>`).join('')}</select></label>
+          <label>${t.ask}<textarea id="note" maxlength="1800" rows="4" placeholder="${t.placeholder}"></textarea></label>
+          ${configured?`<label class="upload"><input type="file" multiple accept=".jpg,.jpeg,.png,.webp,.mp3,.m4a,.ogg,.wav,.mp4" id="files"><strong>${icon('clip')}${t.add}</strong><small>${t.limit}</small></label><div id="chosen"></div>`:''}
+          <p class="fine">${configured?'GPT-6.3 Astra · '+t.privacy:demo?t.portable:t.offline}</p>
+          <div class="line">${configured?`<button class="primary" type="submit" id="run" ${pending?'disabled':''}>${icon('spark')} ${pending?t.loading:t.run}</button>`:''}
+          <button type="button" id="copy" class="${configured?'secondary':'primary'}">${icon('copy')}${t.copy}</button></div>
+          <p role="alert" id="error"></p>
+        </form>
+      </section>
+      <section class="card padded packet">
+        <div class="between"><h2>${t.packet}</h2>${icon('layers')}</div>
+        <p>${t.evidenceNote}</p>
+        <h3>${t.title}</h3>
+        <small>${farm.farm_id} · ${date()}</small>
+        <div class="summary">${s.zones.map(z=>`<div class="between"><b>${t.zone} ${z.id}</b><span>${values(z).moisture}</span><span dir="ltr">${values(z).water}</span>${status(z)}</div>`).join('')}</div>
+        <a class="textLink" href="#analysis">${t.saved}${icon('arrow')}</a>
+      </section>
+    </div>
+    <section class="card padded report" id="report" hidden aria-live="polite"></section>`;
+}
+
+function brief() {
+  return `<article class="brief">
+    <div class="cover"><span class="eyebrow">A L M A</span><h1>${t.titleBrief}</h1><h3>${t.roots}</h3><img src="mark.svg" alt=""></div>
+    <div class="grid">
+      <section class="card padded"><div class="eyebrow">CAIRO</div><h2 dir="ltr">Project ALMA — Open-Source Space and AI Technologies for Water Security in MENA</h2><p>${t.pitch}</p><p>${t.partner}</p>
+        <h3>${t.test}</h3><p>${t.metric}</p><a class="primary" href="#overview">${t.back}${icon('arrow')}</a>
+      </section>
+      <section class="card padded"><h2>${t.modules}</h2>
+        <div class="summary">${['earth','flow','field','mcp','robotics'].map((name,i)=>`<div class="between"><code>alma-${name}</code><span>${t.roles[i]}</span></div>`).join('')}</div><p>${t.why}</p>
+      </section>
+    </div>
+  </article>`;
+}
+
+function download(text, filename) {
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));
+  a.download=filename;
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function reportText(result){
+  const lines=[`# Project ALMA • ${t.title}`,`${t.demo} · ${date()} · ${t.size} · ${t.crop} · ${t.drip}`,
+    `## ${t.trends}`,`${t.water} — ${last.water_m3} m³ (${diff(s.change)}) · ${num(s.baseline)} m³ ${t.base}`,
+    `${t.pressure} — ${num(last.pressure_bar)} bar (${diff(s.pressureChange)}) · ${num(s.baselinePressure)} bar ${t.base}`,
+    t.alert,t.flow,`## ${t.readings}`];
+  for (const z of s.zones) {
+    lines.push(`### ${t.zone} ${z.id} · ${t[z.flag]}`,
+      `${t.moisture} ${values(z).moisture} · NDVI ${num(z.ndvi_previous)} → ${num(z.ndvi_current)} · NDMI ${values(z).leaf} · ${values(z).water}`,t[z.id]);
+  }
+  lines.push(`## ${t.balance}`,`ET₀ × Kc = 5.8 × 1.1 = ${s.etc} ${t.day} · ${s.volume} m³`,t.formula,
+    `${t.rain} — 12 mm · 75% ${t.possible}. ${t.rainNote}`,t.metric);
+  if (result) {
+    const r=translate(result.lang);
+    if(result===sample)lines.push(t.sampleNote,t.interpretation);
+    lines.push(`## ${r.result} · ${result.model} · ${result.focus?r.zone+' '+result.focus:r.all}`);
+    for (const [i,k] of sections.entries()) lines.push(`### ${r.headings[i]}`,result.report[k]);
+  }
+  return lines.join('\n\n')+'\n';
+}
+function showResult(result, el=$('#report')) {
+  if(!result||!el)return;
+  const r=translate(result.lang);
+  el.hidden=false;el.lang=result.lang;el.dir=result.lang==='ar'?'rtl':'ltr';
+  el.replaceChildren();
+  function add(tag,str) {
+    const n=document.createElement(tag);n.textContent=str;el.append(n);
+  }
+  add('h2',`${r.result} · ${result.model} · ${result.focus?r.zone+' '+result.focus:r.all}`);
+  add('small',r.demo);
+  if(result.note)add('p',result.note);
+  sections.forEach((k,i)=>{add('h3',r.headings[i]);add('p',result.report[k]);});
+}
+function analysis(){
+  return `<div class="intro"><div><div class="line"><h1>${t.sample}</h1>${sim()}</div>
+    <p>${t.sampleNote}</p></div><a href="#assistant" class="primary">${icon('spark')}${t.assistant}</a></div>
+    <div class="card padded report" id="saved"></div>
+    <aside class="note">${t.interpretation}</aside>
+    <a class="textLink" href="#overview">${t.back}${icon('arrow')}</a>`;
+}
+function toast(text) {
+  const el=$('#toast');
+  el.textContent=text;el.hidden=false;
+  clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.hidden=true,4500);
+}
+async function request(path) {
+  if(demo){
+    if(path!=='prompt') throw Error('key');
+    return {text:demo.prompts[lang][focus]+JSON.stringify(note)};
+  }
+  const form=new FormData();
+  form.set('lang',lang);form.set('zone',focus);form.set('question',note);
+  if(path==='investigate')for(const f of attachments)form.append('media',f);
+  const resp=await fetch('/api/'+path,{method:'POST',headers:{'X-Alma':'1'},body:form});
+  const data=await resp.json();
+  if(!resp.ok)throw Error(data.error);
+  return data;
+}
+function issue(error) {
+  const code=error.message;
+  const msg=['media','size'].includes(code)?t.limit:['key','access','quota','input','busy','incomplete'].includes(code)?t[code]:t.error;
+  if($('#error'))$('#error').textContent=msg;
+  else toast(msg);
+}
+function displayFiles(){
+  const el=$('#chosen');
+  if(!el)return;
+  el.textContent=attachments.map(f=>f.name).join(' · ');
+  if(attachments.length){
+    const clear=document.createElement('button');
+    clear.type='button';clear.className='textLink';clear.textContent=t.clear;
+    clear.onclick=()=>{attachments=[];displayFiles();};
+    el.append(clear);
+  }
+}
+function startAssistant() {
+  showResult(result);
+  $('#scope').onchange=e=>focus=e.target.value;
+  $('#note').value=note;
+  $('#note').oninput=e=>note=e.target.value;
+  $('#copy').onclick=async()=>{
+    try {
+      const {text}=await request('prompt');
+      try {await navigator.clipboard.writeText(text);toast(t.copied);}
+      catch {download(text,'ALMA-prompt.txt');}
+    }catch(e){issue(e);}
+  };
+  if($('#files')){
+    displayFiles();
+    $('#files').onchange=e=>{
+      const list=[...attachments,...e.target.files];e.target.value='';
+      if(list.length>4 || list.filter(f=>/\.mp4$/i.test(f.name)).length>1 ||
+        list.reduce((n,f)=>n+f.size,0)>20*1024*1024)return issue(Error('size'));
+      $('#error').textContent='';attachments=list;displayFiles();
+    };
+  }
+  $('form').onsubmit=async e=>{
+    e.preventDefault();
+    if(!configured||pending)return;
+    const context={lang,focus,note};
+    pending=true;$('#run').disabled=true;$('#run').textContent=t.loading;$('#error').textContent='';
+    result=null;
+    $('#report').hidden=true;
+    try{
+      result={...context,...await request('investigate')};
+      showResult(result);
+      if($('#report'))$('#report').scrollIntoView({block:'start'});
+      else toast(t.result);
+    }catch(error){issue(error);}
+    finally{pending=false;if($('#run')){$('#run').disabled=false;$('#run').innerHTML=icon('spark')+t.run;}}
+  };
+}
+let disposePlate;
+function render(){
+  disposePlate?.();disposePlate=null;
+  const page=[...pages,'analysis','home','contribute'].includes(location.hash.slice(1))?location.hash.slice(1):'home';
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===page?'aria-current="page"':''}>${p==='assistant'?icon('spark',17):''}${t[p]}</a>`).join('');
+  $('#globe').innerHTML=icon('globe',17);
+  const exporting=['overview','assistant','analysis'].includes(page);
+  $('#launch').hidden=exporting;
+  $('#launch').href=page==='contribute'?repo:'#contribute';
+  $('#launch').innerHTML=(page==='contribute'?'GitHub':t.contribute)+icon('arrow',16);
+  $('#export').hidden=!exporting;
+  $('#toast').hidden=true;
+  $('#export').innerHTML=icon('export',16)+t.export;
+  $('#foot').textContent=exporting?t.demo:t.edition;
+  $('#main').innerHTML=({home,overview,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
+  if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
+  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify(scores,null,2),'ALMA-scores.json');
+  if(page==='contribute')startDraft();
+  if(page==='analysis')showResult(sample,$('#saved'));
+  if(page==='overview')startMap();
+  if(page==='assistant')startAssistant();
+}
+$('#export').onclick=()=>download(reportText(location.hash==='#analysis'?sample:result),`ALMA-${farm.farm_id}-${lang}.md`);
+$('#language').onchange=e=>{lang=e.target.value;t={...translate(lang),...researchCopy(lang)};render();};
+window.onhashchange=()=>{render();window.scrollTo(0,0);};
+render();

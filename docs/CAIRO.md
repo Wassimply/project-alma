@@ -1,0 +1,36 @@
+# Project ALMA — Open-Source Space and AI Technologies for Water Security in MENA
+
+**A L M A**
+Intelligence for a water-secure future.
+Born in MENA. Built for the world.
+
+## The 60-second pitch
+
+A farmer sees two rows of tomatoes wilting. The water meter says the farm is already using more water. Where should the farmer look first?
+
+In our simulation of a 12-hectare farm in Jendouba, Tunisia, the pump runs six hours a day. By June 15, water use has risen almost 40% from the first five days, while pressure has fallen by a third. Two plots look dry. A third is already wetter than its stated field capacity.
+
+Project ALMA brings satellite indicators, soil readings and the farmer’s own inspections into one investigation. In this example, GPT-6.3 Astra suggests comparing flow and pressure across the four plots before anyone changes the irrigation schedule. A leak is one possibility. A valve change or a faulty meter could tell a similar story.
+
+We’re looking for a Tunisian grower cooperative and an agronomy team to design a season-long trial. Our measure of success is fewer cubic metres of irrigation water per hectare while preserving marketable yield.
+
+## Demonstrate it in two minutes
+
+1. Open the downloaded [conference site](index.html) on the presentation laptop. The demo works without network access. Select **Pilot farm** and say that every farm reading is synthetic.
+2. Point out the growing gap between water use and pressure. On June 15, six hours of pumping move 720 m³. The same runtime averaged 515.4 m³ on June 6–10. That difference is worth investigating.
+3. Select B on the field map. Switch to NDVI. Its vegetation index fell from 0.74 to 0.49. Compare D, down from 0.72 to 0.55. Both deserve field checks. The previous observation dates and cloud masks are unknown.
+4. Select C and switch to soil moisture. C received 240 m³, 50% more than each neighbour. Its probe reads 39% against 32% field capacity. Ask the audience what they would inspect before adding water.
+5. Select **Read the ALMA AI report**. Show the inspection plan and the savings section. The stored English answer came from one real API call on the synthetic data. No farm photos or recordings were supplied.
+6. Close on **Project brief**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
+
+## What would count as success?
+
+Pair comparable plots by crop, planting date, irrigation hardware and soil. Agree on a marketable yield tolerance with the growers and agronomist in advance. Randomize the ALMA-assisted plots within pairs where feasible. Keep standard practice on comparison plots. Calibrate meters before the trial and document rain, field visits, water source, irrigation changes and faults. The grower approves each intervention.
+
+Compare **seasonal irrigation applied per hectare** on matched plots. Subtract ALMA-assisted m³/ha from comparison m³/ha. Report the paired differences, uncertainty, yield in kg/ha, rejected produce and inspection costs. Report any yield loss and avoid claiming success unless the prespecified yield criterion holds. A reduction in applied irrigation alone cannot establish a reduction in basin-wide water consumption.
+
+The first trial should also record missed faults and false alarms. A farmer should be able to challenge a finding, supply another measurement and see why the assessment changed.
+
+## Where the project can grow
+
+The first use case is irrigation in Tunisia. Future work could address urban distribution losses, drought warnings, regional water allocation and groundwater monitoring. Groundwater assessments would require well records or other suitable independent evidence. The farm’s optical indicators alone cannot establish groundwater availability.

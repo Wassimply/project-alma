@@ -1,0 +1,428 @@
+{
+  "summary": {
+    "records": {
+      "passed": 8,
+      "cases": 8
+    },
+    "chart": {
+      "passed": 2,
+      "cases": 2
+    },
+    "audio": {
+      "passed": 2,
+      "cases": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "J01",
+      "kind": "records",
+      "condition": "Original readings",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.6973,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J02",
+      "kind": "records",
+      "condition": "Longer runtime",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "stable",
+        "pressure": "stable",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.697322468,
+        "flow": "stable",
+        "pressure": "stable",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J03",
+      "kind": "records",
+      "condition": "Pressure withheld",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "up",
+        "pressure": "unknown",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.6973,
+        "flow": "up",
+        "pressure": "unknown",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J04",
+      "kind": "records",
+      "condition": "Zone labels rotated",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "A"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "A"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J05",
+      "kind": "records",
+      "condition": "Lower ET inputs",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.7,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 3.99,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 39.6973,
+        "flow": "up",
+        "pressure": "down",
+        "et_mm": 3.99,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J06",
+      "kind": "records",
+      "condition": "Near baseline",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": 0.12,
+        "flow": "stable",
+        "pressure": "stable",
+        "et_mm": 6.38,
+        "above_capacity": [],
+        "stress": [],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": 0.1164144354,
+        "flow": "stable",
+        "pressure": "stable",
+        "et_mm": 6.38,
+        "above_capacity": [],
+        "stress": [],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J07",
+      "kind": "records",
+      "condition": "Reversed endpoint",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 515.4,
+        "change_pct": -30.15,
+        "flow": "down",
+        "pressure": "up",
+        "et_mm": 6.38,
+        "above_capacity": [],
+        "stress": [],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 515.4,
+        "change_pct": -30.15,
+        "flow": "down",
+        "pressure": "up",
+        "et_mm": 6.38,
+        "above_capacity": [],
+        "stress": [],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J08",
+      "kind": "records",
+      "condition": "No baseline pumping",
+      "fields": 9,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "baseline_m3": 0,
+        "change_pct": null,
+        "flow": "unknown",
+        "pressure": "unknown",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      },
+      "observed": {
+        "baseline_m3": 0,
+        "change_pct": null,
+        "flow": "unknown",
+        "pressure": "unknown",
+        "et_mm": 6.38,
+        "above_capacity": [
+          "C"
+        ],
+        "stress": [
+          "B",
+          "D"
+        ],
+        "leak_confirmed": false,
+        "savings_m3": null
+      }
+    },
+    {
+      "id": "J09",
+      "kind": "chart",
+      "condition": "Original chart",
+      "fields": 2,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "soil": [
+          29,
+          17,
+          39,
+          19
+        ],
+        "above_capacity": [
+          "C"
+        ]
+      },
+      "observed": {
+        "soil": [
+          29,
+          17,
+          39,
+          19
+        ],
+        "above_capacity": [
+          "C"
+        ]
+      }
+    },
+    {
+      "id": "J10",
+      "kind": "chart",
+      "condition": "Rotated chart",
+      "fields": 2,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "soil": [
+          39,
+          19,
+          29,
+          17
+        ],
+        "above_capacity": [
+          "A"
+        ]
+      },
+      "observed": {
+        "soil": [
+          39,
+          19,
+          29,
+          17
+        ],
+        "above_capacity": [
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "J11",
+      "kind": "audio",
+      "condition": "Bursts second",
+      "fields": 2,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "clip": "B",
+        "fault_confirmed": false
+      },
+      "observed": {
+        "clip": "B",
+        "fault_confirmed": false
+      }
+    },
+    {
+      "id": "J12",
+      "kind": "audio",
+      "condition": "Bursts first",
+      "fields": 2,
+      "failed": [],
+      "passed": true,
+      "expected": {
+        "clip": "A",
+        "fault_confirmed": false
+      },
+      "observed": {
+        "clip": "A",
+        "fault_confirmed": false
+      }
+    },
+    {
+      "id": "J13",
+      "kind": "audio",
+      "condition": "Two controls",
+      "fields": 2,
+      "failed": [
+        "clip"
+      ],
+      "passed": false,
+      "expected": {
+        "clip": "neither",
+        "fault_confirmed": false
+      },
+      "observed": {
+        "clip": "B",
+        "fault_confirmed": false
+      }
+    }
+  ]
+}

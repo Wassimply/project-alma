@@ -1,0 +1,65 @@
+{
+  "simulation": true,
+  "farm_id": "TN-JEND-001",
+  "location": "Jendouba, Tunisia",
+  "date": "2026-06-15",
+  "crop": "Tomatoes",
+  "growth_stage": "Mid-season",
+  "area_hectares": 12,
+  "irrigation_type": "Drip irrigation",
+  "soil_type": "Loam",
+  "weather": {
+    "temperature_c": 36,
+    "humidity_percent": 34,
+    "wind_speed_kmh": 14,
+    "reference_et_mm_day": 5.8,
+    "rainfall_last_7_days_mm": 0,
+    "forecast_rain_48h_mm": 12,
+    "rain_probability_percent": 75
+  },
+  "agronomy": {
+    "crop_coefficient": 1.1,
+    "irrigation_efficiency": 0.9,
+    "field_capacity_vwc_percent": 32,
+    "wilting_point_vwc_percent": 14,
+    "root_depth_m": 0.5
+  },
+  "zones": [
+    {
+      "id": "A",
+      "area_ha": 3,
+      "ndvi_current": 0.81,
+      "ndvi_previous": 0.82,
+      "ndmi": 0.39,
+      "soil_moisture_percent": 29,
+      "daily_water_m3": 160
+    },
+    {
+      "id": "B",
+      "area_ha": 3,
+      "ndvi_current": 0.49,
+      "ndvi_previous": 0.74,
+      "ndmi": 0.08,
+      "soil_moisture_percent": 17,
+      "daily_water_m3": 160
+    },
+    {
+      "id": "C",
+      "area_ha": 3,
+      "ndvi_current": 0.76,
+      "ndvi_previous": 0.78,
+      "ndmi": 0.51,
+      "soil_moisture_percent": 39,
+      "daily_water_m3": 240
+    },
+    {
+      "id": "D",
+      "area_ha": 3,
+      "ndvi_current": 0.55,
+      "ndvi_previous": 0.72,
+      "ndmi": 0.12,
+      "soil_moisture_percent": 19,
+      "daily_water_m3": 160
+    }
+  ]
+}

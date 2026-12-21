@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.wav binary
+docs/index.html linguist-generated=true
+results/baseline/*.json linguist-generated=true

@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "J01",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 6,
+          "pressure_bar": 2.1,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J02",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 8.4,
+          "pressure_bar": 3.18,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J03",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 6,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J04",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 6,
+          "pressure_bar": 2.1,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J05",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 4.2,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 0.95,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 6,
+          "pressure_bar": 2.1,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J06",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 129
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 129
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 129
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 129
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 516,
+          "pump_hours": 6,
+          "pressure_bar": 3.18,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J07",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 90
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 90
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 90
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.8,
+            "ndvi_previous": 0.81,
+            "ndmi": 0.38,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 90
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 510.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 515.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 520.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.1,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 514.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 518.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 3.2,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 360,
+          "pump_hours": 6,
+          "pressure_bar": 3.8,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J08",
+    "kind": "records",
+    "input": {
+      "farm": {
+        "simulation": true,
+        "farm_id": "TN-JEND-001",
+        "location": "Jendouba, Tunisia",
+        "date": "2026-06-15",
+        "crop": "Tomatoes",
+        "growth_stage": "Mid-season",
+        "area_hectares": 12,
+        "irrigation_type": "Drip irrigation",
+        "soil_type": "Loam",
+        "weather": {
+          "temperature_c": 36,
+          "humidity_percent": 34,
+          "wind_speed_kmh": 14,
+          "reference_et_mm_day": 5.8,
+          "rainfall_last_7_days_mm": 0,
+          "forecast_rain_48h_mm": 12,
+          "rain_probability_percent": 75
+        },
+        "agronomy": {
+          "crop_coefficient": 1.1,
+          "irrigation_efficiency": 0.9,
+          "field_capacity_vwc_percent": 32,
+          "wilting_point_vwc_percent": 14,
+          "root_depth_m": 0.5
+        },
+        "zones": [
+          {
+            "id": "A",
+            "area_ha": 3,
+            "ndvi_current": 0.81,
+            "ndvi_previous": 0.82,
+            "ndmi": 0.39,
+            "soil_moisture_percent": 29,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "B",
+            "area_ha": 3,
+            "ndvi_current": 0.49,
+            "ndvi_previous": 0.74,
+            "ndmi": 0.08,
+            "soil_moisture_percent": 17,
+            "daily_water_m3": 160
+          },
+          {
+            "id": "C",
+            "area_ha": 3,
+            "ndvi_current": 0.76,
+            "ndvi_previous": 0.78,
+            "ndmi": 0.51,
+            "soil_moisture_percent": 39,
+            "daily_water_m3": 240
+          },
+          {
+            "id": "D",
+            "area_ha": 3,
+            "ndvi_current": 0.55,
+            "ndvi_previous": 0.72,
+            "ndmi": 0.12,
+            "soil_moisture_percent": 19,
+            "daily_water_m3": 160
+          }
+        ]
+      },
+      "history": [
+        {
+          "date": "2026-06-06",
+          "water_m3": 0,
+          "pump_hours": 0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-07",
+          "water_m3": 0,
+          "pump_hours": 0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-08",
+          "water_m3": 0,
+          "pump_hours": 0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-09",
+          "water_m3": 0,
+          "pump_hours": 0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-10",
+          "water_m3": 0,
+          "pump_hours": 0,
+          "pressure_bar": null,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-11",
+          "water_m3": 560.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.9,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-12",
+          "water_m3": 610.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.7,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-13",
+          "water_m3": 655.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.5,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-14",
+          "water_m3": 690.0,
+          "pump_hours": 6.0,
+          "pressure_bar": 2.3,
+          "rain_mm": 0.0
+        },
+        {
+          "date": "2026-06-15",
+          "water_m3": 720,
+          "pump_hours": 6,
+          "pressure_bar": 2.1,
+          "rain_mm": 0.0
+        }
+      ]
+    },
+    "media": []
+  },
+  {
+    "id": "J09",
+    "kind": "chart",
+    "input": {},
+    "media": [
+      "plot1.png"
+    ]
+  },
+  {
+    "id": "J10",
+    "kind": "chart",
+    "input": {},
+    "media": [
+      "plot2.png"
+    ]
+  },
+  {
+    "id": "J11",
+    "kind": "audio",
+    "input": {},
+    "media": [
+      "s1.wav",
+      "s2.wav"
+    ]
+  },
+  {
+    "id": "J12",
+    "kind": "audio",
+    "input": {},
+    "media": [
+      "s2.wav",
+      "s1.wav"
+    ]
+  },
+  {
+    "id": "J13",
+    "kind": "audio",
+    "input": {},
+    "media": [
+      "s1.wav",
+      "s3.wav"
+    ]
+  }
+]
