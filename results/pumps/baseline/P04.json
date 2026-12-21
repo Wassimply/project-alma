@@ -1,0 +1,14 @@
+{
+  "id": "P04",
+  "a": "p02-normal-0.wav",
+  "b": "p02-abnormal-0.wav",
+  "request_sha256": "d9dfbb7d897585b0d41be18afd5772a62cf989fb8eb28de389ce5bbc5426a3cb",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869968,
+  "input_tokens": 552,
+  "output_tokens": 40,
+  "answer": {
+    "clip": "A",
+    "observation": "A has pronounced irregular high-pitched chirping and rattling over the motor hum, while B sounds steadier."
+  }
+}

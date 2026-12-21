@@ -1,0 +1,14 @@
+{
+  "id": "P05",
+  "a": "p02-abnormal-0.wav",
+  "b": "p02-normal-0.wav",
+  "request_sha256": "5668750bff13b5d9a1fae6fd875a5a2e1e70b4a56d55883da1456dd3ead82dd9",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869970,
+  "input_tokens": 552,
+  "output_tokens": 40,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a pronounced irregular, high-pitched chattering sound over the motor hum, whereas A sounds steadier."
+  }
+}

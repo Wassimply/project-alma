@@ -1,0 +1,14 @@
+{
+  "id": "P12",
+  "a": "p06-normal-1.wav",
+  "b": "p06-normal-2.wav",
+  "request_sha256": "4e4e09cf1f48281dd18a1787c558e24766d7360cbf34fcae70b4c91f3c742f76",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869980,
+  "input_tokens": 552,
+  "output_tokens": 34,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a rougher, more pronounced rattling buzz over the steady motor hum."
+  }
+}

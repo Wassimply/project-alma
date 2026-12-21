@@ -1,0 +1,14 @@
+{
+  "id": "P11",
+  "a": "p06-abnormal-0.wav",
+  "b": "p06-normal-0.wav",
+  "request_sha256": "84f543578967342a579b9d9e0a38cef59bda9c087b435e37f93e18bbd391b5d7",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869979,
+  "input_tokens": 552,
+  "output_tokens": 40,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a pronounced irregular bubbling and clicking sound over a low hum, unlike A’s steadier mechanical whir."
+  }
+}

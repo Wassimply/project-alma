@@ -1,0 +1,14 @@
+{
+  "id": "P02",
+  "a": "p00-abnormal-0.wav",
+  "b": "p00-normal-0.wav",
+  "request_sha256": "da0d154480a53c083c277f14e418363a5e06b3f9f2545d64b1a4929790d0a67c",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869963,
+  "input_tokens": 552,
+  "output_tokens": 37,
+  "answer": {
+    "clip": "A",
+    "observation": "A has pronounced intermittent hollow knocking and rumbling, while B has a more continuous, even sound."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "P10",
+  "a": "p06-normal-0.wav",
+  "b": "p06-abnormal-0.wav",
+  "request_sha256": "30fc693e317a23fda60267798beb2ea329c83fb42b90f97b771c82ed4449e965",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869977,
+  "input_tokens": 552,
+  "output_tokens": 37,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a much louder, sustained rough buzzing whine than A’s softer, steadier hum."
+  }
+}

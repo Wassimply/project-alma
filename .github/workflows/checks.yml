@@ -13,6 +13,8 @@ jobs:
       - run: npm test
       - run: node evals/run.js
       - run: python3 evals/score.py
+      - run: node evals/pumps.js
+      - run: python3 evals/pump_score.py
       - run: python3 -m unittest discover -s test
       - run: npm run build
       - run: git diff --exit-code --stat -- docs/index.html

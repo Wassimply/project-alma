@@ -14,6 +14,14 @@ The map is illustrative. The exercise has no live satellite feed, real pump reco
 
 ## What we measured
 
+### Real industrial recordings
+
+We ran **12 comparisons on 16 [Hitachi MIMII](https://doi.org/10.5281/zenodo.3384388) recordings**. GPT-6.3 Astra heard the clips without labels or filenames. On four normal/abnormal pairs played in both orders, it selected the labeled anomaly in **4/8 presentations**, matching an always-B rule. Only one pump ID was correct in both orders. Two of four normal-only pairs produced false alarms. There were no abstentions.
+
+This small, correlated sample cannot determine farm reliability. An industrial anomaly label does not establish that a pump is leaking. [Pump notebook](notebooks/02_pumps.ipynb) · [Selection and attribution](evals/mimii/README.md) · [Predictions](results/pumps/baseline/)
+
+### Synthetic controls
+
 One GPT-6.3 Astra response per structured case, scored against [separate reference labels](evals/gold.json). The model received the decision rules. Cases reuse evidence across conditions.
 
 | Modality | Full matches | Interpretation |
@@ -46,12 +54,14 @@ Set `OPENAI_API_KEY` in your shell or in an ignored local `.env` following [.env
 
 ## Reproduce the evaluation
 
-The first four commands are offline and do not call a model. The Python scorer requires Python 3.10+ with no extra packages.
+These commands are offline and do not call a model. The Python scorers require Python 3.10+ with no extra packages.
 
 ```sh
 npm test
 node evals/run.js
 python3 evals/score.py
+node evals/pumps.js
+python3 evals/pump_score.py
 python3 -m unittest discover -s test
 ```
 
@@ -61,6 +71,7 @@ The runner verifies that the byte representation of each request matches the sto
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/jupyter-execute --inplace notebooks/01_evaluation.ipynb
+.venv/bin/jupyter-execute --inplace notebooks/02_pumps.ipynb
 ```
 
 [Environment snapshot](requirements-lock.txt) records the original macOS notebook packages. Use `requirements.txt` for other systems. To regenerate the PDF drafts, install ReportLab 4.4.10 and run `python evals/papers.py`. Regenerating fixture images with other plotting versions may change the PNG bytes. Use the committed stimuli for exact request checks.
@@ -72,6 +83,8 @@ node evals/run.js --live --run=replication
 python3 evals/score.py --run replication --write
 ```
 
+The separate MIMII run is optional and paid. Use `node evals/pumps.js --live --run=replication` for 12 requests capped at 650 output tokens each, then `python3 evals/pump_score.py --run replication --write`. The model gets the first-channel audio in order without archive names, IDs or class labels.
+
 ## Open research roadmap
 
 | Component | Current scope | Research question |
@@ -82,4 +95,4 @@ python3 evals/score.py --run replication --write
 | `alma-mcp` | Proposed | Which read-only observations need tools with explicit provenance? |
 | `alma-robotics` | Future research | How should a grower authorize and independently verify any intervention? |
 
-[MIT license](LICENSE) for Project ALMA’s code and accompanying materials. The underlying hosted model is a separate service. To propose work, [open a research issue](https://github.com/Wassimply/project-alma/issues/new?template=research.md).
+[MIT license](LICENSE) for original Project ALMA code. The [MIMII audio extracts and derived plots](evals/mimii/README.md) remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), including those embedded in the site and notebook. The underlying hosted model is a separate service. To propose work, [open a research issue](https://github.com/Wassimply/project-alma/issues/new?template=research.md).

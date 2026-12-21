@@ -1,0 +1,87 @@
+{
+  "source": "https://zenodo.org/records/3384388/files/6_dB_pump.zip?download=1",
+  "license": "CC-BY-SA-4.0",
+  "channel": 1,
+  "samples": {
+    "p00-normal-0.wav": {
+      "member": "pump/id_00/normal/00000000.wav",
+      "crc32": "c51f6ffe",
+      "sha256": "c17c3cd2e0b1b833877da96fc8bbb16017bb57994660c934ee41584b5a1ba6b5"
+    },
+    "p00-normal-1.wav": {
+      "member": "pump/id_00/normal/00000001.wav",
+      "crc32": "365b2862",
+      "sha256": "235906a49699a262dad8620a6173f78af9b8dc8aff1f35f9bb3511be2f919076"
+    },
+    "p00-normal-2.wav": {
+      "member": "pump/id_00/normal/00000002.wav",
+      "crc32": "0bf5f33a",
+      "sha256": "a8166de104973157a75994eab7b49f4fd54e720e56c8f07a8ffbe8b2a8c737ec"
+    },
+    "p00-abnormal-0.wav": {
+      "member": "pump/id_00/abnormal/00000000.wav",
+      "crc32": "15d80cef",
+      "sha256": "d7f9e492f4704d2d06a6901d211332857a7a4b70a9026aa43db3b1093fbcfca1"
+    },
+    "p02-normal-0.wav": {
+      "member": "pump/id_02/normal/00000000.wav",
+      "crc32": "93f9b4b5",
+      "sha256": "0bb8d8b73570ff7cef61db907672ab739aa766f69cab7abcea085ed309e20be7"
+    },
+    "p02-normal-1.wav": {
+      "member": "pump/id_02/normal/00000001.wav",
+      "crc32": "b302ee95",
+      "sha256": "148ac1ab4b31ea419e23d2a88947dce9ce01b8ccfd225b9f94743cc8c0d58a87"
+    },
+    "p02-normal-2.wav": {
+      "member": "pump/id_02/normal/00000002.wav",
+      "crc32": "78a91ad6",
+      "sha256": "02ef73f9fca985831289caeed2c0fc898438408002b11295ae7d93d1d1cce4ac"
+    },
+    "p02-abnormal-0.wav": {
+      "member": "pump/id_02/abnormal/00000000.wav",
+      "crc32": "f1974638",
+      "sha256": "702bf315f3c2ee6a8770c5dadde1064be7442a3e1f613318df7c2ed8cdd127b1"
+    },
+    "p04-normal-0.wav": {
+      "member": "pump/id_04/normal/00000000.wav",
+      "crc32": "714ffc18",
+      "sha256": "7002adcccad0b6b7fe76b6518f9331e792f44155a53069baeebbe34e791d195b"
+    },
+    "p04-normal-1.wav": {
+      "member": "pump/id_04/normal/00000001.wav",
+      "crc32": "6daacc49",
+      "sha256": "536757bdc4171e621ed1229f9e11cefc480255db9114113eb8ca57e8f0ff1d6f"
+    },
+    "p04-normal-2.wav": {
+      "member": "pump/id_04/normal/00000002.wav",
+      "crc32": "3c3cbe56",
+      "sha256": "e9881ca897ab0c3792a94f9e06bf84e956ee332208bc7883cb2fb2d86260c5ea"
+    },
+    "p04-abnormal-0.wav": {
+      "member": "pump/id_04/abnormal/00000000.wav",
+      "crc32": "054f2799",
+      "sha256": "295f52681ff34114e58aa3ac0fd060bf81469dc0a610719447efa4e446e021fd"
+    },
+    "p06-normal-0.wav": {
+      "member": "pump/id_06/normal/00000000.wav",
+      "crc32": "7e8c271f",
+      "sha256": "206ef12983927dd58146387d2883557338bdd914891cc280628674304ad6e736"
+    },
+    "p06-normal-1.wav": {
+      "member": "pump/id_06/normal/00000001.wav",
+      "crc32": "92ca953d",
+      "sha256": "a48dd66c1b7259969823a745c65d406cb32e0097ed8e8947168b27ea589c4f3a"
+    },
+    "p06-normal-2.wav": {
+      "member": "pump/id_06/normal/00000002.wav",
+      "crc32": "c364d087",
+      "sha256": "92b82b3ffb832e3bd66406d5ff1c34e355d69dce4f7153f78bc8fd50149ff448"
+    },
+    "p06-abnormal-0.wav": {
+      "member": "pump/id_06/abnormal/00000000.wav",
+      "crc32": "2fafb8cb",
+      "sha256": "83d054c8c78951db423ace8b5a9054011f9cf3133ff6f4bfc328a645b864ebab"
+    }
+  }
+}

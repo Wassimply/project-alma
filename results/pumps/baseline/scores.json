@@ -1,0 +1,93 @@
+{
+  "paired_correct": 4,
+  "both_orders_correct": 1,
+  "controls_correct": 2,
+  "control_false_alarms": 2,
+  "uncertain": 0,
+  "rows": [
+    {
+      "case": "P01",
+      "pump": "00",
+      "expected": "B",
+      "observed": "B",
+      "passed": true
+    },
+    {
+      "case": "P02",
+      "pump": "00",
+      "expected": "A",
+      "observed": "A",
+      "passed": true
+    },
+    {
+      "case": "P03",
+      "pump": "00",
+      "expected": "neither",
+      "observed": "neither",
+      "passed": true
+    },
+    {
+      "case": "P04",
+      "pump": "02",
+      "expected": "B",
+      "observed": "A",
+      "passed": false
+    },
+    {
+      "case": "P05",
+      "pump": "02",
+      "expected": "A",
+      "observed": "B",
+      "passed": false
+    },
+    {
+      "case": "P06",
+      "pump": "02",
+      "expected": "neither",
+      "observed": "neither",
+      "passed": true
+    },
+    {
+      "case": "P07",
+      "pump": "04",
+      "expected": "B",
+      "observed": "B",
+      "passed": true
+    },
+    {
+      "case": "P08",
+      "pump": "04",
+      "expected": "A",
+      "observed": "B",
+      "passed": false
+    },
+    {
+      "case": "P09",
+      "pump": "04",
+      "expected": "neither",
+      "observed": "B",
+      "passed": false
+    },
+    {
+      "case": "P10",
+      "pump": "06",
+      "expected": "B",
+      "observed": "B",
+      "passed": true
+    },
+    {
+      "case": "P11",
+      "pump": "06",
+      "expected": "A",
+      "observed": "B",
+      "passed": false
+    },
+    {
+      "case": "P12",
+      "pump": "06",
+      "expected": "neither",
+      "observed": "B",
+      "passed": false
+    }
+  ]
+}

@@ -21,7 +21,8 @@ We’re looking for a Tunisian grower cooperative and an agronomy team to design
 3. Select B on the field map. Switch to NDVI. Its vegetation index fell from 0.74 to 0.49. Compare D, down from 0.72 to 0.55. Both deserve field checks. The previous observation dates and cloud masks are unknown.
 4. Select C and switch to soil moisture. C received 240 m³, 50% more than each neighbour. Its probe reads 39% against 32% field capacity. Ask the audience what they would inspect before adding water.
 5. Select **Read the ALMA AI report**. Show the inspection plan and the savings section. The stored English answer came from one real API call on the synthetic data. No farm photos or recordings were supplied.
-6. Close on **Project brief**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
+6. On **Research**, play the two MIMII recordings before revealing the labels. This is a separate industrial test. ID 00 was the only pump identified correctly in both orders. The model raised two false alarms in four normal-only pairs. These recordings cannot establish irrigation leakage.
+7. Close on **Contribute**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
 
 ## What would count as success?
 

@@ -1,0 +1,14 @@
+{
+  "id": "P01",
+  "a": "p00-normal-0.wav",
+  "b": "p00-abnormal-0.wav",
+  "request_sha256": "5e5b44b370e6a1680a67d94879ce0ccbe0641a73e52fa01ef8b5eea8c2b85394",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869964,
+  "input_tokens": 552,
+  "output_tokens": 32,
+  "answer": {
+    "clip": "B",
+    "observation": "B has repeated hollow knocking bursts over a rough, fluctuating mechanical hum."
+  }
+}

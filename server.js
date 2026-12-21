@@ -6,12 +6,15 @@ import { model, exportPrompt, sections } from './lib/prompt.js';
 import { investigate, validate, Issue, sizeLimit } from './lib/astra.js';
 import { readKey } from './lib/config.js';
 import sample from './data/astra-sample.json' with { type: 'json' };
+import pumps from './results/pumps/baseline/scores.json' with { type: 'json' };
 import scores from './results/baseline/scores.json' with { type: 'json' };
 
 const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/copy.js':'copy.js', '/styles.css':'styles.css', '/mark.svg':'mark.svg' };
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
 Object.assign(files,{'/plate.js':'plate.js','/research.js':'research.js'});
 const resources = {
+  '/pump-A.wav':['evals/mimii/p00-normal-0.wav','audio/wav'],
+  '/pump-B.wav':['evals/mimii/p00-abnormal-0.wav','audio/wav'],
   '/river.png':['public/river.png','image/png'],
   '/s1.wav':['evals/media/s1.wav','audio/wav'],
   '/s3.wav':['evals/media/s3.wav','audio/wav'],
@@ -23,12 +26,15 @@ export function serve(key = readKey(), run = investigate) {
   let busy = false;
   return createServer(async (req,res) => {
     const send = (status, value, mime='application/json') => {
+      const body=mime==='application/json'?JSON.stringify(value):value;
+      const text=mime.startsWith('text/') || mime==='application/json';
       res.writeHead(status, {
-        'Content-Type': mime + '; charset=utf-8', 'X-Content-Type-Options':'nosniff',
+        'Content-Type': text ? mime+'; charset=utf-8':mime, 'X-Content-Type-Options':'nosniff',
+        'Content-Length':Buffer.byteLength(body),
         'Cache-Control':'no-store', 'Referrer-Policy':'no-referrer',
         'Content-Security-Policy': "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'"
       });
-      res.end(mime === 'application/json' ? JSON.stringify(value) : value);
+      res.end(body);
     };
     try {
       const port = req.socket.localPort;
@@ -38,9 +44,23 @@ export function serve(key = readKey(), run = investigate) {
       if (req.method === 'GET') {
         if (Object.hasOwn(resources,path)){
           const [file,mime]=resources[path];
-          return send(200,await readFile(new URL(file,import.meta.url)),mime);
+          const bytes=await readFile(new URL(file,import.meta.url));
+          if(mime==='audio/wav'){
+            res.setHeader('Accept-Ranges','bytes');
+            const range=/^bytes=(\d+)-(\d*)$/.exec(req.headers.range??'');
+            if(range){
+              const start=Number(range[1]),end=Math.min(bytes.length-1,Number(range[2]||bytes.length-1));
+              if(start>end){
+                res.setHeader('Content-Range','bytes */'+bytes.length);
+                return send(416,'','text/plain');
+              }
+              res.setHeader('Content-Range',`bytes ${start}-${end}/${bytes.length}`);
+              return send(206,bytes.subarray(start,end+1),mime);
+            }
+          }
+          return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, configured: Boolean(key?.trim()) });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, configured: Boolean(key?.trim()) });
         if (Object.hasOwn(files,path)) {
           const file = files[path];
           return send(200, await readFile(new URL('./public/' + file, import.meta.url)), types[file.split('.').pop()]);

@@ -103,6 +103,10 @@ test('server restricts origins and files, keeps API secrets private and supports
   const get=await fetch(base+'/api/farm');
   assert.equal(get.status,200);
   assert.doesNotMatch(await get.text(),/private-test-value/);
+  const audio=await fetch(base+'/pump-A.wav',{headers:{range:'bytes=0-43'}});
+  assert.equal(audio.status,206);
+  assert.equal(audio.headers.get('content-range'),'bytes 0-43/320044');
+  assert.equal((await audio.arrayBuffer()).byteLength,44);
   for(const path of ['/.env','/.env.example','/server.js','/lib/config.js','/../.env','/data/history.csv']){
     assert.equal((await fetch(base+path)).status,404);
   }

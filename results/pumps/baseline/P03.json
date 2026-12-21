@@ -1,0 +1,14 @@
+{
+  "id": "P03",
+  "a": "p00-normal-1.wav",
+  "b": "p00-normal-2.wav",
+  "request_sha256": "bad545748d85e3b81dcd7c95bf98bf4d7aca0a719e8bf9d59171da747fac569a",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869966,
+  "input_tokens": 552,
+  "output_tokens": 34,
+  "answer": {
+    "clip": "neither",
+    "observation": "Both recordings have a similar steady background hum with irregular soft bubbling and clicking sounds."
+  }
+}

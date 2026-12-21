@@ -1,0 +1,14 @@
+{
+  "id": "P08",
+  "a": "p04-abnormal-0.wav",
+  "b": "p04-normal-0.wav",
+  "request_sha256": "fd16d24ed110099f6faccb65488366c776a1914fad0fdba6b32df383bd03cf13",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869974,
+  "input_tokens": 552,
+  "output_tokens": 38,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a pronounced high-pitched, wavering whine above the steady motor hum, unlike A."
+  }
+}

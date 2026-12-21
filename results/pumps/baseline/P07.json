@@ -1,0 +1,14 @@
+{
+  "id": "P07",
+  "a": "p04-normal-0.wav",
+  "b": "p04-abnormal-0.wav",
+  "request_sha256": "01a6439f1eb657ef3c024479c52bc67abe31273398ba148fa0860d84b152aecf",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869973,
+  "input_tokens": 552,
+  "output_tokens": 37,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a rough, rapidly rattling buzz compared with A’s smoother, more continuous whine."
+  }
+}

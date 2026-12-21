@@ -1,0 +1,14 @@
+{
+  "id": "P06",
+  "a": "p02-normal-1.wav",
+  "b": "p02-normal-2.wav",
+  "request_sha256": "b37b57c48f09e290557b3bfce77744559e5037c30c5d41abf1c243ad333789b0",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869971,
+  "input_tokens": 552,
+  "output_tokens": 35,
+  "answer": {
+    "clip": "neither",
+    "observation": "Both recordings have a similar steady mechanical hum with intermittent light ticking and chirping sounds."
+  }
+}

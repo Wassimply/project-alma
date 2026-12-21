@@ -360,3 +360,10 @@ form .fine{margin:18px 0}
   .scores bdi{font-size:30px}
   .research-row{padding:28px 0}
 }
+.recordings{padding-block:40px 46px;border-block:1px solid var(--line);margin-block:48px}
+.recordings p{margin:14px 0;max-width:78ch}
+.recordings .clips{max-width:810px}
+.recordings .source a{text-decoration:underline}
+.recordings .cases{margin-top:25px;overflow:auto}
+.recordings .scores p{margin-bottom:0}
+.research>h2,.recordings h2{font-size:clamp(30px,3vw,40px);font-weight:500}

@@ -23,7 +23,7 @@ const icons = {
 };
 const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
 const demo=globalThis.almaDemo;
-const {farm, history:days, stats:s, configured, sections, sample, scores} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const {farm, history:days, stats:s, configured, sections, sample, scores, pumps} = demo ?? await fetch('/api/farm').then(r=>r.json());
 const last=days.at(-1), pages=['manifesto','research','overview','assistant','about'];
 let lang='en', t={...translate(lang),...researchCopy(lang)}, zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
@@ -79,10 +79,31 @@ function manifesto(){
     <div class="line"><a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
     <a class="secondary" href="#research">${t.research}</a></div></article>`;
 }
+function pumpStudy(){
+  const counts=[pumps.paired_correct,pumps.both_orders_correct,pumps.controls_correct];
+  return `<section class="recordings"><div class="eyebrow">MIMII &nbsp; / &nbsp; +6 dB &nbsp; / &nbsp; P01</div>
+    <h2>${t.pumps}</h2><p>${t.pumpIntro}</p>
+    <div class="clips">${['A','B'].map((k,i)=>`<label><b>${k}</b>
+      <audio aria-label="MIMII ${k}" controls preload="metadata" src="${demo?.pumpClips[i]??'/pump-'+k+'.wav'}"></audio></label>`).join('')}</div>
+    <details class="cases" id="pumpResults"><summary>${t.show}</summary>
+      <p><bdi>A · ${t.normal} &nbsp; / &nbsp; B · ${t.abnormal} &nbsp; / &nbsp; ALMA AI · ${pumps.rows[0].observed}</bdi></p>
+      <div class="scores">${counts.map((n,i)=>`<div><bdi>${n}<span> / ${i?4:8}</span></bdi><p>${t.realMetrics[i]}</p></div>`).join('')}</div>
+      <p>${t.pumpCaveat}</p>
+      <table dir="ltr" lang="en"><thead><tr><th>Pump</th><th>Normal / abnormal</th><th>Abnormal / normal</th><th>Two normal</th></tr></thead><tbody>
+        ${[0,3,6,9].map(i=>`<tr><th>${pumps.rows[i].pump}</th>${pumps.rows.slice(i,i+3).map(r=>`<td>${r.observed} ${r.passed?'✓':'×'}</td>`).join('')}</tr>`).join('')}</tbody></table>
+      <p class="fine" lang="en" dir="ltr">A and B refer to presentation order. A check marks exact label agreement. “Uncertain” is scored separately from choosing the wrong clip and earns no match. A normal pair is correct only if the model returns “neither”.</p>
+    </details>
+    <p class="fine source"><a href="https://doi.org/10.5281/zenodo.3384388" target="_blank" rel="noopener">MIMII · Hitachi, Ltd. · Purohit et al. (2019)</a> · ${t.derived} · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    <div class="line"><a class="textLink" href="${repo}/tree/main/results/pumps/baseline" target="_blank" rel="noopener">P01–P12 · ${t.cases} ↗</a>
+    <a class="textLink" href="${repo}/blob/main/notebooks/02_pumps.ipynb" target="_blank" rel="noopener">MIMII notebook ↗</a></div>
+  </section>`;
+}
+
 function research(){
   return `<article class="research">
     <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.1</div>
-    <h1>${t.study}</h1><p class="lead">${t.studyDeck}</p>
+    <h1>${t.study}</h1><p class="lead">${t.pumpFinding}</p>${pumpStudy()}
+    <h2>${t.synthetic}</h2><p class="lead">${t.studyDeck}</p>
     ${meterstrip()}<p class="fine">${t.limit}</p>
     <section class="research-row"><h2>${t.findings}</h2><div><p>${t.listen}</p>
     <div class="clips">${[1,3].map((a,i)=>`<label>${'AB'[i]}<audio aria-label="${'AB'[i]}" controls preload="metadata" src="${demo?.clips[i]??'/s'+a+'.wav'}"></audio></label>`).join('')}</div>
@@ -162,8 +183,8 @@ function home(){
     </div>
   </section>
   <section class="case-study"><div><div class="eyebrow">02 &nbsp; / &nbsp; ${t.research}</div><h2>${t.study}</h2>
-    <p>${t.studyDeck}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
-    <div>${meterstrip()}<p class="fine">${t.limit}</p></div></section>
+    <p>${t.pumpFinding}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
+    <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.limit}</p></div></section>
   <section class="case-study trial">
     <div><div class="eyebrow">03 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
     <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
@@ -415,7 +436,7 @@ function render(){
   $('#foot').textContent=exporting?t.demo:t.edition;
   $('#main').innerHTML=({home,overview,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
   if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
-  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify(scores,null,2),'ALMA-scores.json');
+  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));
   if(page==='overview')startMap();

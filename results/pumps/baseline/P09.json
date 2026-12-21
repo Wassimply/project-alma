@@ -1,0 +1,14 @@
+{
+  "id": "P09",
+  "a": "p04-normal-1.wav",
+  "b": "p04-normal-2.wav",
+  "request_sha256": "7334b4dc25bde632d9cc6b206ea0eea0033cbfadff081e4deb7a9799ed52a3f9",
+  "model": "gpt-6.3-astra",
+  "created_at": 1797869977,
+  "input_tokens": 552,
+  "output_tokens": 37,
+  "answer": {
+    "clip": "B",
+    "observation": "B has a rougher, more fluctuating buzzing sound beneath the steady high-pitched whine."
+  }
+}

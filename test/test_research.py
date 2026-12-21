@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import unittest
 from evals.score import score, summary, match
+from evals.pump_score import pump_scores
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -40,4 +41,19 @@ class ResearchTests(unittest.TestCase):
         self.assertNotIn("ALMA_KEY_FILE",html)
         self.assertNotIn("sk-proj-",html)
         self.assertEqual(html.count("data:application/pdf;base64,"),2)
-        self.assertEqual(html.count("data:audio/wav;base64,"),2)
+        self.assertEqual(html.count("data:audio/wav;base64,"),4)
+        self.assertIn("creativecommons.org/licenses/by-sa/4.0/",html)
+
+    def test_industrial_recordings(self):
+        p=pump_scores()
+        self.assertEqual(p['paired_correct'],4)
+        self.assertEqual(p['both_orders_correct'],1)
+        self.assertEqual(p['control_false_alarms'],2)
+        self.assertEqual(p['uncertain'],0)
+        for n in range(1,13,3):
+            pairs=[json.loads((ROOT/f"results/pumps/baseline/P{k:02d}.json").read_text())
+                   for k in range(n,n+3)]
+            a,b,control=[(r['a'],r['b']) for r in pairs]
+            self.assertEqual(a,b[::-1])
+            self.assertTrue(set(a).isdisjoint(control))
+            self.assertNotEqual(*control)
