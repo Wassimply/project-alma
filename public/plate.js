@@ -62,13 +62,17 @@ export function mountPlate(root) {
   const glyphs=document.createElement('canvas');
   glyphs.width=300;glyphs.height=42;
   const c=glyphs.getContext('2d');
-  c.textAlign='center';c.textBaseline='middle';c.font='bold 32px Menlo,monospace';
-  [...'.:;-~+x*#@'].forEach((char,i)=>c.fillText(char,i*30+15,20));
+  c.textAlign='center';c.textBaseline='middle';c.font='bold 32px "Geist Mono",monospace';
   const tex=gl.createTexture();
   gl.bindTexture(gl.TEXTURE_2D,tex);
   gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
-  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,glyphs);
-  gl.generateMipmap(gl.TEXTURE_2D);
+  function paintGlyphs(){
+    c.clearRect(0,0,glyphs.width,glyphs.height);
+    [...'.:;-~+x*#@'].forEach((char,i)=>c.fillText(char,i*30+15,20));
+    gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,glyphs);
+    gl.generateMipmap(gl.TEXTURE_2D);
+  }
+  paintGlyphs();
   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
   gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
   gl.clearColor(1,1,1,1);
@@ -107,5 +111,8 @@ export function mountPlate(root) {
   canvas.onwebglcontextlost=fallback;
   const watcher=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;refresh();});
   watcher.observe(root);refresh();
+  document.fonts.load('700 32px "Geist Mono"').then(()=>{
+    if(root.isConnected && !gl.isContextLost()){paintGlyphs();draw();}
+  }).catch(()=>{}); // Keep the initial atlas when local fonts are unavailable.
   return ()=>{watcher.disconnect();cancelAnimationFrame(handle);gl.deleteTexture(tex);gl.deleteProgram(prog);};
 }

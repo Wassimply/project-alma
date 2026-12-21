@@ -1,5 +1,8 @@
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/Geist-Variable.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/GeistMono-Variable.woff2") format("woff2")}
 *{box-sizing:border-box}
-:root{--ink:#171818;--dim:#737474;--line:#E8E8E8;--accent:#2E3AE8;--soft:#FAFAFA;--pad:24px;font:15px/1.45 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;font-variant-numeric:tabular-nums}
+:root{--ink:#171818;--dim:#737474;--line:#E8E8E8;--accent:#2E3AE8;--soft:#FAFAFA;--pad:24px;--mono:"Geist Mono",ui-monospace,monospace;font:15px/1.45 Geist,Arial,sans-serif;color:var(--ink);background:#fff;font-variant-numeric:tabular-nums}
+code,pre,kbd,.eyebrow{font-family:var(--mono)}
 body,h1,h2,h3,p{margin:0}
 body{min-width:320px}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -123,6 +126,14 @@ details summary,.textLink{color:var(--accent);font-weight:550}
 footer.container{font-size:13px;margin:28px auto 0;border-top:1px solid var(--line);padding:22px 0 30px;color:var(--dim)}
 footer span:first-child{font-weight:600}
 .assist{align-items:start}
+.assist>section{min-width:0}
+.setup{border-top:1px solid var(--line);margin-top:22px;padding-top:18px;font-size:14px}
+.setup p,.setup ol{margin:14px 0 0}
+.setup ol{padding-inline-start:22px}
+.setup li+li{margin-top:12px}
+.setup pre{padding:10px 14px;background:var(--soft);border:1px solid var(--line);border-radius:6px;margin:8px 0}
+form .consent{display:flex;align-items:flex-start;gap:9px}
+.consent input{accent-color:var(--accent);margin:2px 0;flex:none;width:16px;height:16px}
 form{margin-top:22px}
 form label{display:block;font-weight:550;font-size:14px;margin:17px 0}
 form select,textarea{display:block;margin-top:7px;padding:12px;width:100%;border:1px solid #E8E8E8;border-radius:8px;background:#FAFAFA;font-size:15px;font-weight:400;resize:vertical}
@@ -301,15 +312,17 @@ form .fine{margin:18px 0}
 .plate .art{aspect-ratio:1.48;position:relative}
 .plate .art>*{width:100%;height:100%;object-fit:contain}
 .plate figcaption,.plate-controls,.topics button,.paper,.research .cases .between{display:flex;align-items:center;justify-content:space-between}
-.plate figcaption{margin:12px 3% 0;font:12px/1.4 Menlo,monospace;color:var(--dim);border-top:1px solid var(--line);padding-top:8px}
+.plate figcaption{margin:12px 3% 0;font:12px/1.4 var(--mono);color:var(--dim);border-top:1px solid var(--line);padding-top:8px}
 .plate-controls{gap:15px}
 .plate-controls button{padding:4px 0}
 .plate-controls [aria-pressed=true],.topics button[aria-pressed=true],.paper:hover,.plate-controls button:hover{color:var(--accent)}
-.plate-controls button:last-child{min-width:23px;font-family:Arial}
+.plate-controls button:last-child{min-width:23px}
 .reading,.research{margin:0 auto;padding:clamp(42px,6vw,92px) 0}
 .reading{max-width:810px}
 .research{max-width:1050px}
-:is(.reading,.research) .eyebrow{font-weight:450;letter-spacing:.025em;font:13px Menlo,monospace;color:var(--dim);margin-bottom:26px}
+.resources{gap:12px 26px}
+.resources .textLink:hover,.setup .textLink:hover{text-decoration:underline;text-underline-offset:4px}
+:is(.reading,.research) .eyebrow{letter-spacing:.025em;font:450 13px var(--mono);color:var(--dim);margin-bottom:26px}
 :is(.reading,.research) h1{font-size:clamp(40px,5vw,70px);letter-spacing:-.052em;line-height:1.06;font-weight:500;max-width:21ch;text-wrap:balance}
 :is(.reading,.research) p.lead{font-size:clamp(19px,1.7vw,24px);max-width:58ch;line-height:1.5;letter-spacing:-.02em;margin:24px 0 40px}
 .principle,.research-row{display:grid;border-top:1px solid var(--line);padding:34px 0;gap:20px;grid-template-columns:56px 1fr}
@@ -335,7 +348,7 @@ form .fine{margin:18px 0}
 .cases span{flex:1}
 .cases strong{font-weight:500}
 .paper{gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:20px;letter-spacing:-.02em}
-.paper small{display:block;margin:0 0 8px;font:12px Menlo,monospace;letter-spacing:0}
+.paper small{display:block;margin:0 0 8px;font:12px var(--mono);letter-spacing:0}
 .paper:first-child{padding-top:0}
 .topics button{gap:18px;font-size:20px;padding:21px 0;width:100%;border-bottom:1px solid var(--line)}
 .topics button .arrow{margin-inline-start:auto}

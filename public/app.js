@@ -100,11 +100,15 @@ function pumpStudy(){
 }
 
 function research(){
+  const resources=['blob/main/notebooks/01_evaluation.ipynb','blob/main/notebooks/02_pumps.ipynb','tree/main/results','tree/main/evals','tree/main/test'];
   return `<article class="research">
     <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.1</div>
-    <h1>${t.study}</h1><p class="lead">${t.pumpFinding}</p>${pumpStudy()}
+    <h1>${t.study}</h1><p class="lead">${t.conclusion}</p>
+    <div class="line resources">${resources.map((path,i)=>`<a class="textLink" href="${repo}/${path}" target="_blank" rel="noopener">${t.resources[i]} ↗</a>`).join('')}</div>
+    ${pumpStudy()}
     <h2>${t.synthetic}</h2><p class="lead">${t.studyDeck}</p>
-    ${meterstrip()}<p class="fine">${t.limit}</p>
+    ${meterstrip()}<p class="fine">${t.controlLimit}</p>
+    <section class="research-row"><h2>${t.modes[0]}</h2><p>${t.compare}</p></section>
     <section class="research-row"><h2>${t.findings}</h2><div><p>${t.listen}</p>
     <div class="clips">${[1,3].map((a,i)=>`<label>${'AB'[i]}<audio aria-label="${'AB'[i]}" controls preload="metadata" src="${demo?.clips[i]??'/s'+a+'.wav'}"></audio></label>`).join('')}</div>
     </div></section>
@@ -184,7 +188,7 @@ function home(){
   </section>
   <section class="case-study"><div><div class="eyebrow">02 &nbsp; / &nbsp; ${t.research}</div><h2>${t.study}</h2>
     <p>${t.pumpFinding}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
-    <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.limit}</p></div></section>
+    <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.controlLimit}</p></div></section>
   <section class="case-study trial">
     <div><div class="eyebrow">03 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
     <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
@@ -259,6 +263,18 @@ function activateChart(){
   }
 }
 
+function setup(){
+  return `<details class="setup">
+    <summary>${t.byok}</summary>
+    <p>${t.byokNote}</p>
+    <ol>
+      ${demo?`<li><a class="textLink" target="_blank" rel="noopener" href="${repo}/archive/refs/heads/main.zip">${t.getCode} ↗</a></li>`:''}
+      <li>${t.terminal}<pre dir="ltr"><code>npm run live</code></pre></li>
+      <li>${t.session}</li>
+    </ol>
+  </details>`;
+}
+
 function assistant() {
   return `<div class="intro"><div><div class="line"><h1>ALMA AI</h1>${sim()}</div><p>${t.introduce}</p></div></div>
     <div class="grid assist">
@@ -268,11 +284,13 @@ function assistant() {
           <label>${t.scope}<select id="scope">${['',...s.zones.map(z=>z.id)].map(k=>`<option value="${k}" ${focus===k?'selected':''}>${k?t.zone+' '+k:t.all}</option>`).join('')}</select></label>
           <label>${t.ask}<textarea id="note" maxlength="1800" rows="4" placeholder="${t.placeholder}"></textarea></label>
           ${configured?`<label class="upload"><input type="file" multiple accept=".jpg,.jpeg,.png,.webp,.mp3,.m4a,.ogg,.wav,.mp4" id="files"><strong>${icon('clip')}${t.add}</strong><small>${t.limit}</small></label><div id="chosen"></div>`:''}
-          <p class="fine">${configured?'GPT-6.3 Astra · '+t.privacy:demo?t.portable:t.offline}</p>
+          <p class="fine">${configured?'GPT-6.3 Astra · '+t.privacy:t.offline}</p>
+          ${configured?`<label class="consent"><input type="checkbox" autocomplete="off" required id="consent"> ${t.billing}</label>`:''}
           <div class="line">${configured?`<button class="primary" type="submit" id="run" ${pending?'disabled':''}>${icon('spark')} ${pending?t.loading:t.run}</button>`:''}
           <button type="button" id="copy" class="${configured?'secondary':'primary'}">${icon('copy')}${t.copy}</button></div>
           <p role="alert" id="error"></p>
         </form>
+        ${configured?'':setup()}
       </section>
       <section class="card padded packet">
         <div class="between"><h2>${t.packet}</h2>${icon('layers')}</div>
@@ -358,7 +376,12 @@ async function request(path) {
   }
   const form=new FormData();
   form.set('lang',lang);form.set('zone',focus);form.set('question',note);
-  if(path==='investigate')for(const f of attachments)form.append('media',f);
+  if(path==='investigate'){
+    if(!configured || !$('#consent')?.checked)throw Error('billing');
+    $('#consent').checked=false;
+    form.set('confirmCharge','yes');
+    for(const f of attachments)form.append('media',f);
+  }
   const resp=await fetch('/api/'+path,{method:'POST',headers:{'X-Alma':'1'},body:form});
   const data=await resp.json();
   if(!resp.ok)throw Error(data.error);
@@ -366,7 +389,7 @@ async function request(path) {
 }
 function issue(error) {
   const code=error.message;
-  const msg=['media','size'].includes(code)?t.limit:['key','access','quota','input','busy','incomplete'].includes(code)?t[code]:t.error;
+  const msg=['media','size'].includes(code)?t.limit:['key','access','quota','input','busy','incomplete','billing'].includes(code)?t[code]:t.error;
   if($('#error'))$('#error').textContent=msg;
   else toast(msg);
 }
@@ -415,7 +438,7 @@ function startAssistant() {
       if($('#report'))$('#report').scrollIntoView({block:'start'});
       else toast(t.result);
     }catch(error){issue(error);}
-    finally{pending=false;if($('#run')){$('#run').disabled=false;$('#run').innerHTML=icon('spark')+t.run;}}
+    finally{pending=false;if($('#run')){$('#consent').checked=false;$('#run').disabled=false;$('#run').innerHTML=icon('spark')+t.run;}}
   };
 }
 let disposePlate;

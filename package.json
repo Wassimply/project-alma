@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "node server.js",
     "start": "node server.js",
+    "live": "node server.js --live",
     "test": "node --test",
     "build": "node lib/offline.js",
     "prompt": "node lib/prompt.js"

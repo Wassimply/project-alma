@@ -4,7 +4,7 @@ import { pathToFileURL } from 'node:url';
 import { farm, history, stats } from './lib/flow.js';
 import { model, exportPrompt, sections } from './lib/prompt.js';
 import { investigate, validate, Issue, sizeLimit } from './lib/astra.js';
-import { readKey } from './lib/config.js';
+import { sessionKey } from './lib/session.js';
 import sample from './data/astra-sample.json' with { type: 'json' };
 import pumps from './results/pumps/baseline/scores.json' with { type: 'json' };
 import scores from './results/baseline/scores.json' with { type: 'json' };
@@ -13,6 +13,8 @@ const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/co
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
 Object.assign(files,{'/plate.js':'plate.js','/research.js':'research.js'});
 const resources = {
+  '/fonts/Geist-Variable.woff2':['public/fonts/Geist-Variable.woff2','font/woff2'],
+  '/fonts/GeistMono-Variable.woff2':['public/fonts/GeistMono-Variable.woff2','font/woff2'],
   '/pump-A.wav':['evals/mimii/p00-normal-0.wav','audio/wav'],
   '/pump-B.wav':['evals/mimii/p00-abnormal-0.wav','audio/wav'],
   '/river.png':['public/river.png','image/png'],
@@ -22,7 +24,9 @@ const resources = {
   '/trial.pdf':['output/pdf/ALMA-trial.pdf','application/pdf']
 };
 
-export function serve(key = readKey(), run = investigate) {
+// No automatic credential lookup, including when OPENAI_API_KEY is set.
+export function serve(key = '', run = investigate) {
+  const configured = Boolean(key.trim());
   let busy = false;
   return createServer(async (req,res) => {
     const send = (status, value, mime='application/json') => {
@@ -60,7 +64,7 @@ export function serve(key = readKey(), run = investigate) {
           }
           return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, configured: Boolean(key?.trim()) });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, configured });
         if (Object.hasOwn(files,path)) {
           const file = files[path];
           return send(200, await readFile(new URL('./public/' + file, import.meta.url)), types[file.split('.').pop()]);
@@ -68,6 +72,7 @@ export function serve(key = readKey(), run = investigate) {
       }
       if (req.method !== 'POST' || !['/api/investigate','/api/prompt'].includes(path)) throw new Issue(404, 'missing');
       if (req.headers.origin !== 'http://' + host || req.headers['x-alma'] !== '1') throw new Issue(403, 'origin');
+      if (path === '/api/investigate' && !configured) throw new Issue(403, 'key');
       const limit = sizeLimit + 32768;
       if (!(Number(req.headers['content-length']) <= limit)) throw new Issue(413, 'size');
       const body = new Request('http://' + host + path, {method:'POST', headers:req.headers, body:req, duplex:'half'});
@@ -75,6 +80,7 @@ export function serve(key = readKey(), run = investigate) {
       const options = {lang:form.get('lang'),zone:form.get('zone'),question:form.get('question')};
       validate(options);
       if (path === '/api/prompt') return send(200, {text:exportPrompt(options)});
+      if (form.get('confirmCharge') !== 'yes') throw new Issue(403, 'billing');
       if (busy) throw new Issue(429, 'busy');
       busy = true;
       try { return send(200, await run(options, form.getAll('media'), key)); }
@@ -86,7 +92,18 @@ export function serve(key = readKey(), run = investigate) {
   });
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const port = Number(process.env.PORT || 4173);
-  serve().listen(port, '127.0.0.1', () => console.log('Project ALMA • http://127.0.0.1:' + port));
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const live = process.argv.includes('--live');
+  const key = live ? await sessionKey() : '';
+  if (live && !key) {
+    console.error('Live session cancelled. Run npm start for the free demo.');
+    process.exitCode = 1;
+  } else {
+    const app = serve(key);
+    // A fresh port separates each paid session from any existing demo tabs.
+    app.listen(live ? 0 : Number(process.env.PORT || 4173), '127.0.0.1', () => {
+      console.log('Project ALMA • http://127.0.0.1:' + app.address().port + (live ? '/#assistant' : '/'));
+      if (live) console.log('Each confirmed analysis uses your OpenAI credits. Press Ctrl+C to end this session.');
+    });
+  }
 }

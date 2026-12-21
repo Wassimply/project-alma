@@ -4,6 +4,8 @@ import {examine, farm, history, stats} from '../lib/flow.js';
 import {exportPrompt, sections} from '../lib/prompt.js';
 import {investigate, sizeLimit} from '../lib/astra.js';
 import {serve} from '../server.js';
+import {sessionKey} from '../lib/session.js';
+import {PassThrough} from 'node:stream';
 
 test('Jendouba meter balances, baseline, pressure and flow', () => {
   assert.equal(stats.baseline,515.4);
@@ -95,11 +97,49 @@ test('invalid data and unavailable credentials never reach the provider',async()
     await assert.rejects(investigate(params,files,key,never),{message});
   }
 });
-test('server restricts origins and files, keeps API secrets private and supports local export',async t=>{
-  const app=serve('private-test-value',async()=>({ok:true}));
+test('session key input stays hidden, requires a terminal and supports cancellation',async()=>{
+  for(const [entry,expected] of [['terminal-fixture\r','terminal-fixture'],['partial\u0003',''],['\r','']]){
+    const input=new PassThrough(),output=new PassThrough();
+    assert.equal(await sessionKey(input,output),'');
+    input.isTTY=output.isTTY=true;
+    const pending=sessionKey(input,output);
+    input.write(entry);
+    assert.equal(await pending,expected);
+    assert.doesNotMatch(output.read().toString(),/terminal-fixture|partial/);
+  }
+});
+async function localServer(t,app){
   await new Promise((resolve,reject)=>{app.once('error',reject);app.listen(0,'127.0.0.1',resolve)});
   t.after(()=>app.close());
   const base='http://127.0.0.1:'+app.address().port;
+  function post(path,origin=base,confirm=false) {
+    const body=new FormData();
+    for(const [key,v] of Object.entries(options))body.set(key,v);
+    if(confirm)body.set('confirmCharge','yes');
+    return fetch(base+path,{method:'POST',body,headers:{Origin:origin,'X-Alma':'1'}});
+  }
+  return {base,post};
+}
+test('default server ignores inherited credentials and blocks paid requests even with confirmation',async t=>{
+  const original=process.env.OPENAI_API_KEY;
+  process.env.OPENAI_API_KEY='inherited-test-only';
+  t.after(()=>{
+    if(original===undefined)delete process.env.OPENAI_API_KEY;
+    else process.env.OPENAI_API_KEY=original;
+  });
+  let calls=0;
+  const {base,post}=await localServer(t,serve(undefined,async()=>{calls++;}));
+  assert.equal((await (await fetch(base+'/api/farm')).json()).configured,false);
+  assert.equal((await post('/api/investigate',base,true)).status,403);
+  assert.deepEqual(await (await post('/api/prompt')).json(),{text:exportPrompt(options)});
+  assert.equal(calls,0);
+});
+test('live server restricts origins and files and requires explicit billing approval per request',async t=>{
+  const calls=[];
+  const {base,post}=await localServer(t,serve('private-test-value',async(_options,_files,key)=>{
+    calls.push(key);
+    return {ok:true};
+  }));
   const get=await fetch(base+'/api/farm');
   assert.equal(get.status,200);
   assert.doesNotMatch(await get.text(),/private-test-value/);
@@ -110,12 +150,10 @@ test('server restricts origins and files, keeps API secrets private and supports
   for(const path of ['/.env','/.env.example','/server.js','/lib/config.js','/../.env','/data/history.csv']){
     assert.equal((await fetch(base+path)).status,404);
   }
-  function post(path,origin) {
-    const body=new FormData();
-    for(const [key,v] of Object.entries(options))body.set(key,v);
-    return fetch(base+path,{method:'POST',body,headers:{Origin:origin,'X-Alma':'1'}});
-  }
-  assert.equal((await post('/api/investigate','https://example.org')).status,403);
-  assert.deepEqual(await (await post('/api/investigate',base)).json(),{ok:true});
+  assert.equal((await post('/api/investigate','https://example.org',true)).status,403);
+  assert.equal((await post('/api/investigate')).status,403);
+  assert.deepEqual(await (await post('/api/investigate',base,true)).json(),{ok:true});
+  assert.equal((await post('/api/investigate')).status,403);
   assert.deepEqual(await (await post('/api/prompt',base)).json(),{text:exportPrompt(options)});
+  assert.deepEqual(calls,['private-test-value']);
 });

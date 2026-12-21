@@ -36,6 +36,12 @@ class ResearchTests(unittest.TestCase):
     def test_static_release(self):
         html = (ROOT/"docs/index.html").read_text()
         self.assertIn("media-src data:",html)
+        self.assertIn("connect-src 'none'",html)
+        self.assertIn("font-src data:",html)
+        self.assertEqual(html.count("data:font/woff2;base64,"),2)
+        self.assertIn("SIL OPEN FONT LICENSE",html)
+        self.assertIn("npm run live",html)
+        self.assertNotIn("api.openai.com",html)
         self.assertIn('"configured":false',html)
         self.assertNotIn("Bearer ",html)
         self.assertNotIn("ALMA_KEY_FILE",html)
@@ -43,6 +49,18 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(html.count("data:application/pdf;base64,"),2)
         self.assertEqual(html.count("data:audio/wav;base64,"),4)
         self.assertIn("creativecommons.org/licenses/by-sa/4.0/",html)
+
+    def test_research_navigation(self):
+        html = (ROOT/"docs/index.html").read_text()
+        for notebook in ["notebooks/01_evaluation.ipynb","notebooks/02_pumps.ipynb"]:
+            self.assertIn("blob/main/"+notebook,html)
+            cells = json.loads((ROOT/notebook).read_text())["cells"]
+            code = [c for c in cells if c["cell_type"]=="code"]
+            self.assertTrue(code and all(c["execution_count"] for c in code))
+            self.assertFalse(any(out["output_type"]=="error" for c in code for out in c["outputs"]))
+        for folder in ["evals","results","test"]:
+            self.assertIn("tree/main/"+folder,html)
+            self.assertTrue((ROOT/folder).is_dir())
 
     def test_industrial_recordings(self):
         p=pump_scores()

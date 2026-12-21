@@ -2,7 +2,7 @@
 
 **Intelligence for a water-secure future.** Born in MENA. Built for the world.
 
-[Conference site](https://wassimply.github.io/project-alma/) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Evaluation notebook](notebooks/01_evaluation.ipynb) · [Contribute](CONTRIBUTING.md)
+[Conference site](https://wassimply.github.io/project-alma/) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Research](https://wassimply.github.io/project-alma/#research) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA is an open-source research initiative starting with irrigation in Tunisia. We ask whether a grower can use less water per hectare while maintaining marketable yield. Our first experiment tests a smaller question. Can a multimodal model identify the checks a grower should make when water readings disagree?
 
@@ -13,6 +13,13 @@ The [synthetic case](data/jendouba.json) describes 12 ha of mid-season tomatoes 
 The map is illustrative. The exercise has no live satellite feed, real pump recordings, confirmed leaks, harvest measurements or hardware controls. The river illustration and procedural ASCII surface are artwork. The farm records and parameter choices only support this simulation.
 
 ## What we measured
+
+| Experiment | Executed notebook | Inputs and scoring | Saved answers |
+| --- | --- | --- | --- |
+| 13 synthetic controls | [Farm records, charts and sounds](notebooks/01_evaluation.ipynb) | [Cases](evals/cases.json) · [Scorer](evals/score.py) | [J01–J13](results/baseline/) |
+| 12 industrial comparisons | [Pump audio](notebooks/02_pumps.ipynb) | [Recordings](evals/mimii/) · [Scorer](evals/pump_score.py) | [P01–P12](results/pumps/baseline/) |
+
+[Evaluation scripts](evals/) · [App tests](test/alma.test.js) · [Research tests](test/test_research.py) · [Automated checks](https://github.com/Wassimply/project-alma/actions/workflows/checks.yml)
 
 ### Real industrial recordings
 
@@ -30,7 +37,7 @@ One GPT-6.3 Astra response per structured case, scored against [separate referen
 | Chart images | 2/2 | Read labeled bars and identify a zone above field capacity |
 | Synthetic sound pairs | 2/3 | Found both burst orders. Chose B when neither control contained a burst |
 
-The false alarm in J13 is a reason to test more negative pairs. These small counts cannot establish accuracy on farms. No water savings have been measured. The [original narrative](data/astra-sample.json) has a different prompt and its [qualitative review](results/narrative-review.md) is separate.
+In [J01](results/baseline/J01.json) and [J02](results/baseline/J02.json), the daily volume rose by the same 39.7%. The model distinguished a higher flow rate in J01 from a longer runtime at steady flow in J02. This suggests a useful role in checking meter records. The false alarm in J13 is a reason to test more negative pairs. These small counts cannot establish accuracy on farms. No water savings have been measured. The [original narrative](data/astra-sample.json) has a different prompt and its [qualitative review](results/narrative-review.md) is separate.
 
 - [Evaluation working paper](output/pdf/ALMA-evaluation.pdf) and [proposed field protocol](output/pdf/ALMA-trial.pdf), both conference drafts without peer review
 - [Cairo talk and demo](docs/CAIRO.md)
@@ -46,11 +53,18 @@ npm start
 
 Open [localhost](http://127.0.0.1:4173). The English, French and Arabic views include a farm map, chart, inspection notes, report export and the research library. To present without a server or Wi-Fi, download [the standalone HTML](https://raw.githubusercontent.com/Wassimply/project-alma/main/docs/index.html) and open it in a browser. GitHub Pages serves the same file. Run `npm run build` to regenerate it from tracked inputs.
 
-### Optional live ALMA AI analysis
+### Use your own API key
 
-Set `OPENAI_API_KEY` in your shell or in an ignored local `.env` following [.env.example](.env.example). Another option is an `ALMA_KEY_FILE` path in the local `.env` pointing to a separate dotenv file. Only the server reads the key. Restart the local app and open **ALMA AI**. A detected key does not guarantee account access.
+The [public demo](https://wassimply.github.io/project-alma/#assistant), downloaded HTML, `npm start` and `npm run dev` let you read the saved report and copy a prompt without using API credits. They ignore any API key in the environment or in a file. Never paste a key into the web page or field notes.
 
-**Run analysis** sends the synthetic case, your note and selected files to the [OpenAI Responses API](https://developers.openai.com/api/docs/models/gpt-6.3-astra) with storage disabled for the response. Billing applies. Use consented, non-sensitive media only. Photos and audio are inline. MP4 uses a hosted file with one-hour expiry and an immediate deletion attempt. Responses remain in the browser tab until reload or a new run. The static site has no backend, cannot submit model requests and never needs credentials. Keep the development server bound to localhost.
+For live analysis you need your own OpenAI project with [GPT-6.3 Astra access](https://developers.openai.com/api/docs/models/gpt-6.3-astra) and API billing.
+
+1. [Download the repository](https://github.com/Wassimply/project-alma/archive/refs/heads/main.zip), unzip it and open a terminal in the project folder with Node.js 22.13 or newer.
+2. Run `npm run live`. Enter your key at the hidden prompt. The local server keeps it in memory for this session. The browser never receives it.
+3. Open the local link printed in the terminal. Review the data, check the billing box and select **Run analysis**. Each submission requires fresh consent. Use a private computer and keep the server on localhost.
+4. Press Ctrl+C in the terminal when finished. Closing the browser tab alone leaves the server running.
+
+Each confirmed analysis sends the simulated records, your note and selected files from your computer to the OpenAI Responses API with response storage disabled. Charges apply to the project associated with the key. Use consented, non-sensitive media only. Photos and audio are inline. MP4 uses a hosted file with one-hour expiry and an immediate deletion attempt. The report remains in the browser tab until reload or a new run. See [OpenAI’s guidance on key safety](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety).
 
 ## Reproduce the evaluation
 
@@ -76,7 +90,7 @@ python3.12 -m venv .venv
 
 [Environment snapshot](requirements-lock.txt) records the original macOS notebook packages. Use `requirements.txt` for other systems. To regenerate the PDF drafts, install ReportLab 4.4.10 and run `python evals/papers.py`. Regenerating fixture images with other plotting versions may change the PNG bytes. Use the committed stimuli for exact request checks.
 
-**Paid replication** requires an API key. These commands create a separate run for 13 inputs, two requests at a time. Each response is capped at 1,200 output tokens. Existing predictions are verified and skipped. A model alias can change and outputs may vary.
+**Paid replication** uses a separate command-line workflow. Only evaluation scripts launched with `--live` read `OPENAI_API_KEY` from the shell or an ignored local `.env` following [.env.example](.env.example). They can also read a dotenv file referenced by `ALMA_KEY_FILE` in that local file. These commands create a separate run for 13 inputs, two requests at a time. Each response is capped at 1,200 output tokens. Existing predictions are verified and skipped. A model alias can change and outputs may vary.
 
 ```sh
 node evals/run.js --live --run=replication
@@ -95,4 +109,4 @@ The separate MIMII run is optional and paid. Use `node evals/pumps.js --live --r
 | `alma-mcp` | Proposed | Which read-only observations need tools with explicit provenance? |
 | `alma-robotics` | Future research | How should a grower authorize and independently verify any intervention? |
 
-[MIT license](LICENSE) for original Project ALMA code. The [MIMII audio extracts and derived plots](evals/mimii/README.md) remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), including those embedded in the site and notebook. The underlying hosted model is a separate service. To propose work, [open a research issue](https://github.com/Wassimply/project-alma/issues/new?template=research.md).
+[MIT license](LICENSE) for original Project ALMA code. [Geist Sans and Geist Mono](https://vercel.com/font) from Vercel’s `geist` package v1.10.0 are bundled under the [SIL Open Font License](public/fonts/LICENSE.txt). The [MIMII audio extracts and derived plots](evals/mimii/README.md) remain under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), including those embedded in the site and notebook. The underlying hosted model is a separate service. To propose work, [open a research issue](https://github.com/Wassimply/project-alma/issues/new?template=research.md).

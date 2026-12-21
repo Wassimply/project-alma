@@ -2,5 +2,6 @@
 *.pdf binary
 *.png binary
 *.wav binary
+*.woff2 binary
 docs/index.html linguist-generated=true
 results/baseline/*.json linguist-generated=true
