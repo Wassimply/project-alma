@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
-  "description": "Jendouba water security simulation and read-only GPT-6.3 Astra field assistant",
+  "description": "Open research on water security in MENA, irrigation decisions and acoustic sensing",
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {

@@ -40,7 +40,7 @@ void main(){
 export function mountPlate(root) {
   const canvas=root.querySelector('canvas'),print=root.querySelector('img');
   const [flow,map,toggle]=root.querySelectorAll('button');
-  let handle=0,visible=true,flowing=true,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let handle=0,visible=true,flowing=false,paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let elapsed=0,previous=0;
   const gl=canvas.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true});
   function fallback(){

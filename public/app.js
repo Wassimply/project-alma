@@ -24,8 +24,8 @@ const icons = {
 };
 const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
 const demo=globalThis.almaDemo;
-const {farm, history:days, stats:s, configured, sections, sample, scores, pumps, pipes} = demo ?? await fetch('/api/farm').then(r=>r.json());
-const last=days.at(-1), pages=['manifesto','research','recorder','overview','assistant','about'];
+const {farm, history:days, stats:s, configured, model, sections, sample, scores, pumps, pipes} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const last=days.at(-1), pages=['research','papers','overview','recorder','manifesto','about'];
 let lang='en', t={...translate(lang),...researchCopy(lang)}, zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
 const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
@@ -57,7 +57,7 @@ function mapContent() {
     const z=s.zones[i];
     return `<button class="plot ${z.flag}" data-zone="${cell.id}" aria-pressed="${zone===z.id}" style="left:${cell.left}%;top:${cell.top}%">
       <span class="marker"><i></i>${t.zone} ${z.id}<bdi>${values(z)[layer]}</bdi></span></button>`;
-  }).join('')}<small class="illustration">${t.illustration}</small>
+  }).join('')}<small class="illustration">${t.mapIllustration}</small>
   <svg class="north" viewBox="0 0 30 46" aria-hidden="true"><text x="15" y="12" fill="white" text-anchor="middle" font-size="13" font-weight="600">N</text><path fill="#fff" d="M15 16 5 42l10-6 10 6Z"/><path fill="#aec5bd" d="m15 16 10 26-10-6Z"/></svg>`;
 }
 function inspectZone() {
@@ -73,7 +73,7 @@ function meterstrip(){
 }
 function manifesto(){
   return `<article class="reading">
-    <div class="eyebrow">${t.manifesto} &nbsp; / &nbsp; ALMA</div>
+    <div class="eyebrow">${t.roots}</div>
     <h1>${t.commitments}</h1>
     <p class="lead">${t.belief[0]}</p>
     ${t.belief.slice(1).map((s,i)=>`<div class="principle"><code>0${i+1}</code><p>${s}</p></div>`).join('')}
@@ -106,10 +106,42 @@ function kitPage(){
       <a class="textLink" href="#research">${t.research}${icon('arrow')}</a></div></section>
   </article>`;
 }
+const studies=['pipes','pumps','controls'];
+const books=[
+  '/blob/main/notebooks/03_pipe_transfer.ipynb',
+  '/blob/main/notebooks/02_pumps.ipynb',
+  '/blob/main/notebooks/01_evaluation.ipynb'
+];
+const notebook=i=>repo+books[i];
+const external=(url,title)=>`<a class="textLink" href="${url}" target="_blank" rel="noopener">${title} ↗</a>`;
+function studyLinks(i){
+  const [method,results]=[
+    ['evals/pipes','results/pipes/scores.json'],
+    ['evals/mimii','results/pumps/baseline'],
+    ['evals','results/baseline']
+  ][i];
+  return `<div class="line study-links">
+    ${external(notebook(i),[t.pipeBook,t.resources[1],t.resources[0]][i])}
+    ${external(repo+'/tree/main/'+method,t.studyLinks)}
+    ${external(repo+(i===0?'/blob/main/':'/tree/main/')+results,t.resources[2])}
+    <a class="textLink" href="#papers">${t.library}${icon('arrow',16)}</a>
+  </div>`;
+}
+function pipeChart(){
+  return `<figure class="alarms">
+    <figcaption>${t.heldOut}</figcaption>
+    ${pipes.tests.map((r,i)=>`<div class="alarm-row">
+      <span>${t.holdouts[i]}</span>
+      <div aria-hidden="true">${Array.from({length:r.controls},(_,k)=>`<i class="${k<r.false_alarms?'alarm':''}"></i>`).join('')}</div>
+      <bdi>${r.false_alarms} / ${r.controls}</bdi>
+    </div>`).join('')}
+  </figure>`;
+}
 function pipeStudy(){
   return `<section class="recordings pipe-study">
-    <div class="eyebrow">PVC &nbsp; / &nbsp; ${t.pipeBadge} &nbsp; / &nbsp; 1-NN</div>
-    <h2>${t.transfer}</h2><p>${t.pipeIntro}</p>
+    <div class="eyebrow">${t.studyTypes[0]} &nbsp; / &nbsp; <bdi>PVC · 1‑NN</bdi></div>
+    <h2>${t.transfer}</h2><p class="finding">${t.newStory}</p>
+    <div class="pipe-result">${pipeChart()}<div><p>${t.pipeIntro}</p><p>${t.splitNote}</p></div></div>
     <table><thead><tr>${t.columns.map(k=>`<th scope="col">${k}</th>`).join('')}</tr></thead>
     <tbody>${pipes.tests.map((r,i)=>`<tr><th scope="row">${t.holdouts[i]}</th>
       <td><bdi>${r.detected}/${r.leaks}</bdi></td>
@@ -117,65 +149,82 @@ function pipeStudy(){
       <td><bdi>${num(100*r.balanced_accuracy)}%</bdi></td></tr>`).join('')}</tbody></table>
     <p class="fine">${t.pipeNote}</p><p>${t.followUp}</p>
     <p class="fine source"><a href="https://doi.org/10.17632/tbrnp6vrnj.1" target="_blank" rel="noopener">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
-    <div class="line"><a class="textLink" href="${repo}/blob/main/notebooks/03_pipe_transfer.ipynb" target="_blank" rel="noopener">${t.pipeBook} ↗</a>
-      <a class="textLink" href="${repo}/tree/main/evals/pipes" target="_blank" rel="noopener">${t.paperTrail} ↗</a>
-      <a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a></div>
+    <a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
   </section>`;
 }
+
 
 function pumpStudy(){
   const counts=[pumps.paired_correct,pumps.both_orders_correct,pumps.controls_correct];
   return `<section class="recordings"><div class="eyebrow">MIMII &nbsp; / &nbsp; +6 dB &nbsp; / &nbsp; P01</div>
-    <h2>${t.pumps}</h2><p>${t.pumpFinding}</p><p>${t.pumpIntro}</p>
+    <h2>${t.pumps}</h2><p class="finding">${t.pumpFinding}</p><p>${t.pumpIntro}</p>
     <div class="clips">${['A','B'].map((k,i)=>`<label><b>${k}</b>
       <audio aria-label="MIMII ${k}" controls preload="metadata" src="${demo?.pumpClips[i]??'/pump-'+k+'.wav'}"></audio></label>`).join('')}</div>
     <details class="cases" id="pumpResults"><summary>${t.show}</summary>
-      <p><bdi>A · ${t.normal} &nbsp; / &nbsp; B · ${t.abnormal} &nbsp; / &nbsp; ALMA AI · ${pumps.rows[0].observed}</bdi></p>
+      <p><bdi>A · ${t.normal} &nbsp; / &nbsp; B · ${t.abnormal} &nbsp; / &nbsp; ${t.baseline} · ${pumps.rows[0].observed}</bdi></p>
       <div class="scores">${counts.map((n,i)=>`<div><bdi>${n}<span> / ${i?4:8}</span></bdi><p>${t.realMetrics[i]}</p></div>`).join('')}</div>
       <p>${t.pumpCaveat}</p>
-      <table dir="ltr" lang="en"><thead><tr><th>Pump</th><th>Normal / abnormal</th><th>Abnormal / normal</th><th>Two normal</th></tr></thead><tbody>
-        ${[0,3,6,9].map(i=>`<tr><th>${pumps.rows[i].pump}</th>${pumps.rows.slice(i,i+3).map(r=>`<td>${r.observed} ${r.passed?'✓':'×'}</td>`).join('')}</tr>`).join('')}</tbody></table>
-      <p class="fine" lang="en" dir="ltr">A and B refer to presentation order. A check marks exact label agreement. “Uncertain” is scored separately from choosing the wrong clip and earns no match. A normal pair is correct only if the model returns “neither”.</p>
+      <table><thead><tr>${t.pumpLabels.map(label=>`<th scope="col">${label}</th>`).join('')}</tr></thead><tbody>
+        ${[0,3,6,9].map(i=>`<tr><th>${pumps.rows[i].pump}</th>${pumps.rows.slice(i,i+3).map(r=>`<td dir="ltr">${r.observed} ${r.passed?'✓':'×'}</td>`).join('')}</tr>`).join('')}</tbody></table>
+      <p class="fine">${t.pumpScoring}</p>
     </details>
     <p class="fine source"><a href="https://doi.org/10.5281/zenodo.3384388" target="_blank" rel="noopener">MIMII · Hitachi, Ltd. · Purohit et al. (2019)</a> · ${t.derived} · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
-    <div class="line"><a class="textLink" href="${repo}/tree/main/results/pumps/baseline" target="_blank" rel="noopener">P01–P12 · ${t.cases} ↗</a>
-    <a class="textLink" href="${repo}/blob/main/notebooks/02_pumps.ipynb" target="_blank" rel="noopener">MIMII notebook ↗</a></div>
   </section>`;
 }
 
-function research(){
-  const resources=['blob/main/notebooks/03_pipe_transfer.ipynb','blob/main/notebooks/01_evaluation.ipynb','blob/main/notebooks/02_pumps.ipynb','tree/main/results','tree/main/evals','tree/main/test'];
-  return `<article class="research">
-    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research} &nbsp; / &nbsp; v0.2</div>
-    <h1>${t.study}</h1><p class="lead">${t.newStory}</p>
-    <div class="line resources">${resources.map((path,i)=>`<a class="textLink" href="${repo}/${path}" target="_blank" rel="noopener">${[t.pipeBook,...t.resources][i]} ↗</a>`).join('')}</div>
-    ${pipeStudy()}${pumpStudy()}
-    <h2>${t.synthetic}</h2><p class="lead">${t.studyDeck}</p>
+function syntheticStudy(){
+  return `<section class="recordings controls-study">
+    <div class="eyebrow">${t.synthetic} &nbsp; / &nbsp; J01–J13</div>
+    <h2>${t.reasoningTitle}</h2><p class="finding">${t.studyDeck}</p>
     ${meterstrip()}<p class="fine">${t.controlLimit}</p>
-    <section class="research-row"><h2>${t.modes[0]}</h2><p>${t.compare}</p></section>
-    <section class="research-row"><h2>${t.findings}</h2><div><p>${t.listen}</p>
+    <section class="research-row"><h3>${t.modes[0]}</h3><div><p>${t.compare}</p><a href="#overview" class="textLink">${t.back}${icon('arrow',16)}</a></div></section>
+    <section class="research-row"><h3>${t.findings}</h3><div><p>${t.listen}</p>
     <div class="clips">${[1,3].map((a,i)=>`<label>${'AB'[i]}<audio aria-label="${'AB'[i]}" controls preload="metadata" src="${demo?.clips[i]??'/s'+a+'.wav'}"></audio></label>`).join('')}</div>
     </div></section>
-    <section class="research-row"><h2>${t.method}</h2><div><p>${t.methodText}</p>
-      <details class="cases"><summary>J01 — J13 &nbsp; / &nbsp; GPT-6.3 Astra</summary>${scores.rows.map(r=>`<div class="between"><code>${r.id}</code><span lang="en">${r.condition}</span><strong>${r.passed?t.pass:t.fail}</strong></div>`).join('')}</details>
-      <div class="line"><button id="download-scores" class="textLink">${t.scores}${icon('export',16)}</button>
-      <a class="textLink" href="${repo}/blob/main/notebooks/01_evaluation.ipynb" target="_blank" rel="noopener">Notebook ↗</a></div></div>
-    </section>
-    <section class="research-row" id="papers"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
+    <section class="research-row"><h3>${t.method}</h3><div><p>${t.methodText}</p>
+      <details class="cases"><summary>J01 – J13 &nbsp; / &nbsp; ${t.cases}</summary>${scores.rows.map(r=>`<div class="between"><code>${r.id}</code><span lang="en">${r.condition}</span><strong>${r.passed?t.pass:t.fail}</strong></div>`).join('')}</details>
+    </div></section>
+  </section>`;
+}
+function research(index){
+  return `<article class="research studies">
+    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research}</div>
+    <h1>${t.study}</h1><p class="study-status">${t.evidence}</p>
+    <div class="study-nav">${studies.map((key,i)=>`<a href="#research/${key}" ${i===index?'aria-current="page"':''}>${t.studyTitles[i]}</a>`).join('')}</div>
+    ${[pipeStudy,pumpStudy,syntheticStudy][index]()}
+    ${index?`<details class="setup"><summary>${t.modelInfo}</summary><p><code dir="ltr">gpt-6.3-astra</code> · ${index===1?'MIMII P01–P12':'J01–J13'}</p><p>${t.modelDetails}</p></details>`:''}
+    ${studyLinks(index)}
+    <div class="between line"><button id="download-scores" class="secondary">${t.scores}${icon('export',16)}</button>
+      <a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a></div>
+  </article>`;
+}
+function papers(){
+  return `<article class="research library">
+    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.library}</div><h1>${t.libraryTitle}</h1>
+    <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
       <div>${['Testing irrigation reasoning across records, charts and sound','Measuring irrigation savings while preserving tomato yield'].map((title,i)=>{
         const key=i?'trial':'evaluation';
         return `<a class="paper" dir="ltr" lang="en" href="${demo?.papers[key]??'/'+key+'.pdf'}" download="ALMA-${key}.pdf"><span><small>0${i+1} &nbsp;/&nbsp; ${i?'Proposed field protocol':'Technical report'} &nbsp; · &nbsp; PDF</small>${title}</span>${icon('export',22)}</a>`;
       }).join('')}</div>
     </section>
-    <a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
+    <section class="research-row"><div><h2>${t.notebooks}</h2><p class="fine">Jupyter · GitHub</p></div>
+      <div>${[2,1,0].map(i=>`<a class="paper" href="${notebook(i)}" target="_blank" rel="noopener"><span><small>0${3-i} &nbsp;/&nbsp; ${t.studySize[i]} &nbsp; · &nbsp; IPYNB</small>${t.studyTitles[i]}</span>↗</a>`).join('')}</div>
+    </section>
+    <section class="research-row"><h2>${t.replication}</h2>
+      <div><p>${t.reproduceNote}</p>
+      <div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
+        ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div>
+      <a class="primary" href="#research">${t.cases}${icon('arrow')}</a></div>
+    </section>
   </article>`;
 }
+
 function contribute(){
   return `<article class="research">
-    <div class="eyebrow">${t.edition}</div>
+    <div class="eyebrow">Project ALMA &nbsp; / &nbsp; ${t.lab}</div>
     <h1>${t.join}</h1><p class="lead">${t.invite}</p>
-    <div class="line"><a class="primary" href="${repo}" target="_blank" rel="noopener">GitHub ↗</a>
-    <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">GitHub Issues ↗</a></div>
+    <div class="line"><a class="primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t.guidelines} ↗</a>
+    <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">${t.proposalLink} ↗</a></div>
     <section class="case-study trial">
       <div class="topics">${t.topics.map((v,i)=>`<button type="button" data-topic="${i}" aria-pressed="${i===0}"><code>0${i+1}</code>${v}${icon('arrow')}</button>`).join('')}</div>
       <div class="proposal"><h2 id="topic"></h2><p id="idea"></p>
@@ -206,40 +255,47 @@ function startDraft(){
 function home(){
   return `<section class="hero">
     <div>
-      <div class="eyebrow">${t.roots}</div>
-      <h1>${t.titleBrief}</h1>
+      <div class="eyebrow section-tag">Project ALMA &nbsp; / &nbsp; ${t.lab}</div>
+      <h1>${t.headline}</h1>
       <p>${t.hero}</p>
-      <div class="line"><a class="primary" href="#overview">${t.explore}${icon('arrow')}</a>
+      <div class="line"><a class="primary" href="#research">${t.explore}${icon('arrow')}</a>
         <a class="secondary" href="#about">${t.read}</a></div>
     </div>
-    <figure class="plate"><div class="art"><canvas width="1300" height="878" aria-hidden="true"></canvas><img hidden src="river.png" width="1536" height="1024" alt=""></div>
+    <figure class="plate"><div class="art"><canvas hidden width="1300" height="878" aria-hidden="true"></canvas><img src="river.png" width="1536" height="1024" alt=""></div>
       <figcaption><span>Fig. 01 &nbsp; / &nbsp; ${t.fig}</span>
       <div class="plate-controls"><button>ASCII</button><button>${t.atlas}</button><button data-play="${t.play}" data-pause="${t.pause}">Ⅱ</button></div></figcaption></figure>
   </section>
-  <section class="case-study">
-    <div class="case-copy">
-      <div class="eyebrow">01 &nbsp; / &nbsp; ${t.location} &nbsp; · &nbsp; ${t.sim}</div>
-      <h2>${t.question}</h2>
-      <p>${t.hook}</p>
-      <p>${t.decision}</p>
-      <a class="textLink" href="#analysis">${t.saved}${icon('arrow',17)}</a>
-    </div>
-    <div class="case-plot">
-      <div class="between"><h3>${t.trends}</h3><small>${t.days} 2026</small></div>
-      <div class="line"><span class="key water"><i></i>${t.water} (m³)</span><span class="key pressure"><i></i>${t.pressure} (bar)</span></div>
-      ${trend()}
-    </div>
+  <section class="studies-home">
+    <div class="between line"><h2>${t.study}</h2><a class="textLink" href="#papers">${t.libraryTitle}${icon('arrow',16)}</a></div>
+    <div class="index-list">${studies.map((id,i)=>`<a href="#research/${id}">
+      <div class="eyebrow">${t.studyTypes[i]} &nbsp; / &nbsp; ${t.studySize[i]}</div>
+      <h3>${t.studyTitles[i]}${icon('arrow',20)}</h3>
+      <p>${t.studyNotes[i]}</p>
+    </a>`).join('')}</div>
+    <p class="status-note">${t.evidence}</p>
   </section>
-  <section class="case-study"><div><div class="eyebrow">02 &nbsp; / &nbsp; ${t.research}</div><h2>${t.study}</h2>
-    <p>${t.newStory}</p><a href="#research" class="textLink">${t.cases}${icon('arrow')}</a></div>
-    <div><h3>${t.synthetic}</h3>${meterstrip()}<p class="fine">${t.controlLimit}</p></div></section>
-  <section class="case-study kit-home"><div>
-    <div class="eyebrow">03 &nbsp; / &nbsp; ${t.concept}</div><h2>${t.kitTitle}</h2>
-    <p>${t.kitNote}</p><a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
-    </div><a href="#recorder-3d"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a></section>
+  <div class="tools-home">
+    <section>
+      <div class="eyebrow">${t.sim} &nbsp; / &nbsp; ${t.location}</div>
+      <h2>${t.question}</h2>
+      <div class="case-plot">
+        <div class="between"><h3>${t.trends}</h3><small>${t.days} 2026</small></div>
+        <div class="line"><span class="key water"><i></i>${t.water} (m³)</span><span class="key pressure"><i></i>${t.pressure} (bar)</span></div>
+        ${trend()}
+      </div>
+      <p>${t.hook}</p>
+      <div class="line"><a class="textLink" href="#overview">${t.back}${icon('arrow',17)}</a>
+        <a class="textLink" href="#assistant">${t.assistant}${icon('arrow',17)}</a></div>
+    </section>
+    <section>
+      <div class="eyebrow">${t.concept}</div><h2>${t.kitTitle}</h2>
+      <a class="recorder-print" href="#recorder-3d"><img loading="lazy" src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a>
+      <p>${t.kitNote}</p><a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
+    </section>
+  </div>
   <section class="case-study trial">
-    <div><div class="eyebrow">04 &nbsp; / &nbsp; ${t.test}</div><h2>${t.goal}</h2></div>
-    <div><p>${t.metric}</p><p>${t.partner}</p><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div>
+    <div><div class="eyebrow">${t.test}</div><h2>${t.goal}</h2></div>
+    <div><p>${t.metric}</p><p>${t.partner}</p><div class="line"><a href="#papers" class="textLink">${t.papers}${icon('arrow',17)}</a><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div></div>
   </section>`;
 }
 
@@ -320,7 +376,7 @@ function activateChart(){
 function setup(){
   return `<details class="setup">
     <summary>${t.byok}</summary>
-    <p>${t.byokNote}</p>
+    <p>${t.byokNote}</p>${external(repo+'#use-your-own-api-key',t.studyGuide)}
     <ol>
       ${demo?`<li><a class="textLink" target="_blank" rel="noopener" href="${repo}/archive/refs/heads/main.zip">${t.getCode} ↗</a></li>`:''}
       <li>${t.terminal}<pre dir="ltr"><code>npm run live</code></pre></li>
@@ -338,7 +394,7 @@ function assistant() {
           <label>${t.scope}<select id="scope">${['',...s.zones.map(z=>z.id)].map(k=>`<option value="${k}" ${focus===k?'selected':''}>${k?t.zone+' '+k:t.all}</option>`).join('')}</select></label>
           <label>${t.ask}<textarea id="note" maxlength="1800" rows="4" placeholder="${t.placeholder}"></textarea></label>
           ${configured?`<label class="upload"><input type="file" multiple accept=".jpg,.jpeg,.png,.webp,.mp3,.m4a,.ogg,.wav,.mp4" id="files"><strong>${icon('clip')}${t.add}</strong><small>${t.limit}</small></label><div id="chosen"></div>`:''}
-          <p class="fine">${configured?'GPT-6.3 Astra · '+t.privacy:t.offline}</p>
+          <p class="fine">${configured?`<bdi>${model}</bdi> · ${t.privacy}`:t.offline}</p>
           ${configured?`<label class="consent"><input type="checkbox" autocomplete="off" required id="consent"> ${t.billing}</label>`:''}
           <div class="line">${configured?`<button class="primary" type="submit" id="run" ${pending?'disabled':''}>${icon('spark')} ${pending?t.loading:t.run}</button>`:''}
           <button type="button" id="copy" class="${configured?'secondary':'primary'}">${icon('copy')}${t.copy}</button></div>
@@ -359,16 +415,26 @@ function assistant() {
 }
 
 function brief() {
-  return `<article class="brief">
-    <div class="cover"><span class="eyebrow">A L M A</span><h1>${t.titleBrief}</h1><h3>${t.roots}</h3><img src="mark.svg" alt=""></div>
-    <div class="grid">
-      <section class="card padded"><div class="eyebrow">CAIRO</div><h2 dir="ltr">Project ALMA — Open-Source Space and AI Technologies for Water Security in MENA</h2><p>${t.pitch}</p><p>${t.partner}</p>
-        <h3>${t.test}</h3><p>${t.metric}</p><a class="primary" href="#overview">${t.back}${icon('arrow')}</a>
-      </section>
-      <section class="card padded"><h2>${t.modules}</h2>
-        <div class="summary">${['earth','flow','field','mcp','robotics'].map((name,i)=>`<div class="between"><code>alma-${name}</code><span>${t.roles[i]}</span></div>`).join('')}</div><p>${t.why}</p>
-      </section>
-    </div>
+  return `<article class="research brief">
+    <div class="eyebrow section-tag">Project ALMA &nbsp; / &nbsp; ${t.read}</div>
+    <h1>${t.titleBrief}</h1>
+    <p class="lead">${t.pitch}</p>
+    <section class="research-row"><h2>${t.verification}</h2>
+      <div><p>${t.present}</p><p>${t.limits}</p>
+        <a class="textLink" href="#research">${t.cases}${icon('arrow')}</a></div>
+    </section>
+    <section class="research-row"><h2>${t.pipeline}</h2>
+      <div>${t.plans.map((plan,i)=>`<div class="plan"><code dir="ltr">0${i+1}</code><p>${plan}</p></div>`).join('')}
+        ${external(repo+'/blob/main/docs/RESEARCH.md',t.agenda)}</div>
+    </section>
+    <section class="research-row"><h2>${t.test}</h2><div>
+      <p>${t.metric}</p><p>${t.partner}</p>
+      <div class="line"><a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
+      <a class="secondary" href="#papers">${t.libraryTitle}</a></div></div>
+    </section>
+    <section class="research-row"><h2>${t.nameNote}</h2>
+      <div><p>${t.why}</p><div class="line"><a class="textLink" href="#manifesto">${t.manifesto}${icon('arrow')}</a></div></div>
+    </section>
   </article>`;
 }
 
@@ -406,8 +472,8 @@ function showResult(result, el=$('#report')) {
   function add(tag,str) {
     const n=document.createElement(tag);n.textContent=str;el.append(n);
   }
-  add('h2',`${r.result} · ${result.model} · ${result.focus?r.zone+' '+result.focus:r.all}`);
-  add('small',r.demo);
+  add('h2',`${r.result} · ${result.focus?r.zone+' '+result.focus:r.all}`);
+  add('small',r.demo+' · '+result.model);
   if(result.note)add('p',result.note);
   sections.forEach((k,i)=>{add('h3',r.headings[i]);add('p',result.report[k]);});
 }
@@ -499,11 +565,14 @@ let disposePlate;
 function render(){
   disposePlate?.();disposePlate=null;
   const showModel=location.hash==='#recorder-3d';
-  const route=showModel?'recorder':location.hash.slice(1);
-  const page=[...pages,'analysis','home','contribute'].includes(route)?route:'home';
+  const [route,study]=showModel?['recorder']:location.hash.slice(1).split('/');
+  const page=[...pages,'assistant','analysis','home','contribute'].includes(route)?route:'home';
+  const index=Math.max(0,studies.indexOf(study));
+  const titles={home:t.headline,research:t.studyTitles[index],analysis:t.sample,papers:t.libraryTitle};
+  document.title='Project ALMA — '+(titles[page]??t[page]);
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===page?'aria-current="page"':''}>${p==='assistant'?icon('spark',17):''}${t[p]}</a>`).join('');
+  $('#nav').innerHTML=pages.map(p=>`<a href="#${p==='recorder'?'recorder-3d':p}" ${p===page?'aria-current="page"':''}>${p==='papers'?t.library:t[p]}</a>`).join('');
   $('#globe').innerHTML=icon('globe',17);
   const exporting=['overview','assistant','analysis'].includes(page);
   $('#launch').hidden=exporting;
@@ -513,7 +582,8 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:t.edition;
-  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research,manifesto})[page]();
+  $('#footer-links').innerHTML=`<a href="#manifesto">${t.manifesto}</a><a href="#assistant">ALMA AI</a><a href="#contribute">${t.contribute}</a><a href="${repo}" target="_blank" rel="noopener">GitHub ↗</a>`;
+  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>research(index),papers,manifesto})[page]();
   if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
   if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t,showModel);
   if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');

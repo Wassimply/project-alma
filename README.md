@@ -1,14 +1,16 @@
 # Project ALMA
 
-**Intelligence for a water-secure future.** Born in MENA. Built for the world.
+**Open research on water security in the Middle East and North Africa**
 
-[Conference site](https://wassimply.github.io/project-alma/) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Research](https://wassimply.github.io/project-alma/#research) · [Recorder](https://wassimply.github.io/project-alma/#recorder) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Research agenda](docs/RESEARCH.md) · [Papers and notebooks](https://wassimply.github.io/project-alma/#papers) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
-Project ALMA is an open-source research initiative starting with irrigation in Tunisia. We ask whether a grower can use less water per hectare while maintaining marketable yield. Our first experiment tests a smaller question. Can a multimodal model identify the checks a grower should make when water readings disagree?
+Can farmers reduce irrigation water use while maintaining marketable yield? Project ALMA studies how field measurements, acoustic sensing and machine learning can help growers decide what to inspect when readings disagree. Our first case is drip-irrigated tomatoes in Tunisia.
 
-## Jendouba pilot
+**Research status.** We have tested a pipe classifier on laboratory measurements and evaluated a multimodal language model on industrial pump audio and synthetic farm cases. The proposed field trial has yet to enroll farms. We have no measured water savings or yield effects.
 
-The [synthetic case](data/jendouba.json) describes 12 ha of mid-season tomatoes divided into four plots. In the [meter history](data/history.csv), consumption rises 39.7% from the first five-day average while pressure falls 34% and runtime holds at six hours. ALMA AI suggests verifying line pressure and discharge across plots before changes. The cause and recoverable water remain unknown.
+## Jendouba simulation
+
+The [interactive farm](https://wassimply.github.io/project-alma/#overview) uses a [synthetic case](data/jendouba.json) describing 12 ha of mid-season tomatoes divided into four plots. In the [meter history](data/history.csv), consumption rises 39.7% from the first five-day average while pressure falls 34% and runtime holds at six hours. ALMA AI suggests verifying line pressure and discharge across plots before changes. The cause and recoverable water remain unknown.
 
 The map is illustrative. The exercise has no live satellite feed, real pump recordings, confirmed leaks, harvest measurements or hardware controls. The river illustration and procedural ASCII surface are artwork. The farm records and parameter choices only support this simulation.
 
@@ -26,17 +28,17 @@ The map is illustrative. The exercise has no live satellite feed, real pump reco
 
 We trained lightweight offline models using [Aghashahi, Sela and Banks’ laboratory dataset](https://doi.org/10.17632/tbrnp6vrnj.1). A six-sensor nearest-neighbour detector found 32 of 32 induced leaks and raised one false alarm in eight intact controls with demand held out. All 40 nearest neighbours came from the same layout as the query. With a different layout the model raised seven false alarms. With both layout and demand held out it raised eight and missed one leak. [Results, limitations and calibration experiments](evals/pipes/README.md).
 
-The [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) feature table combines spectra from pipe accelerometers, hydrophones and dynamic pressure sensors. These are measurements of one rig. The results are separate from the GPT-6.3 Astra evaluations below.
+The [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) feature table combines spectra from pipe accelerometers, hydrophones and dynamic pressure sensors. These are measurements of one rig. This experiment used a nearest-neighbour classifier. The two studies below evaluated a multimodal language model.
 
 ### Real industrial recordings
 
-We ran **12 comparisons on 16 [Hitachi MIMII](https://doi.org/10.5281/zenodo.3384388) recordings**. GPT-6.3 Astra heard the clips without labels or filenames. On four normal/abnormal pairs played in both orders, it selected the labeled anomaly in **4/8 presentations**, matching an always-B rule. Only one pump ID was correct in both orders. Two of four normal-only pairs produced false alarms. There were no abstentions.
+We ran **12 comparisons on 16 [Hitachi MIMII](https://doi.org/10.5281/zenodo.3384388) recordings**. We presented each pair to the model without labels or filenames. On four normal/abnormal pairs played in both orders, it selected the labeled anomaly in **4/8 presentations**, matching an always-B rule. Only one pump ID was correct in both orders. Two of four normal-only pairs produced false alarms. There were no abstentions.
 
 This small, correlated sample cannot determine farm reliability. An industrial anomaly label does not establish that a pump is leaking. [Pump notebook](notebooks/02_pumps.ipynb) · [Selection and attribution](evals/mimii/README.md) · [Predictions](results/pumps/baseline/)
 
 ### Synthetic controls
 
-One GPT-6.3 Astra response per structured case, scored against [separate reference labels](evals/gold.json). The model received the decision rules. Cases reuse evidence across conditions.
+We scored one model response per structured case against [separate reference labels](evals/gold.json). The model received the decision rules. Cases reuse evidence across conditions.
 
 | Modality | Full matches | Interpretation |
 | --- | ---: | --- |
@@ -46,15 +48,15 @@ One GPT-6.3 Astra response per structured case, scored against [separate referen
 
 In [J01](results/baseline/J01.json) and [J02](results/baseline/J02.json), the daily volume rose by the same 39.7%. The model distinguished a higher flow rate in J01 from a longer runtime at steady flow in J02. This suggests a useful role in checking meter records. The false alarm in J13 is a reason to test more negative pairs. These small counts cannot establish accuracy on farms. No water savings have been measured. The [original narrative](data/astra-sample.json) has a different prompt and its [qualitative review](results/narrative-review.md) is separate.
 
-- [Evaluation working paper](output/pdf/ALMA-evaluation.pdf) and [proposed field protocol](output/pdf/ALMA-trial.pdf), both conference drafts without peer review
-- [Cairo talk and demo](docs/CAIRO.md)
+- [Evaluation working paper](output/pdf/ALMA-evaluation.pdf) and [proposed field protocol](output/pdf/ALMA-trial.pdf), both working drafts that have not been peer reviewed
+- [Research agenda and proposed experiments](docs/RESEARCH.md) · [Simulation walkthrough](docs/WALKTHROUGH.md)
 - [Raw answers and scores](results/baseline/) and [stimulus construction](evals/fixtures.py)
 
 ## Field recorder · design concept
 
-[Explore the interactive 3D model](https://wassimply.github.io/project-alma/#recorder) · [Parts, budget and field protocol](hardware/README.md) · [Download GLB](docs/recorder.glb)
+[Explore the interactive 3D model](https://wassimply.github.io/project-alma/#recorder-3d) · [Parts, budget and field protocol](hardware/README.md) · [Download GLB](docs/recorder.glb)
 
-[![ALMA recorder kit with geophone, two boards, and phone](docs/recorder.svg)](https://wassimply.github.io/project-alma/#recorder)
+[![ALMA recorder kit with geophone, two boards, and phone](docs/recorder.svg)](https://wassimply.github.io/project-alma/#recorder-3d)
 
 The proposed single-channel recorder pairs a vertical geophone with a Raspberry Pi Zero 2 W, a differential converter and an existing smartphone. The phone would control recording over local Wi-Fi. The website simulates the screen and calculates storage. Hardware assembly, signal conditioning, acquisition software and field validation are still open.
 
@@ -82,6 +84,8 @@ For live analysis you need your own OpenAI project with [GPT-6.3 Astra access](h
 Each confirmed analysis sends the simulated records, your note and selected files from your computer to the OpenAI Responses API with response storage disabled. Charges apply to the project associated with the key. Use consented, non-sensitive media only. Photos and audio are inline. MP4 uses a hosted file with one-hour expiry and an immediate deletion attempt. The report remains in the browser tab until reload or a new run. See [OpenAI’s guidance on key safety](https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety).
 
 ## Reproduce the evaluation
+
+The saved runs J01–J13 and P01–P12 report the model identifier `gpt-6.3-astra`. Keep the exact model ID, prompt, request settings and responses with each replication. The pipe study uses conventional classifiers.
 
 These commands are offline and do not call a model. The Python scorers require Python 3.10+ with no extra packages.
 

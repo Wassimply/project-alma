@@ -4,7 +4,7 @@ Audio source and attribution: Hitachi, Ltd., 2019. Harsh Purohit, Ryo Tanabe, Ke
 
 These 16 WAV files are adaptations of recordings in the original `6_dB_pump.zip`. Each retains the full ten seconds from the first microphone only, with samples unchanged at 16 kHz, signed 16-bit PCM. The remaining seven channels were removed. No denoising, gain adjustment or resampling was applied. The source mixes recorded industrial machine sounds with background noise.
 
-The source recordings and the adapted audio in this folder and on the conference site are available under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Preserve attribution, identify changes and share adapted recordings under the same license. The repository's MIT license does not cover these recordings. No endorsement by the original authors is implied.
+The source recordings and the adapted audio in this folder and on the Project ALMA website are available under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Preserve attribution, identify changes and share adapted recordings under the same license. The repository's MIT license does not cover these recordings. No endorsement by the original authors is implied.
 
 ## Selection
 

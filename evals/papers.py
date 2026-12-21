@@ -1,4 +1,4 @@
-"""Build the two conference drafts. Run from the repository root with reportlab 4."""
+"""Build the technical report and proposed field protocol. Run from the repository root with reportlab 4."""
 from pathlib import Path
 import json, math, statistics, struct, wave
 from reportlab.pdfgen.canvas import Canvas
@@ -39,7 +39,7 @@ def page(label,title,sub):
     num+=1
     txt(LEFT,46,'A L M A',14,'Helvetica-Bold',BLUE)
     txt(139,45,'RESEARCH   /   '+paper,9,'Courier',GRAY)
-    txt(435,45,'DEC 2026   /   v0.1',9,'Courier',GRAY)
+    txt(435,45,'DEC 2026   /   v0.2',9,'Courier',GRAY)
     rule(62)
     txt(LEFT,91,label.upper(),10,'Courier',BLUE)
     y=104
@@ -48,7 +48,7 @@ def page(label,title,sub):
     rule(y)
     y+=16
     rule(789)
-    txt(LEFT,809,'Project ALMA    /    Cairo conference draft    /    Not peer reviewed',9,'Helvetica',GRAY)
+    txt(LEFT,809,'Project ALMA    /    Working draft    /    Not peer reviewed',9,'Helvetica',GRAY)
     txt(505,809,f'{num:02} / {total:02}',9,'Courier',GRAY)
 def para(s,sz=11,leading=14.7,gap=9,font='Helvetica',color=INK):
     global y
@@ -102,7 +102,7 @@ def wavepanel():
 scores=json.loads(Path('results/baseline/scores.json').read_text())
 assert [r['id'] for r in scores['rows'] if not r['passed']]==['J13'], 'Review paper conclusions after any results change'
 start('evaluation','Testing irrigation reasoning across records, charts and sound','WORKING PAPER 01',5)
-page('01   /   Technical report','Testing irrigation reasoning across records, charts and sound','A behavioral evaluation of GPT-6.3 Astra for a synthetic tomato farm in Jendouba, Tunisia')
+page('01   /   Technical report','Testing irrigation reasoning across records, charts and sound','A multimodal language model evaluation using a simulated farm in Tunisia and industrial pump recordings')
 head('Abstract')
 para('Would a model distinguish a change in irrigation rate from a change in runtime? Would it reject a choice between two normal sounds? We constructed 13 synthetic cases around a 12-hectare farm. A single structured response per case matched the reference on all eight farm records, both chart readings and two of three audio comparisons. When neither recording contained the target bursts, the model chose the second clip. On a separate industrial pump check, the model selected the abnormal recording in four of eight presentations and flagged two of four normal pairs. No task measures avoided irrigation.')
 head('1   /   Research question')
@@ -152,7 +152,7 @@ assert [real[k] for k in ['paired_correct','both_orders_correct','controls_corre
 page('05   /   External audio check','Order sensitivity on real pump audio','Sixteen recordings, four pump IDs and twelve comparisons.')
 head('5.1   /   Selection and masking')
 para('The public MIMII +6 dB pump archive [3] contains four pump IDs. Before auditioning, we selected normal indices 0, 1 and 2 and abnormal index 0 for each ID. We extracted the first channel at the original 16 kHz, 16-bit resolution for all ten seconds. Hitachi mixed recorded equipment sounds with industrial background noise.')
-para('We sent only the ordered waveform pair and a common prompt. GPT-6.3 Astra received neither filenames nor source labels. Separate calls used low reasoning effort, a 650-token limit and four options (A, B, neither or uncertain). We counted exact matches, reporting uncertainty separately. Each mixed pair appeared in both orders. The other two normal clips formed a control pair.')
+para('We sent only the ordered waveform pair and a common prompt. The same model received neither filenames nor source labels. Separate calls used low reasoning effort, a 650-token limit and four options (A, B, neither or uncertain). We counted exact matches, reporting uncertainty separately. Each mixed pair appeared in both orders. The other two normal clips formed a control pair.')
 head('Table 2   /   Raw selections by presentation order')
 table([['Pump','Normal then abnormal','Abnormal then normal','Two normal'],['Expected','B','A','Neither'],['00','B','A','Neither'],['02','A','B','Neither'],['04','B','B','B'],['06','B','B','B']],[0,78,232,377])
 head('5.2   /   Results and implications')
