@@ -813,6 +813,9 @@ html{overflow-x:clip;scrollbar-color:#c3c7d4 transparent;accent-color:var(--acce
 .lead{--ease:cubic-bezier(.16,1,.3,1);overflow:clip}
 .lead-text{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:5%;align-items:end;padding-top:clamp(30px,3.6vw,54px);position:relative;z-index:1}
 .lead h1{font-size:clamp(44px,6.7vw,96px);font-weight:500;letter-spacing:-.04em;line-height:.98;max-width:10ch}
+.lead-text .repo-star{width:fit-content;margin-top:10px;min-height:36px}
+.repo-star:hover svg{fill:currentColor}
+.repo-star:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:3px}
 .lead-text p{font-size:clamp(16px,1.3vw,19px);line-height:1.5;color:#46484c;max-width:46ch;margin-bottom:20px;text-wrap:pretty}
 .lead :is(.primary,.secondary){min-height:46px;padding:11px 20px;font-size:15px}
 .lead-stage{position:relative;height:clamp(330px,37vw,640px);margin-top:clamp(-30px,-1.2vw,0px)}
@@ -3980,7 +3983,8 @@ function paintGroundMap(sheet,kind){
 }
 
 // Words for the groundwater pages, in English, French and Arabic. Numbers from our own checks are passed in, never typed here.
-const siteRepo='https://github.com/Wassimply/project-alma/blob/main/';
+const projectRepo='https://github.com/Wassimply/project-alma';
+const siteRepo=projectRepo+'/blob/main/';
 const groundSources={
   burkina:'https://doi.org/10.1007/s10040-025-02876-5',review:siteRepo+'research/LITERATURE.md',clay:'https://www.epa.gov/environmental-geophysics/electrical-methods',
   proposal:siteRepo+'research/PROPOSAL.md',datasets:siteRepo+'research/DATASETS.md',sensing:siteRepo+'research/SENSING.md',evaluation:siteRepo+'research/EVALUATION.md',roadmap:siteRepo+'research/ROADMAP.md',
@@ -3994,6 +3998,7 @@ const groundCopy=[{
   title:'Water security in MENA',
   headline:'Open research for water security in MENA.',
   deck:'Where could communities in the Middle East and North Africa find new sources of water? Project ALMA explores how satellite imagery, geology, affordable sensors and AI can help answer that question, starting with groundwater.',
+  starLabel:'Star us on GitHub',
   toResearch:'See the experiments',toPaper:'Read the working paper',
   steps:[
     ['From above','Satellites measure height, plants and surface texture. What lies below stays unknown.'],
@@ -4144,6 +4149,7 @@ const groundCopy=[{
   title:'Sécurité hydrique en région MENA',
   headline:'Recherche ouverte pour la sécurité hydrique en région MENA.',
   deck:'ALMA est une initiative de recherche ouverte pour le Moyen-Orient et l’Afrique du Nord. Nous étudions comment l’imagerie satellite, la géologie, les capteurs de terrain abordables et l’IA peuvent aider les communautés à repérer de nouvelles ressources en eau souterraine.',
+  starLabel:'Donnez une étoile sur GitHub',
   toResearch:'Voir les expériences',toPaper:'Lire le document de travail',
   steps:[
     ['Depuis l’espace','Les satellites mesurent le relief, les plantes et la texture du sol. Ce qui se trouve dessous reste inconnu.'],
@@ -4294,6 +4300,7 @@ const groundCopy=[{
   title:'الأمن المائي في الشرق الأوسط وشمال أفريقيا',
   headline:'أبحاث مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا.',
   deck:'مشروع ALMA مبادرة بحثية مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا. ندرس كيف يمكن لصور الأقمار الصناعية والجيولوجيا وأجهزة الاستشعار الميدانية منخفضة التكلفة والذكاء الاصطناعي أن تساعد المجتمعات على اكتشاف موارد جديدة للمياه الجوفية.',
+  starLabel:'امنحنا نجمة على GitHub',
   toResearch:'اطّلع على التجارب',toPaper:'اقرأ ورقة العمل',
   steps:[
     ['من الأعلى','تقيس الأقمار الصناعية الارتفاع والنباتات وخشونة السطح. وما تحته يبقى مجهولًا.'],
@@ -4518,12 +4525,17 @@ function explorer(w,x,label,options){
       <div class="explore-text" aria-live="polite"></div></div></section>`;
 }
 
+const starLink=w=>`<a class="textLink repo-star" href="${projectRepo}" target="_blank" rel="noopener">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg>
+  <span>${w.starLabel}</span></a>`;
+
 // ---- Pages ----
 function groundHomePage(w,x){
   const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#papers">${w.toPaper}</a></div></div></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#papers">${w.toPaper}</a></div>
+      ${starLink(w)}</div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>
@@ -6026,7 +6038,7 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:g.footer;
-  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a><a href="${repo}" target="_blank" rel="noopener">GitHub${icon('out',16)}</a>`;
+  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a>${starLink(g)}`;
   const active=ledger||oldStudy?'results':page;
   $('#main').innerHTML=(inFlow?flowBar(g,active):'')+({home:()=>groundHomePage(g,scene()),flow:()=>ledger?results():flowHome(),earth:()=>earthPage(g,scene()),sense:()=>sensePage(g,scene()),
     open:()=>openPage(g,scene(),bookList(t.land,icon,groundBooks)),overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>oldStudy?research(index):experimentsPage(g,scene()),

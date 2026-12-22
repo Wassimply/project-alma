@@ -11,7 +11,7 @@ import { researchCopy } from './research.js';
 import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
 import { groundCopy } from './groundcopy.js';
-import { groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
+import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
 import { mountKit } from './kitview.js';
 
@@ -607,7 +607,7 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:g.footer;
-  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a><a href="${repo}" target="_blank" rel="noopener">GitHub${icon('out',16)}</a>`;
+  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a>${starLink(g)}`;
   const active=ledger||oldStudy?'results':page;
   $('#main').innerHTML=(inFlow?flowBar(g,active):'')+({home:()=>groundHomePage(g,scene()),flow:()=>ledger?results():flowHome(),earth:()=>earthPage(g,scene()),sense:()=>sensePage(g,scene()),
     open:()=>openPage(g,scene(),bookList(t.land,icon,groundBooks)),overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>oldStudy?research(index):experimentsPage(g,scene()),

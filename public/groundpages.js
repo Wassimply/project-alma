@@ -1,4 +1,4 @@
-import {groundSources} from './groundcopy.js';
+import {groundSources,projectRepo} from './groundcopy.js';
 // The groundwater pages. Every statement about results carries one of four labels.
 export const groundTag=(w,key)=>`<span class="tag ${key}"><i aria-hidden="true"></i>${w.labels[key]}</span>`;
 const outward=(x,href,text)=>`<a class="textLink" href="${href}" target="_blank" rel="noopener">${text}${x.icon('out',15)}</a>`;
@@ -78,12 +78,17 @@ function explorer(w,x,label,options){
       <div class="explore-text" aria-live="polite"></div></div></section>`;
 }
 
+export const starLink=w=>`<a class="textLink repo-star" href="${projectRepo}" target="_blank" rel="noopener">
+  <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg>
+  <span>${w.starLabel}</span></a>`;
+
 // ---- Pages ----
 export function groundHomePage(w,x){
   const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#papers">${w.toPaper}</a></div></div></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#papers">${w.toPaper}</a></div>
+      ${starLink(w)}</div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>

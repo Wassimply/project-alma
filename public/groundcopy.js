@@ -1,5 +1,6 @@
 // Words for the groundwater pages, in English, French and Arabic. Numbers from our own checks are passed in, never typed here.
-const siteRepo='https://github.com/Wassimply/project-alma/blob/main/';
+export const projectRepo='https://github.com/Wassimply/project-alma';
+const siteRepo=projectRepo+'/blob/main/';
 export const groundSources={
   burkina:'https://doi.org/10.1007/s10040-025-02876-5',review:siteRepo+'research/LITERATURE.md',clay:'https://www.epa.gov/environmental-geophysics/electrical-methods',
   proposal:siteRepo+'research/PROPOSAL.md',datasets:siteRepo+'research/DATASETS.md',sensing:siteRepo+'research/SENSING.md',evaluation:siteRepo+'research/EVALUATION.md',roadmap:siteRepo+'research/ROADMAP.md',
@@ -13,6 +14,7 @@ export const groundCopy=[{
   title:'Water security in MENA',
   headline:'Open research for water security in MENA.',
   deck:'Where could communities in the Middle East and North Africa find new sources of water? Project ALMA explores how satellite imagery, geology, affordable sensors and AI can help answer that question, starting with groundwater.',
+  starLabel:'Star us on GitHub',
   toResearch:'See the experiments',toPaper:'Read the working paper',
   steps:[
     ['From above','Satellites measure height, plants and surface texture. What lies below stays unknown.'],
@@ -163,6 +165,7 @@ export const groundCopy=[{
   title:'Sécurité hydrique en région MENA',
   headline:'Recherche ouverte pour la sécurité hydrique en région MENA.',
   deck:'ALMA est une initiative de recherche ouverte pour le Moyen-Orient et l’Afrique du Nord. Nous étudions comment l’imagerie satellite, la géologie, les capteurs de terrain abordables et l’IA peuvent aider les communautés à repérer de nouvelles ressources en eau souterraine.',
+  starLabel:'Donnez une étoile sur GitHub',
   toResearch:'Voir les expériences',toPaper:'Lire le document de travail',
   steps:[
     ['Depuis l’espace','Les satellites mesurent le relief, les plantes et la texture du sol. Ce qui se trouve dessous reste inconnu.'],
@@ -313,6 +316,7 @@ export const groundCopy=[{
   title:'الأمن المائي في الشرق الأوسط وشمال أفريقيا',
   headline:'أبحاث مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا.',
   deck:'مشروع ALMA مبادرة بحثية مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا. ندرس كيف يمكن لصور الأقمار الصناعية والجيولوجيا وأجهزة الاستشعار الميدانية منخفضة التكلفة والذكاء الاصطناعي أن تساعد المجتمعات على اكتشاف موارد جديدة للمياه الجوفية.',
+  starLabel:'امنحنا نجمة على GitHub',
   toResearch:'اطّلع على التجارب',toPaper:'اقرأ ورقة العمل',
   steps:[
     ['من الأعلى','تقيس الأقمار الصناعية الارتفاع والنباتات وخشونة السطح. وما تحته يبقى مجهولًا.'],

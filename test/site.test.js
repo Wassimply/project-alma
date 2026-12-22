@@ -96,6 +96,8 @@ test('the groundwater pages have the same words in every language',()=>{
 test('every groundwater page fills its text and shows the stored scores',()=>{
   ['en','fr','ar'].forEach((lang,i)=>{
     const x=context(lang),pages=groundPages(groundCopy[i],x);
+    assert.ok(pages.home.includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
+    assert.ok(pages.home.includes(groundCopy[i].starLabel));
     for(const [name,page] of Object.entries(pages))assert.doesNotMatch(page,/undefined|NaN|\[object/,lang+' '+name);
     for(const score of [...position.splits.map(r=>r.auc),position.later.auc])assert.ok(pages.home.includes(x.dec(score)),lang+' '+score);
     assert.match(JSON.stringify(groundCopy[i]),lang==='fr'?/6\s539/:/6,539/,lang);

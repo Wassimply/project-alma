@@ -709,6 +709,9 @@ html{overflow-x:clip;scrollbar-color:#c3c7d4 transparent;accent-color:var(--acce
 .lead{--ease:cubic-bezier(.16,1,.3,1);overflow:clip}
 .lead-text{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:5%;align-items:end;padding-top:clamp(30px,3.6vw,54px);position:relative;z-index:1}
 .lead h1{font-size:clamp(44px,6.7vw,96px);font-weight:500;letter-spacing:-.04em;line-height:.98;max-width:10ch}
+.lead-text .repo-star{width:fit-content;margin-top:10px;min-height:36px}
+.repo-star:hover svg{fill:currentColor}
+.repo-star:is(:hover,:focus-visible) span{text-decoration:underline;text-underline-offset:3px}
 .lead-text p{font-size:clamp(16px,1.3vw,19px);line-height:1.5;color:#46484c;max-width:46ch;margin-bottom:20px;text-wrap:pretty}
 .lead :is(.primary,.secondary){min-height:46px;padding:11px 20px;font-size:15px}
 .lead-stage{position:relative;height:clamp(330px,37vw,640px);margin-top:clamp(-30px,-1.2vw,0px)}
