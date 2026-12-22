@@ -82,9 +82,10 @@ test('numbers in the landing copy match the stored results',()=>{
   }
 });
 
+const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
-const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n),
-  ground:{position,strength},art:{valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
+const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
+  ground:{position,strength,fusion},art:{valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{
@@ -98,6 +99,11 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     const x=context(lang),pages=groundPages(groundCopy[i],x);
     assert.ok(pages.home.includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
     assert.ok(pages.home.includes(groundCopy[i].starLabel));
+    for (const html of [pages.home,pages.research]) {
+      assert.ok(html.includes(groundCopy[i].pilot.limits));
+      assert.ok(html.includes('12%') && html.includes('tug-hill.html'));
+      for(const m of ['astra_satellite_geology','astra_fusion'])assert.ok(html.includes(fusion.pooled.scores[m].log_mae.toFixed(4).replace('.',lang==='fr'?',':'.')));
+    }
     for(const [name,page] of Object.entries(pages))assert.doesNotMatch(page,/undefined|NaN|\[object/,lang+' '+name);
     for(const score of [...position.splits.map(r=>r.auc),position.later.auc])assert.ok(pages.home.includes(x.dec(score)),lang+' '+score);
     assert.match(JSON.stringify(groundCopy[i]),lang==='fr'?/6\s539/:/6,539/,lang);

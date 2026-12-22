@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.3-astra",
+  "created_at": 1797969281,
+  "fold": "south_satellite_geology",
+  "packet_sha256": "83db5bf16a4a2f8c0b0b96db40b2f5e6d256ea334c64bcb43e0c0cc68ce75189",
+  "image_sha256": "57688d6cfccdafdf4301a78895974d5bb5be16870ddeb9fb0949cd7adaa8db60",
+  "reasoning": "medium",
+  "usage": {
+    "input_tokens": 2194,
+    "input_tokens_details": {
+      "cache_write_tokens": 2191,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2191
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 2239
+  },
+  "predictions": {
+    "Q01": 19,
+    "Q02": 11,
+    "Q03": 17,
+    "Q04": 7,
+    "Q05": 18,
+    "Q06": 20,
+    "Q07": 14
+  }
+}

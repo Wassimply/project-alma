@@ -49,7 +49,7 @@ const wordsFor=code=>{
 };
 let lang='en', t=wordsFor(lang), zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
-const dec = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n);
+const dec = (n,digits=2)=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n);
 const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
 const status = z=>`<span class="badge ${z.flag}"><i></i>${t[z.flag]}</span>`;
 const percentMark = ()=>lang==='fr'?'\u00a0%':'%';
@@ -295,7 +295,7 @@ const groupedBooks=()=>[groundBooks,undefined].map((keys,i)=>`<h2 class="book-gr
 let bookCache={};
 function notebooksPage(key){
   const w=t.land;
-  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p>${groupedBooks()}
+  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p><div class="pilot-book">${external(repo+'/blob/main/notebooks/07_groundwater_fusion.ipynb',t.ground.pilot.book)}<p>${t.ground.pilot.place}</p></div>${groupedBooks()}
     <section class="research-row"><h2>${t.replication}</h2><div><p>${t.reproduceNote}</p><div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
       ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div></div></section></article>`;
   return `<div id="book" aria-busy="true"></div>`;

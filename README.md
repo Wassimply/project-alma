@@ -2,19 +2,25 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest pilot](https://wassimply.github.io/project-alma/tug-hill.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Research status, December 2026.** Our first analyses use historical well records from South Australia and simulations of the proposed tests. Field validation in MENA and testing of the proposed instruments are still ahead.
+## Ground vibrations improved Astra’s estimates across three test regions
+
+In Tug Hill, New York, we paired real seismic recordings with Landsat imagery, geological maps and discharge measurements from 20 nearby wells. Adding ground vibrations reduced GPT-6.3 Astra’s average log error by **12%** compared with imagery and geology alone. The improvement held in all three geographic groups. When we deliberately swapped the recordings between sites, error rose in all three follow-up tests.
+
+A conventional random forest achieved the lowest overall error. Both models struggled to rank sites, and all 20 wells produced water. Our next test needs dry holes and measurements taken at the drilling sites before work begins. Regional validation in MENA remains ahead.
+
+[Read the study](https://wassimply.github.io/project-alma/tug-hill.html) · [Notebook 07](notebooks/07_groundwater_fusion.ipynb) · [Methods and code](research/fusion/README.md) · [Scores](results/groundwater/fusion/summary.json)
 
 [![Cutaway of an invented valley with three boreholes. One is dry, one reaches fresh water and one reaches salty water](docs/valley.jpg)](https://wassimply.github.io/project-alma/)
 
 *Illustrative valley showing three possible drilling outcomes. The geology and well locations are fictional.*
 
-## What we have checked
+## Supporting studies
 
 **What can well locations alone tell us?** We tested a simple model using only the coordinates of 6,539 wells in arid South Australia. It ranked the stronger well first in 79% of comparisons on a random split. Its performance fell when we tested it in unfamiliar areas.
 

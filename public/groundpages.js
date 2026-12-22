@@ -83,16 +83,33 @@ export const starLink=w=>`<a class="textLink repo-star" href="${projectRepo}" ta
   <span>${w.starLabel}</span></a>`;
 
 // ---- Pages ----
+const pilotReport='https://wassimply.github.io/project-alma/tug-hill.html';
+export function pilotStudy(w,x){
+  const t=w.pilot, {n,scores,vibration_added}=x.ground.fusion.pooled;
+  const before=scores.astra_satellite_geology.log_mae, after=scores.astra_fusion.log_mae;
+  const gain=x.num(Math.round(100*(1-after/before)));
+  const row=(label,value)=>`<li><span>${label}</span><bdi>${x.dec(value,4)}</bdi></li>`;
+  return `<section class="pilot-study">
+    <div><span class="pilot-place">${t.place}</span>
+      <h2>${t.title}</h2><p>${t.intro(x.num(n),x.num(vibration_added.astra_fusion.better))}</p>
+      <div class="line">${outward(x,pilotReport,t.read)}${outward(x,projectRepo+'/tree/main/research/fusion',t.method)}</div></div>
+    <figure><strong dir="ltr">${gain}%</strong><figcaption>${t.metric}</figcaption>
+      <ul>${row(t.before,before)}${row(t.after,after)}</ul><p class="fine">${t.unit}</p>
+      <p class="pilot-limit">${t.limits}</p></figure>
+    </section>`;
+}
+
 export function groundHomePage(w,x){
   const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#papers">${w.toPaper}</a></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="${pilotReport}" target="_blank" rel="noopener">${w.pilot.read}${x.icon('out',16)}</a></div>
       ${starLink(w)}</div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>
   </section>
+  ${pilotStudy(w,x)}
   <section class="finding cobalt bleed"><div class="container"><div class="finding-text">${groundTag(w,'result')}<h2>${w.barTitle(x.dec(position.splits[0].auc))}</h2><p>${w.barText(x.num(position.wells),x.num(Math.round(100*position.splits[0].auc)))}</p>
     ${onward(x,'#notebooks/position',w.barLink)}</div>${positionFigure(w,x)}</div></section>
   <section class="known"><div><h2>${w.knownTitle}</h2><ul>${w.known.map(([text,source,name])=>`<li>${groundTag(w,source==='review'?'result':'established')}<p>${text}</p>${outward(x,groundSources[source],name)}</li>`).join('')}</ul></div>
@@ -108,6 +125,7 @@ export function groundHomePage(w,x){
 }
 export function experimentsPage(w,x){
   return `<article class="research ground-page"><h1>${w.researchTitle}</h1><p class="lead">${w.researchDeck}</p>
+    ${pilotStudy(w,x)}
     <dl class="tag-key"><dt class="sr">${w.labelTitle}</dt>${Object.keys(w.labels).map(key=>`<div><dt>${groundTag(w,key)}</dt><dd>${w.labelNotes[key]}</dd></div>`).join('')}</dl>
     <div class="trials">${w.tests.map(([code,name,ask,against,where,yes,no],i)=>`<section class="trial-row"><div><h2><b class="code">${code}</b>${name}</h2><p class="trial-state">${groundTag(w,'proposed')}<span>${w.notStarted}</span>${i===1?`<strong>${w.mainTest}</strong>`:''}</p></div>
       <div><p class="trial-ask">${ask}</p><dl><div><dt>${w.against}</dt><dd>${against}</dd></div><div><dt>${w.where}</dt><dd>${where}</dd></div><div><dt>${w.passes}</dt><dd>${yes}</dd></div><div><dt>${w.rejects}</dt><dd>${no}</dd></div></dl></div></section>`).join('')}</div>

@@ -1,0 +1,515 @@
+{
+  "signal_check": {
+    "clean_in_band": 108,
+    "clean_within_20pct": 87,
+    "clean_rank_correlation": 0.889,
+    "recordings": 139,
+    "windows": 12147,
+    "in_band": 137,
+    "peaks_within_20pct": 107,
+    "rank_correlation": 0.835
+  },
+  "matches_m": [
+    31.9,
+    132.1,
+    227.5
+  ],
+  "reported_zero_gpm": 0,
+  "repeat_north": {
+    "scores": [
+      {
+        "log_mae": 0.789,
+        "median_abs_gpm": 11.0,
+        "spearman": 0.091
+      },
+      {
+        "log_mae": 0.7886,
+        "median_abs_gpm": 10.0,
+        "spearman": 0.046
+      },
+      {
+        "log_mae": 0.7878,
+        "median_abs_gpm": 10.0,
+        "spearman": 0.046
+      }
+    ],
+    "median_prediction_range_gpm": 1.0
+  },
+  "usage": {
+    "input_tokens": 63198,
+    "output_tokens": 1623,
+    "requests": 23
+  },
+  "within_block": {
+    "unequal_pairs": 54,
+    "concordance": {
+      "median": 0.5,
+      "position": 0.5556,
+      "satellite": 0.6019,
+      "vibration": 0.6111,
+      "geology": 0.4722,
+      "satellite_geology": 0.537,
+      "fusion": 0.5185,
+      "astra_satellite": 0.5556,
+      "astra_satellite_geology": 0.3889,
+      "astra_vibration": 0.6389,
+      "astra_fusion": 0.537
+    }
+  },
+  "highest_flow": {
+    "observed": 240.0,
+    "astra": 7.0,
+    "forest": 11.83
+  },
+  "rotations": [
+    {
+      "log_mae": 0.9751,
+      "median_abs_gpm": 9.5,
+      "spearman": -0.164
+    },
+    {
+      "log_mae": 0.9346,
+      "median_abs_gpm": 10.0,
+      "spearman": 0.301
+    },
+    {
+      "log_mae": 0.9061,
+      "median_abs_gpm": 8.0,
+      "spearman": 0.075
+    }
+  ],
+  "north": {
+    "train": 13,
+    "n": 7,
+    "scores": {
+      "median": {
+        "log_mae": 0.8462,
+        "median_abs_gpm": 9.0,
+        "spearman": null
+      },
+      "position": {
+        "log_mae": 0.8237,
+        "median_abs_gpm": 5.745,
+        "spearman": 0.544
+      },
+      "satellite": {
+        "log_mae": 0.6559,
+        "median_abs_gpm": 9.091,
+        "spearman": 0.798
+      },
+      "vibration": {
+        "log_mae": 0.7952,
+        "median_abs_gpm": 6.935,
+        "spearman": -0.218
+      },
+      "geology": {
+        "log_mae": 0.8461,
+        "median_abs_gpm": 16.616,
+        "spearman": 0.208
+      },
+      "satellite_geology": {
+        "log_mae": 0.6941,
+        "median_abs_gpm": 10.206,
+        "spearman": 0.509
+      },
+      "fusion": {
+        "log_mae": 0.742,
+        "median_abs_gpm": 6.154,
+        "spearman": 0.073
+      },
+      "astra_satellite": {
+        "log_mae": 0.8181,
+        "median_abs_gpm": 9.0,
+        "spearman": 0.321
+      },
+      "astra_satellite_geology": {
+        "log_mae": 0.9143,
+        "median_abs_gpm": 13.0,
+        "spearman": -0.657
+      },
+      "astra_vibration": {
+        "log_mae": 0.8148,
+        "median_abs_gpm": 9.0,
+        "spearman": 0.037
+      },
+      "astra_fusion": {
+        "log_mae": 0.789,
+        "median_abs_gpm": 11.0,
+        "spearman": 0.091
+      }
+    },
+    "vibration_added": {
+      "fusion": {
+        "log_mae_reduction": -0.0479,
+        "better": 4,
+        "worse": 3
+      },
+      "astra_fusion": {
+        "log_mae_reduction": 0.1253,
+        "better": 5,
+        "worse": 1
+      }
+    }
+  },
+  "middle": {
+    "train": 13,
+    "n": 6,
+    "scores": {
+      "median": {
+        "log_mae": 1.075,
+        "median_abs_gpm": 10.5,
+        "spearman": null
+      },
+      "position": {
+        "log_mae": 1.0908,
+        "median_abs_gpm": 9.918,
+        "spearman": -0.143
+      },
+      "satellite": {
+        "log_mae": 1.1659,
+        "median_abs_gpm": 5.44,
+        "spearman": -0.429
+      },
+      "vibration": {
+        "log_mae": 1.0668,
+        "median_abs_gpm": 9.325,
+        "spearman": 0.6
+      },
+      "geology": {
+        "log_mae": 1.0058,
+        "median_abs_gpm": 6.969,
+        "spearman": null
+      },
+      "satellite_geology": {
+        "log_mae": 1.1499,
+        "median_abs_gpm": 5.314,
+        "spearman": -0.543
+      },
+      "fusion": {
+        "log_mae": 1.0448,
+        "median_abs_gpm": 7.303,
+        "spearman": -0.086
+      },
+      "astra_satellite": {
+        "log_mae": 1.185,
+        "median_abs_gpm": 7.0,
+        "spearman": -0.377
+      },
+      "astra_satellite_geology": {
+        "log_mae": 1.177,
+        "median_abs_gpm": 6.5,
+        "spearman": -0.577
+      },
+      "astra_vibration": {
+        "log_mae": 1.1449,
+        "median_abs_gpm": 9.0,
+        "spearman": 0.116
+      },
+      "astra_fusion": {
+        "log_mae": 1.0886,
+        "median_abs_gpm": 6.75,
+        "spearman": -0.257
+      }
+    },
+    "vibration_added": {
+      "fusion": {
+        "log_mae_reduction": 0.1051,
+        "better": 4,
+        "worse": 2
+      },
+      "astra_fusion": {
+        "log_mae_reduction": 0.0884,
+        "better": 3,
+        "worse": 2
+      }
+    }
+  },
+  "south": {
+    "train": 12,
+    "n": 7,
+    "scores": {
+      "median": {
+        "log_mae": 0.7595,
+        "median_abs_gpm": 6.578,
+        "spearman": null
+      },
+      "position": {
+        "log_mae": 0.7811,
+        "median_abs_gpm": 8.124,
+        "spearman": null
+      },
+      "satellite": {
+        "log_mae": 0.7496,
+        "median_abs_gpm": 12.795,
+        "spearman": 0.234
+      },
+      "vibration": {
+        "log_mae": 0.8126,
+        "median_abs_gpm": 5.562,
+        "spearman": 0.414
+      },
+      "geology": {
+        "log_mae": 0.8659,
+        "median_abs_gpm": 11.558,
+        "spearman": -0.405
+      },
+      "satellite_geology": {
+        "log_mae": 0.7527,
+        "median_abs_gpm": 12.436,
+        "spearman": 0.234
+      },
+      "fusion": {
+        "log_mae": 0.7098,
+        "median_abs_gpm": 7.11,
+        "spearman": 0.342
+      },
+      "astra_satellite": {
+        "log_mae": 0.7122,
+        "median_abs_gpm": 6.0,
+        "spearman": 0.358
+      },
+      "astra_satellite_geology": {
+        "log_mae": 0.7971,
+        "median_abs_gpm": 7.0,
+        "spearman": 0.252
+      },
+      "astra_vibration": {
+        "log_mae": 0.6717,
+        "median_abs_gpm": 5.0,
+        "spearman": 0.692
+      },
+      "astra_fusion": {
+        "log_mae": 0.6718,
+        "median_abs_gpm": 8.0,
+        "spearman": 0.36
+      }
+    },
+    "vibration_added": {
+      "fusion": {
+        "log_mae_reduction": 0.0429,
+        "better": 3,
+        "worse": 4
+      },
+      "astra_fusion": {
+        "log_mae_reduction": 0.1253,
+        "better": 5,
+        "worse": 2
+      }
+    }
+  },
+  "pooled": {
+    "n": 20,
+    "scores": {
+      "median": {
+        "log_mae": 0.8845,
+        "median_abs_gpm": 9.5,
+        "spearman": -0.102
+      },
+      "position": {
+        "log_mae": 0.8889,
+        "median_abs_gpm": 8.181,
+        "spearman": -0.074
+      },
+      "satellite": {
+        "log_mae": 0.8417,
+        "median_abs_gpm": 8.628,
+        "spearman": 0.285
+      },
+      "vibration": {
+        "log_mae": 0.8827,
+        "median_abs_gpm": 7.993,
+        "spearman": 0.084
+      },
+      "geology": {
+        "log_mae": 0.901,
+        "median_abs_gpm": 10.014,
+        "spearman": 0.052
+      },
+      "satellite_geology": {
+        "log_mae": 0.8514,
+        "median_abs_gpm": 9.738,
+        "spearman": 0.175
+      },
+      "fusion": {
+        "log_mae": 0.8216,
+        "median_abs_gpm": 6.82,
+        "spearman": 0.17
+      },
+      "astra_satellite": {
+        "log_mae": 0.8911,
+        "median_abs_gpm": 7.0,
+        "spearman": 0.224
+      },
+      "astra_satellite_geology": {
+        "log_mae": 0.9521,
+        "median_abs_gpm": 8.5,
+        "spearman": -0.023
+      },
+      "astra_vibration": {
+        "log_mae": 0.8637,
+        "median_abs_gpm": 9.0,
+        "spearman": 0.114
+      },
+      "astra_fusion": {
+        "log_mae": 0.8379,
+        "median_abs_gpm": 7.5,
+        "spearman": 0.235
+      }
+    },
+    "vibration_added": {
+      "fusion": {
+        "log_mae_reduction": 0.0298,
+        "better": 11,
+        "worse": 9
+      },
+      "astra_fusion": {
+        "log_mae_reduction": 0.1142,
+        "better": 13,
+        "worse": 5
+      }
+    }
+  },
+  "sensitivity": {
+    "100": {
+      "n": 5,
+      "scores": {
+        "median": {
+          "log_mae": 0.4611,
+          "median_abs_gpm": 4.0,
+          "spearman": -0.889
+        },
+        "position": {
+          "log_mae": 0.5024,
+          "median_abs_gpm": 3.539,
+          "spearman": -0.975
+        },
+        "satellite": {
+          "log_mae": 0.5041,
+          "median_abs_gpm": 3.621,
+          "spearman": -0.975
+        },
+        "vibration": {
+          "log_mae": 0.4875,
+          "median_abs_gpm": 3.621,
+          "spearman": -0.975
+        },
+        "geology": {
+          "log_mae": 0.4911,
+          "median_abs_gpm": 3.303,
+          "spearman": -0.975
+        },
+        "satellite_geology": {
+          "log_mae": 0.5067,
+          "median_abs_gpm": 3.621,
+          "spearman": -0.975
+        },
+        "fusion": {
+          "log_mae": 0.4899,
+          "median_abs_gpm": 3.621,
+          "spearman": -0.975
+        }
+      },
+      "vibration_added": {
+        "fusion": {
+          "log_mae_reduction": 0.0168,
+          "better": 3,
+          "worse": 0
+        }
+      }
+    },
+    "250": {
+      "n": 20,
+      "scores": {
+        "median": {
+          "log_mae": 0.952,
+          "median_abs_gpm": 10.0,
+          "spearman": -0.73
+        },
+        "position": {
+          "log_mae": 1.0105,
+          "median_abs_gpm": 13.841,
+          "spearman": -0.039
+        },
+        "satellite": {
+          "log_mae": 0.9439,
+          "median_abs_gpm": 9.962,
+          "spearman": 0.076
+        },
+        "vibration": {
+          "log_mae": 1.037,
+          "median_abs_gpm": 11.332,
+          "spearman": -0.257
+        },
+        "geology": {
+          "log_mae": 0.9128,
+          "median_abs_gpm": 9.52,
+          "spearman": -0.022
+        },
+        "satellite_geology": {
+          "log_mae": 0.9667,
+          "median_abs_gpm": 9.922,
+          "spearman": 0.048
+        },
+        "fusion": {
+          "log_mae": 0.9864,
+          "median_abs_gpm": 11.362,
+          "spearman": -0.215
+        }
+      },
+      "vibration_added": {
+        "fusion": {
+          "log_mae_reduction": -0.0197,
+          "better": 10,
+          "worse": 10
+        }
+      }
+    },
+    "500": {
+      "n": 30,
+      "scores": {
+        "median": {
+          "log_mae": 0.88,
+          "median_abs_gpm": 8.0,
+          "spearman": -0.201
+        },
+        "position": {
+          "log_mae": 1.0425,
+          "median_abs_gpm": 10.407,
+          "spearman": -0.104
+        },
+        "satellite": {
+          "log_mae": 0.8732,
+          "median_abs_gpm": 9.196,
+          "spearman": 0.155
+        },
+        "vibration": {
+          "log_mae": 1.0209,
+          "median_abs_gpm": 9.438,
+          "spearman": -0.025
+        },
+        "geology": {
+          "log_mae": 0.9731,
+          "median_abs_gpm": 8.593,
+          "spearman": -0.183
+        },
+        "satellite_geology": {
+          "log_mae": 0.8797,
+          "median_abs_gpm": 8.571,
+          "spearman": 0.122
+        },
+        "fusion": {
+          "log_mae": 0.9861,
+          "median_abs_gpm": 8.953,
+          "spearman": -0.024
+        }
+      },
+      "vibration_added": {
+        "fusion": {
+          "log_mae_reduction": -0.1064,
+          "better": 16,
+          "worse": 14
+        }
+      }
+    }
+  }
+}

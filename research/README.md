@@ -2,7 +2,7 @@
 
 **Open research for water security in MENA.** A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Research status, December 2026.** Our first analyses use historical well records from South Australia and simulations of the proposed tests. Field validation in MENA and testing of the proposed instruments are still ahead.
+> **Research status, December 2026.** We have run a position baseline in South Australia, simulated planned comparisons and tested real ground vibrations, satellite imagery and geology against nearby well discharges in New York. Field validation in MENA and testing of the proposed instruments are still ahead.
 
 ## Start here
 
@@ -17,7 +17,9 @@
 
 ## Checks made so far
 
-These looked only at where wells are, when they were drilled, how deep they are and what they gave. No satellite, geology or geophysics layer was used.
+- **Tug Hill, New York.** We processed professional ground recordings, historical satellite imagery and surficial geology, then tested GPT-6.3 Astra and a random forest against reported discharge at 20 nearby wells. All produced water. Site ranking was weak. See the [pilot report](fusion/README.md), [notebook](../notebooks/07_groundwater_fusion.ipynb) and [scores](../results/groundwater/fusion/summary.json).
+
+The following earlier checks use well records and simulations alone.
 
 - **Position alone scores 0.79.** A simple model that knew only where 6,539 wells in arid South Australia are could rank stronger wells above weaker ones 79 times in 100, when tested among its neighbours. In 50 km squares it had never seen, it managed 71. On wells drilled later, a smaller and different set, 63. Guessing gives 50. A groundwater map has to beat these figures before it can claim anything.
 - **The planned tests can fail, and some will give no answer.** Simulations show how often each one would find a real gain. Where the chance is low, we say so beforehand.

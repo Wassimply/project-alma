@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6.3-astra",
+  "created_at": 1797969295,
+  "fold": "south_shift1",
+  "packet_sha256": "816107787c31ac9c5413d34a1b178f4156319e699a71677ed1771df04d278682",
+  "image_sha256": "fbc7894da312acca1f1798832f42d32af4d263ff4d4b20e6ed7bdd4f644680e5",
+  "reasoning": "medium",
+  "usage": {
+    "input_tokens": 3079,
+    "input_tokens_details": {
+      "cache_write_tokens": 3076,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 3076
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 45,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 3124
+  },
+  "predictions": {
+    "Q01": 18,
+    "Q02": 14,
+    "Q03": 15,
+    "Q04": 9,
+    "Q05": 19,
+    "Q06": 18,
+    "Q07": 15
+  }
+}

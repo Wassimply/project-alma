@@ -10,6 +10,7 @@ import { sessionKey } from './lib/session.js';
 import sample from './data/astra-sample.json' with { type: 'json' };
 import pumps from './results/pumps/baseline/scores.json' with { type: 'json' };
 import scores from './results/baseline/scores.json' with { type: 'json' };
+import fusion from './results/groundwater/fusion/summary.json' with {type:'json'};
 import position from './results/groundwater/position.json' with { type: 'json' };
 import strength from './results/groundwater/strength.json' with { type: 'json' };
 
@@ -80,7 +81,7 @@ export function serve(key = '', run = investigate) {
           }
           return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, survey, ground:{position,strength}, configured });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, survey, ground:{position,strength,fusion}, configured });
         const book=/^\/notebooks\/(\w+)\.json$/.exec(path)?.[1];
         if (book && Object.hasOwn(notebooks,book)) return send(200, notebooks[book]);
         if (Object.hasOwn(files,path)) {

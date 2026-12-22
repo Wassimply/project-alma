@@ -2,7 +2,7 @@
 
 Draft, 22 December 2026.
 
-Nothing in this document has been built or tested by ALMA. Specifications are proposals. Figures marked *(calc.)* are our own calculations and have not been measured.
+The [Tug Hill pilot](fusion/README.md) now tests archived professional recordings against nearby discharge records. ALMA has yet to build or validate the proposed hardware or test bedrock-depth accuracy on the required hidden sites. Specifications are proposals. Figures marked *(calc.)* are our own calculations and have not been measured.
 
 ## The answer in short
 
