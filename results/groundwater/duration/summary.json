@@ -1,0 +1,711 @@
+{
+  "by_area": {
+    "spring": {
+      "neighbors": {
+        "pairs": 17,
+        "credit": 10.0,
+        "concordance": 0.58824,
+        "random_ge": 0.34568,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            6
+          ],
+          [
+            3.0,
+            6
+          ],
+          [
+            3.0,
+            5
+          ]
+        ]
+      },
+      "ridge_local_250": {
+        "pairs": 17,
+        "credit": 7.0,
+        "concordance": 0.41176,
+        "random_ge": 0.78821,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            6
+          ],
+          [
+            2.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "local_250": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65012,
+        "fold_credit_pairs": [
+          [
+            2.5,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.5,
+            5
+          ]
+        ]
+      },
+      "local_250_first": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65257,
+        "fold_credit_pairs": [
+          [
+            2.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            2.0,
+            5
+          ]
+        ]
+      },
+      "local_250_reverse": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65582,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "ridge_local_1740": {
+        "pairs": 17,
+        "credit": 6.0,
+        "concordance": 0.35294,
+        "random_ge": 0.88201,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            1.0,
+            6
+          ],
+          [
+            2.0,
+            5
+          ]
+        ]
+      },
+      "local_1740": {
+        "pairs": 17,
+        "credit": 7.5,
+        "concordance": 0.44118,
+        "random_ge": 0.72881,
+        "fold_credit_pairs": [
+          [
+            2.5,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "local_1740_first": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65647,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "local_1740_reverse": {
+        "pairs": 17,
+        "credit": 7.0,
+        "concordance": 0.41176,
+        "random_ge": 0.78766,
+        "fold_credit_pairs": [
+          [
+            2.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "ridge_remote_250": {
+        "pairs": 17,
+        "credit": 9.0,
+        "concordance": 0.52941,
+        "random_ge": 0.50997,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "remote_250": {
+        "pairs": 17,
+        "credit": 7.5,
+        "concordance": 0.44118,
+        "random_ge": 0.72761,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            3.5,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "remote_250_first": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65197,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "remote_250_reverse": {
+        "pairs": 17,
+        "credit": 7.0,
+        "concordance": 0.41176,
+        "random_ge": 0.78426,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            3.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "ridge_remote_1740": {
+        "pairs": 17,
+        "credit": 10.0,
+        "concordance": 0.58824,
+        "random_ge": 0.35493,
+        "fold_credit_pairs": [
+          [
+            5.0,
+            6
+          ],
+          [
+            3.0,
+            6
+          ],
+          [
+            2.0,
+            5
+          ]
+        ]
+      },
+      "remote_1740": {
+        "pairs": 17,
+        "credit": 9.0,
+        "concordance": 0.52941,
+        "random_ge": 0.49943,
+        "fold_credit_pairs": [
+          [
+            3.5,
+            6
+          ],
+          [
+            4.5,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "remote_1740_first": {
+        "pairs": 17,
+        "credit": 8.0,
+        "concordance": 0.47059,
+        "random_ge": 0.65027,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            6
+          ],
+          [
+            4.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      },
+      "remote_1740_reverse": {
+        "pairs": 17,
+        "credit": 10.0,
+        "concordance": 0.58824,
+        "random_ge": 0.34708,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            6
+          ],
+          [
+            5.0,
+            6
+          ],
+          [
+            1.0,
+            5
+          ]
+        ]
+      }
+    },
+    "oneonta": {
+      "neighbors": {
+        "pairs": 38,
+        "credit": 22.0,
+        "concordance": 0.57895,
+        "random_ge": 0.27864,
+        "fold_credit_pairs": [
+          [
+            11.0,
+            14
+          ],
+          [
+            8.0,
+            15
+          ],
+          [
+            3.0,
+            9
+          ]
+        ]
+      },
+      "ridge_local_250": {
+        "pairs": 38,
+        "credit": 22.0,
+        "concordance": 0.57895,
+        "random_ge": 0.27714,
+        "fold_credit_pairs": [
+          [
+            7.0,
+            14
+          ],
+          [
+            6.0,
+            15
+          ],
+          [
+            9.0,
+            9
+          ]
+        ]
+      },
+      "local_250": {
+        "pairs": 38,
+        "credit": 13.5,
+        "concordance": 0.35526,
+        "random_ge": 0.92355,
+        "fold_credit_pairs": [
+          [
+            4.5,
+            14
+          ],
+          [
+            6.5,
+            15
+          ],
+          [
+            2.5,
+            9
+          ]
+        ]
+      },
+      "local_250_first": {
+        "pairs": 38,
+        "credit": 14.0,
+        "concordance": 0.36842,
+        "random_ge": 0.90315,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            14
+          ],
+          [
+            6.0,
+            15
+          ],
+          [
+            4.0,
+            9
+          ]
+        ]
+      },
+      "local_250_reverse": {
+        "pairs": 38,
+        "credit": 14.0,
+        "concordance": 0.36842,
+        "random_ge": 0.90485,
+        "fold_credit_pairs": [
+          [
+            5.0,
+            14
+          ],
+          [
+            7.0,
+            15
+          ],
+          [
+            2.0,
+            9
+          ]
+        ]
+      },
+      "ridge_local_1740": {
+        "pairs": 38,
+        "credit": 24.0,
+        "concordance": 0.63158,
+        "random_ge": 0.14334,
+        "fold_credit_pairs": [
+          [
+            9.0,
+            14
+          ],
+          [
+            7.0,
+            15
+          ],
+          [
+            8.0,
+            9
+          ]
+        ]
+      },
+      "local_1740": {
+        "pairs": 38,
+        "credit": 13.0,
+        "concordance": 0.34211,
+        "random_ge": 0.94175,
+        "fold_credit_pairs": [
+          [
+            5.5,
+            14
+          ],
+          [
+            5.5,
+            15
+          ],
+          [
+            2.0,
+            9
+          ]
+        ]
+      },
+      "local_1740_first": {
+        "pairs": 38,
+        "credit": 13.0,
+        "concordance": 0.34211,
+        "random_ge": 0.9413,
+        "fold_credit_pairs": [
+          [
+            6.0,
+            14
+          ],
+          [
+            5.0,
+            15
+          ],
+          [
+            2.0,
+            9
+          ]
+        ]
+      },
+      "local_1740_reverse": {
+        "pairs": 38,
+        "credit": 13.0,
+        "concordance": 0.34211,
+        "random_ge": 0.94185,
+        "fold_credit_pairs": [
+          [
+            5.0,
+            14
+          ],
+          [
+            6.0,
+            15
+          ],
+          [
+            2.0,
+            9
+          ]
+        ]
+      },
+      "ridge_remote_250": {
+        "pairs": 38,
+        "credit": 12.0,
+        "concordance": 0.31579,
+        "random_ge": 0.9625,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            14
+          ],
+          [
+            2.0,
+            15
+          ],
+          [
+            7.0,
+            9
+          ]
+        ]
+      },
+      "remote_250": {
+        "pairs": 38,
+        "credit": 16.0,
+        "concordance": 0.42105,
+        "random_ge": 0.79751,
+        "fold_credit_pairs": [
+          [
+            7.0,
+            14
+          ],
+          [
+            6.0,
+            15
+          ],
+          [
+            3.0,
+            9
+          ]
+        ]
+      },
+      "remote_250_first": {
+        "pairs": 38,
+        "credit": 14.0,
+        "concordance": 0.36842,
+        "random_ge": 0.90495,
+        "fold_credit_pairs": [
+          [
+            7.0,
+            14
+          ],
+          [
+            5.0,
+            15
+          ],
+          [
+            2.0,
+            9
+          ]
+        ]
+      },
+      "remote_250_reverse": {
+        "pairs": 38,
+        "credit": 18.0,
+        "concordance": 0.47368,
+        "random_ge": 0.63937,
+        "fold_credit_pairs": [
+          [
+            7.0,
+            14
+          ],
+          [
+            7.0,
+            15
+          ],
+          [
+            4.0,
+            9
+          ]
+        ]
+      },
+      "ridge_remote_1740": {
+        "pairs": 38,
+        "credit": 9.0,
+        "concordance": 0.23684,
+        "random_ge": 0.9948,
+        "fold_credit_pairs": [
+          [
+            3.0,
+            14
+          ],
+          [
+            0.0,
+            15
+          ],
+          [
+            6.0,
+            9
+          ]
+        ]
+      },
+      "remote_1740": {
+        "pairs": 38,
+        "credit": 17.0,
+        "concordance": 0.44737,
+        "random_ge": 0.71401,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            14
+          ],
+          [
+            6.0,
+            15
+          ],
+          [
+            7.0,
+            9
+          ]
+        ]
+      },
+      "remote_1740_first": {
+        "pairs": 38,
+        "credit": 16.0,
+        "concordance": 0.42105,
+        "random_ge": 0.79441,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            14
+          ],
+          [
+            5.0,
+            15
+          ],
+          [
+            7.0,
+            9
+          ]
+        ]
+      },
+      "remote_1740_reverse": {
+        "pairs": 38,
+        "credit": 18.0,
+        "concordance": 0.47368,
+        "random_ge": 0.64077,
+        "fold_credit_pairs": [
+          [
+            4.0,
+            14
+          ],
+          [
+            7.0,
+            15
+          ],
+          [
+            7.0,
+            9
+          ]
+        ]
+      }
+    }
+  },
+  "equal_weight": {
+    "neighbors": 0.5835913312693499,
+    "ridge_local_250": 0.4953560371517028,
+    "local_250": 0.41292569659442724,
+    "local_250_first": 0.41950464396284826,
+    "local_250_reverse": 0.41950464396284826,
+    "ridge_local_1740": 0.49226006191950467,
+    "local_1740": 0.391640866873065,
+    "local_1740_first": 0.4063467492260062,
+    "local_1740_reverse": 0.37693498452012386,
+    "ridge_remote_250": 0.42260061919504643,
+    "remote_250": 0.4311145510835913,
+    "remote_250_first": 0.41950464396284826,
+    "remote_250_reverse": 0.44272445820433437,
+    "ridge_remote_1740": 0.41253869969040247,
+    "remote_1740": 0.48839009287925694,
+    "remote_1740_first": 0.4458204334365325,
+    "remote_1740_reverse": 0.5309597523219814
+  },
+  "duration_gain": -0.021284829721362253,
+  "local_gain": -0.09674922600619196,
+  "threshold_met": false,
+  "total_tokens": 282946
+}

@@ -1,0 +1,31 @@
+{
+  "enfield": {
+    "catalog": 69,
+    "candidate_pairs": 14,
+    "within_100m": 5,
+    "median_distance_m": 177.9,
+    "doi": "10.5066/P9ZFTDFY"
+  },
+  "newfield": {
+    "catalog": 58,
+    "candidate_pairs": 12,
+    "within_100m": 2,
+    "median_distance_m": 115.4,
+    "doi": "10.5066/P9N6AZ4E"
+  },
+  "fallcreek": {
+    "catalog": 76,
+    "candidate_pairs": 24,
+    "within_100m": 8,
+    "median_distance_m": 150.1,
+    "doi": "10.5066/P13MDJSF"
+  },
+  "salmon": {
+    "catalog": 22,
+    "candidate_pairs": 7,
+    "within_100m": 1,
+    "median_distance_m": 157.6,
+    "doi": "10.5066/P946DA5G"
+  },
+  "distinct_wells": 57
+}

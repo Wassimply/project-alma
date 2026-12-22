@@ -1,0 +1,224 @@
+{
+  "tug": {
+    "n": 20,
+    "zeros": 0,
+    "results": {
+      "ridge_hv": {
+        "pairs": 54,
+        "credit": 25.0,
+        "concordance": 0.463,
+        "random_ge": 0.6781
+      },
+      "ridge_geo": {
+        "pairs": 54,
+        "credit": 21.0,
+        "concordance": 0.3889,
+        "random_ge": 0.8839
+      },
+      "ridge_geo_hv": {
+        "pairs": 54,
+        "credit": 22.0,
+        "concordance": 0.4074,
+        "random_ge": 0.8454
+      },
+      "ridge_geo_hv_rain": {
+        "pairs": 54,
+        "credit": 30.0,
+        "concordance": 0.5556,
+        "random_ge": 0.3192
+      },
+      "raw": {
+        "pairs": 54,
+        "credit": 40.5,
+        "concordance": 0.75,
+        "random_ge": 0.0046
+      },
+      "raw_first": {
+        "pairs": 54,
+        "credit": 37.0,
+        "concordance": 0.6852,
+        "random_ge": 0.0356
+      },
+      "raw_reverse": {
+        "pairs": 54,
+        "credit": 45.0,
+        "concordance": 0.8333,
+        "random_ge": 0.0002
+      },
+      "raw_agreement": {
+        "pairs": 57,
+        "credit": 45.0,
+        "concordance": 0.7895,
+        "random_ge": 0.0012
+      },
+      "geo": {
+        "pairs": 54,
+        "credit": 19.0,
+        "concordance": 0.3519,
+        "random_ge": 0.9436
+      },
+      "geo_first": {
+        "pairs": 54,
+        "credit": 20.0,
+        "concordance": 0.3704,
+        "random_ge": 0.9195
+      },
+      "geo_reverse": {
+        "pairs": 54,
+        "credit": 18.0,
+        "concordance": 0.3333,
+        "random_ge": 0.9624
+      },
+      "geo_agreement": {
+        "pairs": 57,
+        "credit": 55.0,
+        "concordance": 0.9649,
+        "random_ge": 0.0
+      },
+      "geo_rain": {
+        "pairs": 54,
+        "credit": 17.5,
+        "concordance": 0.3241,
+        "random_ge": 0.9709
+      },
+      "geo_rain_first": {
+        "pairs": 54,
+        "credit": 18.0,
+        "concordance": 0.3333,
+        "random_ge": 0.9631
+      },
+      "geo_rain_reverse": {
+        "pairs": 54,
+        "credit": 17.0,
+        "concordance": 0.3148,
+        "random_ge": 0.9758
+      },
+      "geo_rain_agreement": {
+        "pairs": 57,
+        "credit": 52.0,
+        "concordance": 0.9123,
+        "random_ge": 0.0
+      },
+      "geo_raw": {
+        "pairs": 54,
+        "credit": 19.5,
+        "concordance": 0.3611,
+        "random_ge": 0.9301
+      },
+      "geo_raw_first": {
+        "pairs": 54,
+        "credit": 22.0,
+        "concordance": 0.4074,
+        "random_ge": 0.8465
+      },
+      "geo_raw_reverse": {
+        "pairs": 54,
+        "credit": 21.0,
+        "concordance": 0.3889,
+        "random_ge": 0.8876
+      },
+      "geo_raw_agreement": {
+        "pairs": 57,
+        "credit": 46.0,
+        "concordance": 0.807,
+        "random_ge": 0.0007
+      },
+      "geo_raw_rain": {
+        "pairs": 54,
+        "credit": 18.0,
+        "concordance": 0.3333,
+        "random_ge": 0.9588
+      },
+      "geo_raw_rain_first": {
+        "pairs": 54,
+        "credit": 18.0,
+        "concordance": 0.3333,
+        "random_ge": 0.9626
+      },
+      "geo_raw_rain_reverse": {
+        "pairs": 54,
+        "credit": 20.0,
+        "concordance": 0.3704,
+        "random_ge": 0.9205
+      },
+      "geo_raw_rain_agreement": {
+        "pairs": 57,
+        "credit": 52.0,
+        "concordance": 0.9123,
+        "random_ge": 0.0
+      }
+    }
+  },
+  "spring": {
+    "n": 12,
+    "zeros": 0,
+    "results": {
+      "ridge_hv": {
+        "pairs": 59,
+        "credit": 32.0,
+        "concordance": 0.5424,
+        "random_ge": 0.3931
+      },
+      "raw": {
+        "pairs": 59,
+        "credit": 31.5,
+        "concordance": 0.5339,
+        "random_ge": 0.4076
+      },
+      "raw_first": {
+        "pairs": 59,
+        "credit": 32.0,
+        "concordance": 0.5424,
+        "random_ge": 0.3992
+      },
+      "raw_reverse": {
+        "pairs": 59,
+        "credit": 35.0,
+        "concordance": 0.5932,
+        "random_ge": 0.2505
+      },
+      "raw_agreement": {
+        "pairs": 66,
+        "credit": 54.0,
+        "concordance": 0.8182,
+        "random_ge": 0.0017
+      }
+    }
+  },
+  "oneonta": {
+    "n": 17,
+    "zeros": 0,
+    "results": {
+      "ridge_hv": {
+        "pairs": 123,
+        "credit": 45.0,
+        "concordance": 0.3659,
+        "random_ge": 0.9261
+      },
+      "raw": {
+        "pairs": 123,
+        "credit": 47.5,
+        "concordance": 0.3862,
+        "random_ge": 0.8855
+      },
+      "raw_first": {
+        "pairs": 123,
+        "credit": 51.0,
+        "concordance": 0.4146,
+        "random_ge": 0.8253
+      },
+      "raw_reverse": {
+        "pairs": 123,
+        "credit": 51.0,
+        "concordance": 0.4146,
+        "random_ge": 0.8185
+      },
+      "raw_agreement": {
+        "pairs": 136,
+        "credit": 101.0,
+        "concordance": 0.7426,
+        "random_ge": 0.0021
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "astra_satellite": {
+    "pairs": 54,
+    "credit": 30.0,
+    "concordance": 0.5556,
+    "random_ge": 0.307
+  },
+  "astra_satellite_geology": {
+    "pairs": 54,
+    "credit": 21.0,
+    "concordance": 0.3889,
+    "random_ge": 0.8842
+  },
+  "astra_vibration": {
+    "pairs": 54,
+    "credit": 34.5,
+    "concordance": 0.6389,
+    "random_ge": 0.0912
+  },
+  "astra_fusion": {
+    "pairs": 54,
+    "credit": 29.0,
+    "concordance": 0.537,
+    "random_ge": 0.387
+  }
+}

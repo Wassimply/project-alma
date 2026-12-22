@@ -1,3 +1,4 @@
+import {signalMetrics} from '../lib/signals.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -85,7 +86,7 @@ test('numbers in the landing copy match the stored results',()=>{
 const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
 const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
-  ground:{position,strength,fusion},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
+  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{
@@ -100,6 +101,13 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
     assert.ok(pages.home.includes(groundCopy[i].starLabel));
     for (const html of [pages.home,pages.research]) {
+      for (const value of [x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
+      for (const id of ['study-01','study-02','study-03','study-04','tunisia-field']){
+        for (const ext of ['html','pdf']) {
+          assert.ok(html.includes('/'+id+'.'+ext));
+          assert.ok(read('docs/'+id+'.'+ext).subarray(0,24).toString().startsWith(ext==='pdf'?'%PDF':'<!doctype html>'));
+        }
+      }
       assert.ok(html.includes(groundCopy[i].pilot.limits));
       assert.ok(html.includes('src="tug-hill.png"'));
       assert.ok(html.includes(groundCopy[i].pilot.chart));

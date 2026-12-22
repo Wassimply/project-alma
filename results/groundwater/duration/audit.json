@@ -1,0 +1,157 @@
+{
+  "enfield": {
+    "valid_records": 12,
+    "candidate_matches": 14,
+    "accepted": 12,
+    "accepted_within_100m": 4,
+    "exclusion_reasons": {
+      "GPS mismatch": 2
+    },
+    "bedrock_records": 0
+  },
+  "newfield": {
+    "valid_records": 49,
+    "candidate_matches": 12,
+    "accepted": 11,
+    "accepted_within_100m": 2,
+    "exclusion_reasons": {
+      "date": 1
+    },
+    "bedrock_records": 6,
+    "250": {
+      "pairs": 15,
+      "credit": 14.0,
+      "concordance": 0.93333,
+      "random_ge": 0.00935,
+      "fold_credit_pairs": [
+        [
+          14.0,
+          15
+        ]
+      ]
+    },
+    "1740": {
+      "pairs": 15,
+      "credit": 14.0,
+      "concordance": 0.93333,
+      "random_ge": 0.00935,
+      "fold_credit_pairs": [
+        [
+          14.0,
+          15
+        ]
+      ]
+    }
+  },
+  "fallcreek": {
+    "valid_records": 60,
+    "candidate_matches": 24,
+    "accepted": 21,
+    "accepted_within_100m": 7,
+    "exclusion_reasons": {
+      "ID": 1,
+      "GPS missing": 2
+    },
+    "bedrock_records": 9,
+    "250": {
+      "pairs": 36,
+      "credit": 23.5,
+      "concordance": 0.65278,
+      "random_ge": 0.14894,
+      "fold_credit_pairs": [
+        [
+          23.5,
+          36
+        ]
+      ]
+    },
+    "1740": {
+      "pairs": 36,
+      "credit": 26.0,
+      "concordance": 0.72222,
+      "random_ge": 0.06155,
+      "fold_credit_pairs": [
+        [
+          26.0,
+          36
+        ]
+      ]
+    }
+  },
+  "salmon": {
+    "valid_records": 21,
+    "candidate_matches": 7,
+    "accepted": 6,
+    "accepted_within_100m": 1,
+    "exclusion_reasons": {
+      "signal": 1
+    },
+    "bedrock_records": 6,
+    "250": {
+      "pairs": 15,
+      "credit": 9.5,
+      "concordance": 0.63333,
+      "random_ge": 0.29154,
+      "fold_credit_pairs": [
+        [
+          9.5,
+          15
+        ]
+      ]
+    },
+    "1740": {
+      "pairs": 15,
+      "credit": 9.5,
+      "concordance": 0.63333,
+      "random_ge": 0.29154,
+      "fold_credit_pairs": [
+        [
+          9.5,
+          15
+        ]
+      ]
+    }
+  },
+  "combined": {
+    "250": {
+      "pairs": 66,
+      "credit": 47.0,
+      "concordance": 0.71212,
+      "random_ge": 0.01025,
+      "fold_credit_pairs": [
+        [
+          14.0,
+          15
+        ],
+        [
+          23.5,
+          36
+        ],
+        [
+          9.5,
+          15
+        ]
+      ]
+    },
+    "1740": {
+      "pairs": 66,
+      "credit": 49.5,
+      "concordance": 0.75,
+      "random_ge": 0.00315,
+      "fold_credit_pairs": [
+        [
+          14.0,
+          15
+        ],
+        [
+          26.0,
+          36
+        ],
+        [
+          9.5,
+          15
+        ]
+      ]
+    }
+  }
+}

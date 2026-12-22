@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6.3-astra",
+  "sha256": "92099be2b68227f1ccb6d12608071a6363b0d7cc656f492e92d59e2db3d3aaf0",
+  "usage": {
+    "input_tokens": 9010,
+    "input_tokens_details": {
+      "cache_write_tokens": 9007,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 9007
+      },
+      "cached_tokens": 0
+    },
+    "output_tokens": 94,
+    "output_tokens_details": {
+      "reasoning_tokens": 64
+    },
+    "total_tokens": 9104
+  },
+  "predictions": {
+    "Q0": 57,
+    "Q1": 39,
+    "Q2": 82,
+    "Q3": 21
+  }
+}

@@ -10,6 +10,7 @@ import { mountPlate } from './plate.js';
 import { researchCopy } from './research.js';
 import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
+import { seriesLibrary } from './series.js';
 import { groundCopy } from './groundcopy.js';
 import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
@@ -221,13 +222,13 @@ function research(index){
 function papers(){
   const w=t.land,g=t.ground;
   return `<article class="research library">
-    <h1>${g.papersTitle}</h1>${workingPaper(g,scene())}
+    <h1>${g.papersTitle}</h1>${seriesLibrary(g,scene(),"papers")}${workingPaper(g,scene())}
     <div class="group-head"><h2>${g.flowPapers}</h2><p>${g.flowPapersText}</p></div>${paperFeature(w,{icon,paper,cover:paperCover})}
     <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
       <div>${[['proposal','Research proposal','Four stages to test the survey, with a stopping rule at each'],['evaluation','Technical report','Testing irrigation reasoning across records, charts and sound'],['trial','Proposed field protocol','Measuring irrigation savings while preserving tomato yield']].map(([key,kind,title])=>
         `<a class="paper" dir="ltr" lang="en" ${paper(key)}><span><small>${kind} · PDF</small>${title}</span>${icon('export',22)}</a>`).join('')}</div>
     </section>
-    <section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon,[...groundBooks,'shift','pipes','pumps','controls'])}</div></section>
+    ${seriesLibrary(g,scene(),'lab')}<section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon,[...groundBooks,'shift','pipes','pumps','controls'])}</div></section>
   </article>`;
 }
 
@@ -295,7 +296,7 @@ const groupedBooks=()=>[groundBooks,undefined].map((keys,i)=>`<h2 class="book-gr
 let bookCache={};
 function notebooksPage(key){
   const w=t.land;
-  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p><div class="pilot-book">${external(repo+'/blob/main/notebooks/07_groundwater_fusion.ipynb',t.ground.pilot.book)}<p>${t.ground.pilot.place}</p></div>${groupedBooks()}
+  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p>${seriesLibrary(t.ground,scene(),'lab')}${groupedBooks()}
     <section class="research-row"><h2>${t.replication}</h2><div><p>${t.reproduceNote}</p><div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
       ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div></div></section></article>`;
   return `<div id="book" aria-busy="true"></div>`;

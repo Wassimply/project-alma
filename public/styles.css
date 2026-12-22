@@ -1233,3 +1233,36 @@ html:lang(ar) :is(.known,.parts,.help,.full,.split,.kit) h2{line-height:1.3}
 .pilot-book{display:flex;align-items:center;flex-wrap:wrap;gap:10px 24px;margin-block:20px;padding-block:20px;border-block:1px solid var(--line)}
 .pilot-book p{font-size:14px;color:#555}
 @media(max-width:800px){.pilot-study{grid-template-columns:1fr;gap:30px}}
+
+/* Groundwater research series */
+.series{padding-block:clamp(36px,5vw,78px);border-top:1px solid var(--line)}
+.series small,.series h3{font:13px/1.5 var(--mono);color:var(--accent)}
+.series h3{margin-bottom:16px}
+.series-top{display:grid;grid-template-columns:1.3fr 1fr;align-items:end;gap:8%}
+.series .series-top h2,.series>h2{font-size:clamp(30px,3.4vw,52px);line-height:1.1;letter-spacing:-.038em;font-weight:500;margin:14px 0 0;text-wrap:balance}
+.series>h2{margin-bottom:26px}
+.series:lang(ar) h2{line-height:1.38;letter-spacing:0}
+.series-top p{font-size:18px;max-width:50ch}
+.series-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin:42px 0 20px}
+.series-stats a{border-top:1px solid var(--line);display:block;padding:20px 0 10px;font-size:16px;line-height:1.5}
+.series-stats bdi{display:block;text-align:match-parent;color:var(--accent);font-size:clamp(44px,5.4vw,78px);letter-spacing:-.065em;line-height:1.12;margin-block-end:10px;font-weight:500}
+.series-stats a:hover,.series-row a:hover{color:var(--accent)}
+.series-note{font-size:15px;margin-bottom:42px;max-width:88ch}
+.series-row{display:flex;align-items:center;gap:20px;justify-content:space-between;border-top:1px solid var(--line)}
+.series-row:last-child{border-bottom:1px solid var(--line)}
+.series-row a,.series-row>div{display:flex;align-items:center;gap:8px;font-size:14px}
+.series-row>div{gap:18px;flex-wrap:wrap}
+.series-row a{padding-block:18px}
+.series-row>a:first-child{flex:1;gap:16px;font-size:clamp(17px,1.6vw,22px);letter-spacing:-.02em}
+.series-row small{min-width:40px}
+.series-row svg{flex-shrink:0}
+@media(max-width:760px){
+.series-top,.series-stats{grid-template-columns:1fr;gap:14px}
+.series-stats{margin-top:26px}
+.series-stats a{padding-block:14px 5px}
+.series-row:has(>div){display:block;padding-bottom:16px}
+.series-row>div a{padding:4px 0}
+.series-row>a:first-child{gap:9px}
+.series-row small{min-width:22px}
+.series-row>a:first-child svg{display:none}
+}

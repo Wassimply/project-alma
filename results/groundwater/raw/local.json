@@ -1,0 +1,107 @@
+{
+  "tug": {
+    "training": 3320,
+    "results": {
+      "neighbors": {
+        "pairs": 54,
+        "credit": 38.0,
+        "concordance": 0.7037,
+        "random_ge": 0.0235
+      },
+      "material": {
+        "pairs": 54,
+        "credit": 30.0,
+        "concordance": 0.5556,
+        "random_ge": 0.2909
+      },
+      "mapped": {
+        "pairs": 54,
+        "credit": 33.0,
+        "concordance": 0.6111,
+        "random_ge": 0.1535
+      },
+      "mapped_rain": {
+        "pairs": 54,
+        "credit": 35.0,
+        "concordance": 0.6481,
+        "random_ge": 0.0788
+      },
+      "blend": {
+        "pairs": 54,
+        "credit": 39.5,
+        "concordance": 0.7315,
+        "random_ge": 0.0097
+      }
+    }
+  },
+  "spring": {
+    "training": 2843,
+    "results": {
+      "neighbors": {
+        "pairs": 59,
+        "credit": 33.0,
+        "concordance": 0.5593,
+        "random_ge": 0.3394
+      },
+      "material": {
+        "pairs": 59,
+        "credit": 29.0,
+        "concordance": 0.4915,
+        "random_ge": 0.5413
+      },
+      "mapped": {
+        "pairs": 59,
+        "credit": 34.0,
+        "concordance": 0.5763,
+        "random_ge": 0.287
+      },
+      "mapped_rain": {
+        "pairs": 59,
+        "credit": 40.0,
+        "concordance": 0.678,
+        "random_ge": 0.0805
+      },
+      "blend": {
+        "pairs": 59,
+        "credit": 41.0,
+        "concordance": 0.6949,
+        "random_ge": 0.0607
+      }
+    }
+  },
+  "oneonta": {
+    "training": 3656,
+    "results": {
+      "neighbors": {
+        "pairs": 123,
+        "credit": 61.0,
+        "concordance": 0.4959,
+        "random_ge": 0.5308
+      },
+      "material": {
+        "pairs": 123,
+        "credit": 44.5,
+        "concordance": 0.3618,
+        "random_ge": 0.9605
+      },
+      "mapped": {
+        "pairs": 123,
+        "credit": 59.0,
+        "concordance": 0.4797,
+        "random_ge": 0.5958
+      },
+      "mapped_rain": {
+        "pairs": 123,
+        "credit": 57.5,
+        "concordance": 0.4675,
+        "random_ge": 0.6434
+      },
+      "blend": {
+        "pairs": 123,
+        "credit": 52.5,
+        "concordance": 0.4268,
+        "random_ge": 0.78
+      }
+    }
+  }
+}

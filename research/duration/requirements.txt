@@ -1,0 +1,5 @@
+-r ../fusion/requirements.txt
+obspy==1.5.2
+nbformat
+nbclient
+ipykernel

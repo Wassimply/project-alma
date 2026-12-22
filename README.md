@@ -2,13 +2,31 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest pilot](https://wassimply.github.io/project-alma/tug-hill.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-04.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-## Ground vibrations improved Astra’s estimates across three test regions
+## What longer ground recordings revealed
+
+At three professional seismic stations in **Tunisia**, extending the recording from 4 minutes 10 seconds to 29 minutes reduced disagreement between repeated vibration measurements by **56.8%**. The improvement held at Tamra, Tataouine and Thala on each of three dates. The archive contains no matching drilling outcomes.
+
+In New York, vibration measurements correctly ranked bedrock depth in **75%** of comparisons across 21 borehole records. Predicting water flow proved harder. Across 50 previously unseen wells, maps alone scored **62.0%**, maps with a short vibration-based depth estimate **65.2%**, and maps with the 29-minute estimate **61.5%**. Shuffled short-window depth estimates matched or beat the observed result about one time in five. The extra value of the sensor remains uncertain.
+
+### Research series
+
+| Study | Reproduce | Brief |
+|---|---|---|
+| [01 · Satellite imagery, geology and motion](https://wassimply.github.io/project-alma/study-01.html) | [Notebook 07](notebooks/07_groundwater_fusion.ipynb) | [PDF](docs/study-01.pdf) |
+| [02 · Transfer across aquifers](https://wassimply.github.io/project-alma/study-02.html) | [Notebook 08](notebooks/08_raw_ground_motion.ipynb) | [PDF](docs/study-02.pdf) |
+| [03 · How long should we record?](https://wassimply.github.io/project-alma/study-03.html) | [Notebook 09](notebooks/09_duration_and_transfer.ipynb) | [PDF](docs/study-03.pdf) |
+| [04 · Independent test on 50 wells](https://wassimply.github.io/project-alma/study-04.html) | [Predictions and scores](results/groundwater/duration/) | [PDF](docs/study-04.pdf) |
+| [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
+
+All 99 matched New York wells produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).
+
+## The first Tug Hill pilot
 
 In Tug Hill, New York, we paired real seismic recordings with Landsat imagery, geological maps and discharge measurements from 20 nearby wells. Adding ground vibrations reduced GPT-6.3 Astra’s average log error by **12%** compared with imagery and geology alone. The improvement held in all three geographic groups. When we deliberately swapped the recordings between sites, error rose in all three follow-up tests.
 

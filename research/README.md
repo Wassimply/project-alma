@@ -4,6 +4,13 @@
 
 > **Research status, December 2026.** We have run a position baseline in South Australia, simulated planned comparisons and tested real ground vibrations, satellite imagery and geology against nearby well discharges in New York. Field validation in MENA and testing of the proposed instruments are still ahead.
 
+## Field research series
+
+- [Study 01 · Satellite imagery, geology and ground vibration](fusion/README.md)
+- [Study 02 · Audio transfer to new areas](raw/README.md)
+- [Studies 03 and 04 · Tunisian recording duration, bedrock depth and testing on 50 new wells](duration/README.md)
+- [Proposed Tunisia field comparison](duration/FIELD.md)
+
 ## Start here
 
 | Document | What it answers |

@@ -1,0 +1,71 @@
+@font-face{font-family:Geist;font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/Geist-Variable.woff2") format("woff2")}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:100 900;font-display:swap;src:url("fonts/GeistMono-Variable.woff2") format("woff2")}
+*{box-sizing:border-box}
+:root{--blue:#2E3AE8;--ink:#171818;--muted:#616363;--line:#e8e8e8;--mono:'Geist Mono',monospace}
+body{margin:0 auto;padding:0 28px;max-width:1000px;color:var(--ink);background:white;font:17px/1.55 Geist,Arial,sans-serif}
+h1,h2,p,figure{margin:0}p{color:#444747}
+a{text-decoration:none;color:var(--blue)}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+header,footer{display:flex;align-items:center;gap:32px;padding:24px 0;border-bottom:1px solid var(--line);font-size:15px}
+.logo{display:flex;gap:10px;align-items:center;margin-right:auto;font-size:22px;font-weight:600;letter-spacing:-.045em;color:var(--ink)}
+.logo img{width:32px}
+.meta,.cite{font:13px/1.65 var(--mono);color:var(--blue);margin:62px 0 18px}
+h1{font-size:clamp(38px,5vw,66px);font-weight:500;line-height:1.06;letter-spacing:-.049em;max-width:24ch;text-wrap:balance}
+.lead{font-size:clamp(19px,2vw,24px);line-height:1.45;letter-spacing:-.02em;max-width:68ch;margin:24px 0 44px}
+figure{padding:30px 36px;border:1px solid var(--line);border-radius:12px;margin-bottom:44px}
+figcaption{font-size:20px;font-weight:550;letter-spacing:-.03em}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:20px 0}
+button{font:14px Geist,Arial,sans-serif;border:1px solid var(--line);background:white;color:var(--ink);border-radius:6px;cursor:pointer;padding:9px 14px}
+button:hover{border-color:var(--blue)}
+button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:white}
+.row{display:grid;grid-template-columns:175px minmax(0,1fr) 72px;gap:20px;align-items:center;min-height:46px;font-size:16px}
+.track{position:relative;background:#F3F4F5;height:14px}
+.chance:after{content:'';position:absolute;top:-7px;bottom:-7px;left:50%;border-left:1px dashed var(--ink)}
+i{display:block;background:var(--blue);height:100%}
+strong{font:500 16px var(--mono);text-align:right}
+figure p{font-size:14px;color:var(--muted);margin-top:20px;max-width:90ch}
+ol{list-style:decimal-leading-zero;padding-left:2em}
+li{padding:8px 0 8px 10px}
+li::marker{color:var(--blue);font:14px var(--mono)}
+section{display:grid;grid-template-columns:29% 1fr;gap:7%;border-top:1px solid var(--line);padding:30px 0}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.03em;font-weight:550}
+.links div{display:flex;gap:8px 20px;flex-wrap:wrap;font-size:15px}
+.cite{color:var(--muted);margin:25px 0 48px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);border-bottom:0;justify-content:space-between;padding-bottom:50px}
+footer a:last-child{text-align:right}
+@media screen and (max-width:680px){
+ body{padding:0 18px;font-size:16px}
+ header{gap:14px;font-size:13px}
+ .logo{gap:4px;font-size:18px}.logo img{width:24px}
+ .meta{margin-top:36px;font-size:12px}
+ section{display:block;padding:24px 0}h2{margin-bottom:14px}
+ .lead{margin:18px 0 26px}
+ figure{padding:18px 14px;margin-bottom:24px}
+ button{padding:9px;font-size:13px}
+ .row{grid-template-columns:auto auto;gap:7px;margin:18px 0;font-size:15px}
+ .track{grid-row:2;grid-column:1/-1;height:10px}
+ .chance:after{top:-3px;bottom:-3px}
+}
+@page{size:A4;margin:15mm 16mm}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ body{font-size:10pt;line-height:1.42;padding:0;max-width:none}
+ header{padding:0 0 10px}.logo{font-size:18px}.logo img{width:25px}
+ header>a:not(.logo),footer,.filters{display:none}
+ .meta{margin:18px 0 10px;font-size:9pt}
+ h1{font-size:29pt;line-height:1.04;max-width:none}
+ .lead{font-size:13pt;margin:13px 0 18px}
+ figure{padding:13px 18px;margin:0 0 16px}
+ .chart{display:none!important}.chart:first-child{display:block!important;margin-top:7px}
+ figcaption,h2{font-size:12pt}
+ .row{font-size:10pt;min-height:25px;grid-template-columns:145px auto 60px;gap:10px}
+ .track{height:9px}
+ strong{font-size:10pt}
+ figure p,.links div,.cite{font-size:8.5pt}
+ figure p{margin-top:9px}
+ li{padding:4px 0}
+ section{grid-template-columns:26% 1fr;gap:5%;padding:13px 0;break-inside:avoid}
+ .links div{gap:3px 13px}
+ .cite{margin:10px 0 0}
+}

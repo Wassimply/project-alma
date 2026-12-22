@@ -1,3 +1,4 @@
+import {seriesText, seriesLibrary} from './series.js';
 import {groundSources,projectRepo} from './groundcopy.js';
 // The groundwater pages. Every statement about results carries one of four labels.
 export const groundTag=(w,key)=>`<span class="tag ${key}"><i aria-hidden="true"></i>${w.labels[key]}</span>`;
@@ -107,12 +108,13 @@ export function groundHomePage(w,x){
   const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="${pilotReport}" target="_blank" rel="noopener">${w.pilot.read}${x.icon('out',16)}</a></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="https://wassimply.github.io/project-alma/study-03.html" target="_blank" rel="noopener">${seriesText(w).read}${x.icon('out',16)}</a></div>
       ${starLink(w)}</div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>
   </section>
+  ${seriesLibrary(w,x)}
   ${pilotStudy(w,x)}
   <section class="finding cobalt bleed"><div class="container"><div class="finding-text">${groundTag(w,'result')}<h2>${w.barTitle(x.dec(position.splits[0].auc))}</h2><p>${w.barText(x.num(position.wells),x.num(Math.round(100*position.splits[0].auc)))}</p>
     ${onward(x,'#notebooks/position',w.barLink)}</div>${positionFigure(w,x)}</div></section>
@@ -129,7 +131,8 @@ export function groundHomePage(w,x){
 }
 export function experimentsPage(w,x){
   return `<article class="research ground-page"><h1>${w.researchTitle}</h1><p class="lead">${w.researchDeck}</p>
-    ${pilotStudy(w,x)}
+    ${seriesLibrary(w,x)}
+  ${pilotStudy(w,x)}
     <dl class="tag-key"><dt class="sr">${w.labelTitle}</dt>${Object.keys(w.labels).map(key=>`<div><dt>${groundTag(w,key)}</dt><dd>${w.labelNotes[key]}</dd></div>`).join('')}</dl>
     <div class="trials">${w.tests.map(([code,name,ask,against,where,yes,no],i)=>`<section class="trial-row"><div><h2><b class="code">${code}</b>${name}</h2><p class="trial-state">${groundTag(w,'proposed')}<span>${w.notStarted}</span>${i===1?`<strong>${w.mainTest}</strong>`:''}</p></div>
       <div><p class="trial-ask">${ask}</p><dl><div><dt>${w.against}</dt><dd>${against}</dd></div><div><dt>${w.where}</dt><dd>${where}</dd></div><div><dt>${w.passes}</dt><dd>${yes}</dd></div><div><dt>${w.rejects}</dt><dd>${no}</dd></div></dl></div></section>`).join('')}</div>
