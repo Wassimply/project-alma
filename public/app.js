@@ -598,6 +598,7 @@ function render(){
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===section?`aria-current="${p===page&&!study?'page':'true'}"`:''}>${g.nav[p]}</a>`).join('');
+  $('#header-star').innerHTML=starLink(g);
   $('#globe').innerHTML=icon('globe',17);
   const exporting=['overview','assistant','analysis'].includes(page);
   $('#launch').hidden=exporting;

@@ -78,7 +78,7 @@ function explorer(w,x,label,options){
       <div class="explore-text" aria-live="polite"></div></div></section>`;
 }
 
-export const starLink=w=>`<a class="textLink repo-star" href="${projectRepo}" target="_blank" rel="noopener">
+export const starLink=w=>`<a class="textLink repo-star" href="${projectRepo}" target="_blank" rel="noopener" aria-label="${w.starLabel}" title="${w.starLabel}">
   <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 2 3.1 6.4 7 1-5.1 5 1.2 7-6.2-3.3-6.2 3.3 1.2-7-5.1-5 7-1Z"/></svg>
   <span>${w.starLabel}</span></a>`;
 
