@@ -1,4 +1,11 @@
-import { mountRecorder } from './recorder.js';
+import { mountTour } from './tour.js';
+import { setMark } from './mark.js';
+import { mountHero } from './hero.js';
+import { mountFindings } from './findings.js';
+import { landingCopy } from './landingcopy.js';
+import { landingPage, paperFeature, bookList, resultLedger, paperCitation, bookFiles, colabLink } from './landing.js';
+import { notebookPage, mountNotebook } from './notebook.js';
+import { movementFigure, planFigure, spectrumFigure, alarmMatrix, evidenceView } from './figures.js';
 import { mountPlate } from './plate.js';
 import { researchCopy } from './research.js';
 import { cells, paint } from './farm.js';
@@ -15,7 +22,13 @@ const icons = {
   layers:'m2 7 10-5 10 5-10 5Z M2 12l10 5 10-5M2 17l10 5 10-5',
   warn:'M10.2 4.5 2.3 18q-1.2 2.5 1.8 2.5H20q2.7 0 1.6-2.5L13.8 4.5q-1.8-3-3.6 0ZM12 10v4m0 3h.01',
   arrow:'M4 12h15m-6-6 6 6-6 6',
+  out:'M7 17 17 7M8 7h9v9',
+  pause:'M8 5v14M16 5v14',
+  play:'M8 5v14l11-7Z',
   down:'m6 9 6 6 6-6',
+  plus:'M5 12h14M12 5v14',
+  minus:'M5 12h14',
+  reset:'M4 5v5h5M4.5 10a8 8 0 1 1-.4 4',
   spark:'M10 4q1.4 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9ZM19 2v6m-3-3h6',
   clip:'M20 11 11 20a6 6 0 0 1-8-8L13 2a4.3 4.3 0 0 1 6 6l-9 9a2 2 0 1 1-3-3l8-8',
   copy:'M9 8h11v13H9zM5 15H3V3h11v2',
@@ -24,9 +37,10 @@ const icons = {
 };
 const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
 const demo=globalThis.almaDemo;
-const {farm, history:days, stats:s, configured, model, sections, sample, scores, pumps, pipes} = demo ?? await fetch('/api/farm').then(r=>r.json());
-const last=days.at(-1), pages=['research','papers','overview','recorder','manifesto','about'];
-let lang='en', t={...translate(lang),...researchCopy(lang)}, zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
+const {farm, history:days, stats:s, configured, model, sections, sample, scores, pumps, pipes, survey} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const last=days.at(-1), pages=['research','papers','notebooks','recorder','overview','about'];
+const wordsFor=code=>({...translate(code),...researchCopy(code),land:landingCopy[['en','fr','ar'].indexOf(code)]});
+let lang='en', t=wordsFor(lang), zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
 const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
 const status = z=>`<span class="badge ${z.flag}"><i></i>${t[z.flag]}</span>`;
@@ -81,39 +95,33 @@ function manifesto(){
     <a class="secondary" href="#research">${t.research}</a></div></article>`;
 }
 function kitPage(){
-  return `<article class="instrument">
-    <div class="kit-info"><div class="eyebrow">${t.concept}</div>
-      <h1>${t.kitTitle}</h1><p>${t.kitNote}</p>
-      <div class="line"><a class="primary" href="${repo}/tree/main/hardware" target="_blank" rel="noopener">${t.kitDocs} ↗</a>
-      <a class="secondary" download="ALMA-recorder.glb" href="${demo?.kitModel??'recorder.glb'}">${icon('export',16)} GLB</a></div>
-    </div>
-    <figure class="instrument-art">
-      <div class="between"><span dir="ltr">Fig. 02</span><span>ALMA / 01</span></div>
-      <div class="geometry"><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}">
-        <canvas hidden width="1200" height="838" tabindex="0" aria-label="${t.kitAlt}" aria-describedby="orbit-hint"></canvas></div>
-      <figcaption><div class="line">
-        <button id="orbit" class="textLink" aria-pressed="false">${t.rotate}</button>
-        <button id="reset-kit" hidden class="textLink">${t.resetView}</button>
-      </div><span id="orbit-hint">${t.illustration}</span></figcaption>
-    </figure>
-    <section class="payload">
-      <label for="duration">${t.duration}</label>
-      <input id="duration" type="range" min="10" max="180" step="10" value="60">
-      <output for="duration" dir="ltr"></output>
-      <p class="fine">${t.kitCaveat}</p>
+  const w=t.tour,tool=(attrs,label,text)=>`<button type="button" ${attrs} aria-label="${label}" title="${label}">${text}</button>`;
+  const located=dB=>num(Math.round(100*survey.repeat.find(r=>r.repeat===dB).held.located));
+  return `<article class="fieldwork">
+    <div class="fieldwork-head"><div><div class="eyebrow">${t.concept}</div><h1>${t.kitTitle}</h1></div>
+      <div><p>${w.deck}</p><div class="line"><a class="primary" ${paper('proposal')}>${icon('export',16)}${w.proposal}</a>
+      <a class="secondary" href="${repo}/tree/main/hardware" target="_blank" rel="noopener">${w.parts}${icon('out',16)}</a></div></div></div>
+    <section class="stage" aria-label="${t.kitTitle}">
+      <ol class="stage-nav">${w.names.map((name,i)=>`<li><button type="button" data-step="${i}"><code>${i+1}</code>${name}</button></li>`).join('')}</ol>
+      <div class="stage-view"><canvas tabindex="0" role="img" aria-label="${w.sceneLabel}"></canvas><div class="stage-marks" aria-hidden="true"></div>
+        <p class="stage-fallback" hidden><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"><span>${w.unavailable}</span></p>
+        <small class="stage-note"></small>
+        <div class="stage-tools" dir="ltr">${tool('id="motion"',w.pause,icon('pause',16)+icon('play',16))}${tool('data-zoom=".85"',w.closer,icon('plus',16))}${tool('data-zoom="1.18"',w.farther,icon('minus',16))}${tool('id="recentre"',w.recentre,icon('reset',16))}</div></div>
+      <div class="stage-panel"></div>
     </section>
-    <section class="kit-field"><h2>${t.kitCost}</h2><div><p>${t.kitDetail}</p>
-      <a class="textLink" href="#research">${t.research}${icon('arrow')}</a></div></section>
+    <section class="reason"><div><h2>${w.moveTitle}</h2><p>${w.moveText([pipes.movement.layout_exceeds_leak,pipes.movement.comparisons])}</p>
+      <a class="textLink" href="#research/pipes">${t.cases}${icon('arrow')}</a></div>${movementFigure(w,pipes.movement,num)}</section>
+    <section class="reason"><div><h2>${w.planTitle}</h2><p>${w.planText(...[1.5,2,3].map(located))}</p></div>${planFigure(w,survey,num)}</section>
+    <section class="reason kit-list"><div><h2>${t.kitCost}</h2><p>${t.kitDetail}</p>
+      <div class="payload"><label for="duration">${t.duration}</label><input id="duration" type="range" min="10" max="180" step="10" value="60">
+      <output for="duration" id="payload-size" dir="ltr"></output><p class="fine">${t.kitCaveat}</p></div></div>
+      <figure><img src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}" loading="lazy"><figcaption><span>${t.illustration}</span><a class="textLink" download="ALMA-recorder.glb" href="${demo?.kitModel??'recorder.glb'}">${icon('export',16)} GLB</a></figcaption></figure></section>
   </article>`;
 }
+const surveyArt=demo?.surveyArt??'survey.jpg';
+const paper=key=>`href="${demo?.papers[key]??'/'+key+'.pdf'}" download="ALMA-${key}.pdf"`;
 const studies=['pipes','pumps','controls'];
-const books=[
-  '/blob/main/notebooks/03_pipe_transfer.ipynb',
-  '/blob/main/notebooks/02_pumps.ipynb',
-  '/blob/main/notebooks/01_evaluation.ipynb'
-];
-const notebook=i=>repo+books[i];
-const external=(url,title)=>`<a class="textLink" href="${url}" target="_blank" rel="noopener">${title} ↗</a>`;
+const external=(url,title)=>`<a class="textLink" href="${url}" target="_blank" rel="noopener">${title}${icon('out',16)}</a>`;
 function studyLinks(i){
   const [method,results]=[
     ['evals/pipes','results/pipes/scores.json'],
@@ -121,7 +129,7 @@ function studyLinks(i){
     ['evals','results/baseline']
   ][i];
   return `<div class="line study-links">
-    ${external(notebook(i),[t.pipeBook,t.resources[1],t.resources[0]][i])}
+    <a class="textLink" href="#notebooks/${studies[i]}">${[t.pipeBook,t.resources[1],t.resources[0]][i]}${icon('arrow',16)}</a>
     ${external(repo+'/tree/main/'+method,t.studyLinks)}
     ${external(repo+(i===0?'/blob/main/':'/tree/main/')+results,t.resources[2])}
     <a class="textLink" href="#papers">${t.library}${icon('arrow',16)}</a>
@@ -147,7 +155,11 @@ function pipeStudy(){
       <td><bdi>${r.detected}/${r.leaks}</bdi></td>
       <td><bdi>${r.false_alarms}/${r.controls}</bdi></td>
       <td><bdi>${num(100*r.balanced_accuracy)}%</bdi></td></tr>`).join('')}</tbody></table>
-    <p class="fine">${t.pipeNote}</p><p>${t.followUp}</p>
+    <p class="fine">${t.pipeNote}</p>
+    <h3>${t.tour.matrixTitle}</h3><div id="matrix"></div>
+    <h3>${t.tour.moveTitle}</h3><p>${t.tour.moveText([pipes.movement.layout_exceeds_leak,pipes.movement.comparisons])}</p>${movementFigure(t.tour,pipes.movement,num)}
+    <h3>${t.tour.spectrumTitle}</h3><p>${t.tour.spectrumText}</p><div id="spectra"></div>
+    <p>${t.followUp}</p>
     <p class="fine source"><a href="https://doi.org/10.17632/tbrnp6vrnj.1" target="_blank" rel="noopener">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p>
     <a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
   </section>`;
@@ -188,8 +200,7 @@ function syntheticStudy(){
 }
 function research(index){
   return `<article class="research studies">
-    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.research}</div>
-    <h1>${t.study}</h1><p class="study-status">${t.evidence}</p>
+    <h1>${t.studyTitles[index]}</h1><p class="study-status"><a class="textLink" href="#research">${t.land.allResults}</a></p>
     <div class="study-nav">${studies.map((key,i)=>`<a href="#research/${key}" ${i===index?'aria-current="page"':''}>${t.studyTitles[i]}</a>`).join('')}</div>
     ${[pipeStudy,pumpStudy,syntheticStudy][index]()}
     ${index?`<details class="setup"><summary>${t.modelInfo}</summary><p><code dir="ltr">gpt-6.3-astra</code> · ${index===1?'MIMII P01–P12':'J01–J13'}</p><p>${t.modelDetails}</p></details>`:''}
@@ -199,23 +210,14 @@ function research(index){
   </article>`;
 }
 function papers(){
+  const w=t.land;
   return `<article class="research library">
-    <div class="eyebrow">ALMA &nbsp; / &nbsp; ${t.library}</div><h1>${t.libraryTitle}</h1>
+    <h1>${w.papers}</h1>${paperFeature(w,{icon,paper,cover:paperCover})}
     <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
-      <div>${['Testing irrigation reasoning across records, charts and sound','Measuring irrigation savings while preserving tomato yield'].map((title,i)=>{
-        const key=i?'trial':'evaluation';
-        return `<a class="paper" dir="ltr" lang="en" href="${demo?.papers[key]??'/'+key+'.pdf'}" download="ALMA-${key}.pdf"><span><small>0${i+1} &nbsp;/&nbsp; ${i?'Proposed field protocol':'Technical report'} &nbsp; · &nbsp; PDF</small>${title}</span>${icon('export',22)}</a>`;
-      }).join('')}</div>
+      <div>${[['proposal','Research proposal','Four stages to test the survey, with a stopping rule at each'],['evaluation','Technical report','Testing irrigation reasoning across records, charts and sound'],['trial','Proposed field protocol','Measuring irrigation savings while preserving tomato yield']].map(([key,kind,title])=>
+        `<a class="paper" dir="ltr" lang="en" ${paper(key)}><span><small>${kind} · PDF</small>${title}</span>${icon('export',22)}</a>`).join('')}</div>
     </section>
-    <section class="research-row"><div><h2>${t.notebooks}</h2><p class="fine">Jupyter · GitHub</p></div>
-      <div>${[2,1,0].map(i=>`<a class="paper" href="${notebook(i)}" target="_blank" rel="noopener"><span><small>0${3-i} &nbsp;/&nbsp; ${t.studySize[i]} &nbsp; · &nbsp; IPYNB</small>${t.studyTitles[i]}</span>↗</a>`).join('')}</div>
-    </section>
-    <section class="research-row"><h2>${t.replication}</h2>
-      <div><p>${t.reproduceNote}</p>
-      <div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
-        ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div>
-      <a class="primary" href="#research">${t.cases}${icon('arrow')}</a></div>
-    </section>
+    <section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon)}</div></section>
   </article>`;
 }
 
@@ -223,8 +225,8 @@ function contribute(){
   return `<article class="research">
     <div class="eyebrow">Project ALMA &nbsp; / &nbsp; ${t.lab}</div>
     <h1>${t.join}</h1><p class="lead">${t.invite}</p>
-    <div class="line"><a class="primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t.guidelines} ↗</a>
-    <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">${t.proposalLink} ↗</a></div>
+    <div class="line"><a class="primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t.guidelines}${icon('out',16)}</a>
+    <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">${t.proposalLink}${icon('out',16)}</a></div>
     <section class="case-study trial">
       <div class="topics">${t.topics.map((v,i)=>`<button type="button" data-topic="${i}" aria-pressed="${i===0}"><code>0${i+1}</code>${v}${icon('arrow')}</button>`).join('')}</div>
       <div class="proposal"><h2 id="topic"></h2><p id="idea"></p>
@@ -234,6 +236,15 @@ function contribute(){
       </div>
     </section>
   </article>`;
+}
+let matrixSplit=1;
+function startPipes(){
+  const matrix=$('#matrix'),spectra=$('#spectra');
+  const drawMatrix=()=>{matrix.innerHTML=`<fieldset class="segmented"><legend>${t.tour.splitLabel}</legend><div>${t.tour.splits.map((label,i)=>`<button type="button" data-tests="${i}" aria-pressed="${i===matrixSplit}">${label}</button>`).join('')}</div></fieldset>`+alarmMatrix(t.tour,pipes.alarms,matrixSplit);};
+  matrix.onclick=e=>{const b=e.target.closest('[data-tests]');if(b){matrixSplit=Number(b.dataset.tests);drawMatrix();matrix.querySelector(`[data-tests="${matrixSplit}"]`).focus();}};
+  const drawSpectra=()=>spectra.innerHTML=spectrumFigure(t.tour,pipes.spectra,num);
+  spectra.onchange=e=>{const key=e.target.dataset.pick;evidenceView[key]=key==='sensor'?e.target.value:Number(e.target.value);drawSpectra();spectra.querySelector(`[data-pick="${key}"]`).focus();};
+  drawMatrix();drawSpectra();
 }
 let topic=0, draft='';
 function startDraft(){
@@ -252,51 +263,41 @@ function startDraft(){
   };
 }
 
+const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
+const paperCover=demo?.paperCover??'paper.jpg';
 function home(){
-  return `<section class="hero">
-    <div>
-      <div class="eyebrow section-tag">Project ALMA &nbsp; / &nbsp; ${t.lab}</div>
-      <h1>${t.headline}</h1>
-      <p>${t.hero}</p>
-      <div class="line"><a class="primary" href="#research">${t.explore}${icon('arrow')}</a>
-        <a class="secondary" href="#about">${t.read}</a></div>
-    </div>
-    <figure class="plate"><div class="art"><canvas hidden width="1300" height="878" aria-hidden="true"></canvas><img src="river.png" width="1536" height="1024" alt=""></div>
-      <figcaption><span>Fig. 01 &nbsp; / &nbsp; ${t.fig}</span>
-      <div class="plate-controls"><button>ASCII</button><button>${t.atlas}</button><button data-play="${t.play}" data-pause="${t.pause}">Ⅱ</button></div></figcaption></figure>
-  </section>
-  <section class="studies-home">
-    <div class="between line"><h2>${t.study}</h2><a class="textLink" href="#papers">${t.libraryTitle}${icon('arrow',16)}</a></div>
-    <div class="index-list">${studies.map((id,i)=>`<a href="#research/${id}">
-      <div class="eyebrow">${t.studyTypes[i]} &nbsp; / &nbsp; ${t.studySize[i]}</div>
-      <h3>${t.studyTitles[i]}${icon('arrow',20)}</h3>
-      <p>${t.studyNotes[i]}</p>
-    </a>`).join('')}</div>
-    <p class="status-note">${t.evidence}</p>
-  </section>
-  <div class="tools-home">
-    <section>
-      <div class="eyebrow">${t.sim} &nbsp; / &nbsp; ${t.location}</div>
-      <h2>${t.question}</h2>
-      <div class="case-plot">
-        <div class="between"><h3>${t.trends}</h3><small>${t.days} 2026</small></div>
-        <div class="line"><span class="key water"><i></i>${t.water} (m³)</span><span class="key pressure"><i></i>${t.pressure} (bar)</span></div>
-        ${trend()}
-      </div>
-      <p>${t.hook}</p>
-      <div class="line"><a class="textLink" href="#overview">${t.back}${icon('arrow',17)}</a>
-        <a class="textLink" href="#assistant">${t.assistant}${icon('arrow',17)}</a></div>
-    </section>
-    <section>
-      <div class="eyebrow">${t.concept}</div><h2>${t.kitTitle}</h2>
-      <a class="recorder-print" href="#recorder-3d"><img loading="lazy" src="${demo?.kitArt??'recorder.svg'}" alt="${t.kitAlt}"></a>
-      <p>${t.kitNote}</p><a class="textLink" href="#recorder-3d">${t.kitCTA}${icon('arrow')}</a>
-    </section>
-  </div>
-  <section class="case-study trial">
-    <div><div class="eyebrow">${t.test}</div><h2>${t.goal}</h2></div>
-    <div><p>${t.metric}</p><p>${t.partner}</p><div class="line"><a href="#papers" class="textLink">${t.papers}${icon('arrow',17)}</a><a href="#contribute" class="textLink">${t.contribute}${icon('arrow',17)}</a></div></div>
-  </section>`;
+  return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
+}
+function results(){
+  const w=t.land;
+  return `<article class="research results"><h1>${w.ledgerTitle}</h1><p class="lead">${w.ledgerDeck}</p>
+    ${resultLedger(w,icon)}
+    <section class="finding stacked"><div class="finding-text"><h2>${w.shiftTitle}</h2><p>${w.shiftText(pipes.movement.layout_exceeds_leak,pipes.movement.comparisons)}</p></div><div id="shift"></div></section>
+    <section class="finding stacked"><div class="finding-text"><h2>${w.repeatTitle}</h2><p>${w.repeatText}</p></div><div id="repeat"></div></section>
+    <h2>${w.details}</h2><div class="index-list">${studies.map((id,i)=>`<a href="#research/${id}"><h3>${t.studyTitles[i]}${icon('arrow',20)}</h3><p>${t.studyNotes[i]}</p></a>`).join('')}</div>
+    <div class="between line"><button id="download-scores" class="secondary">${t.scores}${icon('export',16)}</button><a class="primary" href="#notebooks">${w.notebooks}${icon('arrow')}</a></div></article>`;
+}
+let bookCache={};
+function notebooksPage(key){
+  const w=t.land;
+  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${w.booksTitle}</h1><p class="lead">${w.booksText}</p>${bookList(w,icon)}
+    <section class="research-row"><h2>${t.replication}</h2><div><p>${t.reproduceNote}</p><div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
+      ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div></div></section></article>`;
+  return `<div id="book" aria-busy="true"></div>`;
+}
+async function openBook(key){
+  const w=t.land,box=$('#book');
+  let book;
+  try{book=demo?.notebooks[key]??(bookCache[key]??=await fetch(`/notebooks/${key}.json`).then(r=>r.ok?r.json():Promise.reject(Error(r.status))));}
+  catch{
+    if(box.isConnected){box.removeAttribute('aria-busy');box.innerHTML=`<p role="alert">${w.bookError}</p>${bookList(w,icon)}`;}
+    return;
+  }
+  if(!box.isConnected)return;
+  const file=bookFiles[key];
+  box.innerHTML=notebookPage(book,{...w.bookWords,openColab:w.colab,github:w.github,download:w.downloadBook},{back:'#notebooks',colab:colabLink(key),github:`${repo}/blob/main/notebooks/${file}`,download:`https://raw.githubusercontent.com/Wassimply/project-alma/main/notebooks/${file}`});
+  box.removeAttribute('aria-busy');mountNotebook(box);
+  if(document.activeElement===$('#main'))focusPage();
 }
 
 function overview() {
@@ -306,7 +307,7 @@ function overview() {
     <div class="farm-tools">
       <div class="when"><span>${icon('sun',21)}<bdi>${farm.weather.temperature_c}°C</bdi></span><span>${icon('calendar',17)}${date()}</span></div>
       <a class="secondary farm-recorder" href="#recorder-3d">
-        <img width="60" height="42" src="${demo?.kitArt??'recorder.svg'}" alt="">
+        <img width="72" height="42" src="${surveyArt}" alt="">
         ${t.viewRecorder}${icon('arrow',16)}
       </a>
     </div>
@@ -339,7 +340,7 @@ function overview() {
     <section class="card balance">
       <div class="between card-head"><h2>${t.balance}</h2>${icon('leaf',22)}</div>
       <div class="metrics"><div><span class="key">${t.demand}</span><h3>${num(s.etc)} <small>${t.day}</small></h3></div>
-      <div><span class="key">${t.rain}</span><h3>${farm.weather.forecast_rain_48h_mm} mm <small>· ${farm.weather.rain_probability_percent}% ${t.possible}</small></h3></div></div>
+      <div><span class="key">${t.rain}</span><h3><bdi>${farm.weather.forecast_rain_48h_mm} mm</bdi> <small>· ${farm.weather.rain_probability_percent}% ${t.possible}</small></h3></div></div>
       <p>${t.rainNote}</p>
       <details><summary>${t.detail}</summary><p><bdi>ET₀ × Kc = 5.8 × 1.1 = ${s.etc} mm → ${s.volume} m³</bdi></p><p>${t.formula}</p><p>${t.flow}</p></details>
       <a href="#assistant" class="primary investigate">${icon('spark')} ${t.view}${icon('arrow')}</a>
@@ -378,7 +379,7 @@ function setup(){
     <summary>${t.byok}</summary>
     <p>${t.byokNote}</p>${external(repo+'#use-your-own-api-key',t.studyGuide)}
     <ol>
-      ${demo?`<li><a class="textLink" target="_blank" rel="noopener" href="${repo}/archive/refs/heads/main.zip">${t.getCode} ↗</a></li>`:''}
+      ${demo?`<li><a class="textLink" target="_blank" rel="noopener" href="${repo}/archive/refs/heads/main.zip">${t.getCode}${icon('out',16)}</a></li>`:''}
       <li>${t.terminal}<pre dir="ltr"><code>npm run live</code></pre></li>
       <li>${t.session}</li>
     </ol>
@@ -426,6 +427,11 @@ function brief() {
     <section class="research-row"><h2>${t.pipeline}</h2>
       <div>${t.plans.map((plan,i)=>`<div class="plan"><code dir="ltr">0${i+1}</code><p>${plan}</p></div>`).join('')}
         ${external(repo+'/blob/main/docs/RESEARCH.md',t.agenda)}</div>
+    </section>
+    <section class="research-row"><h2>${t.tour.headline}</h2>
+      <div><p>${t.tour.deck}</p><h3>${t.tour.stagesTitle}</h3>
+        <div class="stages">${t.tour.stages.map((stage,i)=>`<div class="plan"><code dir="ltr">0${i+1}</code><p>${stage}</p></div>`).join('')}</div>
+        <div class="line"><a class="primary" ${paper('proposal')}>${icon('export',16)}${t.tour.proposal}</a><a class="secondary" href="#recorder-3d">${t.tour.open}</a></div></div>
     </section>
     <section class="research-row"><h2>${t.test}</h2><div>
       <p>${t.metric}</p><p>${t.partner}</p>
@@ -566,13 +572,15 @@ function render(){
   disposePlate?.();disposePlate=null;
   const showModel=location.hash==='#recorder-3d';
   const [route,study]=showModel?['recorder']:location.hash.slice(1).split('/');
-  const page=[...pages,'assistant','analysis','home','contribute'].includes(route)?route:'home';
-  const index=Math.max(0,studies.indexOf(study));
-  const titles={home:t.headline,research:t.studyTitles[index],analysis:t.sample,papers:t.libraryTitle};
+  const page=[...pages,'manifesto','assistant','analysis','home','contribute'].includes(route)?route:'home';
+  const index=Math.max(0,studies.indexOf(study)),overall=page==='research'&&!studies.includes(study);
+  const names={research:t.land.results,papers:t.land.papers,notebooks:t.land.notebooks,recorder:t.land.survey,overview:t.land.farm,about:t.about};
+  const titles={home:t.land.headline,...names,...(overall?{}:{research:t.studyTitles[index]}),analysis:t.sample};
+  if(page==='notebooks'&&Object.hasOwn(bookFiles,study))titles.notebooks=t.land.books[study][0];
   document.title='Project ALMA — '+(titles[page]??t[page]);
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  $('#nav').innerHTML=pages.map(p=>`<a href="#${p==='recorder'?'recorder-3d':p}" ${p===page?'aria-current="page"':''}>${p==='papers'?t.library:t[p]}</a>`).join('');
+  $('#nav').innerHTML=pages.map(p=>`<a href="#${p==='recorder'?'recorder-3d':p}" ${p===page?'aria-current="page"':''}>${names[p]}</a>`).join('');
   $('#globe').innerHTML=icon('globe',17);
   const exporting=['overview','assistant','analysis'].includes(page);
   $('#launch').hidden=exporting;
@@ -582,17 +590,26 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:t.edition;
-  $('#footer-links').innerHTML=`<a href="#manifesto">${t.manifesto}</a><a href="#assistant">ALMA AI</a><a href="#contribute">${t.contribute}</a><a href="${repo}" target="_blank" rel="noopener">GitHub ↗</a>`;
-  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>research(index),papers,manifesto})[page]();
-  if(page==='home'){activateChart();disposePlate=mountPlate($('.plate'));}
-  if(page==='recorder')disposePlate=mountRecorder($('.instrument'),demo?.kitModel,t,showModel);
+  $('#footer-links').innerHTML=`<a href="#manifesto">${t.manifesto}</a><a href="#assistant">ALMA AI</a><a href="#contribute">${t.contribute}</a><a href="${repo}" target="_blank" rel="noopener">GitHub${icon('out',16)}</a>`;
+  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>overall?results():research(index),papers,manifesto,notebooks:()=>notebooksPage(study)})[page]();
+  if(page==='home'){
+    const stopHero=mountHero($('.lead'),t.land,t.tour,lang==='ar',num),stopPlate=mountPlate($('.plate'));
+    disposePlate=()=>{stopHero();stopPlate();};
+  }
+  if(page==='home'||overall)mountFindings($('#main'),t.land,pipes,survey,num);
+  if(page==='notebooks'&&$('#book'))openBook(study);
+  if($('#cite'))$('#cite').onclick=async()=>{try{await navigator.clipboard.writeText(paperCitation);toast(t.land.cited);}catch{download(paperCitation,'zoghlami2026.bib');}};
+  if(page==='recorder')disposePlate=mountTour($('.fieldwork'),t,pipes,lang==='ar',num);
+  if(page==='research'&&!overall&&index===0)startPipes();
   if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));
   if(page==='overview')startMap();
   if(page==='assistant')startAssistant();
 }
+$('.brand').onpointerenter=()=>{if(!$('.lead')){setMark(0);setTimeout(()=>setMark(1),420);}};
 $('#export').onclick=()=>download(reportText(location.hash==='#analysis'?sample:result),`ALMA-${farm.farm_id}-${lang}.md`);
-$('#language').onchange=e=>{lang=e.target.value;t={...translate(lang),...researchCopy(lang)};render();};
-window.onhashchange=()=>{render();window.scrollTo(0,0);};
+$('#language').onchange=e=>{lang=e.target.value;t=wordsFor(lang);render();};
+const focusPage=()=>{const h=$('#main h1')??$('#main');h.tabIndex=-1;h.focus({preventScroll:true});};
+window.onhashchange=()=>{render();window.scrollTo(0,0);focusPage();};
 render();

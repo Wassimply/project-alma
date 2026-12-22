@@ -11,6 +11,7 @@ The project has published code, benchmark results and a proposed field protocol.
 | Question | Current evidence | What remains unresolved |
 | --- | --- | --- |
 | Does a leak detector transfer to an unfamiliar network? | In [40 laboratory scenarios](../evals/pipes/README.md), a nearest-neighbour classifier flagged 1 of 8 intact cases when demand was held out, 7 of 8 when layout was held out and all 8 when both were held out. | One rig supplied both layouts. Training sets shrank with each split. Testing on independent installations is still needed. |
+| What moves the sound of a pipe most? | Across the same laboratory scenarios, an intact pipe in the other layout differed more than a leaking pipe in the same layout in [29 of 32 comparisons](../results/pipes/shift.json). | The analysis is exploratory and there are only four layout pairs. With the same leak on both layouts the count was 25 of 32, and hydrophones fell from 32 to 15. No condition was recorded twice. No geophone was used. |
 | Can a language model identify unusual pump sounds? | In [four industrial pump pairs](../notebooks/02_pumps.ipynb), each played in both orders, the model chose the abnormal clip in 4 of 8 presentations. Choosing the second clip every time tied that score. | Only one pair was correct in both orders. The source labels describe machine operation. They cannot establish irrigation leakage. |
 | Does the model change its answer when the evidence changes? | In [13 synthetic controls](../notebooks/01_evaluation.ipynb), the model matched 8 of 8 records, 2 of 2 charts and 2 of 3 sound pairs. It chose a clip in a negative control. | The model saw explicit decision rules. These cases share inputs and test each modality separately. They cannot measure the value of combining sensors. |
 
@@ -28,9 +29,18 @@ Compare a meter-only rule with the same rule plus field measurements, then add s
 
 ### 2. Test ground vibration sensing
 
-The [recorder design](../hardware/README.md) would pair a geophone and Raspberry Pi with an existing smartphone. Its signal path, noise floor and recording reliability still require bench tests. The industrial pump clips and laboratory pipe traces cannot validate this instrument.
+**[Read the paper](../output/pdf/ALMA-paper.pdf)**, [the full proposal](../output/pdf/ALMA-proposal.pdf) or [walk through it in 3D](https://wassimply.github.io/project-alma/#recorder-3d).
 
-On independently verified intact and leaking lines, compare a pressure-only baseline with pressure plus vibration. Record sensor placement, soil condition, demand, pump state and background activity. Keep all segments from one installation in the same split. Report false alarms per operating hour and missed events at a threshold selected before testing.
+The [recorder design](../hardware/README.md) would pair a geophone and Raspberry Pi with an existing smartphone. Each buried line acts as its own control. The probe stays planted at a marker while the operator records the line under pressure with its outlets shut, then at rest with the pressure released. A leak needs pressure to make noise. Steady background noise is present in both recordings and largely cancels in the difference. Each marker is then compared with the median of its line.
+
+The work has four stages with limits fixed in advance.
+
+1. **Bench.** The spread of repeated captures is at most 2 dB, with 95% confidence. The [planning simulation](../evals/survey/README.md) explains this limit.
+2. **Controlled line.** The surveyor locates at least 15 of 20 leaks without knowing their positions. A noisy but sound fitting tests the main assumption. Any alarm in 20 runs with that fitting and no leak also stops the work.
+3. **Independent farms.** The frozen threshold raises no alarm on 29 intact lines. Each line counts once. Someone who has not seen the recordings establishes which lines are intact.
+4. **Season trial.** Only a method that passes stage 3 enters experiment 3 below.
+
+With the outlets shut, a meter can already show that a line is losing water. It cannot show where. The survey has to add the position, and we compare it with a single recording made during irrigation. The industrial pump clips and laboratory pipe traces cannot validate this instrument.
 
 ### 3. Measure the effect of acting on an alert
 

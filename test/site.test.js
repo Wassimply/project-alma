@@ -4,6 +4,8 @@ import {readFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {translate} from '../public/copy.js';
 import {researchCopy} from '../public/research.js';
+import {tourCopy} from '../public/tourcopy.js';
+import {landingCopy} from '../public/landingcopy.js';
 
 const read=path=>readFileSync(new URL('../'+path,import.meta.url));
 const html=read('docs/index.html').toString();
@@ -12,7 +14,7 @@ const script=html.split('<script type="module">')[1].split('</script>')[0];
 test('the standalone module parses and bundles the current papers',()=>{
   const {status,stderr}=spawnSync(process.execPath,['--input-type=module','--check'],{input:script,encoding:'utf8'});
   assert.equal(status,0,stderr.slice(-300));
-  for(const key of ['evaluation','trial']){
+  for(const key of ['evaluation','trial','proposal','paper']){
     assert.ok(html.includes(read('output/pdf/ALMA-'+key+'.pdf').toString('base64')),key);
   }
   assert.ok(html.includes("connect-src 'none'"));
@@ -33,6 +35,21 @@ test('translations keep map and recorder labels distinct in each language',()=>{
   }
 });
 
+test('the survey tour has the same words in every language',()=>{
+  const shape=v=>typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,shape(x)])):typeof v;
+  assert.equal(tourCopy.length,3);
+  for(const copy of tourCopy){
+    assert.deepEqual(shape(copy),shape(tourCopy[0]));
+    assert.doesNotMatch(JSON.stringify(copy),/""/);
+  }
+});
+
+test('the bundled scripts share one scope without name clashes',()=>{
+  const names=[...script.matchAll(/^(?:const|let|class|function|async function) +([\w$]+)/gm)].map(m=>m[1]);
+  assert.deepEqual(names.filter((n,i)=>names.indexOf(n)!==i),[]);
+  assert.ok(!/^import /m.test(script));
+});
+
 test('the language model cited in methods matches all archived baseline runs',()=>{
   const ids=new Set();
   for(const [path,prefix,count] of [['results/baseline','J',13],['results/pumps/baseline','P',12]]){
@@ -44,4 +61,20 @@ test('the language model cited in methods matches all archived baseline runs',()
   assert.equal(ids.size,1);
   const methods=script.split('function research(index)')[1].split('function papers()')[0];
   assert.equal(methods.match(/<code dir="ltr">([^<]+)<\/code>/)?.[1],[...ids][0]);
+});
+
+test('the landing page has the same words in every language',()=>{
+  const shape=v=>Array.isArray(v)?v.map(shape):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,shape(x)])):typeof v;
+  assert.equal(landingCopy.length,3);
+  for(const copy of landingCopy)assert.deepEqual(shape(copy),shape(landingCopy[0]));
+});
+
+test('numbers in the landing copy match the stored results',()=>{
+  const shift=JSON.parse(read('results/pipes/shift.json')),scores=JSON.parse(read('results/pipes/scores.json')),plan=JSON.parse(read('results/survey/plan.json'));
+  const located=plan.repeat.filter(r=>[1.5,2,3].includes(r.repeat)).map(r=>Math.round(100*r.held.located));
+  assert.deepEqual([shift.all.layout_exceeds_leak,shift.all.check.same_leak_layout_exceeds,scores.splits.layout.nearest.false_alarms],[29,25,7]);
+  for(const copy of landingCopy){
+    const text=JSON.stringify(copy);
+    for(const n of [29,25,...located])assert.match(text,new RegExp(`(^|\\D)${n}(\\D|$)`),String(n));
+  }
 });

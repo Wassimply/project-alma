@@ -6,6 +6,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.colors import HexColor
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
+from mark import mark
 
 OUT=Path('output/pdf')
 OUT.mkdir(parents=True,exist_ok=True)
@@ -37,7 +38,8 @@ def page(label,title,sub):
         assert y<784,(paper,num,y)
         c.showPage()
     num+=1
-    txt(LEFT,46,'A L M A',14,'Helvetica-Bold',BLUE)
+    mark(c,LEFT,H-49,17)
+    txt(LEFT+23,46,'ALMA',13,'Helvetica-Bold')
     txt(139,45,'RESEARCH   /   '+paper,9,'Courier',GRAY)
     txt(435,45,'DEC 2026   /   v0.2',9,'Courier',GRAY)
     rule(62)
@@ -195,4 +197,188 @@ ref(1,'Piaggio et al. (2012). Reporting noninferiority and equivalence trials. J
 ref(2,'Grafton et al. (2018). The paradox of irrigation efficiency. Science 361, 748-750.','https://pubmed.ncbi.nlm.nih.gov/30139857/')
 ref(3,'Imai, King and Nall (2009). The essential role of pair matching in cluster-randomized experiments.','https://imai.sites.fas.harvard.edu/research/files/cluster.pdf')
 note('Draft for discussion. Registration, site approval, margin selection, local translation and a final power analysis remain outstanding. No treatment effects have been measured.')
+end()
+
+shift=json.loads(Path('results/pipes/shift.json').read_text())
+pipe_scores=json.loads(Path('results/pipes/scores.json').read_text())
+plan=json.loads(Path('results/survey/plan.json').read_text())
+ORANGE='#D07A16'
+def pictures(items,height,captions=()):
+    global y
+    gap=10
+    width=(WIDTH-gap*(len(items)-1))/len(items)
+    for i,name in enumerate(items):
+        c.drawImage(f'docs/{name}.jpg',LEFT+i*(width+gap),H-y-height,width,height)
+    y+=height+4
+    for i,s in enumerate(captions):
+        txt(LEFT+i*(width+gap),y+9,s,9.5,'Helvetica-Bold')
+    y+=20 if captions else 6
+def dots(x,at,r,color):
+    c.setFillColor(HexColor(color))
+    c.setStrokeColor(HexColor('#FFFFFF'))
+    c.setLineWidth(1)
+    c.circle(x,H-at,r,fill=1,stroke=1)
+def movement():
+    global y
+    X=lambda v:LEFT+150+v*11.4
+    for key,label in [('leak','A leak appears'),('demand','Demand changes'),('layout','Layout changes')]:
+        r=shift['all'][key]
+        txt(LEFT,y+13,label,10,'Helvetica-Bold' if key=='layout' else 'Helvetica')
+        txt(LEFT+88,y+13,f"{r['pairs']} pairs",9,'Helvetica',GRAY)
+        c.setStrokeColor(HexColor('#B9BEF5' if key=='layout' else '#D3D5DA'))
+        c.setLineWidth(5)
+        c.line(X(r['low']),H-y-10,X(r['high']),H-y-10)
+        dots(X(r['median']),y+10,4.3,BLUE if key=='layout' else '#5B5E66')
+        txt(LEFT+452,y+13,f"{r['median']:.1f} dB",10,'Courier')
+        y+=20
+    for v in range(0,26,5):
+        txt(X(v)-4,y+9,str(v),8.5,'Helvetica',GRAY)
+    y+=20
+def curves():
+    global y
+    top,bottom=y+4,y+118
+    X=lambda v:LEFT+34+v*56
+    Y=lambda v:bottom-v*(bottom-top)
+    for v in (0,.25,.5,.75,1):
+        c.setStrokeColor(HexColor('#E4E4E4'))
+        c.setLineWidth(.6)
+        c.line(X(0),H-Y(v),X(6.2),H-Y(v))
+        txt(LEFT,Y(v)+3,f'{100*v:.0f}%',8.5,'Helvetica',GRAY)
+    c.setStrokeColor(HexColor(INK))
+    c.setDash(2,2)
+    c.line(X(2),H-Y(1),X(2),H-Y(0))
+    c.setDash()
+    txt(X(2)+4,Y(1)+8,'Bench limit',8.5,'Helvetica',GRAY)
+    for key,color,label in [('single','#777B84','Single listen'),('irrigating',ORANGE,'Irrigating minus rest'),('held',BLUE,'Pressure minus rest')]:
+        rows=plan['repeat']
+        c.setStrokeColor(HexColor(color))
+        c.setLineWidth(1.8)
+        if key=='single':c.setDash(4,3)
+        path=c.beginPath()
+        for i,r in enumerate(rows):
+            (path.lineTo if i else path.moveTo)(X(r['repeat']),H-Y(r[key]['located']))
+        c.drawPath(path)
+        c.setDash()
+        for r in rows:dots(X(r['repeat']),Y(r[key]['located']),3.3,color)
+        txt(X(6)+10,{'held':Y(.16),'irrigating':Y(.06),'single':Y(-.04)}[key]+3,label,9)
+    for v in range(1,7):txt(X(v)-2,bottom+13,str(v),8.5,'Helvetica',GRAY)
+    y=bottom+22
+def limit(successes,trials,rate):
+    """Chance of this many failures or fewer when the true rate is the given one."""
+    return sum(math.comb(trials,i)*rate**i*(1-rate)**(trials-i) for i in range(successes+1))
+# Acceptance numbers on the work plan. Each keeps the wrong conclusion below 5%.
+for allowed,lines in ((0,29),(1,46),(2,61)):
+    assert limit(allowed,lines,.1)<.05<limit(allowed,lines-1,.1)
+assert .67<limit(0,29,.013)<.7 and .87<limit(1,46,.013)<.89 and plan['repeat'][2]['held']['intact_alarms']==.013
+assert 1-limit(14,20,.5)<.05<1-limit(13,20,.5)
+CHI=17.708                      # lower 5% point of chi-square with 29 degrees of freedom
+assert 1.55<2*math.sqrt(CHI/29)<1.6
+per=lambda v:f'{100*v:.0f}%'
+def condition(group,field,value):
+    return next(r for r in plan[group] if r[field]==value)
+splits=[pipe_scores['splits'][k]['nearest'] for k in ('demand','layout','both')]
+assert [(s['detected'],s['false_alarms']) for s in splits]==[(32,1),(32,7),(31,8)]
+moved=shift['all']
+assert (moved['layout_exceeds_leak'],moved['comparisons'])==(29,32)
+
+start('proposal','Let each pipe be its own control','PROPOSAL 03',6)
+page('01   /   Research proposal','Let each pipe be its own control','Finding leaks in buried irrigation lines with a low-cost ground recorder and two short recordings. A proposal for growers, engineers and research partners in Tunisia.')
+pictures(['survey','survey-rest'],121,['Under pressure. A leak still sounds.','At rest. Everything else remains.'])
+note('Design simulation. The recorder is enlarged 2.4 times and the line is shortened. No unit has been built.')
+head('Summary')
+para('A leak in a buried line wastes water that a grower has paid to pump, and nobody sees it. Acoustic detectors can find leaks, but the ones we trained on one pipe layout failed on another. In 29 of 32 matched comparisons, changing the layout altered the sound more than a leak did.')
+para('We propose a survey that never compares one farm with another. A person plants a ground-vibration sensor beside the line and leaves it in place for two recordings. First the line holds pressure with its outlets shut. Then the pressure is released. A leak needs pressure to make noise. Steady background noise is in both recordings and largely cancels in the difference.')
+para('We ask for support to build two recorders, test them on a line with controlled leaks and, if they pass, survey farms. Every stage has a stopping rule fixed in advance, and a negative result would be published.')
+head('What is different')
+para('Pressure changes are already used as an acoustic control on oil pipelines and utility networks, and ground vibration is an active field [5]. Our contribution would be the combination, built from parts a grower group could buy and repair. A brief search found no test of it on irrigation lines. A full review comes first.')
+head('Why Tunisia, and why this decision')
+para('FAO reports about 390 m³ of renewable water per person in Tunisia in 2020, with about 80% of withdrawals used for irrigation and water stress of 96% in 2019 [1]. These national figures do not tell us how much water leaks from buried farm lines. Stage 3 would record that on every line visited.')
+para('The survey informs one decision, where to dig. A person verifies the pipe before any repair.')
+
+page('02   /   Evidence so far','A new layout moved the sound more than a leak','A re-analysis of published recordings from one 47 m PVC rig with two layouts [2].')
+head('2.1   /   Detectors did not transfer')
+para('We gave a nearest-neighbour classifier 40 laboratory scenarios, 32 with an induced leak and 8 intact. It used pressure sensors, accelerometers and hydrophones.')
+table([['Not seen in training','Training scenarios','Leaks detected','False alarms on intact pipe']]+[[n,t,f"{s['detected']} of {s['leaks']}",f"{s['false_alarms']} of {s['controls']}"] for n,t,s in zip(['Demand setting','Pipe layout','Layout and demand'],['30','20','15'],splits)],[0,130,250,350])
+para('On a new layout the detector did little better than always signalling a leak. Training sets also shrink from row to row, which may explain part of the drop.')
+head('2.2   /   The size of each change')
+para('We then measured how far each change moves the same sensors. Every comparison alters one thing. We report the RMS difference across 54 spectral features.')
+movement()
+note('Figure 1. Points are medians and bars run from minimum to maximum. Exploratory analysis, designed after seeing the transfer result.')
+para(f"In {moved['layout_exceeds_leak']} of {moved['comparisons']} matched comparisons, an intact pipe in the other layout differed more than a leaking pipe in the same layout. With the same leak on both layouts it was {moved['check']['same_leak_layout_exceeds']}. Single sensor types vary more. Hydrophones fell from 32 to {shift['hydrophone']['check']['same_leak_layout_exceeds']}. No condition was recorded twice, so ordinary variation is unknown.")
+head('2.3   /   An old reference is not enough')
+local=pipe_scores['local']['H']
+assert (local['detected'],local['false_alarms'])==(19,2)
+para('With intact references from the same layout at other demands, the best sensor type found 19 of 32 leaks and raised 2 false alarms in 8. Such a reference still mixes demand with leakage. We therefore propose one taken minutes later, at the same spot, after changing only the valves and pressure.')
+note('None of these recordings used a geophone or soil. They motivate the design and cannot validate it.')
+
+page('03   /   Method','Two recordings, one untouched probe','The instrument is simple. The information comes from the order of the valves.')
+pictures(['recorder'],160)
+note('Figure 2. Exploded view of the proposed kit. A 4.5 Hz vertical geophone, a 24-bit converter, a Raspberry Pi and a battery. The phone starts each capture.')
+head('3.1   /   Survey steps')
+for i,s in enumerate(['Mark the line every 1.2 m and clear the route for other buried services.',
+ '<b>Whole-line check.</b> Shut the outlets with the inlet open. Read the meter and pressure gauge. Steady flow into a closed line points to leakage or a valve that does not seal.',
+ 'Plant the probe at a marker. Record 60 seconds under pressure.',
+ 'Shut the inlet and release the pressure. Record 60 seconds at rest. The probe is not touched between the two.',
+ 'Repeat at each marker. Subtract rest from pressure, then compare every marker with the median of its own line.',
+ 'Dig at the marker that stands out, if any passes the frozen threshold. Record what is found.'],1):
+    para(f'{i}.&nbsp;&nbsp;{s}',11,14.4,4)
+y+=5
+para('Cycling the valves at every marker takes time. If a survey proves too slow, several probes can record the same two states together.')
+head('3.2   /   What must be true')
+table([['Assumption','How it could fail','Where it is tested'],
+ ['A leak is quiet without pressure','Trapped air or slow drainage','Stage 2, pressure log'],
+ ['A sound fitting is quiet without flow','An outlet valve that passes water hisses','Stage 2, noisy fitting'],
+ ['The leak reaches the surface','Soil and depth absorb the vibration','Stage 2, distance test'],
+ ['Background noise is steady for minutes','Wind, traffic or a pump that cycles','Stages 1-2, repeats']],[0,172,358])
+
+page('04   /   Planning simulation','What the recorder has to achieve','A simulation of 24 m lines sets targets before money is spent. All sound levels are assumed.')
+head('4.1   /   Repeatability decides the outcome')
+para('We simulated 2,000 lines for each condition, with a leak, with no leak or with a noisy but sound fitting. Each reading rule was tuned to raise an alarm on about one intact line in a hundred, to suit the farm test in Stage 3. A leak is located when the flagged marker is within one spacing of it.')
+curves()
+note('Figure 3. Simulated share of leaks located against the spread of repeated captures, in dB. Markers every 1.2 m.')
+base=condition('repeat','repeat',1.5)
+para(f"With a 1.5 dB spread, pressure minus rest locates {per(base['held']['located'])} of simulated leaks. At 2 dB it locates {per(condition('repeat','repeat',2)['held']['located'])} and at 3 dB {per(condition('repeat','repeat',3)['held']['located'])}, which would fail Stage 2 more often than not. Stage 1 therefore measures repeatability first.")
+head('4.2   /   Shutting the outlets removes a false signal')
+table([['Reading rule at 1.5 dB spread','Leaks located','Alarms, intact line','Alarms, noisy sound fitting']]+[[n,*(per(base[k][f]) for f in ('located','intact_alarms','fitting_alarms'))] for k,n in (('single','One recording while irrigating'),('irrigating','Irrigating minus rest'),('held','Pressure minus rest'))],[0,170,260,362])
+para('Irrigating minus rest flags most noisy but sound fittings. Holding pressure avoids this if turbulence stops with the flow. Stage 2 tests that.')
+head('4.3   /   Two limits worth knowing now')
+loud=lambda v:per(condition('loudness','leak',v)['held']['located'])
+space=lambda v:per(condition('spacing','spacing',v)['held']['located'])
+para(f'A leak must be loud enough. If it is 5 dB above the quiet background at 1 m, the model locates {loud(5)}. At equal level it locates {loud(0)}, and 5 dB below it {loud(-5)}. Marker spacing of 1.2 m gives {space(1.2)}, 2.4 m gives {space(2.4)} and 4.8 m gives {space(4.8)}. Measured leak noise depends on the pipe, the soil and the sensor [3], so each site needs its own check.')
+
+page('05   /   Work plan','Four stages, each able to stop the next','Thresholds are fixed before the data they judge.')
+table([['Stage','Question','Continue only if'],
+ ['1  Bench','Does the recorder repeat itself?','Spread at most 2 dB, with 95% confidence'],
+ ['2  Test line','Does a known leak stand out?','15 of 20 leaks located, sound fitting silent'],
+ ['3  Farms','Does it hold on lines we did not tune on?','No alarm on 29 intact farm lines'],
+ ['4  Trial','Do repairs save water and keep yield?','Decision rule in Protocol 02 [4]']],[0,84,290])
+head('Stage 1   /   Bench')
+para('Inject known signals, measure the noise floor and check for lost samples. Then record 30 independent pairs of captures of an unchanged source, without touching the probe. The limit is 2 dB for the spread of a single capture, which is the spread of the paired differences divided by the square root of two. With roughly normal errors, an observed 1.5 dB or less over 30 pairs keeps the upper 95% limit below 2 dB.')
+head('Stage 2   /   Controlled line')
+para('Bury a metered PVC line with removable leak points at several depths, plus one sound fitting that is noisy during flow. An assistant sets the leak position from a random list and the surveyor does not know it. Run 20 leak placements and intact runs in random order. Fifteen or more located out of 20 rules out a true rate of one half or below at the 5% level. Any alarm in 20 runs with only the noisy sound fitting, outlets shut, also stops the work. Compare with the single listen, and with the meter check that shows whether a line leaks but not where.')
+head('Stage 3   /   Independent farms')
+para('Agree the timetable with the growers and freeze the threshold. Each farm line counts once, however many markers it has. Intact status comes from the closed-line meter check and an inspection, both done by someone who has not seen the recordings. With no alarm on 29 intact lines, a true false alarm rate of 10% or more is rejected at the 5% level. One alarm is allowed on 46 lines and two on 61. A survey with the simulated alarm rate of 1.3% would pass on 29 lines about two times in three, and on 46 lines about seven in eight. The sample size is chosen before the visits start. Leaking lines are reported separately, with misses and digs that found nothing.')
+head('Stage 4   /   Water and yield')
+para('Only a method that passes Stage 3 enters the matched field trial in Protocol 02 [4]. That protocol measures metered water per hectare and marketable yield together. Until then we make no claim about water saved.')
+
+page('06   /   Partnership','What we ask for and what we return','Two kits are a small part. Access, verification and time on site need a budget too.')
+head('6.1   /   Equipment')
+table([['Item','Planning amount','Basis'],
+ ['Geophone, converter and Raspberry Pi','US$84.99 per kit','List prices, to be checked at order'],
+ ['Input circuit, case, cable, storage and power','US$40-85 per kit','Allowance'],
+ ['Two complete kits','US$250-340','Before shipping, tax and labour'],
+ ['Test line, meter, gauge and valves','To be quoted','With the host site']],[0,232,342])
+para('Travel, surveyor time, digging, translation and payment for growers are not included. We will cost them with the host and publish the full budget before the first visit.')
+head('6.2   /   Partners needed')
+para('A host with space for the Stage 2 line and permission to dig. An irrigation engineer who can own the pressure protocol. Growers who will allow a survey of buried lines, starting with those who already plan a repair. An independent verifier.')
+head('6.3   /   Risks and safeguards')
+para('Digging can damage other services, so each route is cleared first and the grower approves every hole. Closing outlets raises pressure, so the operator confirms the rated limit and watches the gauge. Recordings could pick up footsteps or speech. They are made with consent, checked before release and stripped of exact locations. Growers may withdraw their data before publication.')
+head('6.4   /   What will be public')
+para('Circuit and case files, acquisition code, the frozen analysis, results from every stage that runs and a survey guide in Arabic, French and English. Raw recordings are shared where the grower agrees. Failed stages are reported too.')
+head('References')
+ref(1,'FAO. WaPOR, Tunisia country page. AQUASTAT 2020 and FAO 2022 figures.','https://www.fao.org/in-action/remote-sensing-for-water-productivity/country-activities/tunisia/')
+ref(2,'Aghashahi, Sela and Banks (2022). Leak simulations in a testbed. doi:10.17632/tbrnp6vrnj.1, CC BY 4.0.','https://doi.org/10.17632/tbrnp6vrnj.1')
+ref(3,'Scussel et al. (2023). Key factors that influence the frequency range of measured leak noise. Acoustics 5(2).','https://doi.org/10.3390/acoustics5020029')
+ref(4,'Project ALMA. Protocol 02, analysis code, simulation and 3D recorder.','https://github.com/Wassimply/project-alma')
+ref(5,'Leak localization in buried pipes using frequency-band energy features. Acoustics 8(3), 46.','https://www.mdpi.com/2624-599X/8/3/46')
 end()

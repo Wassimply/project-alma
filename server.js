@@ -1,4 +1,5 @@
-import {pipes} from './lib/pipes.js';
+import {pipes,survey} from './lib/pipes.js';
+import {notebooks} from './lib/notebooks.js';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
@@ -12,9 +13,12 @@ import scores from './results/baseline/scores.json' with { type: 'json' };
 
 const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/copy.js':'copy.js', '/styles.css':'styles.css', '/mark.svg':'mark.svg' };
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
-Object.assign(files,{'/recorder.js':'recorder.js','/plate.js':'plate.js','/research.js':'research.js'});
+for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark'])files[`/${name}.js`]=name+'.js';
 const resources = {
   '/recorder.svg':['docs/recorder.svg','image/svg+xml'],
+  '/paper.jpg':['docs/paper.jpg','image/jpeg'],
+  '/paper.pdf':['output/pdf/ALMA-paper.pdf','application/pdf'],
+  '/survey.jpg':['docs/survey.jpg','image/jpeg'],
   '/recorder.glb':['docs/recorder.glb','model/gltf-binary'],
   '/fonts/Geist-Variable.woff2':['public/fonts/Geist-Variable.woff2','font/woff2'],
   '/fonts/GeistMono-Variable.woff2':['public/fonts/GeistMono-Variable.woff2','font/woff2'],
@@ -24,6 +28,7 @@ const resources = {
   '/s1.wav':['evals/media/s1.wav','audio/wav'],
   '/s3.wav':['evals/media/s3.wav','audio/wav'],
   '/evaluation.pdf':['output/pdf/ALMA-evaluation.pdf','application/pdf'],
+  '/proposal.pdf':['output/pdf/ALMA-proposal.pdf','application/pdf'],
   '/trial.pdf':['output/pdf/ALMA-trial.pdf','application/pdf']
 };
 
@@ -39,7 +44,7 @@ export function serve(key = '', run = investigate) {
         'Content-Type': text ? mime+'; charset=utf-8':mime, 'X-Content-Type-Options':'nosniff',
         'Content-Length':Buffer.byteLength(body),
         'Cache-Control':'no-store', 'Referrer-Policy':'no-referrer',
-        'Content-Security-Policy': "default-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'"
+        'Content-Security-Policy': "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'"
       });
       res.end(body);
     };
@@ -67,7 +72,9 @@ export function serve(key = '', run = investigate) {
           }
           return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, configured });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, survey, configured });
+        const book=/^\/notebooks\/(\w+)\.json$/.exec(path)?.[1];
+        if (book && Object.hasOwn(notebooks,book)) return send(200, notebooks[book]);
         if (Object.hasOwn(files,path)) {
           const file = files[path];
           return send(200, await readFile(new URL('./public/' + file, import.meta.url)), types[file.split('.').pop()]);

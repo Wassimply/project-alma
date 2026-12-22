@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { pipes } from '../lib/pipes.js';
+import { pipes, survey } from '../lib/pipes.js';
+import { recorderParts, recorderAnchors } from '../public/unit.js';
 
 const read = name=>readFileSync(new URL('../docs/'+name,import.meta.url));
 const model = read('recorder.glb'), html = read('index.html').toString();
@@ -36,9 +37,28 @@ test('standalone page bundles the checked-in model, drawing and lab results',()=
   assert.ok(html.includes(model.toString('base64')));
   assert.ok(html.includes(svg.toString('base64')));
   assert.ok(html.includes(JSON.stringify(pipes)));
+  assert.ok(html.includes(JSON.stringify(survey)));
+  assert.ok(html.includes(read('survey.jpg').toString('base64')));
   const overview=html.split('function overview()')[1].split('function startMap()')[0];
   assert.ok(overview.includes('href="#recorder-3d"'));
   assert.ok(overview.indexOf('href="#recorder-3d"')<overview.indexOf('id="map"'));
   assert.ok(html.includes('03_pipe_transfer.ipynb'));
   assert.deepEqual(pipes.tests.map(r=>r.false_alarms),[1,7,8]);
+});
+
+test('the recorder in the 3D survey has finite geometry close to its stated size',()=>{
+  const parts=recorderParts();
+  assert.equal(new Set(parts.map(p=>p.name)).size,9);
+  const size=name=>{
+    const {data}=parts.find(p=>p.name===name).solid;
+    return [0,1,2].map(axis=>{let low=Infinity,high=-Infinity;for(let i=axis;i<data.length;i+=12){low=Math.min(low,data[i]);high=Math.max(high,data[i]);}return high-low;});
+  };
+  for(const {name,solid} of parts){
+    assert.ok(solid.data.length>0&&solid.data.length%36===0,name);
+    assert.ok(solid.data.every(Number.isFinite),name);
+  }
+  // Metres. The boards in the kit are about 65 mm long and the phone about 150 mm.
+  assert.ok(Math.abs(size('pi')[0]-.065)<.012||Math.abs(size('pi')[2]-.065)<.012,String(size('pi')));
+  assert.ok(Math.max(...size('phone'))>.13&&Math.max(...size('phone'))<.17);
+  for(const name of ['probe','lid','converter','pi','battery','phone'])assert.ok(recorderAnchors[name].every(Number.isFinite));
 });

@@ -1,5 +1,6 @@
 """Offline regression tests for the published controls."""
 import json
+import re
 from pathlib import Path
 import unittest
 from evals.score import score, summary, match
@@ -46,14 +47,14 @@ class ResearchTests(unittest.TestCase):
         self.assertNotIn("Bearer ",html)
         self.assertNotIn("ALMA_KEY_FILE",html)
         self.assertNotIn("sk-proj-",html)
-        self.assertEqual(html.count("data:application/pdf;base64,"),2)
+        self.assertEqual(html.count("data:application/pdf;base64,"),4)
         self.assertEqual(html.count("data:audio/wav;base64,"),4)
         self.assertIn("creativecommons.org/licenses/by-sa/4.0/",html)
 
     def test_research_navigation(self):
         html = (ROOT/"docs/index.html").read_text()
-        for notebook in ["notebooks/01_evaluation.ipynb","notebooks/02_pumps.ipynb","notebooks/03_pipe_transfer.ipynb"]:
-            self.assertIn("blob/main/"+notebook,html)
+        for notebook in ["notebooks/01_evaluation.ipynb","notebooks/02_pumps.ipynb","notebooks/03_pipe_transfer.ipynb","notebooks/04_layout_shift.ipynb"]:
+            self.assertIn(notebook.split("/")[1],html)
             cells = json.loads((ROOT/notebook).read_text())["cells"]
             code = [c for c in cells if c["cell_type"]=="code"]
             self.assertTrue(code and all(c["execution_count"] for c in code))
@@ -61,6 +62,15 @@ class ResearchTests(unittest.TestCase):
         for folder in ["evals","results","test"]:
             self.assertIn("tree/main/"+folder,html)
             self.assertTrue((ROOT/folder).is_dir())
+
+    def test_paper_sources(self):
+        """Every reference in the paper is listed once, cited, and opens over HTTPS."""
+        text = (ROOT/"evals/paper_text.py").read_text()
+        sources = json.loads((ROOT/"evals/references.json").read_text())
+        cited = {k.strip() for group in re.findall(r"\[@([^\]]+)\]", text) for k in group.split(",")}
+        self.assertEqual(cited, set(sources))
+        self.assertTrue(all(s["url"].startswith("https://") and s["text"].endswith(".") for s in sources.values()))
+        self.assertNotRegex(text, r"(?i)\bnovel\b|\bbreakthrough\b")
 
     def test_industrial_recordings(self):
         p=pump_scores()

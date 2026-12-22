@@ -108,7 +108,7 @@ export function mountPlate(root) {
   flow.onclick=()=>{flowing=true;refresh();};
   map.onclick=()=>{flowing=false;refresh();};
   toggle.onclick=()=>{paused=!paused;refresh();};
-  canvas.onwebglcontextlost=fallback;
+  canvas.addEventListener('webglcontextlost',()=>{flowing=false;watcher.disconnect();fallback();});
   const watcher=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;refresh();});
   watcher.observe(root);refresh();
   document.fonts.load('700 32px "Geist Mono"').then(()=>{

@@ -1,0 +1,92 @@
+{
+  "data": {
+    "text": "Aghashahi M., Sela L., Banks M. K. (2022). Dataset of leak simulations in experimental testbed water distribution system, version 1. Mendeley Data.",
+    "url": "https://doi.org/10.17632/tbrnp6vrnj.1"
+  },
+  "datapaper": {
+    "text": "Aghashahi M., Sela L., Banks M. K. (2023). Benchmarking dataset for leak detection and localization in water distribution systems. Data in Brief 48, 109148.",
+    "url": "https://doi.org/10.1016/j.dib.2023.109148"
+  },
+  "worldbank": {
+    "text": "World Bank (2026). Tunisia Economic Monitor, Summer 2026. Tunisia's water challenge: from scarcity to resilience.",
+    "url": "https://documents1.worldbank.org/curated/en/099153009182613327/pdf/IDU-0f6569f5-0470-476a-9eb7-c2a4a5c688b6.pdf",
+    "label": "World Bank report"
+  },
+  "hanafi": {
+    "text": "Hanafi S., Bahrouni H., Albouchi L., Frija E., Poussin J.-C. (2021). A benchmark to analyze on-field performances: a case from an irrigation scheme in Tunisia. Journal of Agricultural Science 13(6), 58.",
+    "url": "https://doi.org/10.5539/jas.v13n6p58"
+  },
+  "grafton": {
+    "text": "Grafton R. Q. et al. (2018). The paradox of irrigation efficiency. Science 361(6404), 748–750.",
+    "url": "https://doi.org/10.1126/science.aat9314"
+  },
+  "perez": {
+    "text": "Pérez-Blanco C. D., Hrast-Essenfelder A., Perry C. (2020). Irrigation technology and water conservation: a review of the theory and evidence. Review of Environmental Economics and Policy 14(2), 216–239.",
+    "url": "https://doi.org/10.1093/reep/reaa004"
+  },
+  "hunaidi": {
+    "text": "Hunaidi O., Chu W. T. (1999). Acoustical characteristics of leak signals in plastic water distribution pipes. Applied Acoustics 58(3), 235–254.",
+    "url": "https://doi.org/10.1016/S0003-682X(99)00013-4"
+  },
+  "papastefanou": {
+    "text": "Papastefanou A. S., Joseph P. F., Brennan M. J. (2012). Experimental investigation into the characteristics of in-pipe leak noise in plastic water filled pipes. Acta Acustica united with Acustica 98(6), 847–856.",
+    "url": "https://doi.org/10.3813/AAA.918568"
+  },
+  "salmazo": {
+    "text": "Salmazo V. de A. et al. (2026). Leak localization in buried pipes using frequency-band energy features of ground surface measurements and machine learning. Acoustics 8(3), 46.",
+    "url": "https://doi.org/10.3390/acoustics8030046"
+  },
+  "iwanaga": {
+    "text": "Iwanaga M. K. (2023). Investigation of ground surface vibration to locate leaks in buried water pipes. PhD thesis, São Paulo State University.",
+    "url": "https://repositorio.unesp.br/bitstreams/955c9249-314a-4e21-8c73-a12a6a9a74cd/download",
+    "label": "repositorio.unesp.br"
+  },
+  "scussel": {
+    "text": "Scussel O. et al. (2023). Key factors that influence the frequency range of measured leak noise in buried plastic water pipes: theory and experiment. Acoustics 5(2), 490–508.",
+    "url": "https://doi.org/10.3390/acoustics5020029"
+  },
+  "butterfield": {
+    "text": "Butterfield J. D., Krynkin A., Collins R. P., Beck S. B. M. (2017). Experimental investigation into vibro-acoustic emission signal processing techniques to quantify leak flow rate in plastic water distribution pipes. Applied Acoustics 119, 146–155.",
+    "url": "https://doi.org/10.1016/j.apacoust.2017.01.002"
+  },
+  "shekofteh": {
+    "text": "Shekofteh M. R. et al. (2026). Calibrated acoustic leak signatures in pressurised plastic water pipes: a laboratory analysis. Sensors 26(14), 4325.",
+    "url": "https://doi.org/10.3390/s26144325"
+  },
+  "wu": {
+    "text": "Wu Y. et al. (2024). Advancing deep learning-based acoustic leak detection methods towards application for water distribution systems from a data-centric perspective. Water Research 261, 121999. Read with its corrigendum, Water Research 262, 122080.",
+    "url": "https://doi.org/10.1016/j.watres.2024.121999"
+  },
+  "wang": {
+    "text": "Wang C. et al. (2025). Evaluating the generalizability and transferability of acoustic leak detection models for water distribution networks. Water Research 286, 124273. Abstract only.",
+    "url": "https://doi.org/10.1016/j.watres.2025.124273"
+  },
+  "leakaudit": {
+    "text": "Kim J., Yang M. LeakAudit: a forensic validity audit of public acoustic leak-detection benchmarks for water distribution networks. Code repository, not peer reviewed. Accessed December 2026.",
+    "url": "https://github.com/jkim879/LeakAudit"
+  },
+  "kourousis": {
+    "text": "Kourousis D., Bollas K., Anastasopoulos A. (2010). Acoustic emission leak detection of buried oil pipelines, river and road crossings. 10th European Conference on Non-Destructive Testing.",
+    "url": "https://www.ndt.net/article/ecndt2010/reports/1_07_01.pdf"
+  },
+  "kamstrup": {
+    "text": "Kristensen M. A. et al. (2025). System and method for acoustic leak detection in a utility distribution system. US patent application 2025/0130134 A1.",
+    "url": "https://patents.google.com/patent/US20250130134A1/en"
+  },
+  "valve": {
+    "text": "Dupont S. H. et al. (2026). Fluid consumption meter and leak detection system. US patent 12,535,378 B2.",
+    "url": "https://patents.google.com/patent/US12535378B2/en"
+  },
+  "forcemain": {
+    "text": "Hunaidi O., Wang A. (2010). Monitoring of leakage in wastewater force mains and other pipes carrying fluid under pressure. US patent 7,810,378 B2.",
+    "url": "https://patents.google.com/patent/US7810378B2/en"
+  },
+  "mariani": {
+    "text": "Mariani S., Heinlein S., Cawley P. (2020). Compensation for temperature-dependent phase and velocity of guided wave signals in baseline subtraction for structural health monitoring. Structural Health Monitoring 19(1), 26–47. Abstract only.",
+    "url": "https://doi.org/10.1177/1475921719835155"
+  },
+  "morioka": {
+    "text": "Morioka D. (2015). Evaluating leak location methods for agricultural pipelines. Kinki Regional Agricultural Administration Office, conference report 06, in Japanese. English title translated by us.",
+    "url": "https://www.kkr.mlit.go.jp/plan/happyou/thesises/2015/pdf02/06.pdf"
+  }
+}

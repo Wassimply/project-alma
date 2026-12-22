@@ -19,3 +19,9 @@ Test whether local commissioning helps. For each held-out layout and flow, keep 
 ### Local reference detector
 
 The offsets missed most leaks. As a second exploratory follow-up, test a local detector that needs only three previously verified intact references from the same layout at other flows. For each test, measure the distance to the nearest reference. Set the alarm radius to the largest leave-one-out nearest-neighbour distance among the three references. Compare all six instruments with hydrophones alone, accelerometers alone and pressure alone using the same rule. This evaluates an intact-only commissioning scenario. It is ineligible for claims of cold-start transfer. No test record sets its own threshold.
+
+### Size of each change
+
+A third exploratory analysis measures how far the features move when one condition changes. Leak pairs share layout and demand and compare each induced leak with the intact control (32 pairs). Demand pairs compare intact controls within a layout (12 pairs). Layout pairs compare intact controls at equal demand (4 pairs). The distance is the root-mean-square difference in dB across the features. For each leak pair we also ask whether the layout pair at the same demand is larger. The 32 comparisons reuse four layout pairs, so they are not independent and we report no p-value.
+
+Two checks were added after seeing the first count. The stricter comparison sets each leak pair against a layout pair that carries the same leak (20 layout pairs including the intact ones). We also report the distance between two different leaks at the same layout and demand (48 pairs). The dataset has no repeated condition, so neither check measures the variation between identical recordings. Results are given for all sensors, for each sensor type and with the mean level of each sensor removed.

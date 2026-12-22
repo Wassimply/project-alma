@@ -19,6 +19,20 @@ We also evaluated centroids, individual instruments, gain normalization, and a p
 
 **Follow-up.** We designed two calibration strategies after seeing the initial gap. An offset based on three local intact references missed 27 of 32 leaks. Voting on separate corrections missed 28. For 15 of 40 scenarios the reference choice changed the prediction. An intact-only hydrophone detector caught 19 of 32 leaks with two false alarms. These methods get extra local information. Their performance needs replication in additional installations.
 
+**How far does each change move the sound?** We compared pairs of scenarios that differ in one respect and took the root-mean-square difference across all 54 features. The layout medians rest on only four pairs.
+
+| Sensors | Leak appears, 32 pairs | Demand changes, 12 pairs | Layout changes, 4 pairs | Layout exceeds leak | Same leak on both layouts |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| All six | 9.6 dB | 7.9 dB | 13.2 dB | 29/32 | 25/32 |
+| All six, loudness removed | 6.3 dB | 5.2 dB | 10.5 dB | 31/32 | 26/32 |
+| Hydrophones | 9.5 dB | 6.0 dB | 15.0 dB | 32/32 | 15/32 |
+| Accelerometers | 8.2 dB | 10.1 dB | 9.3 dB | 18/32 | 25/32 |
+| Pressure | 3.6 dB | 3.0 dB | 14.5 dB | 31/32 | 28/32 |
+
+The last column is a stricter check. It compares two layouts that carry the same leak. The overall direction holds, but the hydrophone result does not. No condition was recorded twice. Two different leaks in the same pipe already differ by a median of 6.6 dB, so we cannot separate the leak effect from ordinary variation between recordings.
+
+This analysis was designed after we saw the transfer gap. It motivates comparing a line with itself in the [ground survey proposal](../../output/pdf/ALMA-proposal.pdf) and the [research paper](../../output/pdf/ALMA-paper.pdf). [Notebook 04](../../notebooks/04_layout_shift.ipynb) · [Code](shift.py) · [Stored values](../../results/pipes/shift.json)
+
 [Protocol and feature definitions](PROTOCOL.md) · [All predictions by scenario and fold](../../results/pipes/scores.json) · [Tests](../../test/test_pipes.py)
 
 ## Reproduce
@@ -27,6 +41,7 @@ From the repository root, Python 3.10+ can rerun every classifier from the commi
 
 ```sh
 python3 evals/pipes/benchmark.py
+python3 evals/pipes/shift.py
 python3 -m unittest discover -s test
 ```
 

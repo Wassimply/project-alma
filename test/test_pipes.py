@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from evals.pipes import benchmark as b
+from evals.pipes import shift
 
 
 class PipeTests(unittest.TestCase):
@@ -51,6 +52,26 @@ class PipeTests(unittest.TestCase):
                         self.assertFalse({k[i] for k in train} & {k[i] for k in test})
                 covered.extend(test)
             self.assertCountEqual(covered, self.data.keys())
+
+    def test_layout_moves_the_spectra_more_than_most_leaks(self):
+        stored = json.loads(shift.OUTPUT.read_text())
+        self.assertEqual(shift.report(), stored)
+        # Recompute one leak and one layout distance without the shared helpers.
+        with b.TABLE.open() as f:
+            rows = [r for r in csv.DictReader(f) if r['noise'] != 'NN' and r['flow'] == 'ND']
+        bands = [k for k in rows[0] if k.startswith('db_')]
+        def vector(layout, state):
+            chosen = sorted((r for r in rows if r['layout'] == layout and r['state'] == state), key=lambda r: r['sensor'])
+            return [float(r[k]) for r in chosen for k in bands]
+        def rms(x, y):
+            return math.sqrt(sum((p-q)**2 for p, q in zip(x, y))/len(x))
+        self.assertEqual(len(vector('BR', 'NL')), 54)
+        self.assertAlmostEqual(rms(vector('BR', 'NL'), vector('LO', 'NL')),
+                               shift.distance(self.data, ('BR', 'ND', 'NL'), ('LO', 'ND', 'NL')))
+        self.assertAlmostEqual(rms(vector('BR', 'NL'), vector('BR', 'OL')),
+                               shift.distance(self.data, ('BR', 'ND', 'NL'), ('BR', 'ND', 'OL')))
+        self.assertEqual([stored[k]['layout_exceeds_leak'] for k in ('all', 'hydrophone', 'accelerometer', 'pressure')],
+                         [29, 32, 18, 31])
 
     def test_predictions_from_independent_neighbours(self):
         for split, hits, fp in [('layout',32,7),('demand',32,1),('both',31,8)]:

@@ -1,14 +1,31 @@
 # ALMA field recorder · design 01
 
-**An unbuilt, one-channel ground-vibration recorder.** A grower carries a phone, a Pi and a removable vertical geophone. The Pi would keep sampling even if the phone loses Wi-Fi. Use the [interactive model](https://wassimply.github.io/project-alma/#recorder) to inspect the kit and compare recording durations.
+**An unbuilt, one-channel ground-vibration recorder.** A grower carries a phone, a Pi and a removable vertical geophone. The Pi would keep sampling even if the phone loses Wi-Fi. Follow the [3D survey](https://wassimply.github.io/project-alma/#recorder-3d) to see how it would be used.
 
-![A geophone and spike laid flat beside two separate boards and a phone in an open field kit](../docs/recorder.svg)
+![Exploded view of the recorder on a tomato row, with geophone, converter, Raspberry Pi, battery and phone](../docs/recorder.jpg)
 
 [Download the 3D model](../docs/recorder.glb) · [Source geometry](build.mjs) · [Laboratory benchmark](../evals/pipes/PROTOCOL.md)
 
-## What the model shows
+## How it would be used
 
-The phone display previews a simulated trace. Orbit the model to see the connector positions and change the duration to update the sample count. This is an unpacked inventory view. The probe lies flat for transport. During measurement it must be vertical and coupled to the ground. Boards are shown separately for inspection. Leads, power bank, the final protective enclosure and internal wiring are omitted. Dimensions and connector positions are illustrative. Do not use the mesh for manufacturing.
+1. Mark the line every 1.2 m. Clear the route for other buried services.
+2. Shut the outlets with the inlet open. Read the meter and gauge. Steady flow into a closed line points to leakage or a valve that does not seal.
+3. Plant the probe at a marker and record 60 seconds **under pressure**.
+4. Shut the inlet, release the pressure and record 60 seconds **at rest**. Do not touch the probe between the two.
+5. Repeat at each marker. Subtract rest from pressure and compare every marker with the median of its own line.
+6. Dig where one marker passes the threshold. Verify the pipe before any repair.
+
+This assumes that a leak is quiet without pressure and a sound fitting is quiet without flow. An outlet valve that passes water breaks the second assumption. The [proposal](../output/pdf/ALMA-proposal.pdf) tests both on a controlled line before any farm survey.
+
+## The 3D survey
+
+The website draws the scene in the browser with its own WebGL2 code and no libraries. [unit.js](../public/unit.js) holds the recorder at true size, [scene.js](../public/scene.js) the field and laboratory rigs, and [survey.js](../public/survey.js) the simulated readings. The recorder is enlarged 2.4 times beside the line and the line is shortened, as the caption states. `docs/survey.jpg`, `docs/survey-rest.jpg` and `docs/recorder.jpg` are stills from that scene. The laboratory lamps show the stored [benchmark predictions](../results/pipes/scores.json).
+
+## Parts inventory
+
+![A geophone and spike laid flat beside two separate boards and a phone in an open field kit](../docs/recorder.svg)
+
+This drawing and the GLB are an unpacked inventory view. The probe lies flat for transport. During measurement it must be vertical and coupled to the ground. Boards are shown separately for inspection. Leads, power bank, the final protective enclosure and internal wiring are omitted. Dimensions and connector positions are illustrative. Do not use the mesh for manufacturing.
 
 | Assembly | Parts represented |
 | --- | --- |

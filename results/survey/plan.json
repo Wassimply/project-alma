@@ -1,0 +1,494 @@
+{
+  "note": "Simulated planning exercise. No soil, farm or geophone measurement is included.",
+  "assumptions": {
+    "depth": 0.45,
+    "frequency": 80,
+    "soilSpeed": 180,
+    "quality": 8,
+    "leak": 15,
+    "fitting": 14,
+    "flow": 3,
+    "pump": 15,
+    "pumpLoss": 4.5,
+    "placement": 4,
+    "repeat": 1.5,
+    "threshold": 7
+  },
+  "line_m": 24,
+  "lines_per_condition": 2000,
+  "calibration_lines": 10000,
+  "alarm_target": 0.01,
+  "spacing": [
+    {
+      "spacing": 0.6,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.058,
+        "intact_alarms": 0.007,
+        "fitting_alarms": 0.07
+      },
+      "irrigating": {
+        "threshold": 7.8,
+        "located": 0.874,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.902
+      },
+      "held": {
+        "threshold": 7.5,
+        "located": 0.968,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.012
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.043,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.054
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 2.4,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 21.2,
+        "located": 0.022,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.03
+      },
+      "irrigating": {
+        "threshold": 7.2,
+        "located": 0.658,
+        "intact_alarms": 0.009,
+        "fitting_alarms": 0.662
+      },
+      "held": {
+        "threshold": 6.9,
+        "located": 0.863,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 4.8,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 24.5,
+        "located": 0.007,
+        "intact_alarms": 0.007,
+        "fitting_alarms": 0.014
+      },
+      "irrigating": {
+        "threshold": 6.9,
+        "located": 0.398,
+        "intact_alarms": 0.005,
+        "fitting_alarms": 0.41
+      },
+      "held": {
+        "threshold": 6.4,
+        "located": 0.608,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.009
+      }
+    }
+  ],
+  "repeat": [
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 0.5,
+      "single": {
+        "threshold": 20.8,
+        "located": 0.049,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.057
+      },
+      "irrigating": {
+        "threshold": 2.5,
+        "located": 0.992,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.997
+      },
+      "held": {
+        "threshold": 2.4,
+        "located": 1,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1,
+      "single": {
+        "threshold": 20.9,
+        "located": 0.045,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.058
+      },
+      "irrigating": {
+        "threshold": 5,
+        "located": 0.958,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.959
+      },
+      "held": {
+        "threshold": 4.7,
+        "located": 0.998,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.043,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.054
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 2,
+      "single": {
+        "threshold": 21.8,
+        "located": 0.041,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.054
+      },
+      "irrigating": {
+        "threshold": 9.7,
+        "located": 0.654,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.671
+      },
+      "held": {
+        "threshold": 9.5,
+        "located": 0.881,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 3,
+      "single": {
+        "threshold": 23.4,
+        "located": 0.028,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.043
+      },
+      "irrigating": {
+        "threshold": 14.4,
+        "located": 0.351,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.362
+      },
+      "held": {
+        "threshold": 14.2,
+        "located": 0.594,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 4,
+      "single": {
+        "threshold": 25.1,
+        "located": 0.026,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.036
+      },
+      "irrigating": {
+        "threshold": 19.1,
+        "located": 0.158,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.161
+      },
+      "held": {
+        "threshold": 19,
+        "located": 0.326,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 6,
+      "single": {
+        "threshold": 29.6,
+        "located": 0.018,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.029
+      },
+      "irrigating": {
+        "threshold": 28.4,
+        "located": 0.042,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.05
+      },
+      "held": {
+        "threshold": 28.5,
+        "located": 0.093,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    }
+  ],
+  "placement": [
+    {
+      "spacing": 1.2,
+      "placement": 1,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 16.2,
+        "located": 0.135,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.137
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 2,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 17.4,
+        "located": 0.094,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.101
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.043,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.054
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 6,
+      "repeat": 1.5,
+      "single": {
+        "threshold": 26.3,
+        "located": 0.022,
+        "intact_alarms": 0.015,
+        "fitting_alarms": 0.038
+      },
+      "irrigating": {
+        "threshold": 7.4,
+        "located": 0.819,
+        "intact_alarms": 0.011,
+        "fitting_alarms": 0.838
+      },
+      "held": {
+        "threshold": 7.1,
+        "located": 0.972,
+        "intact_alarms": 0.013,
+        "fitting_alarms": 0.011
+      }
+    }
+  ],
+  "loudness": [
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "leak": -5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.064
+      },
+      "irrigating": {
+        "threshold": 7.5,
+        "located": 0.004,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.837
+      },
+      "held": {
+        "threshold": 7.2,
+        "located": 0.024,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.009
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "leak": 0,
+      "single": {
+        "threshold": 21.4,
+        "located": 0,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.064
+      },
+      "irrigating": {
+        "threshold": 7.5,
+        "located": 0.034,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.837
+      },
+      "held": {
+        "threshold": 7.2,
+        "located": 0.228,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.009
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "leak": 5,
+      "single": {
+        "threshold": 21.4,
+        "located": 0,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.064
+      },
+      "irrigating": {
+        "threshold": 7.5,
+        "located": 0.272,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.837
+      },
+      "held": {
+        "threshold": 7.2,
+        "located": 0.803,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.009
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "leak": 10,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.006,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.064
+      },
+      "irrigating": {
+        "threshold": 7.5,
+        "located": 0.836,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.837
+      },
+      "held": {
+        "threshold": 7.2,
+        "located": 0.988,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.009
+      }
+    },
+    {
+      "spacing": 1.2,
+      "placement": 4,
+      "repeat": 1.5,
+      "leak": 15,
+      "single": {
+        "threshold": 21.4,
+        "located": 0.053,
+        "intact_alarms": 0.01,
+        "fitting_alarms": 0.064
+      },
+      "irrigating": {
+        "threshold": 7.5,
+        "located": 0.99,
+        "intact_alarms": 0.008,
+        "fitting_alarms": 0.837
+      },
+      "held": {
+        "threshold": 7.2,
+        "located": 0.999,
+        "intact_alarms": 0.012,
+        "fitting_alarms": 0.009
+      }
+    }
+  ]
+}

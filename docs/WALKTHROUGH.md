@@ -1,6 +1,6 @@
 # Project ALMA walkthrough
 
-[Research agenda](RESEARCH.md) · [Project brief](https://wassimply.github.io/project-alma/#about) · [Working papers and notebooks](https://wassimply.github.io/project-alma/#papers)
+[Research agenda](RESEARCH.md) · [Project brief](https://wassimply.github.io/project-alma/#about) · [Papers](https://wassimply.github.io/project-alma/#papers) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks)
 
 ## The irrigation question
 
@@ -14,15 +14,15 @@ We’re looking for a Tunisian grower cooperative and an agronomy team to design
 
 ## Explore the simulation and studies
 
-1. Open the [standalone site](index.html) in a browser. The demo works without network access. Select **Simulation** and say that every farm reading is synthetic.
+1. Open the [standalone site](index.html) in a browser. The demo works without network access. Select **Farm simulation** and say that every farm reading is synthetic.
 2. Point out the growing gap between water use and pressure. On June 15, six hours of pumping move 720 m³. The same runtime averaged 515.4 m³ on June 6–10. That difference is worth investigating.
 3. Select B on the field map. Switch to NDVI. Its vegetation index fell from 0.74 to 0.49. Compare D, down from 0.72 to 0.55. Both deserve field checks. The previous observation dates and cloud masks are unknown.
 4. Select C and switch to soil moisture. C received 240 m³, 50% more than each neighbour. Its probe reads 39% against 32% field capacity. Ask the audience what they would inspect before adding water.
 5. Select **Read the ALMA AI report**. Show the inspection plan and the savings section. The stored English answer came from one real API call on the synthetic data. No farm photos or recordings were supplied.
-6. On **Research → Industrial pump audio**, play the two MIMII recordings before revealing the labels. This is a separate industrial test. ID 00 was the only pump identified correctly in both orders. The model raised two false alarms in four normal-only pairs. These recordings cannot establish irrigation leakage.
-7. Point to the [farm notebook](../notebooks/01_evaluation.ipynb), [pump notebook](../notebooks/02_pumps.ipynb) and [tests](../test/) in **Library**. In J01 and J02 the same rise in daily water use came from two different changes. Ask whether a meter alone can tell them apart.
+6. On **Results**, open the pump study and play the two MIMII recordings before revealing the labels. This is a separate industrial test. ID 00 was the only pump identified correctly in both orders. The model raised two false alarms in four normal-only pairs. These recordings cannot establish irrigation leakage.
+7. Point to the [farm notebook](../notebooks/01_evaluation.ipynb), [pump notebook](../notebooks/02_pumps.ipynb) and [tests](../test/) under **Notebooks**. In J01 and J02 the same rise in daily water use came from two different changes. Ask whether a meter alone can tell them apart.
 8. Open the [pipe notebook](../notebooks/03_pipe_transfer.ipynb). Under new demand the nearest-neighbour model flagged one of eight intact cases. When both layout and demand were new, it flagged all eight. The [lab test](../evals/pipes/README.md) shows why we need independent field controls.
-9. Select **Recorder** and drag the tray. Use the slider to plan 60 seconds of single-channel data, or 360 kB before headers. Show the [parts list](../hardware/README.md). The screen is simulated and the proposed geophone has yet to be built and tested.
+9. Select **3D survey** and drag the scene to turn it. Open the case, then follow the numbered steps. Under **Pressure** and **Rest**, watch the leak fall quiet while the pump noise stays. Under **Compare**, switch to **Noisy fitting** to see why the outlets are shut before recording. Finish on **Lab evidence**, where the lamps show real predictions. The recorder is unbuilt and the field readings are simulated. The [proposal](../output/pdf/ALMA-proposal.pdf) sets out how we would test them.
 10. Close on **Contribute**. Invite partners to bring paired meter records, yield measurements and permission to investigate alerts on the ground.
 
 The public site uses no API credits. Visitors can copy a prompt or open **ALMA AI** in the footer and choose **Use your own API key** for [local instructions](../README.md#use-your-own-api-key). Keep live sessions off shared presentation machines.
