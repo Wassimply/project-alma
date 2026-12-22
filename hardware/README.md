@@ -1,5 +1,7 @@
 # ALMA field recorder · design 01
 
+This is the ALMA Flow recorder for pipe leaks. It is not a groundwater instrument. The proposed groundwater kit has its own notes in [FIELD-KIT.md](FIELD-KIT.md).
+
 **An unbuilt, one-channel ground-vibration recorder.** A grower carries a phone, a Pi and a removable vertical geophone. The Pi would keep sampling even if the phone loses Wi-Fi. Follow the [3D survey](https://wassimply.github.io/project-alma/#recorder-3d) to see how it would be used.
 
 ![Exploded view of the recorder on a tomato row, with geophone, converter, Raspberry Pi, battery and phone](../docs/recorder.jpg)

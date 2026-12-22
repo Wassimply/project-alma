@@ -1,0 +1,538 @@
+{
+ "note": "Simulations made on 22 December 2026, before any experiment. Each pair of numbers runs from cautious to hopeful guesses.",
+ "no_use_below": 0.03,
+ "maps": [
+  {
+   "test": "HA",
+   "place": "South Australia",
+   "area_km": 50,
+   "wells": 6539,
+   "areas": 269,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.965,
+    1.0
+   ],
+   "useful": [
+    0.43,
+    0.89
+   ],
+   "none_said": [
+    0.66,
+    0.98
+   ]
+  },
+  {
+   "test": "HA",
+   "place": "South Australia",
+   "area_km": 100,
+   "wells": 6539,
+   "areas": 91,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.805,
+    1.0
+   ],
+   "useful": [
+    0.25,
+    0.67
+   ],
+   "none_said": [
+    0.42,
+    0.94
+   ]
+  },
+  {
+   "test": "HA",
+   "place": "South Australia",
+   "area_km": 300,
+   "wells": 6539,
+   "areas": 15,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.54,
+    0.905
+   ],
+   "useful": [
+    0.18,
+    0.5
+   ],
+   "none_said": [
+    0.315,
+    0.705
+   ]
+  },
+  {
+   "test": "HB",
+   "place": "South Australia",
+   "area_km": 50,
+   "wells": 6539,
+   "areas": 269,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.875,
+    1.0
+   ],
+   "useful": [
+    0.03,
+    0.05
+   ],
+   "none_said": [
+    0.84,
+    1.0
+   ]
+  },
+  {
+   "test": "HB",
+   "place": "South Australia",
+   "area_km": 100,
+   "wells": 6539,
+   "areas": 91,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.615,
+    1.0
+   ],
+   "useful": [
+    0.035,
+    0.03
+   ],
+   "none_said": [
+    0.605,
+    1.0
+   ]
+  },
+  {
+   "test": "HB",
+   "place": "South Australia",
+   "area_km": 300,
+   "wells": 6539,
+   "areas": 15,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.415,
+    0.905
+   ],
+   "useful": [
+    0.035,
+    0.025
+   ],
+   "none_said": [
+    0.4,
+    0.935
+   ]
+  },
+  {
+   "test": "HC",
+   "place": "California",
+   "area_km": 50,
+   "wells": 4414,
+   "areas": 80,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.515,
+    1.0
+   ],
+   "useful": [
+    0.015,
+    0.025
+   ],
+   "none_said": [
+    0.53,
+    1.0
+   ]
+  },
+  {
+   "test": "HC",
+   "place": "California",
+   "area_km": 100,
+   "wells": 4414,
+   "areas": 34,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.44,
+    0.985
+   ],
+   "useful": [
+    0.05,
+    0.045
+   ],
+   "none_said": [
+    0.44,
+    0.935
+   ]
+  },
+  {
+   "test": "HC",
+   "place": "Frome, South Australia",
+   "area_km": 50,
+   "wells": 734,
+   "areas": 46,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.332,
+    0.83
+   ],
+   "useful": [
+    0.03,
+    0.03
+   ],
+   "none_said": [
+    0.314,
+    0.814
+   ]
+  },
+  {
+   "test": "HC",
+   "place": "Frome, South Australia",
+   "area_km": 100,
+   "wells": 734,
+   "areas": 15,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.5,
+   "shows": [
+    0.274,
+    0.724
+   ],
+   "useful": [
+    0.042,
+    0.032
+   ],
+   "none_said": [
+    0.276,
+    0.724
+   ]
+  }
+ ],
+ "other": [
+  {
+   "key": "HB larger gain",
+   "wells": 6539,
+   "areas": 91,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.93,
+    1.0
+   ],
+   "useful": [
+    0.355,
+    0.97
+   ],
+   "none_said": [
+    0.605,
+    1.0
+   ]
+  },
+  {
+   "key": "HB larger gain, 300 km",
+   "wells": 6539,
+   "areas": 15,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.645,
+    1.0
+   ],
+   "useful": [
+    0.24,
+    0.745
+   ],
+   "none_said": [
+    0.4,
+    0.935
+   ]
+  },
+  {
+   "key": "HB one good in five",
+   "wells": 6539,
+   "areas": 91,
+   "before": 0.7,
+   "gain": 0.03,
+   "share_good": 0.2,
+   "shows": [
+    0.51,
+    1.0
+   ],
+   "useful": [
+    0.025,
+    0.02
+   ],
+   "none_said": [
+    0.525,
+    0.99
+   ]
+  },
+  {
+   "key": "even",
+   "wells": 200,
+   "areas": 10,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.288,
+    0.688
+   ],
+   "useful": [
+    0.086,
+    0.162
+   ],
+   "none_said": [
+    0.12,
+    0.302
+   ]
+  },
+  {
+   "key": "even",
+   "wells": 500,
+   "areas": 20,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.498,
+    0.97
+   ],
+   "useful": [
+    0.16,
+    0.348
+   ],
+   "none_said": [
+    0.204,
+    0.63
+   ]
+  },
+  {
+   "key": "even",
+   "wells": 480,
+   "areas": 40,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.596,
+    0.994
+   ],
+   "useful": [
+    0.162,
+    0.386
+   ],
+   "none_said": [
+    0.272,
+    0.68
+   ]
+  },
+  {
+   "key": "even",
+   "wells": 1000,
+   "areas": 40,
+   "before": 0.7,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.78,
+    1.0
+   ],
+   "useful": [
+    0.184,
+    0.622
+   ],
+   "none_said": [
+    0.362,
+    0.902
+   ]
+  },
+  {
+   "key": "HE exploratory",
+   "wells": 600,
+   "areas": 40,
+   "before": 0.75,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.526,
+    0.846
+   ],
+   "useful": [
+    0.122,
+    0.202
+   ],
+   "none_said": [
+    0.212,
+    0.44
+   ]
+  },
+  {
+   "key": "HE claim",
+   "wells": 1200,
+   "areas": 60,
+   "before": 0.75,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.772,
+    0.984
+   ],
+   "useful": [
+    0.166,
+    0.392
+   ],
+   "none_said": [
+    0.334,
+    0.642
+   ]
+  },
+  {
+   "key": "HE larger areas",
+   "wells": 1200,
+   "areas": 25,
+   "before": 0.75,
+   "gain": 0.05,
+   "share_good": 0.5,
+   "shows": [
+    0.542,
+    0.962
+   ],
+   "useful": [
+    0.148,
+    0.292
+   ],
+   "none_said": [
+    0.198,
+    0.514
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "pairs": 20,
+   "to_pass": 15,
+   "passes": {
+    "0.5": 0.0207,
+    "0.6": 0.1256,
+    "0.65": 0.2454,
+    "0.7": 0.4164,
+    "0.8": 0.8042
+   }
+  },
+  {
+   "pairs": 42,
+   "to_pass": 27,
+   "passes": {
+    "0.5": 0.0442,
+    "0.6": 0.3446,
+    "0.65": 0.6078,
+    "0.7": 0.836,
+    "0.8": 0.9948
+   }
+  },
+  {
+   "pairs": 76,
+   "to_pass": 46,
+   "passes": {
+    "0.5": 0.0423,
+    "0.6": 0.5125,
+    "0.65": 0.8262,
+    "0.7": 0.9707,
+    "0.8": 1.0
+   }
+  }
+ ],
+ "rejected_42": {
+  "0.5": 0.5612,
+  "0.6": 0.1225,
+  "0.65": 0.0324,
+  "0.7": 0.0051
+ },
+ "two_step": [
+  {
+   "right": 0.5,
+   "passes": 0.0532,
+   "fails_at_once": 0.5892
+  },
+  {
+   "right": 0.7,
+   "passes": 0.8329,
+   "fails_at_once": 0.0483
+  },
+  {
+   "right": 0.8,
+   "passes": 0.9937,
+   "fails_at_once": 0.0025
+  }
+ ],
+ "places": [
+  {
+   "places": 42,
+   "passes": 0.0471
+  },
+  {
+   "places": 14,
+   "passes": 0.0658
+  },
+  {
+   "places": 7,
+   "passes": 0.0935
+  }
+ ],
+ "experts": {
+  "pairs": 155,
+  "ai_right": 0.75,
+  "experts_right": 0.6,
+  "shows": 0.772
+ },
+ "depth": [
+  {
+   "boreholes": 10,
+   "passes": {
+    "0.15": 0.8156,
+    "0.2": 0.4905,
+    "0.3": 0.1413
+   }
+  },
+  {
+   "boreholes": 20,
+   "passes": {
+    "0.15": 0.8897,
+    "0.2": 0.4974,
+    "0.3": 0.0702
+   }
+  }
+ ],
+ "sealed_60": [
+  {
+   "failing": 0.5,
+   "shows": 0.8095
+  },
+  {
+   "failing": 0.3,
+   "shows": 0.7392
+  },
+  {
+   "failing": 0.2,
+   "shows": 0.6342
+  }
+ ]
+}

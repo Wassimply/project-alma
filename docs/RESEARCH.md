@@ -1,12 +1,28 @@
 # Project ALMA research agenda
 
+**Can multimodal AI combining satellite observations, geological information, geospatial features and locally acquired geophysical signals improve the identification of potential groundwater resources compared with existing approaches?**
+
+That is the main question. It is a hypothesis, and it could be wrong. The plan splits it into experiments that can each fail on their own.
+
+## Groundwater
+
+| Experiment | What it adds | Main comparison | State |
+| --- | --- | --- | --- |
+| A | Satellites, terrain and climate | The best simple rule, such as position, rainfall or elevation alone | Not started |
+| B, main result | Mapped rock and faults | The layers from A | Not started |
+| C | Airborne electromagnetic surveys | Everything in B | Not started |
+| D | An affordable ground sensor | Luck, and the crew's own guesses | Not started |
+| E | Multimodal AI | Gradient boosting with the same information | Not started |
+
+The full plan is in [research/](../research/README.md): the [proposal](../research/PROPOSAL.md), the [evaluation rules](../research/EVALUATION.md), the [datasets](../research/DATASETS.md), the [ground sensing review](../research/SENSING.md), the [literature](../research/LITERATURE.md) and the [roadmap](../research/ROADMAP.md). The [working paper](../output/pdf/ALMA-groundwater.pdf) reports the two planning checks made so far. A hydrogeologist has to review the rules before the first map is scored.
+
+## ALMA Flow: irrigation and leaks
+
 **Can a grower reduce irrigation water use without an unacceptable loss of marketable yield?**
 
-Project ALMA is an open research initiative for water security in the Middle East and North Africa. Our first proposed field study concerns drip-irrigated tomatoes in northern Tunisia. We study a specific decision a grower faces when readings disagree. Which measurement or inspection would reduce uncertainty enough to justify changing the irrigation schedule?
+This earlier work continues as one part of the project. Its first proposed field study concerns drip-irrigated tomatoes in northern Tunisia. No farms have enrolled. We have no estimate of water savings, yield effects or regional water availability.
 
-The project has published code, benchmark results and a proposed field protocol. No farms have enrolled. We have no estimate of water savings, yield effects or regional water availability.
-
-## Evidence to date
+### Evidence to date
 
 | Question | Current evidence | What remains unresolved |
 | --- | --- | --- |
@@ -17,17 +33,17 @@ The project has published code, benchmark results and a proposed field protocol.
 
 The [saved farm report](../results/narrative-review.md) uses a different prompt. Its qualitative review is separate from the scored cases. The technical report covers the two language model evaluations. The [pipe notebook](../notebooks/03_pipe_transfer.ipynb) documents the independent classifier study.
 
-## Proposed experiments
+### Proposed experiments
 
 These are proposals for discussion. Each needs local partners, permissions and a protocol agreed before data collection.
 
-### 1. Verify an inspection priority
+#### 1. Verify an inspection priority
 
 Pair cloud-screened satellite observations with meter history, geolocated plot boundaries and soil measurements close in time. Record acquisition times and the share of each plot covered by usable pixels. Flag mixed pixels and missing coverage. The current Jendouba example supplies simulated indices only.
 
 Compare a meter-only rule with the same rule plus field measurements, then add satellite information. Ask an agronomist who has not seen the rankings to adjudicate each inspection. Include plots that received no alert. At a fixed inspection budget, compare verified faults found and faults missed on farms excluded from development.
 
-### 2. Test ground vibration sensing
+#### 2. Test ground vibration sensing
 
 **[Read the paper](../output/pdf/ALMA-paper.pdf)**, [the full proposal](../output/pdf/ALMA-proposal.pdf) or [walk through it in 3D](https://wassimply.github.io/project-alma/#recorder-3d).
 
@@ -42,7 +58,7 @@ The work has four stages with limits fixed in advance.
 
 With the outlets shut, a meter can already show that a line is losing water. It cannot show where. The survey has to add the position, and we compare it with a single recording made during irrigation. The industrial pump clips and laboratory pipe traces cannot validate this instrument.
 
-### 3. Measure the effect of acting on an alert
+#### 3. Measure the effect of acting on an alert
 
 The [proposed field protocol](../output/pdf/ALMA-trial.pdf) pairs independent irrigation units and randomizes the offer of human-reviewed alerts within each pair. Both groups receive the same measurement visits. Growers decide what to do.
 

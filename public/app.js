@@ -3,13 +3,17 @@ import { setMark } from './mark.js';
 import { mountHero } from './hero.js';
 import { mountFindings } from './findings.js';
 import { landingCopy } from './landingcopy.js';
-import { landingPage, paperFeature, bookList, resultLedger, paperCitation, bookFiles, colabLink } from './landing.js';
+import { landingPage, paperFeature, bookList, resultLedger, paperCitation, bookFiles, groundBooks, colabLink } from './landing.js';
 import { notebookPage, mountNotebook } from './notebook.js';
 import { movementFigure, planFigure, spectrumFigure, alarmMatrix, evidenceView } from './figures.js';
 import { mountPlate } from './plate.js';
 import { researchCopy } from './research.js';
 import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
+import { groundCopy } from './groundcopy.js';
+import { groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
+import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
+import { mountKit } from './kitview.js';
 
 const $ = s => document.querySelector(s);
 const icons = {
@@ -37,16 +41,21 @@ const icons = {
 };
 const icon = (name,size=18) => `<svg class="icon ${name}" aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[name]}"/></svg>`;
 const demo=globalThis.almaDemo;
-const {farm, history:days, stats:s, configured, model, sections, sample, scores, pumps, pipes, survey} = demo ?? await fetch('/api/farm').then(r=>r.json());
-const last=days.at(-1), pages=['research','papers','notebooks','recorder','overview','about'];
-const wordsFor=code=>({...translate(code),...researchCopy(code),land:landingCopy[['en','fr','ar'].indexOf(code)]});
+const {farm, history:days, stats:s, configured, model, sections, sample, scores, pumps, pipes, survey, ground} = demo ?? await fetch('/api/farm').then(r=>r.json());
+const last=days.at(-1), pages=['research','earth','sense','flow','open'];
+const wordsFor=code=>{
+  const i=['en','fr','ar'].indexOf(code),g=groundCopy[i],land=landingCopy[i];
+  return {...translate(code),...researchCopy(code),ground:g,land:{...land,books:{...land.books,...g.books}}};
+};
 let lang='en', t=wordsFor(lang), zone='C', layer='moisture', focus='', note='', attachments=[], result=null, pending=false;
 const num = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{maximumFractionDigits:2}).format(n);
+const dec = n=> new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n);
 const date = ()=>new Date(farm.date+'T12:00:00Z').toLocaleDateString(lang==='ar'?'ar-TN':lang==='fr'?'fr-FR':'en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
 const status = z=>`<span class="badge ${z.flag}"><i></i>${t[z.flag]}</span>`;
-const diff = n=>`${n>0?'+':'−'}${num(Math.abs(n).toFixed(1))}%`;
+const percentMark = ()=>lang==='fr'?'\u00a0%':'%';
+const diff = n=>`${n>0?'+':'−'}${num(Math.abs(n).toFixed(1))}${percentMark()}`;
 const sim = ()=>`<span class="badge sim"><i></i>${t.sim}</span>`;
-const values = z=>({moisture:z.soil_moisture_percent+'%',veg:num(z.ndvi_current),leaf:num(z.ndmi),water:z.daily_water_m3+' m³'});
+const values = z=>({moisture:z.soil_moisture_percent+percentMark(),veg:num(z.ndvi_current),leaf:num(z.ndmi),water:z.daily_water_m3+' m³'});
 function trend() {
   const x = i=>35+i*41.5;
   const y = d=>182-(d.water_m3-480)*.58;
@@ -92,7 +101,7 @@ function manifesto(){
     <p class="lead">${t.belief[0]}</p>
     ${t.belief.slice(1).map((s,i)=>`<div class="principle"><code>0${i+1}</code><p>${s}</p></div>`).join('')}
     <div class="line"><a class="primary" href="#contribute">${t.contribute}${icon('arrow')}</a>
-    <a class="secondary" href="#research">${t.research}</a></div></article>`;
+    <a class="secondary" href="#flow/results">${t.research}</a></div></article>`;
 }
 function kitPage(){
   const w=t.tour,tool=(attrs,label,text)=>`<button type="button" ${attrs} aria-label="${label}" title="${label}">${text}</button>`;
@@ -154,7 +163,7 @@ function pipeStudy(){
     <tbody>${pipes.tests.map((r,i)=>`<tr><th scope="row">${t.holdouts[i]}</th>
       <td><bdi>${r.detected}/${r.leaks}</bdi></td>
       <td><bdi>${r.false_alarms}/${r.controls}</bdi></td>
-      <td><bdi>${num(100*r.balanced_accuracy)}%</bdi></td></tr>`).join('')}</tbody></table>
+      <td><bdi>${num(100*r.balanced_accuracy)}${percentMark()}</bdi></td></tr>`).join('')}</tbody></table>
     <p class="fine">${t.pipeNote}</p>
     <h3>${t.tour.matrixTitle}</h3><div id="matrix"></div>
     <h3>${t.tour.moveTitle}</h3><p>${t.tour.moveText([pipes.movement.layout_exceeds_leak,pipes.movement.comparisons])}</p>${movementFigure(t.tour,pipes.movement,num)}
@@ -200,7 +209,7 @@ function syntheticStudy(){
 }
 function research(index){
   return `<article class="research studies">
-    <h1>${t.studyTitles[index]}</h1><p class="study-status"><a class="textLink" href="#research">${t.land.allResults}</a></p>
+    <h1>${t.studyTitles[index]}</h1><p class="study-status"><a class="textLink" href="#flow/results">${t.land.allResults}</a></p>
     <div class="study-nav">${studies.map((key,i)=>`<a href="#research/${key}" ${i===index?'aria-current="page"':''}>${t.studyTitles[i]}</a>`).join('')}</div>
     ${[pipeStudy,pumpStudy,syntheticStudy][index]()}
     ${index?`<details class="setup"><summary>${t.modelInfo}</summary><p><code dir="ltr">gpt-6.3-astra</code> · ${index===1?'MIMII P01–P12':'J01–J13'}</p><p>${t.modelDetails}</p></details>`:''}
@@ -210,28 +219,29 @@ function research(index){
   </article>`;
 }
 function papers(){
-  const w=t.land;
+  const w=t.land,g=t.ground;
   return `<article class="research library">
-    <h1>${w.papers}</h1>${paperFeature(w,{icon,paper,cover:paperCover})}
+    <h1>${g.papersTitle}</h1>${workingPaper(g,scene())}
+    <div class="group-head"><h2>${g.flowPapers}</h2><p>${g.flowPapersText}</p></div>${paperFeature(w,{icon,paper,cover:paperCover})}
     <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
       <div>${[['proposal','Research proposal','Four stages to test the survey, with a stopping rule at each'],['evaluation','Technical report','Testing irrigation reasoning across records, charts and sound'],['trial','Proposed field protocol','Measuring irrigation savings while preserving tomato yield']].map(([key,kind,title])=>
         `<a class="paper" dir="ltr" lang="en" ${paper(key)}><span><small>${kind} · PDF</small>${title}</span>${icon('export',22)}</a>`).join('')}</div>
     </section>
-    <section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon)}</div></section>
+    <section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon,[...groundBooks,'shift','pipes','pumps','controls'])}</div></section>
   </article>`;
 }
 
 function contribute(){
-  return `<article class="research">
-    <div class="eyebrow">Project ALMA &nbsp; / &nbsp; ${t.lab}</div>
-    <h1>${t.join}</h1><p class="lead">${t.invite}</p>
+  const g=t.ground,all=[...g.topics,...t.topics];
+  return `<article class="research ground-page">
+    <h1>${g.joinTitle}</h1><p class="lead">${g.joinDeck}</p>${needsList(g)}
     <div class="line"><a class="primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t.guidelines}${icon('out',16)}</a>
     <a class="secondary" href="${repo}/issues/new?template=research.md" target="_blank" rel="noopener">${t.proposalLink}${icon('out',16)}</a></div>
     <section class="case-study trial">
-      <div class="topics">${t.topics.map((v,i)=>`<button type="button" data-topic="${i}" aria-pressed="${i===0}"><code>0${i+1}</code>${v}${icon('arrow')}</button>`).join('')}</div>
+      <div class="topics">${all.map((v,i)=>`${i===0||i===g.topics.length?`<h2>${g.topicGroups[i?1:0]}</h2>`:''}<button type="button" data-topic="${i}" aria-pressed="${i===0}">${v}${icon('arrow')}</button>`).join('')}</div>
       <div class="proposal"><h2 id="topic"></h2><p id="idea"></p>
         <form id="draft"><label>${t.form}<textarea id="question" maxlength="1800" rows="3"></textarea></label>
-        <p class="fine">${t.policy}</p>
+        <p class="fine">${g.privacy}</p>
         <button class="primary" type="submit">${icon('export',16)}${t.file}</button></form>
       </div>
     </section>
@@ -248,10 +258,11 @@ function startPipes(){
 }
 let topic=0, draft='';
 function startDraft(){
+  const topics=[...t.ground.topics,...t.topics],ideas=[...t.ground.ideas,...t.ideas];
   const select=i=>{
     topic=i;
-    $('#topic').textContent=t.topics[i];
-    $('#idea').textContent=t.ideas[i];
+    $('#topic').textContent=topics[i];
+    $('#idea').textContent=ideas[i];
     for(const el of document.querySelectorAll('[data-topic]'))el.setAttribute('aria-pressed',String(Number(el.dataset.topic)===i));
   };
   for(const el of document.querySelectorAll('[data-topic]'))el.onclick=()=>select(Number(el.dataset.topic));
@@ -259,13 +270,16 @@ function startDraft(){
   $('#question').oninput=e=>draft=e.target.value;
   $('#draft').onsubmit=e=>{
     e.preventDefault();
-    download([`# ALMA / ${t.topics[topic]}`,t.ideas[topic],`## ${t.form}`,draft,...t.prompts.map(s=>'## '+s+'\n\n'),t.policy,repo+'/issues'].join('\n\n'),'ALMA-proposal.md');
+    download([`# ALMA / ${topics[topic]}`,ideas[topic],`## ${t.form}`,draft,...t.prompts.map(s=>'## '+s+'\n\n'),t.ground.privacy,repo+'/issues'].join('\n\n'),'ALMA-proposal.md');
   };
 }
 
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
-function home(){
+// What the groundwater pages need from this file.
+const groundArt={valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
+const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
+function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
 }
 function results(){
@@ -277,10 +291,11 @@ function results(){
     <h2>${w.details}</h2><div class="index-list">${studies.map((id,i)=>`<a href="#research/${id}"><h3>${t.studyTitles[i]}${icon('arrow',20)}</h3><p>${t.studyNotes[i]}</p></a>`).join('')}</div>
     <div class="between line"><button id="download-scores" class="secondary">${t.scores}${icon('export',16)}</button><a class="primary" href="#notebooks">${w.notebooks}${icon('arrow')}</a></div></article>`;
 }
+const groupedBooks=()=>[groundBooks,undefined].map((keys,i)=>`<h2 class="book-group">${t.ground.bookGroups[i]}</h2>${bookList(t.land,icon,keys)}`).join('');
 let bookCache={};
 function notebooksPage(key){
   const w=t.land;
-  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${w.booksTitle}</h1><p class="lead">${w.booksText}</p>${bookList(w,icon)}
+  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p>${groupedBooks()}
     <section class="research-row"><h2>${t.replication}</h2><div><p>${t.reproduceNote}</p><div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
       ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div></div></section></article>`;
   return `<div id="book" aria-busy="true"></div>`;
@@ -340,9 +355,9 @@ function overview() {
     <section class="card balance">
       <div class="between card-head"><h2>${t.balance}</h2>${icon('leaf',22)}</div>
       <div class="metrics"><div><span class="key">${t.demand}</span><h3>${num(s.etc)} <small>${t.day}</small></h3></div>
-      <div><span class="key">${t.rain}</span><h3><bdi>${farm.weather.forecast_rain_48h_mm} mm</bdi> <small>· ${farm.weather.rain_probability_percent}% ${t.possible}</small></h3></div></div>
+      <div><span class="key">${t.rain}</span><h3><bdi>${farm.weather.forecast_rain_48h_mm} mm</bdi> <small>· ${farm.weather.rain_probability_percent}${percentMark()} ${t.possible}</small></h3></div></div>
       <p>${t.rainNote}</p>
-      <details><summary>${t.detail}</summary><p><bdi>ET₀ × Kc = 5.8 × 1.1 = ${s.etc} mm → ${s.volume} m³</bdi></p><p>${t.formula}</p><p>${t.flow}</p></details>
+      <details><summary>${t.detail}</summary><p><bdi>ET₀ × Kc = ${num(5.8)} × ${num(1.1)} = ${num(s.etc)} mm → ${num(s.volume)} m³</bdi></p><p>${t.formula}</p><p>${t.flow}</p></details>
       <a href="#assistant" class="primary investigate">${icon('spark')} ${t.view}${icon('arrow')}</a>
     </section>
   </div>`;
@@ -422,7 +437,7 @@ function brief() {
     <p class="lead">${t.pitch}</p>
     <section class="research-row"><h2>${t.verification}</h2>
       <div><p>${t.present}</p><p>${t.limits}</p>
-        <a class="textLink" href="#research">${t.cases}${icon('arrow')}</a></div>
+        <a class="textLink" href="#flow/results">${t.cases}${icon('arrow')}</a></div>
     </section>
     <section class="research-row"><h2>${t.pipeline}</h2>
       <div>${t.plans.map((plan,i)=>`<div class="plan"><code dir="ltr">0${i+1}</code><p>${plan}</p></div>`).join('')}
@@ -439,7 +454,7 @@ function brief() {
       <a class="secondary" href="#papers">${t.libraryTitle}</a></div></div>
     </section>
     <section class="research-row"><h2>${t.nameNote}</h2>
-      <div><p>${t.why}</p><div class="line"><a class="textLink" href="#manifesto">${t.manifesto}${icon('arrow')}</a></div></div>
+      <div><p>${t.why}</p><div class="line"><a class="textLink" href="#manifesto/flow">${t.manifesto}${icon('arrow')}</a></div></div>
     </section>
   </article>`;
 }
@@ -568,19 +583,21 @@ function startAssistant() {
   };
 }
 let disposePlate;
+// Old links keep working. Pages about pipes, pumps and farms sit under Flow.
+const openRoutes=['papers','notebooks','manifesto','contribute'],flowRoutes=['recorder','overview','assistant','analysis','about'];
 function render(){
   disposePlate?.();disposePlate=null;
-  const showModel=location.hash==='#recorder-3d';
+  const g=t.ground,showModel=location.hash==='#recorder-3d';
   const [route,study]=showModel?['recorder']:location.hash.slice(1).split('/');
-  const page=[...pages,'manifesto','assistant','analysis','home','contribute'].includes(route)?route:'home';
-  const index=Math.max(0,studies.indexOf(study)),overall=page==='research'&&!studies.includes(study);
-  const names={research:t.land.results,papers:t.land.papers,notebooks:t.land.notebooks,recorder:t.land.survey,overview:t.land.farm,about:t.about};
-  const titles={home:t.land.headline,...names,...(overall?{}:{research:t.studyTitles[index]}),analysis:t.sample};
-  if(page==='notebooks'&&Object.hasOwn(bookFiles,study))titles.notebooks=t.land.books[study][0];
-  document.title='Project ALMA — '+(titles[page]??t[page]);
+  const page=[...pages,...openRoutes,...flowRoutes].includes(route)?route:'home';
+  const index=Math.max(0,studies.indexOf(study)),oldStudy=page==='research'&&studies.includes(study),ledger=page==='flow'&&study==='results',oldManifesto=page==='manifesto'&&study==='flow';
+  const inFlow=page==='flow'||flowRoutes.includes(page)||oldStudy||oldManifesto,section=inFlow?'flow':openRoutes.includes(page)?'open':page;
+  const titles={home:g.title,research:oldStudy?t.studyTitles[index]:g.researchTitle,earth:g.earthTitle,sense:g.senseTitle,flow:ledger?t.land.ledgerTitle:g.flowName,open:g.openTitle,
+    papers:g.papersTitle,notebooks:Object.hasOwn(bookFiles,study)?t.land.books[study][0]:t.land.notebooks,manifesto:g.manifestoTitle,contribute:g.joinTitle,recorder:t.land.survey,overview:t.land.farm,about:t.about,analysis:t.sample};
+  document.title='Project ALMA — '+String(titles[page]??t[page]).replace(/<[^>]+>/g,'');
   document.documentElement.lang=lang;
   document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-  $('#nav').innerHTML=pages.map(p=>`<a href="#${p==='recorder'?'recorder-3d':p}" ${p===page?'aria-current="page"':''}>${names[p]}</a>`).join('');
+  $('#nav').innerHTML=pages.map(p=>`<a href="#${p}" ${p===section?`aria-current="${p===page&&!study?'page':'true'}"`:''}>${g.nav[p]}</a>`).join('');
   $('#globe').innerHTML=icon('globe',17);
   const exporting=['overview','assistant','analysis'].includes(page);
   $('#launch').hidden=exporting;
@@ -589,27 +606,40 @@ function render(){
   $('#export').hidden=!exporting;
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
-  $('#foot').textContent=exporting?t.demo:t.edition;
-  $('#footer-links').innerHTML=`<a href="#manifesto">${t.manifesto}</a><a href="#assistant">ALMA AI</a><a href="#contribute">${t.contribute}</a><a href="${repo}" target="_blank" rel="noopener">GitHub${icon('out',16)}</a>`;
-  $('#main').innerHTML=({home,overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>overall?results():research(index),papers,manifesto,notebooks:()=>notebooksPage(study)})[page]();
-  if(page==='home'){
+  $('#foot').textContent=exporting?t.demo:g.footer;
+  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a><a href="${repo}" target="_blank" rel="noopener">GitHub${icon('out',16)}</a>`;
+  const active=ledger||oldStudy?'results':page;
+  $('#main').innerHTML=(inFlow?flowBar(g,active):'')+({home:()=>groundHomePage(g,scene()),flow:()=>ledger?results():flowHome(),earth:()=>earthPage(g,scene()),sense:()=>sensePage(g,scene()),
+    open:()=>openPage(g,scene(),bookList(t.land,icon,groundBooks)),overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>oldStudy?research(index):experimentsPage(g,scene()),
+    papers,manifesto:()=>oldManifesto?manifesto():principlesPage(g,scene()),notebooks:()=>notebooksPage(study)})[page]();
+  mountPairs($('#main'),g,num);
+  if(page==='home')disposePlate=mountGroundHero($('.lead'),g);
+  if(page==='flow'&&!ledger){
     const stopHero=mountHero($('.lead'),t.land,t.tour,lang==='ar',num),stopPlate=mountPlate($('.plate'));
     disposePlate=()=>{stopHero();stopPlate();};
   }
-  if(page==='home'||overall)mountFindings($('#main'),t.land,pipes,survey,num);
+  if(page==='flow')mountFindings($('#main'),t.land,pipes,survey,num);
+  if(page==='earth'||page==='sense'){
+    const stops=[mountGroundExplorer($('#main'),g,page)];
+    if(page==='sense')stops.push(mountKit($('.kit'),g,lang==='ar'));
+    disposePlate=()=>stops.forEach(stop=>stop());
+  }
   if(page==='notebooks'&&$('#book'))openBook(study);
-  if($('#cite'))$('#cite').onclick=async()=>{try{await navigator.clipboard.writeText(paperCitation);toast(t.land.cited);}catch{download(paperCitation,'zoghlami2026.bib');}};
+  const citing=(button,text,name)=>{if(button)button.onclick=async()=>{try{await navigator.clipboard.writeText(text);toast(t.land.cited);}catch{download(text,name);}};};
+  citing($('#cite'),paperCitation,'zoghlami2026.bib');citing($('#cite-ground'),groundCitation,'zoghlami2026wells.bib');
   if(page==='recorder')disposePlate=mountTour($('.fieldwork'),t,pipes,lang==='ar',num);
-  if(page==='research'&&!overall&&index===0)startPipes();
-  if(page==='research')$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
+  if(oldStudy&&index===0)startPipes();
+  if($('#download-scores'))$('#download-scores').onclick=()=>download(JSON.stringify({synthetic:scores,mimii:pumps,pipes},null,2),'ALMA-scores.json');
   if(page==='contribute')startDraft();
   if(page==='analysis')showResult(sample,$('#saved'));
   if(page==='overview')startMap();
   if(page==='assistant')startAssistant();
 }
+// #research/intelligence and #sense/kit open the page at that part.
+const jumpTo=()=>{const part=location.hash.slice(1).split('/')[1],target=part&&/^(research|sense)\//.test(location.hash.slice(1))&&document.getElementById(part);if(!target)return false;target.scrollIntoView();target.tabIndex=-1;target.focus({preventScroll:true});return true;};
 $('.brand').onpointerenter=()=>{if(!$('.lead')){setMark(0);setTimeout(()=>setMark(1),420);}};
 $('#export').onclick=()=>download(reportText(location.hash==='#analysis'?sample:result),`ALMA-${farm.farm_id}-${lang}.md`);
 $('#language').onchange=e=>{lang=e.target.value;t=wordsFor(lang);render();};
 const focusPage=()=>{const h=$('#main h1')??$('#main');h.tabIndex=-1;h.focus({preventScroll:true});};
-window.onhashchange=()=>{render();window.scrollTo(0,0);focusPage();};
-render();
+window.onhashchange=()=>{render();if(!jumpTo()){window.scrollTo(0,0);focusPage();}};
+render();jumpTo();

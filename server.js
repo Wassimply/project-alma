@@ -10,11 +10,19 @@ import { sessionKey } from './lib/session.js';
 import sample from './data/astra-sample.json' with { type: 'json' };
 import pumps from './results/pumps/baseline/scores.json' with { type: 'json' };
 import scores from './results/baseline/scores.json' with { type: 'json' };
+import position from './results/groundwater/position.json' with { type: 'json' };
+import strength from './results/groundwater/strength.json' with { type: 'json' };
 
 const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/copy.js':'copy.js', '/styles.css':'styles.css', '/mark.svg':'mark.svg' };
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
-for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark'])files[`/${name}.js`]=name+'.js';
+for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark','ground','groundmaps','groundcopy','groundpages','groundtour','fieldkit','kitview'])files[`/${name}.js`]=name+'.js';
 const resources = {
+  '/valley.jpg':['docs/valley.jpg','image/jpeg'],
+  '/field-kit.jpg':['docs/field-kit.jpg','image/jpeg'],
+  '/field-kit.glb':['docs/field-kit.glb','model/gltf-binary'],
+  '/groundwater-paper.jpg':['docs/groundwater-paper.jpg','image/jpeg'],
+  '/groundwater.pdf':['output/pdf/ALMA-groundwater.pdf','application/pdf'],
+  '/groundwater-proposal.pdf':['output/pdf/ALMA-groundwater-proposal.pdf','application/pdf'],
   '/recorder.svg':['docs/recorder.svg','image/svg+xml'],
   '/paper.jpg':['docs/paper.jpg','image/jpeg'],
   '/paper.pdf':['output/pdf/ALMA-paper.pdf','application/pdf'],
@@ -72,7 +80,7 @@ export function serve(key = '', run = investigate) {
           }
           return send(200,bytes,mime);
         }
-        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, survey, configured });
+        if (path === '/api/farm') return send(200, { farm, history, stats, model, sections, sample, scores, pumps, pipes, survey, ground:{position,strength}, configured });
         const book=/^\/notebooks\/(\w+)\.json$/.exec(path)?.[1];
         if (book && Object.hasOwn(notebooks,book)) return send(200, notebooks[book]);
         if (Object.hasOwn(files,path)) {

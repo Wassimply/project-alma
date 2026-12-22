@@ -1,0 +1,112 @@
+{
+ "source": "WaterConnect, Government of South Australia, CC BY. Arid zone, 26 to 32 S and 129 to 141 E.",
+ "counted": "22 December 2026",
+ "water_wells": 16497,
+ "wells": 6539,
+ "dry": 240,
+ "median_flow": 0.63,
+ "splits": [
+  {
+   "block_km": 0,
+   "auc": 0.7858,
+   "nearest_km": 1.0
+  },
+  {
+   "block_km": 50,
+   "auc": 0.7085,
+   "nearest_km": 14.7
+  },
+  {
+   "block_km": 100,
+   "auc": 0.6911,
+   "nearest_km": 23.7
+  },
+  {
+   "block_km": 300,
+   "auc": 0.6535,
+   "nearest_km": 61.6
+  }
+ ],
+ "later": {
+  "trained": 3404,
+  "tested": 1798,
+  "auc": 0.628
+ },
+ "thresholds": [
+  {
+   "at_least": 0.2,
+   "share": 0.785,
+   "auc": [
+    0.779,
+    0.6912,
+    0.6797,
+    0.6356
+   ],
+   "later": 0.5768
+  },
+  {
+   "at_least": 0.5,
+   "share": 0.6019,
+   "auc": [
+    0.7781,
+    0.6918,
+    0.6708,
+    0.6391
+   ],
+   "later": 0.5912
+  },
+  {
+   "at_least": 1,
+   "share": 0.4251,
+   "auc": [
+    0.7914,
+    0.707,
+    0.6849,
+    0.6469
+   ],
+   "later": 0.6243
+  },
+  {
+   "at_least": 3,
+   "share": 0.1815,
+   "auc": [
+    0.7939,
+    0.6939,
+    0.66,
+    0.6287
+   ],
+   "later": 0.647
+  }
+ ],
+ "depth_alone": {
+  "wells": 6423,
+  "auc": 0.6767
+ },
+ "drilled_since": {
+  "1984": 0.4319,
+  "2014": 0.1349,
+  "2017": 0.1055
+ },
+ "likeness": [
+  {
+   "from_km": 40,
+   "to_km": 90,
+   "value": 0.4844
+  },
+  {
+   "from_km": 90,
+   "to_km": 180,
+   "value": 0.391
+  },
+  {
+   "from_km": 180,
+   "to_km": 300,
+   "value": 0.1938
+  },
+  {
+   "from_km": 300,
+   "to_km": 400,
+   "value": 0.022
+  }
+ ]
+}

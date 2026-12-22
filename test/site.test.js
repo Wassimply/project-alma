@@ -6,6 +6,9 @@ import {translate} from '../public/copy.js';
 import {researchCopy} from '../public/research.js';
 import {tourCopy} from '../public/tourcopy.js';
 import {landingCopy} from '../public/landingcopy.js';
+import {groundCopy,groundSources} from '../public/groundcopy.js';
+import {pairOdds,groundHomePage,experimentsPage,earthPage,sensePage,openPage,principlesPage} from '../public/groundpages.js';
+import {rockAt,rockColors} from '../public/groundmaps.js';
 
 const read=path=>readFileSync(new URL('../'+path,import.meta.url));
 const html=read('docs/index.html').toString();
@@ -14,7 +17,7 @@ const script=html.split('<script type="module">')[1].split('</script>')[0];
 test('the standalone module parses and bundles the current papers',()=>{
   const {status,stderr}=spawnSync(process.execPath,['--input-type=module','--check'],{input:script,encoding:'utf8'});
   assert.equal(status,0,stderr.slice(-300));
-  for(const key of ['evaluation','trial','proposal','paper']){
+  for(const key of ['groundwater','groundwater-proposal','evaluation','trial','proposal','paper']){
     assert.ok(html.includes(read('output/pdf/ALMA-'+key+'.pdf').toString('base64')),key);
   }
   assert.ok(html.includes("connect-src 'none'"));
@@ -77,4 +80,48 @@ test('numbers in the landing copy match the stored results',()=>{
     const text=JSON.stringify(copy);
     for(const n of [29,25,...located])assert.match(text,new RegExp(`(^|\\D)${n}(\\D|$)`),String(n));
   }
+});
+
+const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
+const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:2,maximumFractionDigits:2}).format(n),
+  ground:{position,strength},art:{valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
+const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
+
+test('the groundwater pages have the same words in every language',()=>{
+  const shape=v=>Array.isArray(v)?v.map(shape):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[k,shape(x)])):typeof v;
+  assert.equal(groundCopy.length,3);
+  for(const copy of groundCopy)assert.deepEqual(shape(copy),shape(groundCopy[0]));
+});
+
+test('every groundwater page fills its text and shows the stored scores',()=>{
+  ['en','fr','ar'].forEach((lang,i)=>{
+    const x=context(lang),pages=groundPages(groundCopy[i],x);
+    for(const [name,page] of Object.entries(pages))assert.doesNotMatch(page,/undefined|NaN|\[object/,lang+' '+name);
+    for(const score of [...position.splits.map(r=>r.auc),position.later.auc])assert.ok(pages.home.includes(x.dec(score)),lang+' '+score);
+    assert.match(JSON.stringify(groundCopy[i]),lang==='fr'?/6\s539/:/6,539/,lang);
+  });
+});
+
+test('claims about groundwater stay within the evidence',()=>{
+  const pages=groundPages(groundCopy[0],context('en')),all=Object.values(pages).join(' ');
+  assert.match(pages.home,/We have not mapped groundwater, built a groundwater instrument or found water/);
+  assert.match(pages.home,/Illustration\. The valley is invented/);
+  assert.match(pages.sense,/This kit does not find groundwater/);
+  assert.equal((pages.research.match(/Not started/g)??[]).length,5);
+  assert.doesNotMatch(all,/dig here|detects? (?:ground)?water|(?<!No sensor )finds water|proven|breakthrough|guarantee/i);
+  for(const copy of groundCopy)assert.doesNotMatch(JSON.stringify(copy),/Creusez ici|احفر هنا/);
+  for(const link of Object.values(groundSources).flat())assert.match(typeof link==='string'?link:link.href??'https://',/^https:\/\//);
+});
+
+test('the hidden pairs follow the written rule',()=>{
+  const odds=pairOdds(.5);
+  assert.equal(odds.reduce((a,b)=>a+b,0),100);
+  assert.deepEqual(odds,[4,40,56]);
+  for(const p of [.55,.6,.7,.8,.9])assert.equal(pairOdds(p).reduce((a,b)=>a+b,0),100);
+});
+
+test('old addresses still open the pages they used to',()=>{
+  const app=read('public/app.js').toString();
+  for(const old of ['papers','notebooks','manifesto','contribute','recorder','overview','assistant','analysis','about'])assert.match(app,new RegExp(`(openRoutes|flowRoutes)=\\[[^\\]]*'${old}'`),old);
+  assert.match(app,/studies\.includes\(study\)/);
 });

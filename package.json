@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
-  "description": "Open research on water security in MENA, irrigation decisions and acoustic sensing",
+  "description": "Open research on locating groundwater with satellites, geology, ground sensing and AI",
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {

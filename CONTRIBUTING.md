@@ -2,7 +2,14 @@
 
 Bring a testable question. [Open a research proposal](https://github.com/Wassimply/project-alma/issues/new?template=research.md) or submit a small pull request. Arabic, French and English are welcome.
 
-## Useful first contributions
+## What the groundwater work needs most
+
+- **Hydrogeologists** — set the yield, salinity and depth thresholds, and challenge the [evaluation rules](research/EVALUATION.md) before the first map is scored.
+- **Geophysicists** — check the [field methods](research/SENSING.md), and help design a hidden test at known wells.
+- **Holders of well records** — share records that include dry and salty wells, under terms you set. Open an issue that says only what kind of records you hold. Never attach records or positions to it.
+- **Engineers and data scientists** — reproduce the [planning checks](research/README.md) and try to break them.
+
+## Useful first contributions to ALMA Flow
 
 - **Agronomy** — review the [trial design](output/pdf/ALMA-trial.pdf) and describe a defensible way to choose the yield margin before recruitment.
 - **Audio** — extend the J13 negative control across noise conditions and freeze the reference detector before testing.
@@ -12,9 +19,9 @@ Bring a testable question. [Open a research proposal](https://github.com/Wassimp
 
 ## Evidence and privacy
 
-Keep raw farm locations, names, timestamps that identify people, credentials and private media out of Git and public issues. For proposed field data, start with the consent and licensing plan and a synthetic example. Keep labels separate from inference inputs. Report sample construction, hardware, units, omissions, uncertainty, baseline, failure cases and the conditions that would contradict the claim.
+Keep well and farm locations, owners’ and communities’ names, timestamps that identify people, credentials and private media out of Git and public issues. For proposed field data, start with the consent and licensing plan and a synthetic example. Keep labels separate from inference inputs. Report sample construction, hardware, units, omissions, uncertainty, baseline, failure cases and the conditions that would contradict the claim.
 
-Do not publish private model transcripts or reuse the evaluation set to estimate field accuracy. A successful intervention requires metered water and comparable yield records. The assistant has no authority to operate equipment.
+Do not publish private model transcripts or reuse the evaluation set to estimate field accuracy. Never present a map as a place to drill. A successful irrigation intervention requires metered water and comparable yield records. The assistant has no authority to operate equipment.
 
 ## Pull requests
 

@@ -1,4 +1,6 @@
-# Project ALMA walkthrough
+# ALMA Flow walkthrough
+
+This guide covers the irrigation and leak studies, which now sit under **Flow** on the site. For the groundwater question, start with the [research plan](../research/README.md).
 
 [Research agenda](RESEARCH.md) · [Project brief](https://wassimply.github.io/project-alma/#about) · [Papers](https://wassimply.github.io/project-alma/#papers) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks)
 
@@ -14,7 +16,7 @@ We’re looking for a Tunisian grower cooperative and an agronomy team to design
 
 ## Explore the simulation and studies
 
-1. Open the [standalone site](index.html) in a browser. The demo works without network access. Select **Farm simulation** and say that every farm reading is synthetic.
+1. Open the [standalone site](index.html) in a browser. The demo works without network access. Select **Flow**, then **Farm simulation**, and say that every farm reading is synthetic.
 2. Point out the growing gap between water use and pressure. On June 15, six hours of pumping move 720 m³. The same runtime averaged 515.4 m³ on June 6–10. That difference is worth investigating.
 3. Select B on the field map. Switch to NDVI. Its vegetation index fell from 0.74 to 0.49. Compare D, down from 0.72 to 0.55. Both deserve field checks. The previous observation dates and cloud masks are unknown.
 4. Select C and switch to soil moisture. C received 240 m³, 50% more than each neighbour. Its probe reads 39% against 32% field capacity. Ask the audience what they would inspect before adding water.
@@ -35,6 +37,6 @@ Compare **seasonal irrigation applied per hectare** on matched plots. Subtract A
 
 The first trial should also record missed faults and false alarms. A farmer should be able to challenge a finding, supply another measurement and see why the assessment changed.
 
-## Where the project can grow
+## Where ALMA Flow can grow
 
-The first use case is irrigation in Tunisia. Future work could address urban distribution losses, drought warnings, regional water allocation and groundwater monitoring. Groundwater assessments would require well records or other suitable independent evidence. The farm’s optical indicators alone cannot establish groundwater availability.
+The first use case of ALMA Flow is irrigation in Tunisia. Future work could address urban distribution losses, drought warnings and regional water allocation. Locating groundwater is a separate question, with its own [research plan](../research/README.md). The farm’s optical indicators cannot establish groundwater availability.

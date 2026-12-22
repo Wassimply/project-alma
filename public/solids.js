@@ -1,5 +1,6 @@
 // Small modelling kit. Metres, Y up. Every vertex: position, normal, linear colour, surface (rough, metal, kind).
-export const surfaceKind={plain:0,soil:1,screen:2,leaf:3,floor:4,tinted:5,pipe:6};
+// land, cut and wall belong to the groundwater scene. beam is a sheet of light. gear is always drawn finished.
+export const surfaceKind={plain:0,soil:1,screen:2,leaf:3,floor:4,tinted:5,pipe:6,land:7,beam:8,gear:9,cut:10,wall:11};
 export const vertexSize=12;
 const linear=hex=>[1,3,5].map(i=>(parseInt(hex.slice(i,i+2),16)/255)**2.2);
 export const paintOf=(hex,rough=.55,metal=0,kind='plain')=>[...linear(hex),rough,metal,surfaceKind[kind]];

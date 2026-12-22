@@ -12,6 +12,6 @@ title: "[Research] "
 
 ## Evidence, permission to share and privacy
 
-Use synthetic examples only. Omit credentials, exact coordinates, personal data and private recordings.
+Use synthetic examples only. Omit credentials, well or farm coordinates, personal data and private recordings.
 
 ## Reproduction steps and failure cases

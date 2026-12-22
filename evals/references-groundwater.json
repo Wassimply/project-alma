@@ -1,0 +1,119 @@
+{
+  "adeotan": {
+    "text": "Adeotan Y. S. O., Vouillamoz J.-M., Lawson F. M. A. et al. (2025). Beyond lineaments: exploring the influence of weathered layers on borehole productivity in basement rocks of Burkina Faso, West Africa. Hydrogeology Journal 33(2), 411–424.",
+    "url": "https://doi.org/10.1007/s10040-025-02876-5",
+    "read": "Full text."
+  },
+  "vouillamoz": {
+    "text": "Vouillamoz J.-M., Lawson F. M. A., Yalo N., Descloitres M. (2014). The use of magnetic resonance sounding for quantifying specific yield and transmissivity in hard rock aquifers: the example of Benin. Journal of Applied Geophysics 107, 16–24.",
+    "url": "https://dspace.uac.bj/bitstreams/562af6a9-7645-49c8-8065-b1cc0c596df1/download",
+    "label": "Copy at the University of Abomey-Calavi",
+    "read": "Full text."
+  },
+  "gomez": {
+    "text": "Gómez-Escalonilla V., Martínez-Santos P., Martín-Loeches M. (2022). Preprocessing approaches in machine-learning-based groundwater potential mapping: an application to the Koulikoro and Bamako regions, Mali. Hydrology and Earth System Sciences 26(2), 221–243.",
+    "url": "https://hess.copernicus.org/articles/26/221/2022/",
+    "read": "Full text."
+  },
+  "paye": {
+    "text": "Paye L. N., Sang J. K., Kaluli J. W., Mutua F. (2026). Spatial prediction of groundwater potential in central Liberia using a multi-model machine learning approach. Hydrology 13(12), 326.",
+    "url": "https://www.mdpi.com/2306-5338/13/12/326",
+    "read": "Full text."
+  },
+  "endalew": {
+    "text": "Endalew W. K., Tilahun S. A., Ayalew A. D., Belay A. S., Fohrer N., Zimale F. A. (2026). Machine learning-based identification of shallow groundwater potential zones for sustainable groundwater management in the Guna-Tana landscape, Ethiopia. Journal of Hydrology: Regional Studies 67, 103869.",
+    "url": "https://doi.org/10.1016/j.ejrh.2026.103869",
+    "read": "Abstract only."
+  },
+  "fatih": {
+    "text": "Fatih B. F., Moghaddam A. A., Abdullah T. O., Al-Ansari N. (2026). An integrated approach to groundwater potential–vulnerability mapping using AHP and DRASTIC. Scientific Reports 16, 18962.",
+    "url": "https://www.nature.com/articles/s41598-026-49788-2",
+    "read": "Full text."
+  },
+  "khachchabi": {
+    "text": "Khachchabi M., Tagma T., El Khalloufi F., Moustadraf J., El Hamzaoui E. H. (2026). Delineation of potential aquifer zones in the Lagnadiz area (Zaër Pluton, central Morocco) using a multi-source analysis (Sentinel-1, Sentinel-2, DEM) and a multi-criteria approach. Hydrology 13(9), 260.",
+    "url": "https://www.mdpi.com/2306-5338/13/9/260",
+    "read": "Full text."
+  },
+  "youssef": {
+    "text": "Youssef Y. M., Gemail K. S., Abdel Aziz N. A., Senosy M. M., El-Qady G., Atia H. M. (2026). Enhancing groundwater potential mapping in arid regions through integrated microwave remote sensing, statistical analysis, and geophysical-based modeling. Scientific Reports 16, 25527.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13478504/",
+    "read": "Full text."
+  },
+  "ezz": {
+    "text": "Ezz H. (2026). Integrating remote sensing and multi-criteria decision analysis for groundwater zoning in the Eastern Desert of Egypt. Scientific Reports 16, 18346.",
+    "url": "https://www.nature.com/articles/s41598-026-55824-y",
+    "read": "Full text."
+  },
+  "fildes": {
+    "text": "Fildes S. G., Clark I. F., Bruce D., Raimondo T. (2025). An ensemble model of knowledge- and data-driven geospatial methods for mapping groundwater potential in a data-scarce, semi-arid fractured rock region. Applied Water Science 15(4), 86.",
+    "url": "https://doi.org/10.1007/s13201-025-02407-3",
+    "read": "Full text."
+  },
+  "mahmud": {
+    "text": "Mahmud T. A.-S., Abdul-Salaam G., Boateng C. D. (2027, online 2026). Limits of satellite-only borehole yield prediction in crystalline basement aquifers: a spatially honest benchmark workflow from the Central Region of Ghana. Computers &amp; Geosciences 219, 106315.",
+    "url": "https://doi.org/10.1016/j.cageo.2026.106315",
+    "read": "Title only."
+  },
+  "chitsa": {
+    "text": "Chitsa G., Nkhonjera G. K., Alowo R. (2026). Optimisation of groundwater exploration through integrated geospatial and hydro-geophysical approaches in semi-arid basement aquifers of Zimbabwe. Water Supply 26(3), 135–151.",
+    "url": "https://doi.org/10.2166/ws.2026.127",
+    "read": "Abstract only."
+  },
+  "killian": {
+    "text": "Killian C. D., Knierim K. J. (2023). Machine-learning predictions of groundwater specific conductance in the Mississippi Alluvial Plain, south-central United States, with evaluation of regional geophysical aerial electromagnetic data as explanatory variables. US Geological Survey Scientific Investigations Report 2023-5099.",
+    "url": "https://pubs.usgs.gov/sir/2023/5099/sir20235099.pdf",
+    "read": "Full text."
+  },
+  "ballukraya": {
+    "text": "Ballukraya P. N., Sakthivadivel R., Baratan R. (1981). Inadequacies in the technique of resistivity method for location of waterwell sites in hard rock areas. Nordic Hydrology 12(3), 185–192.",
+    "url": "https://agris.fao.org/search/fr/records/647124443c73b155c8496de9",
+    "label": "Record in AGRIS",
+    "read": "Abstract only."
+  },
+  "koch": {
+    "text": "Koch J., Denager T., Stisen S., Greve M. H., Møller A. B., Beucher A. M. (2026). Modelling carbon and groundwater in peatlands using Alpha Earth embeddings. EGU General Assembly 2026, abstract EGU26-13089.",
+    "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-13089.html",
+    "read": "Abstract only."
+  },
+  "manvi": {
+    "text": "Manvi R., Khanna S., Mai G., Burke M., Lobell D., Ermon S. (2023). GeoLLM: extracting geospatial knowledge from large language models. arXiv 2310.06213.",
+    "url": "https://arxiv.org/abs/2310.06213",
+    "read": "Abstract only."
+  },
+  "sahebi": {
+    "text": "Sahebi H., Sui D. (2026). From PDF drilling reports to a trusted database: stage-by-stage evaluation of local language models against sensor records and engineer labels. arXiv 2612.09022.",
+    "url": "https://arxiv.org/html/2612.09022",
+    "read": "Full text."
+  },
+  "waterconnect": {
+    "text": "Government of South Australia. WaterConnect, Groundwater Data. Records fetched in December 2026. CC BY 3.0 Australia.",
+    "url": "https://www.waterconnect.sa.gov.au/Systems/GD",
+    "read": "Data used here."
+  },
+  "sageology": {
+    "text": "Department for Energy and Mining, South Australia. 100K Geology, surface geology (mesac1026). CC BY 4.0.",
+    "url": "https://catalog.sarig.sa.gov.au/dataset/mesac1026",
+    "read": "Data not used yet."
+  },
+  "frome": {
+    "text": "Geoscience Australia (2011). Frome Embayment TEMPEST AEM Survey: Inversion Report and Data Package. CC BY.",
+    "url": "https://pid.geoscience.gov.au/dataset/ga/72589",
+    "read": "Flight lines used only to count wells."
+  },
+  "aem": {
+    "text": "California Department of Water Resources. DWR Airborne Electromagnetic (AEM) Surveys Data. No licence stated.",
+    "url": "https://data.cnra.ca.gov/dataset/aem",
+    "read": "Data used only to count wells."
+  },
+  "rafiei": {
+    "text": "Rafiei V. (2026). A national inventory of well lithology and hydraulics for the conterminous United States, version 1.3.0. Zenodo. CC BY 4.0.",
+    "url": "https://zenodo.org/records/25338963",
+    "read": "Data not used yet."
+  },
+  "terry": {
+    "text": "Terry N. C., Russell C. A., Morris M., Newman C. P., Mast M. A., Paschke S. (2022). Passive seismic (HVSR) data from Fountain Creek, CO. US Geological Survey data release.",
+    "url": "https://www.usgs.gov/data/passive-seismic-hvsr-data-fountain-creek-co",
+    "read": "Dataset page only, data not used yet."
+  }
+}

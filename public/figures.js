@@ -16,7 +16,7 @@ export function planFigure(w,survey,format){
     <svg viewBox="0 0 540 236" role="img" aria-label="${w.planChart}" dir="ltr">
       ${[0,.25,.5,.75,1].map(v=>`<path d="M46 ${Y(v)}H514" class="gridline"/><text x="38" y="${Y(v)+4}" text-anchor="end">${v*100}%</text>`).join('')}
       <path d="M${X(2)} ${Y(1)}V${Y(0)}" class="limit"/>
-      ${[...keys].reverse().map(key=>`<path d="${line(key)}" class="trace ${key}"/>${rows.map(r=>`<circle cx="${X(r.repeat)}" cy="${Y(r[key].located)}" r="4" class="dot ${key}"><title>${r.repeat} dB · ${format((100*r[key].located).toFixed(1))}%</title></circle>`).join('')}`).join('')}
+      ${[...keys].reverse().map(key=>`<path d="${line(key)}" class="trace ${key}"/>${rows.map(r=>`<circle cx="${X(r.repeat)}" cy="${Y(r[key].located)}" r="4" class="dot ${key}"><title>${format(r.repeat)} dB · ${format((100*r[key].located).toFixed(1))}%</title></circle>`).join('')}`).join('')}
       ${[1,2,3,4,5,6].map(v=>`<text x="${X(v)}" y="216" text-anchor="middle">${v}</text>`).join('')}
     </svg>
     <small class="axis-name">${w.planAxis}</small>

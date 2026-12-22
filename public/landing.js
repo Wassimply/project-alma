@@ -12,7 +12,7 @@ export function landingPage(w,{icon,paper,pipes,clips,cover,farmArt,words}){
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${icon('pause',16)}${icon('play',16)}</button>${w.sceneNote}</p></div>
   </section>
   <section class="finding cobalt bleed"><div class="container"><div class="finding-text"><h2>${w.shiftTitle}</h2><p>${w.shiftText(pipes.movement.layout_exceeds_leak,pipes.movement.comparisons)}</p>
-    <a class="textLink" href="#research">${w.allResults}${icon('arrow',16)}</a></div><div id="shift"></div></div></section>
+    <a class="textLink" href="#flow/results">${w.allResults}${icon('arrow',16)}</a></div><div id="shift"></div></div></section>
   <section class="finding wide"><div class="finding-text"><h2>${w.lampsTitle}</h2><p>${w.lampsText}</p><a class="textLink" href="#research/pipes">${w.study}${icon('arrow',16)}</a></div>${lampFigure(w,pipes.tests)}</section>
   <section class="finding stacked"><div class="finding-text"><h2>${w.repeatTitle}</h2><p>${w.repeatText}</p></div><div id="repeat"></div></section>
   <section class="quiz bleed"><div class="container"><div><h2>${w.pumpTitle}</h2><p>${w.pumpText}</p></div>
@@ -35,11 +35,12 @@ export function paperFeature(w,{icon,paper,cover,more}){
       <p>${w.paperText}</p>
       <div class="line"><a class="primary" ${paper('paper')}>${icon('export',16)}${w.download}</a><button type="button" class="secondary" id="cite">${w.cite}</button>${more?`<a class="textLink" href="#papers">${w.morePapers}${icon('arrow',16)}</a>`:''}</div></div></section>`;
 }
-export function bookList(w,icon){
-  return `<ul class="book-list">${landingBooks.map(key=>`<li><a href="#notebooks/${key}"><strong>${w.books[key][0]}</strong><span>${w.books[key][1]}</span></a>
+export function bookList(w,icon,keys=landingBooks){
+  return `<ul class="book-list">${keys.map(key=>`<li><a href="#notebooks/${key}"><strong>${w.books[key][0]}</strong><span>${w.books[key][1]}</span></a>
     <a class="textLink" href="#notebooks/${key}" aria-label="${w.readBook}: ${w.books[key][0]}">${w.readBook}${icon('arrow',16)}</a><a class="textLink" href="${colabLink(key)}" target="_blank" rel="noopener" aria-label="${w.colab}: ${w.books[key][0]}">${w.colab}${icon('out',15)}</a></li>`).join('')}</ul>`;
 }
-export const bookFiles={shift:'04_layout_shift.ipynb',pipes:'03_pipe_transfer.ipynb',pumps:'02_pumps.ipynb',controls:'01_evaluation.ipynb'};
+export const groundBooks=['position','strength'];
+export const bookFiles={position:'05_position_baseline.ipynb',strength:'06_test_strength.ipynb',shift:'04_layout_shift.ipynb',pipes:'03_pipe_transfer.ipynb',pumps:'02_pumps.ipynb',controls:'01_evaluation.ipynb'};
 export const colabLink=key=>`https://colab.research.google.com/github/Wassimply/project-alma/blob/main/notebooks/${bookFiles[key]}`;
 export function resultLedger(w,icon){
   return `<table class="ledger"><thead><tr>${w.ledgerHead.map(h=>`<th scope="col">${h}</th>`).join('')}<td></td></tr></thead><tbody>${w.ledger.map(([question,answer,source,key])=>

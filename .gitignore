@@ -12,3 +12,6 @@ __pycache__/
 *.pyc
 
 output/ALMA.html
+
+earth/
+data/cache/
