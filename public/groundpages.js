@@ -96,6 +96,10 @@ export function pilotStudy(w,x){
     <figure><strong dir="ltr">${gain}%</strong><figcaption>${t.metric}</figcaption>
       <ul>${row(t.before,before)}${row(t.after,after)}</ul><p class="fine">${t.unit}</p>
       <p class="pilot-limit">${t.limits}</p></figure>
+    <a class="pilot-plot" href="https://wassimply.github.io/project-alma/tug-hill.png" target="_blank" rel="noopener">
+      <img width="1600" height="904" loading="lazy" src="${x.art.pilotChart}" alt="${t.chart}">
+      <span class="textLink">${t.zoom}${x.icon('out',15)}</span>
+    </a>
     </section>`;
 }
 

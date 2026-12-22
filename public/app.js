@@ -277,7 +277,7 @@ function startDraft(){
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
 // What the groundwater pages need from this file.
-const groundArt={valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
+const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
 const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
 function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});

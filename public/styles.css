@@ -1211,7 +1211,11 @@ html:lang(ar) :is(.known,.parts,.help,.full,.split,.kit) h2{line-height:1.3}
 }
 
 /* Tug Hill research highlight */
-.pilot-study{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:8%;align-items:center;border-top:1px solid var(--line);padding-block:clamp(38px,5.4vw,82px)}
+.pilot-plot{grid-column:1/-1;display:block;width:min(100%,1000px);justify-self:center;cursor:zoom-in}
+.pilot-plot img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.pilot-plot .textLink{justify-content:flex-end;margin-top:10px}
+.pilot-plot:is(:focus-visible,:hover) img{border-color:var(--accent)}
+.pilot-study{display:grid;grid-template-columns:minmax(0,1.17fr) minmax(0,1fr);gap:clamp(26px,3.5vw,52px) 8%;align-items:center;border-top:1px solid var(--line);padding-block:clamp(38px,5.4vw,82px)}
 .pilot-place,.pilot-study strong{color:var(--accent)}
 .pilot-place{font-family:var(--mono);font-size:13px}
 .pilot-study h2{font-size:clamp(30px,3.5vw,52px);font-weight:500;line-height:1.09;letter-spacing:-.036em;margin:16px 0;text-wrap:balance}

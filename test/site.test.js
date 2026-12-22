@@ -85,7 +85,7 @@ test('numbers in the landing copy match the stored results',()=>{
 const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
 const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
-  ground:{position,strength,fusion},art:{valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
+  ground:{position,strength,fusion},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{
@@ -101,6 +101,8 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes(groundCopy[i].starLabel));
     for (const html of [pages.home,pages.research]) {
       assert.ok(html.includes(groundCopy[i].pilot.limits));
+      assert.ok(html.includes('src="tug-hill.png"'));
+      assert.ok(html.includes(groundCopy[i].pilot.chart));
       assert.ok(html.includes('12%') && html.includes('tug-hill.html'));
       for(const m of ['astra_satellite_geology','astra_fusion'])assert.ok(html.includes(fusion.pooled.scores[m].log_mae.toFixed(4).replace('.',lang==='fr'?',':'.')));
     }

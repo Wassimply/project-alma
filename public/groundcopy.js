@@ -27,6 +27,7 @@ export const groundCopy=[{
   marks:{unknown:'Unknown from above',inferred:'Inferred, not seen',clay:'Clay?',salt:'Or salty water?',dry:'Dry',fresh:'Fresh',salty:'Salty',rock:'Hard rock, at this point only'},
   pause:'Pause the animation',play:'Play the animation',
   pilot:{
+    chart:'How much did ground vibrations help? Average log error with all inputs was 0.838 for Astra and 0.822 for the random forest.',zoom:'View full-size chart',
     place:'Pilot study · Tug Hill, New York',title:'Ground vibrations improved Astra’s estimates in all three test regions.',
     intro:(n,wins)=>`We asked GPT-6.3 Astra to estimate how much water ${n} wells produced during pumping tests. Adding nearby ground vibrations to satellite imagery and geology brought estimates closer to the measured flow at ${wins} wells.`,
     metric:'lower average error with ground vibrations',before:'Satellite + geology',after:'With vibrations',unit:'Mean absolute error on a logarithmic scale. Lower is better.',
@@ -185,6 +186,7 @@ export const groundCopy=[{
   marks:{unknown:'Inconnu vu du ciel',inferred:'Déduit, pas observé',clay:'Argile ?',salt:'Ou eau salée ?',dry:'Sec',fresh:'Eau douce',salty:'Eau salée',rock:'Roche dure, en ce point seulement'},
   pause:'Mettre l’animation en pause',play:'Lancer l’animation',
   pilot:{
+    chart:'Apport des vibrations du sol. Avec toutes les données, l’erreur logarithmique moyenne atteint 0,838 pour Astra et 0,822 pour la forêt aléatoire.',zoom:'Agrandir le graphique',
     place:'Étude pilote · Tug Hill, État de New York',title:'Les vibrations du sol ont amélioré les estimations d’Astra dans les trois zones étudiées.',
     intro:(n,wins)=>`Nous avons demandé à GPT-6.3 Astra d’estimer le débit de ${n} puits lors d’essais de pompage. En ajoutant les vibrations du sol aux images satellites et aux données géologiques, les estimations se sont rapprochées du débit mesuré pour ${wins} puits.`,
     metric:'de réduction de l’erreur moyenne avec les vibrations',before:'Satellite et géologie',after:'Avec les vibrations',unit:'Erreur absolue moyenne sur une échelle logarithmique. Plus elle est faible, mieux c’est.',
@@ -343,6 +345,7 @@ export const groundCopy=[{
   marks:{unknown:'مجهول من الأعلى',inferred:'مستنتج وغير مرئي',clay:'طين؟',salt:'أم ماء مالح؟',dry:'جافة',fresh:'ماء عذب',salty:'ماء مالح',rock:'صخر صلب، عند هذه النقطة فقط'},
   pause:'أوقف الحركة مؤقتًا',play:'شغّل الحركة',
   pilot:{
+    chart:'أثر اهتزازات الأرض. بلغ متوسط الخطأ اللوغاريتمي مع جميع البيانات 0.838 لأسترا و0.822 للغابة العشوائية.',zoom:'عرض الرسم بالحجم الكامل',
     place:'دراسة تجريبية · توغ هيل، نيويورك',title:'حسّنت اهتزازات الأرض تقديرات أسترا في مناطق الاختبار الثلاث.',
     intro:(n,wins)=>`طلبنا من GPT-6.3 Astra تقدير تدفق المياه من ${n} بئرًا أثناء اختبارات الضخ. وعند إضافة اهتزازات الأرض المسجّلة قرب الآبار إلى صور الأقمار الصناعية والبيانات الجيولوجية، اقتربت التقديرات من التدفق المقاس في ${wins} بئرًا.`,
     metric:'انخفاض في متوسط الخطأ عند إضافة الاهتزازات',before:'صور الأقمار الصناعية والجيولوجيا',after:'مع الاهتزازات',unit:'متوسط الخطأ المطلق على مقياس لوغاريتمي. القيمة الأقل أفضل.',
