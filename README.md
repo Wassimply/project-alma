@@ -42,6 +42,16 @@ The later wells form a smaller, different sample, so their score is not directly
 
 Each has a rule for *supported*, *rejected* and *no answer*, written before any result. The first tests use open well records from Australia and California, because we found no open file for the region that holds position, yield and failed wells at a useful scale. A result there may not hold in the Middle East and North Africa. [Proposal](research/PROPOSAL.md) · [Evaluation rules](research/EVALUATION.md) · [Datasets](research/DATASETS.md) · [Literature](research/LITERATURE.md) · [Roadmap](research/ROADMAP.md)
 
+## Help find groundwater records in Tunisia
+
+The [Gafsa drilling records](https://catalog.agridata.tn/dataset/les-puits-profonds-realises-en-2018-dans-la-region-de-gafsa) include three boreholes marked as failed. The files we checked lack coordinates, which we need to compare drilling outcomes with satellite imagery and geological maps.
+
+One way to help is to search for a companion dataset. [Tunisia Open Data MCP](https://github.com/aymenbelarbi/tunisia-open-data-mcp) is an optional tool that lets an AI assistant search Tunisian public data portals, including AgriData. After following the project's setup guide, try this prompt with `tn-opendata-mcp` enabled.
+
+> Search AgriData for “puits profonds” and “forages” in Gafsa. Look for records that share borehole identifiers with the 2018 drilling files. Report which files include coordinates, yield and failed drilling outcomes. Include the original source links and licence terms. Flag any fields you could not verify.
+
+Check matches against the original files. If you find a promising source, [open a research issue](https://github.com/Wassimply/project-alma/issues/new?template=research.md) with the dataset link and matching field names. Keep precise well locations out of public issues.
+
 ## Four parts
 
 | Part | What it does | Status |
