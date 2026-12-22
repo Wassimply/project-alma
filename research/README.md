@@ -1,8 +1,8 @@
 # Groundwater research
 
-**Can satellites, geology, affordable ground sensing and AI, combined, identify promising groundwater better than existing methods?** Nobody knows yet. This folder holds the plan to find out, the checks made so far, and the code that rebuilds them.
+**Open research for water security in MENA.** A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Status, December 2026.** Drafts, not reviewed by a hydrogeologist. No experiment has run. ALMA has not mapped groundwater, built a groundwater instrument or found water. Only planning checks exist, and they are labelled as such.
+> **Research status, December 2026.** Our first analyses use historical well records from South Australia and simulations of the proposed tests. Field validation in MENA and testing of the proposed instruments are still ahead.
 
 ## Start here
 

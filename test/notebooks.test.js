@@ -142,7 +142,7 @@ test('the position notebook states the stored numbers and its limits',()=>{
     `the nearest known well is typically only ${Math.round(random.nearest_km)} km away`]);
   holds(text,['Our result. A planning check, made before any experiment.','Guessing gives 0.50','the chance that a stronger well is ranked above a weaker one',
     'not evidence about finding water, and it is not about the Middle East or North Africa','re-ranking of places people already chose to drill','It does not show that new water was found',
-    'It has not started','No hydrogeologist has reviewed this yet','Government of South Australia, CC BY','about twenty requests',
+    'It has not started','Proposed next step.','Government of South Australia, CC BY','about twenty requests',
     'Part of that fall may come from learning from fewer wells','do not show that a split by date is harder than hiding whole squares','Scores are compared only on the same wells']);
   // The notebook carries on when the open records change. The saved copy must be the one that matches.
   holds(out('position-01'),['It equals the stored report.',`${count(stored.water_wells)} water wells on record. ${count(stored.wells)} are used`,`${stored.dry} are marked dry`]);
@@ -215,7 +215,7 @@ test('the strength notebook is marked as simulated and matches the stored chance
     `after the first 20 pairs ${percent(step(.5).fails_at_once)}% of the time`]);
   holds(text,['SIMULATED. Every number here comes from a model of a test, made before any experiment.','None of these tests has run','not evidence for or against any method',
     '27 or more right: supported','21 or fewer right: rejected','the chance that a stronger well is ranked above a weaker one','Guessing gives 0.50',
-    'Nothing here says that satellites, geology, sensors or AI help find groundwater','No hydrogeologist has reviewed this yet',
+    'Nothing here says that satellites, geology, sensors or AI help find groundwater','Proposed next step.',
     'Geophysics means measuring the ground without digging','The table below it counts all 500 of each kind','HA uses more cautious guesses than HB and HC']);
   // Terms are explained before they are used.
   for(const [term,meaning] of [['cautious guesses','Two things had to be guessed'],['HC','One planned test, called HC'],['geophysics','One planned test, called HC']])assert.ok(text.indexOf(meaning)>=0&&text.indexOf(meaning)<=text.indexOf(term),term);

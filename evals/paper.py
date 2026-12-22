@@ -34,8 +34,8 @@ PAPERS = {
                  status='Preprint, December 2026 · Not peer reviewed', first='Research paper · Preprint, December 2026 · Not peer reviewed'),
     'groundwater': dict(text='evals/groundwater_text.py', sources='evals/references-groundwater.json', pdf='output/pdf/ALMA-groundwater.pdf', top=300,
                         short='Where the wells already are', subject='Position-only baseline and planned tests for groundwater mapping',
-                        status='Working paper, December 2026 · Not peer reviewed · Not yet reviewed by a hydrogeologist',
-                        first='Working paper, December 2026 · Not peer reviewed · Not yet reviewed by a hydrogeologist')}
+                        status='Project ALMA · Water security in MENA · December 2026',
+                        first='Working paper, December 2026 · Not peer reviewed')}
 paper = PAPERS[sys.argv[1] if len(sys.argv) > 1 else 'leak']
 
 

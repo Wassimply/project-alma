@@ -1,6 +1,6 @@
 # How the models will be judged
 
-Draft, 22 December 2026. Not reviewed by a hydrogeologist yet. Everything here is **proposed**, except where it says a check was already run.
+Draft, 22 December 2026. Everything here is **proposed**, except where it says a check was already run.
 
 ## The answer in short
 

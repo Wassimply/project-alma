@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "license": "MIT",
   "private": true,
-  "description": "Open research on locating groundwater with satellites, geology, ground sensing and AI",
+  "description": "Open research for water security in MENA, starting with groundwater discovery",
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {

@@ -1,8 +1,8 @@
 # Project ALMA research agenda
 
-**Can multimodal AI combining satellite observations, geological information, geospatial features and locally acquired geophysical signals improve the identification of potential groundwater resources compared with existing approaches?**
+**Open research for water security in MENA.** Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
-That is the main question. It is a hypothesis, and it could be wrong. The plan splits it into experiments that can each fail on their own.
+A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
 ## Groundwater
 
@@ -14,7 +14,7 @@ That is the main question. It is a hypothesis, and it could be wrong. The plan s
 | D | An affordable ground sensor | Luck, and the crew's own guesses | Not started |
 | E | Multimodal AI | Gradient boosting with the same information | Not started |
 
-The full plan is in [research/](../research/README.md): the [proposal](../research/PROPOSAL.md), the [evaluation rules](../research/EVALUATION.md), the [datasets](../research/DATASETS.md), the [ground sensing review](../research/SENSING.md), the [literature](../research/LITERATURE.md) and the [roadmap](../research/ROADMAP.md). The [working paper](../output/pdf/ALMA-groundwater.pdf) reports the two planning checks made so far. A hydrogeologist has to review the rules before the first map is scored.
+The full plan is in [research/](../research/README.md): the [proposal](../research/PROPOSAL.md), the [evaluation rules](../research/EVALUATION.md), the [datasets](../research/DATASETS.md), the [ground sensing review](../research/SENSING.md), the [literature](../research/LITERATURE.md) and the [roadmap](../research/ROADMAP.md). The [working paper](../output/pdf/ALMA-groundwater.pdf) reports the two planning checks made so far.
 
 ## ALMA Flow: irrigation and leaks
 

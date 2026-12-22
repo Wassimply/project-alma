@@ -104,10 +104,13 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
 
 test('claims about groundwater stay within the evidence',()=>{
   const pages=groundPages(groundCopy[0],context('en')),all=Object.values(pages).join(' ');
-  assert.match(pages.home,/We have not mapped groundwater, built a groundwater instrument or found water/);
+  assert.match(pages.home,/Open research for water security in MENA/);
+  assert.match(pages.home,/Field studies in MENA are needed/);
+  assert.match(pages.home,/Working paper, December 2026. Not peer reviewed/);
+  assert.doesNotMatch(all,/no hydrogeologist has reviewed|nobody has reviewed|not yet reviewed by/i);
   assert.match(pages.home,/Illustration\. The valley is invented/);
   assert.match(pages.sense,/This kit does not find groundwater/);
-  assert.equal((pages.research.match(/Not started/g)??[]).length,5);
+  assert.equal((pages.research.match(/<span>Planned</g)??[]).length,5);
   assert.doesNotMatch(all,/dig here|detects? (?:ground)?water|(?<!No sensor )finds water|proven|breakthrough|guarantee/i);
   for(const copy of groundCopy)assert.doesNotMatch(JSON.stringify(copy),/Creusez ici|احفر هنا/);
   for(const link of Object.values(groundSources).flat())assert.match(typeof link==='string'?link:link.href??'https://',/^https:\/\//);

@@ -1,6 +1,6 @@
 # Contribute to Project ALMA
 
-Bring a testable question. [Open a research proposal](https://github.com/Wassimply/project-alma/issues/new?template=research.md) or submit a small pull request. Arabic, French and English are welcome.
+What would help your community assess a potential water source? We welcome questions from across the Middle East and North Africa, local expertise and independent tests of our methods. [Open a research proposal](https://github.com/Wassimply/project-alma/issues/new?template=research.md) or submit a small pull request. Arabic, French and English are welcome.
 
 ## What the groundwater work needs most
 

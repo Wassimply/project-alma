@@ -23,7 +23,7 @@ from mark import mark
 
 SOURCE, OUT = 'research/PROPOSAL.md', 'output/pdf/ALMA-groundwater-proposal.pdf'
 REPOSITORY = 'https://github.com/Wassimply/project-alma'
-STATUS = 'Research proposal, draft, December 2026 · Not peer reviewed · No experiment has started'
+STATUS = 'Research proposal · December 2026 · Draft for discussion'
 INK, GRAY, BLUE, RULE = '#171818', '#5d6064', '#2E3AE8', '#d5d8df'
 W, H = A4
 EDGE = 58

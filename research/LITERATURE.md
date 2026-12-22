@@ -1,6 +1,6 @@
 # Literature review and gap analysis
 
-Draft, 22 December 2026. Not reviewed by a hydrogeologist yet.
+Draft, 22 December 2026.
 
 **This is a documented scoping search, not yet a systematic review.** The largest free index, OpenAlex, refused every request on the day because its shared daily quota was used up. The records were screened once, not by two people, with the help of an AI model. [What is missing](#what-would-make-it-systematic) is listed at the end.
 

@@ -1,6 +1,6 @@
 # Ground sensing: which methods, and what to build
 
-Draft, 22 December 2026. Not reviewed by a hydrogeologist yet.
+Draft, 22 December 2026.
 
 Nothing in this document has been built or tested by ALMA. Specifications are proposals. Figures marked *(calc.)* are our own calculations and have not been measured.
 

@@ -1,22 +1,22 @@
 # Project ALMA
 
-**Open research. Can satellites, geology, affordable ground sensing and AI help locate groundwater?**
+**Open research for water security in MENA.**
 
 [Website](https://wassimply.github.io/project-alma/) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
-Project ALMA is an open-source research initiative exploring how artificial intelligence, Earth observation, geospatial data and affordable ground-based sensing can help discover new water resources across the Middle East and North Africa.
+Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
-Groundwater is our first focus. Boreholes are costly, and some come up dry or salty. We ask whether satellites, geology, affordable ground sensing and AI, combined, identify promising groundwater better than existing methods. We do not know the answer yet. We plan to test it step by step against real borehole records, including the dry and salty ones, and to publish what fails as well as what works.
+A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Research status, December 2026.** We have not mapped groundwater, built a groundwater instrument or found water. No groundwater experiment has started, and no hydrogeologist has reviewed the plan. Our results so far concern leaks in laboratory pipes, factory pump sounds and simulated farm records, plus planning checks on past well records.
+> **Research status, December 2026.** Our first analyses use historical well records from South Australia and simulations of the proposed tests. Field validation in MENA and testing of the proposed instruments are still ahead.
 
 [![Cutaway of an invented valley with three boreholes. One is dry, one reaches fresh water and one reaches salty water](docs/valley.jpg)](https://wassimply.github.io/project-alma/)
 
-*Illustration. The valley is invented, nothing is to scale and nothing was measured.*
+*Illustrative valley showing three possible drilling outcomes. The geology and well locations are fictional.*
 
 ## What we have checked
 
-**Knowing only where wells are already scores 0.79.** We gave a simple model the positions of 6,539 wells in arid South Australia and nothing else. It ranked a stronger well above a weaker one 79 times in 100. Guessing gives 50. The score fell in areas the model had never seen.
+**What can well locations alone tell us?** We tested a simple model using only the coordinates of 6,539 wells in arid South Australia. It ranked the stronger well first in 79% of comparisons on a random split. Its performance fell when we tested it in unfamiliar areas.
 
 | Where the model was tested | Score |
 | --- | ---: |
@@ -26,16 +26,16 @@ Groundwater is our first focus. Boreholes are costly, and some come up dry or sa
 | Unseen squares of 300 km | 0.65 |
 | Wells drilled later | 0.63 |
 
-The later wells are a smaller and different set, so their score cannot be set directly against the first. A groundwater map has to beat these figures before it can claim anything. This check used no satellite, geology or sensor data, and it says nothing about finding new water. [Notebook](notebooks/05_position_baseline.ipynb) · [Stored results](results/groundwater/position.json)
+The later wells form a smaller, different sample, so their score is not directly comparable. These results give us a baseline for measuring what satellite imagery, geology and ground sensors add to predictions based on location alone. [Notebook](notebooks/05_position_baseline.ipynb) · [Stored results](results/groundwater/position.json)
 
-**The planned tests can fail.** We worked out beforehand how often each of the five experiments would find a real gain. Some would often give no clear answer, and we say so in advance. [Notebook](notebooks/06_test_strength.ipynb) · [Stored results](results/groundwater/strength.json)
+**How much evidence will we need?** We simulated the planned comparisons to estimate how often each could detect an improvement and when the results would remain inconclusive. [Notebook](notebooks/06_test_strength.ipynb) · [Stored results](results/groundwater/strength.json)
 
-## Five experiments, none started
+## Five planned experiments
 
 | | What we ask | Compared with |
 | --- | --- | --- |
 | **A** | Do satellite, terrain and climate layers predict yield better than simple rules? | The best simple rule, such as position, rainfall or elevation alone |
-| **B** | Do mapped rock and faults add to those layers? This is the main result. | The layers from A |
+| **B** | Does adding rock types and faults improve the satellite baseline? This is the first study’s primary comparison. | The layers from A |
 | **C** | Do airborne electromagnetic surveys add more? | Everything in B |
 | **D** | Can an affordable sensor pick the fresher of two wells? | Luck, and the crew's own guesses |
 | **E** | Does multimodal AI beat a good simple model? | Gradient boosting with the same information |
@@ -57,7 +57,7 @@ Each has a rule for *supported*, *rejected* and *no answer*, written before any 
 
 [See it in 3D](https://wassimply.github.io/project-alma/#sense/kit) · [Design notes](hardware/FIELD-KIT.md) · [Download GLB](docs/field-kit.glb) · [Ground methods compared](research/SENSING.md)
 
-This is a design model. Nothing here has been built or tested, and nobody has shown that it could find groundwater. Each sensing module has to pass a test beside a professional instrument before anyone relies on it.
+The field kit is a design concept for comparing ground measurements with records from known wells. Each sensing module has to pass a test beside a professional instrument before anyone relies on it.
 
 ## Papers
 

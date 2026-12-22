@@ -1,6 +1,6 @@
 # Research proposal
 
-Draft, 22 December 2026. **No experiment here has started.** It becomes a protocol only after a hydrogeologist has reviewed it. One exception: the listening test on free recordings can start sooner, because it sets no groundwater threshold.
+Draft, 22 December 2026. Project ALMA studies water security in the Middle East and North Africa, starting with groundwater discovery. The proposed experiments require hydrogeological review before the protocol is fixed. The listening test on open recordings can proceed separately because it sets no groundwater threshold.
 
 ## Title
 
@@ -152,7 +152,7 @@ The figures also assume that half the wells count as good and that the first map
 
 ## Partners
 
-None exists today, and nobody has been contacted. The first need is a **hydrogeologist who joins before the protocol is fixed**.
+We invite regional partners to shape the study design, define local priorities and advise on access to well records.
 
 ## Outputs
 

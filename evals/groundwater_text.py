@@ -58,7 +58,7 @@ ABSTRACT = (
     f'Position alone scored {two(random["auc"])} on a random split, {two(near50["auc"])} in unseen blocks of 50 km and {two(near300["auc"])} in blocks of 300 km. On wells drilled later it scored {two(later["auc"])}. '
     f'Second, how strong are the planned tests? We simulated them with the real spread of wells over areas. If geology truly adds {two(HB[300]["gain"])}, our main test would show a gain {span(HB[300]["shows"])} of the time when areas are counted at 300 km. '
     'That range rests on two guesses and leaves out two further checks. Several other tests would often end without an answer. '
-    'No experiment has started. Nothing here maps or finds groundwater, and no hydrogeologist has reviewed the plan.')
+    'These results inform the design of groundwater studies in the Middle East and North Africa. They do not establish field performance in the region.')
 
 h1('1. Introduction')
 p('The project asks one question.')
@@ -356,4 +356,4 @@ p('Whether satellites, geology, ground sensing and AI help find groundwater rema
 
 h1('8. Data, code and use of AI')
 p('The code, stored results and research plan are in the <a href="https://github.com/Wassimply/project-alma" color="' + BLUE + '">project repository</a>. The scripts are research/position_only.py and research/layouts.py. The first fetches the well records from their source, because we do not store well positions. The records come from WaterConnect, Government of South Australia, under a <a href="https://creativecommons.org/licenses/by/3.0/au/" color="' + BLUE + '">Creative Commons Attribution 3.0 Australia licence</a>.')
-p('Claude, an AI model made by Anthropic, helped with the literature search, the code and the drafting. The author is responsible for the content. This is a working paper. It has not been peer reviewed, and no hydrogeologist has reviewed it.')
+p('Claude, an AI model made by Anthropic, helped with the literature search, the code and the drafting. The author is responsible for the content. The analysis and proposed tests are available for independent review.')
