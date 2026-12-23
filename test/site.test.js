@@ -86,7 +86,7 @@ test('numbers in the landing copy match the stored results',()=>{
 const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
 const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
-  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',sensorCase:'s',sensorCaseModel:'m',groundCover:'c'}});
+  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',sensorCase:'s',sensorCaseModel:'m',groundCover:'c',film:'film.mp4',filmTall:'film-tall.mp4',filmCover:'film.jpg',filmTallCover:'film-tall.jpg'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{
@@ -159,6 +159,22 @@ test('old addresses still open the pages they used to',()=>{
   const app=read('public/app.js').toString();
   for(const old of ['papers','notebooks','manifesto','contribute','recorder','overview','assistant','analysis','about'])assert.match(app,new RegExp(`(openRoutes|flowRoutes)=\\[[^\\]]*'${old}'`),old);
   assert.match(app,/studies\.includes\(study\)/);
+});
+
+test('the homepage film loads only when asked, in both shapes',()=>{
+  ['en','fr','ar'].forEach((lang,i)=>{
+    const {home}=groundPages(groundCopy[i],context(lang));
+    assert.equal(home.match(/<video /g)?.length,1);
+    assert.match(home,/<video data-wide="film\.mp4" data-tall="film-tall\.mp4" preload="none" playsinline/);
+    for(const word of ['filmTitle','filmText','filmPlay','filmNote'])assert.ok(home.includes(groundCopy[i][word]),lang+' '+word);
+    assert.ok(home.includes('film-jump'));
+  });
+  for(const name of ['film','film-tall']){
+    const film=read('docs/'+name+'.mp4');
+    assert.equal(film.subarray(4,8).toString(),'ftyp');
+    assert.ok(film.indexOf('moov')<film.indexOf('mdat'),name+' starts before it has fully loaded');
+    assert.ok(film.length<3e7,name+' stays light enough for the web');
+  }
 });
 
 test('the homepage and the Sense page both carry the animated sensor case',()=>{

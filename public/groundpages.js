@@ -112,6 +112,33 @@ export function pilotStudy(w,x){
     </section>`;
 }
 
+// The film. Nothing loads until someone presses play. Phones get the tall version.
+const filmTall='(max-width:610px)';
+function filmSection(w,x){
+  return `<section class="film" id="film"><div class="film-text"><h2>${w.filmTitle}</h2><p>${w.filmText}</p></div>
+    <div class="film-frame"><video data-wide="${x.art.film}" data-tall="${x.art.filmTall}" preload="none" playsinline aria-label="${w.filmLabel}" hidden></video>
+      <button type="button" class="film-play" aria-label="${w.filmPlay}"><picture><source media="${filmTall}" srcset="${x.art.filmTallCover}"><img src="${x.art.filmCover}" width="1600" height="900" alt=""></picture>
+        <span class="primary">${x.icon('play',18)}${w.filmWatch}<bdi>1:37</bdi></span></button></div>
+    <p class="fine">${w.filmNote}</p></section>`;
+}
+export function mountFilm(root,w,say){
+  const video=root.querySelector('.film video'),cover=root.querySelector('.film-play'),jump=root.querySelector('.film-jump');
+  const close=()=>{video.hidden=true;video.controls=false;video.removeAttribute('src');video.load();cover.hidden=false;};
+  const play=()=>{
+    if(!cover.hidden){
+      video.src=video.dataset[matchMedia(filmTall).matches?'tall':'wide'];
+      cover.hidden=true;video.hidden=false;video.controls=true;
+    }
+    video.focus({preventScroll:true});
+    video.play().catch(()=>{});   // a refused autoplay still leaves the controls
+  };
+  cover.onclick=play;
+  video.onended=()=>{if(document.fullscreenElement===video)document.exitFullscreen();close();cover.focus({preventScroll:true});};
+  video.onerror=()=>{if(video.getAttribute('src')){close();say(w.filmError);}};
+  jump.onclick=()=>{root.querySelector('.film-frame').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});play();};
+  return ()=>{video.pause();video.onerror=null;video.removeAttribute('src');video.load();};
+}
+
 // The animated sensor case. The homepage shows the step names only.
 function sensorCase(w,x,home=false){
   return `<section class="kit case${home?' home-case':''}" id="case"><div class="kit-side">${groundTag(w,'proposed')}<h2>${w.caseTitle}</h2><p>${w.caseText}</p>
@@ -122,11 +149,12 @@ function sensorCase(w,x,home=false){
 export function groundHomePage(w,x){
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#manifesto">${w.manifesto}</a></div></div></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#manifesto">${w.manifesto}</a><button type="button" class="textLink film-jump">${x.icon('play',16)}${w.filmWatch}</button></div></div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>
   </section>
+  ${filmSection(w,x)}
   ${seriesLibrary(w,x,'home')}
   <section class="parts home-kit">
     <a href="#sense/kit" aria-label="${w.viewKit}"><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"></a>

@@ -12,7 +12,7 @@ import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
 import { seriesLibrary } from './series.js';
 import { groundCopy } from './groundcopy.js';
-import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
+import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, mountFilm, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
 import { mountKit } from './kitview.js';
 import { mountCase } from './caseview.js';
@@ -279,7 +279,7 @@ function startDraft(){
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
 // What the groundwater pages need from this file.
-const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
+const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg',film:demo?.film??'film.mp4',filmTall:demo?.filmTall??'film-tall.mp4',filmCover:demo?.filmCover??'film.jpg',filmTallCover:demo?.filmTallCover??'film-tall.jpg'};
 const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
 function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
@@ -617,7 +617,7 @@ function render(){
     papers,manifesto:()=>oldManifesto?manifesto():principlesPage(g,scene()),notebooks:()=>notebooksPage(study)})[page]();
   mountPairs($('#main'),g,num);
   if(page==='home'){
-    const stops=[mountGroundHero($('.lead'),g),mountCase($('#case'),g)];
+    const stops=[mountGroundHero($('.lead'),g),mountFilm($('#main'),g,toast),mountCase($('#case'),g)];
     disposePlate=()=>stops.forEach(stop=>stop());
   }
   if(page==='flow'&&!ledger){

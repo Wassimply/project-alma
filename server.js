@@ -25,6 +25,10 @@ const resources = {
   '/field-kit.glb':['docs/field-kit.glb','model/gltf-binary'],
   '/sensor-case.jpg':['docs/sensor-case.jpg','image/jpeg'],
   '/sensor-case.glb':['docs/sensor-case.glb','model/gltf-binary'],
+  '/film.mp4':['docs/film.mp4','video/mp4'],
+  '/film-tall.mp4':['docs/film-tall.mp4','video/mp4'],
+  '/film.jpg':['docs/film.jpg','image/jpeg'],
+  '/film-tall.jpg':['docs/film-tall.jpg','image/jpeg'],
   '/groundwater-paper.jpg':['docs/groundwater-paper.jpg','image/jpeg'],
   '/groundwater.pdf':['output/pdf/ALMA-groundwater.pdf','application/pdf'],
   '/groundwater-proposal.pdf':['output/pdf/ALMA-groundwater-proposal.pdf','application/pdf'],
@@ -70,7 +74,7 @@ export function serve(key = '', run = investigate) {
         if (Object.hasOwn(resources,path)){
           const [file,mime]=resources[path];
           const bytes=await readFile(new URL(file,import.meta.url));
-          if(mime==='audio/wav'){
+          if(mime==='audio/wav'||mime==='video/mp4'){
             res.setHeader('Accept-Ranges','bytes');
             const range=/^bytes=(\d+)-(\d*)$/.exec(req.headers.range??'');
             if(range){
