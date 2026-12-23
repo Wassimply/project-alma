@@ -1133,6 +1133,9 @@ html:lang(ar) .ground-page h1{line-height:1.25}
 .case-steps strong{font-size:16px;letter-spacing:-.01em}
 .case-steps button i,.case .case-steps [aria-pressed=true] i{animation:none;scale:0 1}
 .case.flat .lead-toggle{display:none}
+.home-case .case-steps{grid-template-columns:repeat(5,auto);gap:12px}
+.home-case .case-steps button,html:lang(ar) .home-case .case-steps button{grid-template-columns:1fr}
+.home-case .case-steps strong{font-size:15px}
 .case.flat .case-steps button{opacity:1!important}
 html:lang(ar) .case-steps button{grid-template-columns:7.4em minmax(0,1fr)}
 .aside{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px 28px;align-items:center;background:#f3f4f8;border-radius:8px;padding:22px 26px}

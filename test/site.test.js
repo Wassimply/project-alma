@@ -160,3 +160,13 @@ test('old addresses still open the pages they used to',()=>{
   for(const old of ['papers','notebooks','manifesto','contribute','recorder','overview','assistant','analysis','about'])assert.match(app,new RegExp(`(openRoutes|flowRoutes)=\\[[^\\]]*'${old}'`),old);
   assert.match(app,/studies\.includes\(study\)/);
 });
+
+test('the homepage and the Sense page both carry the animated sensor case',()=>{
+  ['en','fr','ar'].forEach((lang,i)=>{
+    const {home,sense}=groundPages(groundCopy[i],context(lang));
+    for(const page of [home,sense]){
+      assert.equal(page.match(/id="case"/g)?.length,1);assert.equal(page.match(/data-step=/g)?.length,5);assert.ok(page.includes(groundCopy[i].caseNote));
+    }
+    assert.ok(home.includes('href="#sense/case"'));
+  });
+});

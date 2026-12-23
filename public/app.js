@@ -616,7 +616,10 @@ function render(){
     open:()=>openPage(g,scene(),bookList(t.land,icon,groundBooks)),overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>oldStudy?research(index):experimentsPage(g,scene()),
     papers,manifesto:()=>oldManifesto?manifesto():principlesPage(g,scene()),notebooks:()=>notebooksPage(study)})[page]();
   mountPairs($('#main'),g,num);
-  if(page==='home')disposePlate=mountGroundHero($('.lead'),g);
+  if(page==='home'){
+    const stops=[mountGroundHero($('.lead'),g),mountCase($('#case'),g)];
+    disposePlate=()=>stops.forEach(stop=>stop());
+  }
   if(page==='flow'&&!ledger){
     const stopHero=mountHero($('.lead'),t.land,t.tour,lang==='ar',num),stopPlate=mountPlate($('.plate'));
     disposePlate=()=>{stopHero();stopPlate();};

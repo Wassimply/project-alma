@@ -112,6 +112,13 @@ export function pilotStudy(w,x){
     </section>`;
 }
 
+// The animated sensor case. The homepage shows the step names only.
+function sensorCase(w,x,home=false){
+  return `<section class="kit case${home?' home-case':''}" id="case"><div class="kit-side">${groundTag(w,'proposed')}<h2>${w.caseTitle}</h2><p>${w.caseText}</p>
+        <ol class="lead-phases case-steps" aria-label="${w.caseStepLabel}">${w.caseSteps.map(([name,text],i)=>`<li><button type="button" data-step="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong>${home?'':`<span>${text}</span>`}</button></li>`).join('')}</ol>
+        <div class="line"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${home?onward(x,'#sense/case',w.caseLink):`<a class="textLink" download="ALMA-sensor-case.glb" href="${x.art.sensorCaseModel}">${x.icon('export',16)}${w.kitModel}</a>${outward(x,groundSources.sensorCase,w.caseDoc)}`}</div><p class="fine">${w.caseNote}</p></div>
+      <div class="kit-view"><canvas tabindex="0" role="img" aria-label="${w.caseLabel}"></canvas><img class="explore-still" src="${x.art.sensorCase}" alt="${w.caseLabel}" loading="lazy"><div class="stage-marks" aria-hidden="true"></div>${viewTools(w,x)}</div></section>`;
+}
 export function groundHomePage(w,x){
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
@@ -123,8 +130,9 @@ export function groundHomePage(w,x){
   ${seriesLibrary(w,x,'home')}
   <section class="parts home-kit">
     <a href="#sense/kit" aria-label="${w.viewKit}"><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"></a>
-    <div><h2>${w.kitIntro}</h2><p>${w.kitSummary}</p><div class="line">${onward(x,'#sense/kit',w.viewKit)}${onward(x,'#sense/case',w.caseLink)}</div></div>
+    <div><h2>${w.kitIntro}</h2><p>${w.kitSummary}</p>${onward(x,'#sense/kit',w.viewKit)}</div>
   </section>
+  ${sensorCase(w,x,true)}
   ${workingPaper(w,x,true)}
   <section class="help bleed"><div class="container"><h2>${w.helpTitle}</h2><div><p>${w.helpText}</p><div class="line"><a class="primary" href="#contribute">${w.help}${x.icon('arrow')}</a></div></div></div></section>`;
 }
@@ -164,10 +172,7 @@ export function sensePage(w,x){
       <div class="kit-side">${groundTag(w,'proposed')}<h2>${w.kitTitle}</h2><p>${w.kitText}</p>
         <ul class="kit-parts">${Object.entries(w.kitParts).map(([key,[name,text]])=>`<li><button type="button" data-part="${key}" aria-pressed="false"><strong>${name}</strong><span>${text}</span></button></li>`).join('')}</ul>
         <div class="line"><button type="button" class="secondary" id="kit-open" aria-pressed="false">${w.kitOpen}</button><a class="textLink" download="ALMA-field-kit.glb" href="${x.art.fieldKitModel}">${x.icon('export',16)}${w.kitModel}</a>${outward(x,groundSources.kit,w.kitDoc)}</div><p class="fine">${w.kitNote}</p></div></section>
-    <section class="kit case" id="case"><div class="kit-side">${groundTag(w,'proposed')}<h2>${w.caseTitle}</h2><p>${w.caseText}</p>
-        <ol class="lead-phases case-steps" aria-label="${w.caseStepLabel}">${w.caseSteps.map(([name,text],i)=>`<li><button type="button" data-step="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button></li>`).join('')}</ol>
-        <div class="line"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button><a class="textLink" download="ALMA-sensor-case.glb" href="${x.art.sensorCaseModel}">${x.icon('export',16)}${w.kitModel}</a>${outward(x,groundSources.sensorCase,w.caseDoc)}</div><p class="fine">${w.caseNote}</p></div>
-      <div class="kit-view"><canvas tabindex="0" role="img" aria-label="${w.caseLabel}"></canvas><img class="explore-still" src="${x.art.sensorCase}" alt="${w.caseLabel}" loading="lazy"><div class="stage-marks" aria-hidden="true"></div>${viewTools(w,x)}</div></section>
+    ${sensorCase(w,x)}
     <section class="full"><div class="full-head"><h2>${w.gatesTitle}</h2><p>${w.gatesText}</p></div>${simpleTable(w.gatesHead,w.gates)}</section>
     <section class="split"><div><h2>${w.pairTitle}</h2><p>${w.pairText}</p></div>${pairFigure(w)}</section>
     <aside class="aside">${groundTag(w,'hypothesis')}<p>${w.recorderNote}</p>${onward(x,'#recorder-3d',w.recorderLink)}</aside></article>`;
