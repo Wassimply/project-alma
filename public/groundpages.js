@@ -53,12 +53,20 @@ export function mountPairs(root,w,num){
 }
 
 // ---- Shared blocks ----
-export function workingPaper(w,x,more){
-  return `<section class="paper-feature"><a class="paper-cover" ${x.paper('groundwater')}><img src="${x.art.groundCover}" width="620" height="877" alt="${w.paperAlt}" loading="lazy"></a>
+export function workingPaper(w,x,compact=false){
+  const cover=`<a class="paper-cover" ${x.paper('groundwater')}><img src="${x.art.groundCover}" width="620" height="877" alt="${w.paperAlt}" loading="lazy"></a>`;
+  const download=`<a class="primary" ${x.paper('groundwater')}>${x.icon('export',16)}${w.download}</a>`;
+  if(compact)return `<section class="home-paper" aria-labelledby="home-paper-title">
+    <div><small>${w.paperLabel} · <bdi>Wassim Zoghlami</bdi></small>
+      <h2 id="home-paper-title" lang="en" dir="ltr">${w.paperTitle}</h2>
+      <p>${w.paperQuestion}</p>
+      <div class="line">${download}${onward(x,'#papers',w.allPapers)}</div></div>
+    ${cover}</section>`;
+  return `<section class="paper-feature">${cover}
     <div><h2 lang="en" dir="ltr">${w.paperTitle}</h2><p class="paper-sub" lang="en" dir="ltr">${w.paperSub}</p>
       <p class="paper-author"><a href="https://de.linkedin.com/in/wassimzoghlami" target="_blank" rel="noopener author">Wassim Zoghlami</a><span>${w.paperState}</span></p>
       <p>${w.paperText}</p>
-      <div class="line"><a class="primary" ${x.paper('groundwater')}>${x.icon('export',16)}${w.download}</a><a class="secondary" ${x.paper('groundwater-proposal')}>${w.proposal}</a>${more?onward(x,'#papers',w.allPapers):`<button type="button" class="textLink" id="cite-ground">${w.cite}</button>`}</div></div></section>`;
+      <div class="line">${download}<a class="secondary" ${x.paper('groundwater-proposal')}>${w.proposal}</a><button type="button" class="textLink" id="cite-ground">${w.cite}</button></div></div></section>`;
 }
 export const groundCitation=`@misc{zoghlami2026wells,
   author = {Zoghlami, Wassim},
@@ -117,6 +125,7 @@ export function groundHomePage(w,x){
     <a href="#sense/kit" aria-label="${w.viewKit}"><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"></a>
     <div><h2>${w.kitIntro}</h2><p>${w.kitSummary}</p>${onward(x,'#sense/kit',w.viewKit)}</div>
   </section>
+  ${workingPaper(w,x,true)}
   <section class="help bleed"><div class="container"><h2>${w.helpTitle}</h2><div><p>${w.helpText}</p><div class="line"><a class="primary" href="#contribute">${w.help}${x.icon('arrow')}</a></div></div></div></section>`;
 }
 export function experimentsPage(w,x){

@@ -105,6 +105,12 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes(groundCopy[i].sceneNote));
     assert.equal((pages.home.match(/data-phase=/g)??[]).length,4);
     for(const value of [34.4,20.8])assert.ok(pages.home.includes(x.dec(value,1)+'%'));
+    assert.ok(pages.home.includes(groundCopy[i].paperTitle));
+    assert.ok(pages.home.includes(groundCopy[i].paperQuestion));
+    assert.ok(pages.home.includes('href="#papers"'));
+    assert.equal((pages.home.match(/groundwater\.pdf/g)??[]).length,2);
+    assert.ok(!pages.home.includes(groundCopy[i].paperState));
+    assert.ok(pages.open.includes(groundCopy[i].paperText));
     assert.doesNotMatch(pages.home,/series-stats|series-row|pilot-study|scoreplot|paper-feature|tests-table/);
     {
       const html=pages.research;
