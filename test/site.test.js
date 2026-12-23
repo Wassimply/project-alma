@@ -86,7 +86,7 @@ test('numbers in the landing copy match the stored results',()=>{
 const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
 const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
-  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',groundCover:'c'}});
+  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',sensorCase:'s',sensorCaseModel:'m',groundCover:'c'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{

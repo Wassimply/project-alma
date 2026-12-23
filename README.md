@@ -102,6 +102,14 @@ Check matches against the original files. If you find a promising source, [open 
 
 The field kit is a design concept for comparing ground measurements with records from known wells. Each sensing module has to pass a test beside a professional instrument before anyone relies on it.
 
+### A printable case for the listening sensors
+
+[![Animation of the proposed sensor case: three sensors drop into a round base, clamps hold them, a lid closes, three bolts level it, and each sensor lights up for the direction it would feel](docs/sensor-case.gif)](https://wassimply.github.io/project-alma/#sense/case)
+
+[See it in 3D](https://wassimply.github.io/project-alma/#sense/case) · [Print files and build notes](hardware/sensor-case/README.md) · [Download GLB](docs/sensor-case.glb)
+
+The case would hold three vibration sensors at right angles for bench tests. **It has never been printed or tested, and it does not find groundwater.** Its low-cost sensors suit layers down to about 17 m in firm soil, not the project's 100 m target. The shaking in the animation is exaggerated.
+
 ## Papers
 
 - [Where the Wells Already Are](output/pdf/ALMA-groundwater.pdf), a position-only baseline and the strength of planned tests for groundwater mapping, by [Wassim Zoghlami](https://de.linkedin.com/in/wassimzoghlami). Working paper, not peer reviewed

@@ -2,7 +2,26 @@ import {Solid,mat} from './solids.js';
 import {studioRenderer} from './light.js';
 import {fieldKitParts,fieldKitAnchors,fieldKitRise,drawFieldSheet} from './fieldkit.js';
 // The proposed field kit. Drag to turn it, open the cases, or pick a part to move closer.
-const kitHold=(v,a,b)=>Math.min(b,Math.max(a,v)),kitEase=(a,b,dt,speed)=>a+(b-a)*(1-Math.exp(-dt*speed));
+export const kitHold=(v,a,b)=>Math.min(b,Math.max(a,v)),kitEase=(a,b,dt,speed)=>a+(b-a)*(1-Math.exp(-dt*speed));
+// Drag, pinch, arrow keys and zoom buttons for a 3D view. It changes spin and calls wake.
+export function turntable(root,canvas,spin,wake,onReset){
+  const turn=(dx,dy)=>{spin.turn+=dx;spin.tip=kitHold(spin.tip+dy,-.45,.8);wake();},zoom=v=>{spin.zoom=kitHold(spin.zoom*v,.4,1.4);wake();};
+  const fingers=new Map(),spread=()=>{const [a,b]=[...fingers.values()];return Math.hypot(a[0]-b[0],a[1]-b[1]);};
+  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY]);};
+  canvas.onpointermove=e=>{
+    const before=fingers.get(e.pointerId);if(!before)return;
+    if(fingers.size===2){const old=spread();fingers.set(e.pointerId,[e.clientX,e.clientY]);zoom(kitHold(old/Math.max(1,spread()),.8,1.25));return;}
+    turn(-(e.clientX-before[0])*.007,(e.clientY-before[1])*.005);fingers.set(e.pointerId,[e.clientX,e.clientY]);
+  };
+  canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>fingers.delete(e.pointerId);
+  canvas.onkeydown=e=>{
+    const arrows={ArrowLeft:[.16,0],ArrowRight:[-.16,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];
+    if(arrows){e.preventDefault();turn(...arrows);}
+    if(e.key==='+'||e.key==='=')zoom(.88);if(e.key==='-')zoom(1.14);
+  };
+  root.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>zoom(Number(b.dataset.zoom)));
+  root.querySelector('[data-recentre]').onclick=()=>{Object.assign(spin,{turn:0,tip:0,zoom:1});onReset?.();wake();};
+}
 const kitWide={at:[.02,.02,0],yaw:.3,pitch:.66,far:1.95};
 export function mountKit(root,w,rtl){
   const canvas=root.querySelector('canvas'),marks=root.querySelector('.stage-marks'),opener=root.querySelector('#kit-open'),buttons=[...root.querySelectorAll('[data-part]')];
@@ -53,22 +72,7 @@ export function mountKit(root,w,rtl){
   const pick=key=>{picked=picked===key?'':key;Object.assign(spin,{turn:0,tip:0,zoom:1});buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.part===picked)));wake();};
   buttons.forEach(b=>b.onclick=()=>pick(b.dataset.part));
   opener.onclick=()=>{wantOpen=wantOpen?0:1;opener.textContent=wantOpen?w.kitClose:w.kitOpen;opener.setAttribute('aria-pressed',String(!!wantOpen));wake();};
-  const turn=(dx,dy)=>{spin.turn+=dx;spin.tip=kitHold(spin.tip+dy,-.45,.8);wake();},zoom=v=>{spin.zoom=kitHold(spin.zoom*v,.4,1.4);wake();};
-  const fingers=new Map(),spread=()=>{const [a,b]=[...fingers.values()];return Math.hypot(a[0]-b[0],a[1]-b[1]);};
-  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);fingers.set(e.pointerId,[e.clientX,e.clientY]);};
-  canvas.onpointermove=e=>{
-    const before=fingers.get(e.pointerId);if(!before)return;
-    if(fingers.size===2){const old=spread();fingers.set(e.pointerId,[e.clientX,e.clientY]);zoom(kitHold(old/Math.max(1,spread()),.8,1.25));return;}
-    turn(-(e.clientX-before[0])*.007,(e.clientY-before[1])*.005);fingers.set(e.pointerId,[e.clientX,e.clientY]);
-  };
-  canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=e=>fingers.delete(e.pointerId);
-  canvas.onkeydown=e=>{
-    const arrows={ArrowLeft:[.16,0],ArrowRight:[-.16,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];
-    if(arrows){e.preventDefault();turn(...arrows);}
-    if(e.key==='+'||e.key==='=')zoom(.88);if(e.key==='-')zoom(1.14);
-  };
-  root.querySelectorAll('[data-zoom]').forEach(b=>b.onclick=()=>zoom(Number(b.dataset.zoom)));
-  root.querySelector('[data-recentre]').onclick=()=>{Object.assign(spin,{turn:0,tip:0,zoom:1});if(picked)pick(picked);wake();};
+  turntable(root,canvas,spin,wake,()=>{if(picked)pick(picked);});
   canvas.addEventListener('webglcontextlost',()=>{stopped=true;flat();},{once:true});
   return ()=>{stopped=true;cancelAnimationFrame(frame);watch.disconnect();sized.disconnect();gfx.stop();};
 }

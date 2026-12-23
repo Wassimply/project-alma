@@ -16,7 +16,7 @@ The older leak recorder is a different design. It belongs to ALMA Flow and canno
 | --- | --- |
 | **Hub** | A Raspberry Pi Zero 2 W stores, checks and serves the data. A separate small microcontroller takes the samples, because a Pi running Linux cannot time them reliably. A satellite positioning (GPS) receiver gives time and place |
 | **Battery** | A 12 V lithium iron phosphate (LiFePO4) pack in its own case, cabled to the hub. A certified power bank is the other choice |
-| **Module 1, three-direction seismic** | Records natural ground vibration in three directions with three geophone elements: two lie flat and one stands upright. It has levelling feet, a bubble level and a north mark. The aim is to estimate the depth to hard rock |
+| **Module 1, three-direction seismic** | Records natural ground vibration in three directions with three geophone elements: two lie flat and one stands upright. It has levelling feet, a bubble level and a north mark. The aim is to estimate the depth to hard rock. A [printable case for bench tests](sensor-case/README.md) is drawn in detail |
 | **Module 2, resistivity receiver** | Measures small voltages between steel stakes (electrodes) in the ground while a separate transmitter sends a current. It only listens. These stakes only measure voltage. The two stakes that carry the current, and their cables, belong to the transmitter crew and are not drawn. The colours match each stake to its lead and socket |
 | **Phone** | The screen and the field sheet: start, stop, photos and notes. It is never the sensor |
 

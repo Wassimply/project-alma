@@ -15,6 +15,7 @@ import { groundCopy } from './groundcopy.js';
 import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
 import { mountKit } from './kitview.js';
+import { mountCase } from './caseview.js';
 
 const $ = s => document.querySelector(s);
 const icons = {
@@ -278,7 +279,7 @@ function startDraft(){
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
 // What the groundwater pages need from this file.
-const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
+const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg'};
 const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
 function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
@@ -623,7 +624,7 @@ function render(){
   if(page==='flow')mountFindings($('#main'),t.land,pipes,survey,num);
   if(page==='earth'||page==='sense'){
     const stops=[mountGroundExplorer($('#main'),g,page)];
-    if(page==='sense')stops.push(mountKit($('.kit'),g,lang==='ar'));
+    if(page==='sense')stops.push(mountKit($('#kit'),g,lang==='ar'),mountCase($('#case'),g));
     disposePlate=()=>stops.forEach(stop=>stop());
   }
   if(page==='notebooks'&&$('#book'))openBook(study);
@@ -637,7 +638,7 @@ function render(){
   if(page==='overview')startMap();
   if(page==='assistant')startAssistant();
 }
-// #research/intelligence and #sense/kit open the page at that part.
+// #research/intelligence, #sense/kit and #sense/case open the page at that part.
 const jumpTo=()=>{const part=location.hash.slice(1).split('/')[1],target=part&&/^(research|sense)\//.test(location.hash.slice(1))&&document.getElementById(part);if(!target)return false;target.scrollIntoView();target.tabIndex=-1;target.focus({preventScroll:true});return true;};
 $('.brand').onpointerenter=()=>{if(!$('.lead')){setMark(0);setTimeout(()=>setMark(1),420);}};
 $('#export').onclick=()=>download(reportText(location.hash==='#analysis'?sample:result),`ALMA-${farm.farm_id}-${lang}.md`);
