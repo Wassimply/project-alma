@@ -8,7 +8,7 @@ import {researchCopy} from '../public/research.js';
 import {tourCopy} from '../public/tourcopy.js';
 import {landingCopy} from '../public/landingcopy.js';
 import {groundCopy,groundSources} from '../public/groundcopy.js';
-import {pairOdds,groundHomePage,experimentsPage,earthPage,sensePage,openPage,principlesPage} from '../public/groundpages.js';
+import {starLink,pairOdds,groundHomePage,experimentsPage,earthPage,sensePage,openPage,principlesPage} from '../public/groundpages.js';
 import {rockAt,rockColors} from '../public/groundmaps.js';
 
 const read=path=>readFileSync(new URL('../'+path,import.meta.url));
@@ -98,9 +98,16 @@ test('the groundwater pages have the same words in every language',()=>{
 test('every groundwater page fills its text and shows the stored scores',()=>{
   ['en','fr','ar'].forEach((lang,i)=>{
     const x=context(lang),pages=groundPages(groundCopy[i],x);
-    assert.ok(pages.home.includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
-    assert.ok(pages.home.includes(groundCopy[i].starLabel));
-    for (const html of [pages.home,pages.research]) {
+    assert.ok(starLink(groundCopy[i]).includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
+    assert.ok(starLink(groundCopy[i]).includes(groundCopy[i].starLabel));
+    assert.ok(script.includes("$('#header-star').innerHTML=starLink(g)"));
+    for(const href of ['#manifesto','#contribute','#research','#sense/kit','https://wassimply.github.io/project-alma/study-05.html'])assert.ok(pages.home.includes('href="'+href+'"'));
+    assert.ok(pages.home.includes(groundCopy[i].sceneNote));
+    assert.equal((pages.home.match(/data-phase=/g)??[]).length,4);
+    for(const value of [34.4,20.8])assert.ok(pages.home.includes(x.dec(value,1)+'%'));
+    assert.doesNotMatch(pages.home,/series-stats|series-row|pilot-study|scoreplot|paper-feature|tests-table/);
+    {
+      const html=pages.research;
       for (const value of [x.dec(34.4,1)+'%', x.dec(20.8,1)+'%', x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
       for (const id of ['study-01','study-02','study-03','study-04','study-05','tunisia-field']){
         for (const ext of ['html','pdf']) {
@@ -115,7 +122,7 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
       for(const m of ['astra_satellite_geology','astra_fusion'])assert.ok(html.includes(fusion.pooled.scores[m].log_mae.toFixed(4).replace('.',lang==='fr'?',':'.')));
     }
     for(const [name,page] of Object.entries(pages))assert.doesNotMatch(page,/undefined|NaN|\[object/,lang+' '+name);
-    for(const score of [...position.splits.map(r=>r.auc),position.later.auc])assert.ok(pages.home.includes(x.dec(score)),lang+' '+score);
+    for(const score of [...position.splits.map(r=>r.auc),position.later.auc])assert.ok(pages.research.includes(x.dec(score)),lang+' '+score);
     assert.match(JSON.stringify(groundCopy[i]),lang==='fr'?/6\s539/:/6,539/,lang);
   });
 });
@@ -123,10 +130,11 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
 test('claims about groundwater stay within the evidence',()=>{
   const pages=groundPages(groundCopy[0],context('en')),all=Object.values(pages).join(' ');
   assert.match(pages.home,/Open research for water security in MENA/);
-  assert.match(pages.home,/Field studies in MENA are needed/);
-  assert.match(pages.home,/Working paper, December 2026. Not peer reviewed/);
+  assert.match(pages.home,/Help test ALMA in Tunisia/);
+  assert.match(pages.open,/Working paper, December 2026. Not peer reviewed/);
   assert.doesNotMatch(all,/no hydrogeologist has reviewed|nobody has reviewed|not yet reviewed by/i);
-  assert.match(pages.home,/Illustration\. The valley is invented/);
+  assert.match(pages.home,/Illustrated cross-section/);
+  assert.doesNotMatch(pages.home,/not peer reviewed|the valley is invented|nothing was measured/i);
   assert.match(pages.sense,/This kit does not find groundwater/);
   assert.equal((pages.research.match(/<span>Planned</g)??[]).length,5);
   assert.doesNotMatch(all,/dig here|detects? (?:ground)?water|(?<!No sensor )finds water|proven|breakthrough|guarantee/i);

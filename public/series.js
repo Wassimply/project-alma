@@ -6,9 +6,9 @@ const seriesLanguages = [
       'Latest study 05 · New York',
       'Can terrain point to higher-flow wells?',
       'Adding terrain, drainage and geology improved rankings in nine of ten areas. Across 3,016 wells held out of training, the model ranked 56.0% of pairs correctly, up from 51.8%.',
-      'Share reaching 20 US gallons per minute',
+      'Wells yielding at least 20 US gal/min',
       'All 3,016 wells',
-      'Top-ranked 302',
+      'Top 10% in each area',
       'We pooled the top tenth from each area. The earlier model’s top tenth reached 25.2%. The next test needs drilling records from Tunisia, including dry holes.',
       'Explore Study 05',
       'Landscape and well flow',
@@ -50,7 +50,7 @@ const seriesLanguages = [
       'Le relief, le drainage et la géologie ont amélioré le classement dans neuf zones sur dix. Sur 3 016 puits exclus de l’entraînement, le modèle a classé correctement 56,0 % des paires, contre 51,8 % auparavant.',
       'Part des puits atteignant 20 gallons US par minute',
       'Les 3 016 puits',
-      'Les 302 mieux classés',
+      'Les 10 % les mieux classés par zone',
       'Nous avons regroupé les 10 % de puits les mieux classés de chaque zone. Avec l’ancien modèle, la proportion atteignait 25,2 %. La prochaine étape nécessite des données de forage en Tunisie, y compris les forages secs.',
       'Lire l’étude 05',
       'Relief et débit des puits',
@@ -92,7 +92,7 @@ const seriesLanguages = [
       'تحسّن الترتيب في تسع مناطق من أصل عشر بفضل التضاريس وشبكة التصريف والجيولوجيا. شمل الاختبار 3,016 بئرًا لم تُستخدم في التدريب. ارتفعت نسبة المقارنات الصحيحة من 51.8٪ إلى 56.0٪.',
       'نسبة الآبار التي بلغ تدفّقها 20 غالونًا أمريكيًا في الدقيقة على الأقل',
       'جميع الآبار وعددها 3,016',
-      'أفضل 302 بئرًا في الترتيب',
+      'أعلى 10٪ في كل منطقة',
       'جمعنا أعلى 10٪ من الآبار ترتيبًا في كل منطقة. بلغت النسبة 25.2٪ عند استخدام النموذج السابق. نحتاج في الاختبار المقبل إلى سجلات حفر تونسية تشمل الآبار الجافة.',
       'اقرأ الدراسة 05',
       'التضاريس وتدفّق الآبار',
@@ -132,6 +132,15 @@ const seriesBase = 'https://wassimply.github.io/project-alma/';
 export const seriesText = (w) => seriesLanguages[groundCopy.indexOf(w)] ?? seriesLanguages[0];
 export function seriesLibrary(w, x, view = 'overview') {
   const t = seriesText(w);
+  const values = (x.ground.signalMetrics ?? []).map((v, i) => x.dec(v * 100, i === 1 ? 0 : 1) + '%');
+  const home = view === 'home';
+  const latest = `<div class="landscape-lead">
+<div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${home ? w.homeStudy : t.latest[2]}</p>
+<a class="textLink" href="${seriesBase}study-05.html">${t.latest[7]}${x.icon('out', 15)}</a></div>
+<figure><figcaption>${t.latest[3]}</figcaption>
+${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
+${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
+  if (home) return `<section class="series home-study">${latest}</section>`;
   const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
   const rows = [...t.studies.slice(0, 4), t.latest[8], t.studies[4]]
     .map((title, i) => {
@@ -152,15 +161,9 @@ export function seriesLibrary(w, x, view = 'overview') {
     })
     .join('');
   if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${resources}</section>`;
-  const values = (x.ground.signalMetrics ?? []).map((v, i) => x.dec(v * 100, i === 1 ? 0 : 1) + '%');
   return `<section class="series">${
     view === 'overview'
-      ? `<div class="landscape-lead">
-<div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${t.latest[2]}</p>
-<a class="textLink" href="${seriesBase}study-05.html">${t.latest[7]}${x.icon('out', 15)}</a></div>
-<figure><figcaption>${t.latest[3]}</figcaption>
-${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
-<p>${t.latest[6]}</p></figure></div>
+      ? `${latest}
 <div class="series-top"><div><small>${t.label}</small><h2>${t.title}</h2></div><p>${t.intro}</p></div>
     <div class="series-stats">${t.metrics.map((s, i) => `<a href="${seriesBase}study-0${i === 2 ? 4 : 3}.html" target="_blank" rel="noopener"><bdi dir="ltr">${values[i]}</bdi><span>${s}</span></a>`).join('')}</div>
     <p class="series-note">${t.limits}</p>`

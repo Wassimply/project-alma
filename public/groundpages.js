@@ -1,4 +1,4 @@
-import {seriesText, seriesLibrary} from './series.js';
+import {seriesLibrary} from './series.js';
 import {groundSources,projectRepo} from './groundcopy.js';
 // The groundwater pages. Every statement about results carries one of four labels.
 export const groundTag=(w,key)=>`<span class="tag ${key}"><i aria-hidden="true"></i>${w.labels[key]}</span>`;
@@ -105,34 +105,31 @@ export function pilotStudy(w,x){
 }
 
 export function groundHomePage(w,x){
-  const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="https://wassimply.github.io/project-alma/study-05.html" target="_blank" rel="noopener">${seriesText(w).latest[7]}${x.icon('out',16)}</a></div>
-      ${starLink(w)}</div></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="#manifesto">${w.manifesto}</a></div></div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>
       <p class="fine"><button type="button" class="lead-toggle" aria-label="${w.pause}">${x.icon('pause',16)}${x.icon('play',16)}</button>${w.sceneNote}</p></div>
   </section>
-  ${seriesLibrary(w,x)}
+  ${seriesLibrary(w,x,'home')}
+  <section class="parts home-kit">
+    <a href="#sense/kit" aria-label="${w.viewKit}"><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"></a>
+    <div><h2>${w.kitIntro}</h2><p>${w.kitSummary}</p>${onward(x,'#sense/kit',w.viewKit)}</div>
+  </section>
+  <section class="help bleed"><div class="container"><h2>${w.helpTitle}</h2><div><p>${w.helpText}</p><div class="line"><a class="primary" href="#contribute">${w.help}${x.icon('arrow')}</a></div></div></div></section>`;
+}
+export function experimentsPage(w,x){
+  const {position}=x.ground;
+  return `<article class="research ground-page"><h1>${w.researchTitle}</h1><p class="lead">${w.researchDeck}</p>
+    ${seriesLibrary(w,x)}
   ${pilotStudy(w,x)}
+    <details class="research-background"><summary>${w.backgroundTitle}</summary>
   <section class="finding cobalt bleed"><div class="container"><div class="finding-text">${groundTag(w,'result')}<h2>${w.barTitle(x.dec(position.splits[0].auc))}</h2><p>${w.barText(x.num(position.wells),x.num(Math.round(100*position.splits[0].auc)))}</p>
     ${onward(x,'#notebooks/position',w.barLink)}</div>${positionFigure(w,x)}</div></section>
   <section class="known"><div><h2>${w.knownTitle}</h2><ul>${w.known.map(([text,source,name])=>`<li>${groundTag(w,source==='review'?'result':'established')}<p>${text}</p>${outward(x,groundSources[source],name)}</li>`).join('')}</ul></div>
     <div><h2>${w.unknownTitle}</h2><ul>${w.unknown.map(text=>`<li>${groundTag(w,'hypothesis')}<p>${text}</p></li>`).join('')}</ul></div></section>
-  <section class="finding stacked tests-home"><div class="finding-text"><h2>${w.testsTitle}</h2><p>${w.testsText}</p></div>
-    ${simpleTable(w.testsHead,w.tests.map(([code,name,ask,against],i)=>[`<b class="code">${code}</b> ${name}`,ask,against,`${w.notStarted}${i===1?`<small>${w.mainTest}</small>`:''}`]),'tests-table')}
-    ${onward(x,'#research',w.toResearch)}</section>
-  <section class="parts"><figure><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"><figcaption>${groundTag(w,'proposed')} ${w.kitNote}</figcaption></figure>
-    <div><h2>${w.partsTitle}</h2><ul>${w.parts.map(([route,name,text,label])=>`<li><a href="#${route}"><strong><bdi>${name}</bdi>${x.icon('arrow',18)}</strong><span>${text}</span></a>${groundTag(w,label)}</li>`).join('')}</ul></div></section>
-  <p class="honest">${w.honest}</p>
-  ${workingPaper(w,x,true)}
-  <section class="help bleed"><div class="container"><h2>${w.helpTitle}</h2><div><p>${w.helpText}</p><div class="line"><a class="primary" href="#contribute">${w.help}${x.icon('arrow')}</a><a class="secondary" href="#manifesto">${w.manifesto}</a></div></div></div></section>`;
-}
-export function experimentsPage(w,x){
-  return `<article class="research ground-page"><h1>${w.researchTitle}</h1><p class="lead">${w.researchDeck}</p>
-    ${seriesLibrary(w,x)}
-  ${pilotStudy(w,x)}
+    </details>
     <dl class="tag-key"><dt class="sr">${w.labelTitle}</dt>${Object.keys(w.labels).map(key=>`<div><dt>${groundTag(w,key)}</dt><dd>${w.labelNotes[key]}</dd></div>`).join('')}</dl>
     <div class="trials">${w.tests.map(([code,name,ask,against,where,yes,no],i)=>`<section class="trial-row"><div><h2><b class="code">${code}</b>${name}</h2><p class="trial-state">${groundTag(w,'proposed')}<span>${w.notStarted}</span>${i===1?`<strong>${w.mainTest}</strong>`:''}</p></div>
       <div><p class="trial-ask">${ask}</p><dl><div><dt>${w.against}</dt><dd>${against}</dd></div><div><dt>${w.where}</dt><dd>${where}</dd></div><div><dt>${w.passes}</dt><dd>${yes}</dd></div><div><dt>${w.rejects}</dt><dd>${no}</dd></div></dl></div></section>`).join('')}</div>
