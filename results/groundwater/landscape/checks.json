@@ -1,0 +1,32 @@
+{
+  "training": 107077,
+  "full": {
+    "wells": 3016,
+    "pairs": 833721,
+    "ranking_pct": {
+      "earlier": 51.757,
+      "new": 56.011,
+      "train_five": 52.159,
+      "train_five_log": 50.812,
+      "test_five": 60.722,
+      "all_five": 60.744,
+      "test_five_log": 61.347,
+      "all_five_log": 61.389
+    },
+    "selected": 302,
+    "selected_20_gpm": 104,
+    "all_20_gpm": 627
+  },
+  "subset": {
+    "wells": 2072,
+    "pairs": 610301,
+    "ranking_pct": {
+      "earlier": 49.71,
+      "new": 54.934,
+      "train_five": 52.684
+    },
+    "selected": 207,
+    "selected_20_gpm": 67,
+    "all_20_gpm": 461
+  }
+}

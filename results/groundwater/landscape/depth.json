@@ -1,0 +1,825 @@
+{
+  "peaks_all": {
+    "stations": 366,
+    "readers": {
+      "tallest": {
+        "agrees_with_expert": 89.1,
+        "range": [
+          85.8,
+          92.1
+        ],
+        "off_by_over_1.5x": 7.9,
+        "minus_tallest": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned": {
+        "agrees_with_expert": 92.1,
+        "range": [
+          89.3,
+          94.8
+        ],
+        "off_by_over_1.5x": 4.9,
+        "minus_tallest": [
+          1.4,
+          5.2
+        ]
+      },
+      "astra": {
+        "agrees_with_expert": 88.5,
+        "range": [
+          85.2,
+          91.5
+        ],
+        "off_by_over_1.5x": 8.5,
+        "minus_tallest": [
+          -3.6,
+          2.5
+        ]
+      },
+      "opus": {
+        "agrees_with_expert": 93.7,
+        "range": [
+          91.3,
+          96.2
+        ],
+        "off_by_over_1.5x": 3.0,
+        "minus_tallest": [
+          2.5,
+          7.1
+        ]
+      },
+      "ai": {
+        "agrees_with_expert": 91.3,
+        "range": [
+          88.3,
+          94.0
+        ],
+        "off_by_over_1.5x": 5.7,
+        "minus_tallest": [
+          -0.5,
+          5.2
+        ]
+      }
+    }
+  },
+  "peaks_upstate": {
+    "stations": 228,
+    "readers": {
+      "tallest": {
+        "agrees_with_expert": 89.0,
+        "range": [
+          84.6,
+          93.0
+        ],
+        "off_by_over_1.5x": 7.9,
+        "minus_tallest": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned": {
+        "agrees_with_expert": 93.0,
+        "range": [
+          89.5,
+          96.1
+        ],
+        "off_by_over_1.5x": 3.9,
+        "minus_tallest": [
+          1.8,
+          6.6
+        ]
+      },
+      "astra": {
+        "agrees_with_expert": 93.4,
+        "range": [
+          89.9,
+          96.5
+        ],
+        "off_by_over_1.5x": 3.1,
+        "minus_tallest": [
+          1.8,
+          7.5
+        ]
+      },
+      "opus": {
+        "agrees_with_expert": 94.7,
+        "range": [
+          91.7,
+          97.4
+        ],
+        "off_by_over_1.5x": 1.3,
+        "minus_tallest": [
+          2.6,
+          9.2
+        ]
+      },
+      "ai": {
+        "agrees_with_expert": 94.7,
+        "range": [
+          91.7,
+          97.4
+        ],
+        "off_by_over_1.5x": 1.8,
+        "minus_tallest": [
+          3.1,
+          8.8
+        ]
+      }
+    }
+  },
+  "peaks_new_york_city": {
+    "stations": 138,
+    "readers": {
+      "tallest": {
+        "agrees_with_expert": 89.1,
+        "range": [
+          84.1,
+          94.2
+        ],
+        "off_by_over_1.5x": 8.0,
+        "minus_tallest": [
+          0.0,
+          0.0
+        ]
+      },
+      "learned": {
+        "agrees_with_expert": 90.6,
+        "range": [
+          85.5,
+          94.9
+        ],
+        "off_by_over_1.5x": 6.5,
+        "minus_tallest": [
+          -1.4,
+          4.3
+        ]
+      },
+      "astra": {
+        "agrees_with_expert": 80.4,
+        "range": [
+          73.9,
+          87.0
+        ],
+        "off_by_over_1.5x": 17.4,
+        "minus_tallest": [
+          -14.5,
+          -2.9
+        ]
+      },
+      "opus": {
+        "agrees_with_expert": 92.0,
+        "range": [
+          87.0,
+          96.4
+        ],
+        "off_by_over_1.5x": 5.8,
+        "minus_tallest": [
+          0.0,
+          6.5
+        ]
+      },
+      "ai": {
+        "agrees_with_expert": 85.5,
+        "range": [
+          79.7,
+          91.3
+        ],
+        "off_by_over_1.5x": 12.3,
+        "minus_tallest": [
+          -8.7,
+          1.4
+        ]
+      }
+    }
+  },
+  "depth_upstate": {
+    "stations": 50,
+    "by_survey": {
+      "saratoga": 15,
+      "genesee": 12,
+      "rensselaer": 10,
+      "chenango": 5,
+      "orange": 4,
+      "broome": 2,
+      "delaware": 1,
+      "owasco": 1
+    },
+    "methods": {
+      "earlier": {
+        "typical_error_factor": 1.99,
+        "range": [
+          1.43,
+          2.64
+        ],
+        "median_error_factor": 1.36,
+        "within_factor_1.5": 0.66,
+        "ranked_correctly": 81.7,
+        "ranked_range": [
+          71.2,
+          91.4
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          0.0,
+          0.0
+        ]
+      },
+      "landscape": {
+        "typical_error_factor": 2.53,
+        "range": [
+          2.34,
+          2.72
+        ],
+        "median_error_factor": 1.86,
+        "within_factor_1.5": 0.38,
+        "ranked_correctly": 68.1,
+        "ranked_range": [
+          56.8,
+          78.4
+        ],
+        "log_error_minus_earlier": [
+          -0.05,
+          0.582
+        ],
+        "ranking_minus_earlier": [
+          -28.6,
+          1.4
+        ]
+      },
+      "reading": {
+        "typical_error_factor": 1.53,
+        "range": [
+          1.43,
+          1.65
+        ],
+        "median_error_factor": 1.36,
+        "within_factor_1.5": 0.66,
+        "ranked_correctly": 87.3,
+        "ranked_range": [
+          78.4,
+          94.5
+        ],
+        "log_error_minus_earlier": [
+          -0.485,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          -0.5,
+          12.8
+        ]
+      },
+      "new": {
+        "typical_error_factor": 1.53,
+        "range": [
+          1.43,
+          1.62
+        ],
+        "median_error_factor": 1.38,
+        "within_factor_1.5": 0.64,
+        "ranked_correctly": 86.6,
+        "ranked_range": [
+          78.3,
+          93.7
+        ],
+        "log_error_minus_earlier": [
+          -0.539,
+          0.048
+        ],
+        "ranking_minus_earlier": [
+          -3.5,
+          13.3
+        ]
+      }
+    }
+  },
+  "depth_upstate_without_2_worst": {
+    "stations": 48,
+    "by_survey": {
+      "saratoga": 15,
+      "genesee": 12,
+      "rensselaer": 8,
+      "chenango": 5,
+      "orange": 4,
+      "broome": 2,
+      "delaware": 1,
+      "owasco": 1
+    },
+    "methods": {
+      "earlier": {
+        "typical_error_factor": 1.45,
+        "range": [
+          1.38,
+          1.53
+        ],
+        "median_error_factor": 1.35,
+        "within_factor_1.5": 0.688,
+        "ranked_correctly": 87.2,
+        "ranked_range": [
+          78.0,
+          94.6
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          0.0,
+          0.0
+        ]
+      },
+      "landscape": {
+        "typical_error_factor": 2.57,
+        "range": [
+          2.37,
+          2.76
+        ],
+        "median_error_factor": 1.86,
+        "within_factor_1.5": 0.375,
+        "ranked_correctly": 66.5,
+        "ranked_range": [
+          55.4,
+          76.9
+        ],
+        "log_error_minus_earlier": [
+          0.481,
+          0.654
+        ],
+        "ranking_minus_earlier": [
+          -32.1,
+          -8.5
+        ]
+      },
+      "reading": {
+        "typical_error_factor": 1.45,
+        "range": [
+          1.38,
+          1.53
+        ],
+        "median_error_factor": 1.35,
+        "within_factor_1.5": 0.688,
+        "ranked_correctly": 87.2,
+        "ranked_range": [
+          78.1,
+          94.6
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          -2.1,
+          2.0
+        ]
+      },
+      "new": {
+        "typical_error_factor": 1.5,
+        "range": [
+          1.41,
+          1.6
+        ],
+        "median_error_factor": 1.35,
+        "within_factor_1.5": 0.667,
+        "ranked_correctly": 86.5,
+        "ranked_range": [
+          77.9,
+          93.7
+        ],
+        "log_error_minus_earlier": [
+          -0.004,
+          0.087
+        ],
+        "ranking_minus_earlier": [
+          -6.6,
+          4.1
+        ]
+      }
+    }
+  },
+  "depth_upstate_with_expert_peak": {
+    "stations": 47,
+    "by_survey": {
+      "saratoga": 15,
+      "genesee": 12,
+      "rensselaer": 8,
+      "chenango": 5,
+      "orange": 3,
+      "broome": 2,
+      "delaware": 1,
+      "owasco": 1
+    },
+    "methods": {
+      "earlier": {
+        "typical_error_factor": 1.45,
+        "range": [
+          1.37,
+          1.52
+        ],
+        "median_error_factor": 1.34,
+        "within_factor_1.5": 0.702,
+        "ranked_correctly": 87.1,
+        "ranked_range": [
+          77.7,
+          94.7
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          0.0,
+          0.0
+        ]
+      },
+      "landscape": {
+        "typical_error_factor": 2.59,
+        "range": [
+          2.39,
+          2.79
+        ],
+        "median_error_factor": 1.94,
+        "within_factor_1.5": 0.362,
+        "ranked_correctly": 66.7,
+        "ranked_range": [
+          55.5,
+          77.3
+        ],
+        "log_error_minus_earlier": [
+          0.495,
+          0.671
+        ],
+        "ranking_minus_earlier": [
+          -32.1,
+          -8.1
+        ]
+      },
+      "reading": {
+        "typical_error_factor": 1.45,
+        "range": [
+          1.37,
+          1.52
+        ],
+        "median_error_factor": 1.34,
+        "within_factor_1.5": 0.702,
+        "ranked_correctly": 87.1,
+        "ranked_range": [
+          77.8,
+          94.6
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          -2.1,
+          2.1
+        ]
+      },
+      "new": {
+        "typical_error_factor": 1.5,
+        "range": [
+          1.41,
+          1.6
+        ],
+        "median_error_factor": 1.34,
+        "within_factor_1.5": 0.66,
+        "ranked_correctly": 86.4,
+        "ranked_range": [
+          77.6,
+          93.8
+        ],
+        "log_error_minus_earlier": [
+          0.002,
+          0.093
+        ],
+        "ranking_minus_earlier": [
+          -6.8,
+          4.2
+        ]
+      },
+      "expert": {
+        "typical_error_factor": 1.43,
+        "range": [
+          1.36,
+          1.5
+        ],
+        "median_error_factor": 1.33,
+        "within_factor_1.5": 0.681,
+        "ranked_correctly": 85.7,
+        "ranked_range": [
+          76.4,
+          93.2
+        ],
+        "log_error_minus_earlier": [
+          -0.033,
+          0.008
+        ],
+        "ranking_minus_earlier": [
+          -8.7,
+          4.8
+        ]
+      }
+    }
+  },
+  "depth_new_york_city": {
+    "stations": 31,
+    "by_survey": {
+      "nyc_longisland": 31
+    },
+    "methods": {
+      "earlier": {
+        "typical_error_factor": 1.43,
+        "range": [
+          1.33,
+          1.54
+        ],
+        "median_error_factor": 1.29,
+        "within_factor_1.5": 0.71,
+        "ranked_correctly": 93.4,
+        "ranked_range": [
+          87.9,
+          97.2
+        ],
+        "log_error_minus_earlier": [
+          0.0,
+          0.0
+        ],
+        "ranking_minus_earlier": [
+          0.0,
+          0.0
+        ]
+      },
+      "landscape": {
+        "typical_error_factor": 17.15,
+        "range": [
+          12.22,
+          23.17
+        ],
+        "median_error_factor": 17.81,
+        "within_factor_1.5": 0.0,
+        "ranked_correctly": 46.2,
+        "ranked_range": [
+          33.2,
+          59.4
+        ],
+        "log_error_minus_earlier": [
+          2.138,
+          2.774
+        ],
+        "ranking_minus_earlier": [
+          -60.2,
+          -33.9
+        ]
+      },
+      "reading": {
+        "typical_error_factor": 4.34,
+        "range": [
+          1.85,
+          8.23
+        ],
+        "median_error_factor": 1.29,
+        "within_factor_1.5": 0.71,
+        "ranked_correctly": 71.8,
+        "ranked_range": [
+          54.3,
+          88.7
+        ],
+        "log_error_minus_earlier": [
+          0.274,
+          1.733
+        ],
+        "ranking_minus_earlier": [
+          -38.3,
+          -5.6
+        ]
+      },
+      "new": {
+        "typical_error_factor": 4.78,
+        "range": [
+          2.36,
+          8.5
+        ],
+        "median_error_factor": 1.56,
+        "within_factor_1.5": 0.484,
+        "ranked_correctly": 60.9,
+        "ranked_range": [
+          43.8,
+          78.6
+        ],
+        "log_error_minus_earlier": [
+          0.516,
+          1.752
+        ],
+        "ranking_minus_earlier": [
+          -49.2,
+          -14.9
+        ]
+      }
+    }
+  },
+  "depth_new_york_city_any_station_per_well": {
+    "earlier": {
+      "typical_error_factor": 2.27,
+      "range": [
+        1.43,
+        3.77
+      ]
+    },
+    "landscape": {
+      "typical_error_factor": 17.16,
+      "range": [
+        17.0,
+        17.32
+      ]
+    },
+    "reading": {
+      "typical_error_factor": 4.17,
+      "range": [
+        3.86,
+        4.84
+      ]
+    },
+    "new": {
+      "typical_error_factor": 4.87,
+      "range": [
+        4.51,
+        5.38
+      ]
+    }
+  },
+  "as_planned_with_the_two_repeats": {
+    "peaks_all": {
+      "stations": 368,
+      "readers": {
+        "tallest": {
+          "agrees_with_expert": 88.9,
+          "range": [
+            85.6,
+            91.8
+          ],
+          "off_by_over_1.5x": 8.2,
+          "minus_tallest": [
+            0.0,
+            0.0
+          ]
+        },
+        "learned": {
+          "agrees_with_expert": 92.1,
+          "range": [
+            89.4,
+            94.8
+          ],
+          "off_by_over_1.5x": 4.9,
+          "minus_tallest": [
+            1.4,
+            5.4
+          ]
+        },
+        "astra": {
+          "agrees_with_expert": 88.6,
+          "range": [
+            85.3,
+            91.6
+          ],
+          "off_by_over_1.5x": 8.4,
+          "minus_tallest": [
+            -3.3,
+            2.7
+          ]
+        },
+        "opus": {
+          "agrees_with_expert": 93.8,
+          "range": [
+            91.3,
+            96.2
+          ],
+          "off_by_over_1.5x": 3.0,
+          "minus_tallest": [
+            2.4,
+            7.3
+          ]
+        },
+        "ai": {
+          "agrees_with_expert": 91.3,
+          "range": [
+            88.3,
+            94.0
+          ],
+          "off_by_over_1.5x": 5.7,
+          "minus_tallest": [
+            -0.3,
+            5.2
+          ]
+        }
+      }
+    },
+    "depth_upstate": {
+      "stations": 52,
+      "by_survey": {
+        "saratoga": 15,
+        "genesee": 12,
+        "rensselaer": 10,
+        "chenango": 5,
+        "orange": 4,
+        "broome": 2,
+        "franklin": 2,
+        "delaware": 1,
+        "owasco": 1
+      },
+      "methods": {
+        "earlier": {
+          "typical_error_factor": 2.22,
+          "range": [
+            1.5,
+            2.92
+          ],
+          "median_error_factor": 1.36,
+          "within_factor_1.5": 0.654,
+          "ranked_correctly": 81.3,
+          "ranked_range": [
+            70.8,
+            91.2
+          ],
+          "log_error_minus_earlier": [
+            0.0,
+            0.0
+          ],
+          "ranking_minus_earlier": [
+            0.0,
+            0.0
+          ]
+        },
+        "landscape": {
+          "typical_error_factor": 2.52,
+          "range": [
+            2.33,
+            2.7
+          ],
+          "median_error_factor": 1.86,
+          "within_factor_1.5": 0.385,
+          "ranked_correctly": 68.2,
+          "ranked_range": [
+            56.9,
+            78.6
+          ],
+          "log_error_minus_earlier": [
+            -0.162,
+            0.506
+          ],
+          "ranking_minus_earlier": [
+            -28.5,
+            1.7
+          ]
+        },
+        "reading": {
+          "typical_error_factor": 1.52,
+          "range": [
+            1.42,
+            1.64
+          ],
+          "median_error_factor": 1.35,
+          "within_factor_1.5": 0.673,
+          "ranked_correctly": 87.3,
+          "ranked_range": [
+            78.3,
+            94.4
+          ],
+          "log_error_minus_earlier": [
+            -0.604,
+            0.0
+          ],
+          "ranking_minus_earlier": [
+            -0.5,
+            13.0
+          ]
+        },
+        "new": {
+          "typical_error_factor": 1.51,
+          "range": [
+            1.42,
+            1.61
+          ],
+          "median_error_factor": 1.35,
+          "within_factor_1.5": 0.654,
+          "ranked_correctly": 86.7,
+          "ranked_range": [
+            78.2,
+            93.8
+          ],
+          "log_error_minus_earlier": [
+            -0.649,
+            0.004
+          ],
+          "ranking_minus_earlier": [
+            -3.3,
+            13.6
+          ]
+        }
+      }
+    }
+  }
+}

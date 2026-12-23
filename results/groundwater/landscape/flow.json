@@ -1,0 +1,271 @@
+{
+  "sealed_wells": 3016,
+  "ranked_correctly": {
+    "earlier": [
+      51.8,
+      [
+        49.5,
+        54.0
+      ]
+    ],
+    "no_satellite": [
+      55.2,
+      [
+        53.1,
+        57.3
+      ]
+    ],
+    "new": [
+      56.0,
+      [
+        54.1,
+        57.9
+      ]
+    ]
+  },
+  "gain_over_earlier": {
+    "no_satellite": [
+      3.5,
+      [
+        1.4,
+        5.7
+      ]
+    ],
+    "new": [
+      4.3,
+      [
+        2.1,
+        6.4
+      ]
+    ]
+  },
+  "satellite_adds": [
+    0.8,
+    [
+      -0.2,
+      1.7
+    ]
+  ],
+  "by_area": {
+    "broome": {
+      "wells": 261,
+      "earlier": 54.8,
+      "no_satellite": 60.6,
+      "new": 60.9
+    },
+    "chenango": {
+      "wells": 154,
+      "earlier": 54.3,
+      "no_satellite": 57.9,
+      "new": 57.2
+    },
+    "delaware": {
+      "wells": 33,
+      "earlier": 52.0,
+      "no_satellite": 56.5,
+      "new": 58.5
+    },
+    "franklin": {
+      "wells": 66,
+      "earlier": 58.5,
+      "no_satellite": 60.6,
+      "new": 55.7
+    },
+    "genesee": {
+      "wells": 42,
+      "earlier": 60.0,
+      "no_satellite": 63.1,
+      "new": 62.0
+    },
+    "nyc_longisland": {
+      "wells": 31,
+      "earlier": 46.7,
+      "no_satellite": 55.6,
+      "new": 62.1
+    },
+    "orange": {
+      "wells": 970,
+      "earlier": 49.1,
+      "no_satellite": 53.3,
+      "new": 54.6
+    },
+    "owasco": {
+      "wells": 656,
+      "earlier": 57.3,
+      "no_satellite": 58.8,
+      "new": 58.8
+    },
+    "rensselaer": {
+      "wells": 468,
+      "earlier": 52.2,
+      "no_satellite": 54.7,
+      "new": 54.5
+    },
+    "saratoga": {
+      "wells": 335,
+      "earlier": 48.8,
+      "no_satellite": 54.7,
+      "new": 56.3
+    }
+  },
+  "all_wells": {
+    "wells": 3016,
+    "at_least_20_gpm": 0.208,
+    "under_3_gpm": 0.115,
+    "median_gpm": 9.0
+  },
+  "best_ranked_tenth": {
+    "earlier": {
+      "wells": 302,
+      "at_least_20_gpm": 0.252,
+      "under_3_gpm": 0.126,
+      "median_gpm": 10.0
+    },
+    "no_satellite": {
+      "wells": 302,
+      "at_least_20_gpm": 0.328,
+      "under_3_gpm": 0.079,
+      "median_gpm": 12.0
+    },
+    "new": {
+      "wells": 302,
+      "at_least_20_gpm": 0.344,
+      "under_3_gpm": 0.079,
+      "median_gpm": 15.0
+    }
+  },
+  "checks": {
+    "flows_never_held_by_alma": {
+      "wells": 2072,
+      "earlier": 49.7,
+      "new": 54.9,
+      "gain": [
+        5.2,
+        [
+          2.6,
+          8.0
+        ]
+      ]
+    },
+    "without_broome": {
+      "wells": 2755,
+      "earlier": 51.6,
+      "new": 55.8,
+      "gain": [
+        4.2,
+        [
+          1.9,
+          6.3
+        ]
+      ]
+    },
+    "without_chenango": {
+      "wells": 2862,
+      "earlier": 51.7,
+      "new": 56.0,
+      "gain": [
+        4.3,
+        [
+          2.2,
+          6.4
+        ]
+      ]
+    },
+    "without_delaware": {
+      "wells": 2983,
+      "earlier": 51.8,
+      "new": 56.0,
+      "gain": [
+        4.3,
+        [
+          2.2,
+          6.4
+        ]
+      ]
+    },
+    "without_franklin": {
+      "wells": 2950,
+      "earlier": 51.7,
+      "new": 56.0,
+      "gain": [
+        4.3,
+        [
+          2.2,
+          6.5
+        ]
+      ]
+    },
+    "without_genesee": {
+      "wells": 2974,
+      "earlier": 51.7,
+      "new": 56.0,
+      "gain": [
+        4.3,
+        [
+          2.1,
+          6.3
+        ]
+      ]
+    },
+    "without_nyc_longisland": {
+      "wells": 2985,
+      "earlier": 51.8,
+      "new": 56.0,
+      "gain": [
+        4.2,
+        [
+          2.2,
+          6.5
+        ]
+      ]
+    },
+    "without_orange": {
+      "wells": 2046,
+      "earlier": 54.6,
+      "new": 57.5,
+      "gain": [
+        2.9,
+        [
+          0.8,
+          5.0
+        ]
+      ]
+    },
+    "without_owasco": {
+      "wells": 2360,
+      "earlier": 50.0,
+      "new": 55.1,
+      "gain": [
+        5.1,
+        [
+          2.5,
+          7.8
+        ]
+      ]
+    },
+    "without_rensselaer": {
+      "wells": 2548,
+      "earlier": 51.7,
+      "new": 56.2,
+      "gain": [
+        4.5,
+        [
+          2.2,
+          6.7
+        ]
+      ]
+    },
+    "without_saratoga": {
+      "wells": 2681,
+      "earlier": 52.0,
+      "new": 56.0,
+      "gain": [
+        4.0,
+        [
+          1.9,
+          6.3
+        ]
+      ]
+    }
+  }
+}

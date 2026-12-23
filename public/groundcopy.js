@@ -140,7 +140,7 @@ export const groundCopy=[{
 
   openTitle:'Open by default',
   openDeck:'Code, methods, instrument designs and errors are public. Well locations and personal data are not.',
-  openRows:[['papers','Papers','Working paper, research proposal and the earlier ALMA Flow papers'],['notebooks','Notebooks','Nine notebooks with code and results'],['folder','Research documents','Proposal, literature, datasets, sensing, evaluation and roadmap'],['manifesto','Manifesto','Eight rules we hold ourselves to'],['contribute','Contribute','Who we need, and how to start']],
+  openRows:[['papers','Papers','Working paper, research proposal and the earlier ALMA Flow papers'],['notebooks','Notebooks','Ten notebooks with code and results'],['folder','Research documents','Proposal, literature, datasets, sensing, evaluation and roadmap'],['manifesto','Manifesto','Eight rules we hold ourselves to'],['contribute','Contribute','Who we need, and how to start']],
   papersTitle:'Papers',flowPapers:'ALMA Flow papers',flowPapersText:'Earlier work on pipe leaks and irrigation.',
   booksTitle:'Check the numbers yourself.',booksText:'Run the latest analyses from GitHub, or explore the earlier experiments below.',
   bookGroups:['Groundwater','ALMA Flow'],
@@ -299,7 +299,7 @@ export const groundCopy=[{
 
   openTitle:'Ouvert par défaut',
   openDeck:'Le code, les méthodes, les plans des instruments et les erreurs sont publics. La position des puits et les données personnelles ne le sont pas.',
-  openRows:[['papers','Articles','Document de travail, proposition de recherche et anciens articles d’ALMA Flow'],['notebooks','Notebooks','Neuf notebooks avec code et résultats'],['folder','Documents de recherche','Proposition, littérature, données, mesures de terrain, évaluation et feuille de route, en anglais'],['manifesto','Manifeste','Huit règles que nous nous imposons'],['contribute','Contribuer','Qui nous cherchons, et comment commencer']],
+  openRows:[['papers','Articles','Document de travail, proposition de recherche et anciens articles d’ALMA Flow'],['notebooks','Notebooks','Dix notebooks avec code et résultats'],['folder','Documents de recherche','Proposition, littérature, données, mesures de terrain, évaluation et feuille de route, en anglais'],['manifesto','Manifeste','Huit règles que nous nous imposons'],['contribute','Contribuer','Qui nous cherchons, et comment commencer']],
   papersTitle:'Articles',flowPapers:'Articles d’ALMA Flow',flowPapersText:'Travaux antérieurs sur les fuites et l’irrigation.',
   booksTitle:'Vérifiez les chiffres vous-même.',booksText:'Retrouvez les dernières analyses sur GitHub et explorez les premières expériences ci-dessous.',
   bookGroups:['Eau souterraine','ALMA Flow'],
@@ -458,7 +458,7 @@ export const groundCopy=[{
 
   openTitle:'الأصل هو الإتاحة',
   openDeck:'الشيفرة والطرق وتصاميم الأجهزة والأخطاء منشورة. أما مواقع الآبار والبيانات الشخصية فلا.',
-  openRows:[['papers','الأوراق','ورقة العمل ومقترح البحث وأوراق ALMA Flow السابقة'],['notebooks','دفاتر الحسابات','تسعة دفاتر تتضمن الشيفرة والنتائج'],['folder','وثائق البحث','المقترح والأبحاث السابقة والبيانات والقياس الأرضي والتقييم وخطة العمل، بالإنجليزية'],['manifesto','البيان','ثماني قواعد نلتزم بها'],['contribute','ساهم','من نحتاج إليه وكيف تبدأ']],
+  openRows:[['papers','الأوراق','ورقة العمل ومقترح البحث وأوراق ALMA Flow السابقة'],['notebooks','دفاتر الحسابات','عشرة دفاتر تتضمن الشيفرة والنتائج'],['folder','وثائق البحث','المقترح والأبحاث السابقة والبيانات والقياس الأرضي والتقييم وخطة العمل، بالإنجليزية'],['manifesto','البيان','ثماني قواعد نلتزم بها'],['contribute','ساهم','من نحتاج إليه وكيف تبدأ']],
   papersTitle:'الأوراق',flowPapers:'أوراق ALMA Flow',flowPapersText:'عمل سابق حول تسرب الأنابيب والري.',
   booksTitle:'تحقق من الأرقام بنفسك.',booksText:'اطّلع على أحدث التحليلات على GitHub واستكشف التجارب السابقة أدناه.',
   bookGroups:['المياه الجوفية','ALMA Flow'],

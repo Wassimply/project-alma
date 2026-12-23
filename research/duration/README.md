@@ -1,5 +1,7 @@
 # How long should ALMA record ground motion?
 
+> [Recording correction](../landscape/README.md#corrections) — The original analysis misread two Oneonta recordings with extra columns. Results here preserve the original run. Study 05 uses the corrected reader.
+
 [Study plan](PLAN.md) · [Executed notebook](../../notebooks/09_duration_and_transfer.ipynb) · [Tunisia field protocol](FIELD.md) · [All outputs](../../results/groundwater/duration/)
 
 **Start with a 30-minute session when testing the sensor.** Longer recordings gave more repeatable measurements at three Tunisian seismic stations. They did not improve Astra's ability to rank flow at 29 previously studied New York wells. Our best evidence for vibration sensing so far concerns underground structure.

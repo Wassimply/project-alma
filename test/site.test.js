@@ -101,8 +101,8 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
     assert.ok(pages.home.includes(groundCopy[i].starLabel));
     for (const html of [pages.home,pages.research]) {
-      for (const value of [x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
-      for (const id of ['study-01','study-02','study-03','study-04','tunisia-field']){
+      for (const value of [x.dec(34.4,1)+'%', x.dec(20.8,1)+'%', x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
+      for (const id of ['study-01','study-02','study-03','study-04','study-05','tunisia-field']){
         for (const ext of ['html','pdf']) {
           assert.ok(html.includes('/'+id+'.'+ext));
           assert.ok(read('docs/'+id+'.'+ext).subarray(0,24).toString().startsWith(ext==='pdf'?'%PDF':'<!doctype html>'));

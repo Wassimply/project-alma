@@ -108,7 +108,7 @@ export function groundHomePage(w,x){
   const {position}=x.ground;
   return `<section class="lead ground bleed">
     <div class="container lead-text"><h1>${w.headline}</h1><div><p>${w.deck}</p>
-      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="https://wassimply.github.io/project-alma/study-03.html" target="_blank" rel="noopener">${seriesText(w).read}${x.icon('out',16)}</a></div>
+      <div class="line"><a class="primary" href="#research">${w.toResearch}${x.icon('arrow')}</a><a class="secondary" href="https://wassimply.github.io/project-alma/study-05.html" target="_blank" rel="noopener">${seriesText(w).latest[7]}${x.icon('out',16)}</a></div>
       ${starLink(w)}</div></div>
     <div class="lead-stage"><canvas role="img" aria-label="${w.sceneLabel}"></canvas><img class="lead-still" src="${x.art.valley}" alt="${w.sceneLabel}"><div class="stage-marks" aria-hidden="true"></div></div>
     <div class="container lead-steps"><div class="lead-phases four" role="group" aria-label="${w.stepLabel}">${w.steps.map(([name,text],i)=>`<button type="button" data-phase="${i}" aria-pressed="${i===0}"><i></i><strong>${name}</strong><span>${text}</span></button>`).join('')}</div>

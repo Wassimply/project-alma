@@ -1,5 +1,7 @@
 # Can raw ground motion help rank wells by reported discharge?
 
+> [Recording correction](../landscape/README.md#corrections) — The original analysis misread two Oneonta recordings with extra columns. Results here preserve the original run. Study 05 uses the corrected reader.
+
 [Study plan](PLAN.md) · [Astra and ridge scores](../../results/groundwater/raw/summary.json) · [Regional controls](../../results/groundwater/raw/local.json)
 
 ## Findings

@@ -2,11 +2,19 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-04.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-05.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+
+## Can terrain help identify higher-flow wells?
+
+In a test on **3,016 New York wells** held out of training, the landscape model ranked **56.0%** of well pairs correctly, up from **51.8%** using location and surface geology. Rankings improved in nine of ten areas. Among the 302 wells in the top tenth of their area, **34.4%** reached 20 US gallons per minute, versus **25.2%** for the earlier model’s top tenth and **20.8%** across all test wells.
+
+The strongest lead came from terrain, drainage and geology. Ground recordings showed no added benefit for flow in a separate 60-site check. The next step for MENA is an independent test against Tunisian drilling records, including dry holes and salinity measurements.
+
+[Explore Study 05](https://wassimply.github.io/project-alma/study-05.html) · [Methods and corrections](research/landscape/README.md) · [Results](results/groundwater/landscape/)
 
 ## What longer ground recordings revealed
 
@@ -22,9 +30,10 @@ In New York, vibration measurements correctly ranked bedrock depth in **75%** of
 | [02 · Transfer across aquifers](https://wassimply.github.io/project-alma/study-02.html) | [Notebook 08](notebooks/08_raw_ground_motion.ipynb) | [PDF](docs/study-02.pdf) |
 | [03 · How long should we record?](https://wassimply.github.io/project-alma/study-03.html) | [Notebook 09](notebooks/09_duration_and_transfer.ipynb) | [PDF](docs/study-03.pdf) |
 | [04 · Independent test on 50 wells](https://wassimply.github.io/project-alma/study-04.html) | [Predictions and scores](results/groundwater/duration/) | [PDF](docs/study-04.pdf) |
+| [05 · Landscape and well flow](https://wassimply.github.io/project-alma/study-05.html) | [Notebook 10](notebooks/10_landscape.ipynb) | [PDF](docs/study-05.pdf) |
 | [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
 
-All 99 matched New York wells produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).
+All 99 matched New York wells in Studies 01–04 produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).
 
 ## The first Tug Hill pilot
 
@@ -171,11 +180,12 @@ python3.12 -m venv .venv
 .venv/bin/jupyter-execute --inplace notebooks/04_layout_shift.ipynb
 .venv/bin/jupyter-execute --inplace notebooks/05_position_baseline.ipynb
 .venv/bin/jupyter-execute --inplace notebooks/06_test_strength.ipynb
+.venv/bin/jupyter-execute --inplace notebooks/10_landscape.ipynb
 ```
 
 [Environment snapshot](requirements-lock.txt) records the original macOS notebook packages. Use `requirements.txt` for other systems. To regenerate the PDF drafts, install ReportLab 4.4.10, FontTools and Brotli, then run `python evals/papers.py`, `python evals/paper.py`, `python evals/paper.py groundwater` and `python evals/proposal_pdf.py`. Regenerating fixture images with other plotting versions may change the PNG bytes. Use the committed stimuli for exact request checks.
 
-**Paid replication** uses a separate command-line workflow. Only evaluation scripts launched with `--live` read `OPENAI_API_KEY` from the shell or an ignored local `.env` following [.env.example](.env.example). They can also read a dotenv file referenced by `ALMA_KEY_FILE` in that local file. These commands create a separate run for 13 inputs, two requests at a time. Each response is capped at 1,200 output tokens. Existing predictions are verified and skipped. A model alias can change and outputs may vary.
+**Paid replication** uses a separate command-line workflow. In the evaluation workflow below, only scripts launched with `--live` read `OPENAI_API_KEY` from the shell or an ignored local `.env` following [.env.example](.env.example). They can also read a dotenv file referenced by `ALMA_KEY_FILE` in that local file. These commands create a separate run for 13 inputs, two requests at a time. Each response is capped at 1,200 output tokens. Existing predictions are verified and skipped. A model alias can change and outputs may vary.
 
 ```sh
 node evals/run.js --live --run=replication
