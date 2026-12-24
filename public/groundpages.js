@@ -118,7 +118,7 @@ function filmSection(w,x){
   return `<section class="film" id="film"><div class="film-text"><h2>${w.filmTitle}</h2><p>${w.filmText}</p></div>
     <div class="film-frame"><video data-wide="${x.art.film}" data-tall="${x.art.filmTall}" preload="none" playsinline aria-label="${w.filmLabel}" hidden></video>
       <button type="button" class="film-play" aria-label="${w.filmPlay}"><picture><source media="${filmTall}" srcset="${x.art.filmTallCover}"><img src="${x.art.filmCover}" width="1600" height="900" alt=""></picture>
-        <span class="primary">${x.icon('play',18)}${w.filmWatch}<bdi>1:37</bdi></span></button></div>
+        <span class="primary">${x.icon('play',18)}${w.filmWatch}<bdi>1:34</bdi></span></button></div>
     <p class="fine">${w.filmNote}</p></section>`;
 }
 export function mountFilm(root,w,say){
