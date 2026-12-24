@@ -47,7 +47,7 @@ class ResearchTests(unittest.TestCase):
         self.assertNotIn("Bearer ",html)
         self.assertNotIn("ALMA_KEY_FILE",html)
         self.assertNotIn("sk-proj-",html)
-        self.assertEqual(html.count("data:application/pdf;base64,"),6)
+        self.assertEqual(html.count("data:application/pdf;base64,"),7)
         self.assertEqual(html.count("data:audio/wav;base64,"),4)
         self.assertIn("creativecommons.org/licenses/by-sa/4.0/",html)
 

@@ -2,13 +2,15 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-05.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Working paper](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-05.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-## Can terrain help identify higher-flow wells?
+## Groundwater Prospectivity Mapping with SI and Earth Observation
+
+[Read the working paper](https://wassimply.github.io/project-alma/ALMA-prospectivity.pdf) · [Download the analysis tables](results/groundwater/landscape/paper.json)
 
 In a test on **3,016 New York wells** held out of training, the landscape model ranked **56.0%** of well pairs correctly, up from **51.8%** using location and surface geology. Rankings improved in nine of ten areas. Among the 302 wells in the top tenth of their area, **34.4%** reached 20 US gallons per minute, versus **25.2%** for the earlier model’s top tenth and **20.8%** across all test wells.
 

@@ -12,7 +12,7 @@ import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
 import { seriesLibrary } from './series.js';
 import { groundCopy } from './groundcopy.js';
-import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, workingPaper, needsList, flowBar, mountPairs, mountFilm, groundCitation } from './groundpages.js';
+import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, prospectivityPaper, prospectivityCitation, workingPaper, needsList, flowBar, mountPairs, mountFilm, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
 import { mountKit } from './kitview.js';
 import { mountCase } from './caseview.js';
@@ -223,7 +223,7 @@ function research(index){
 function papers(){
   const w=t.land,g=t.ground;
   return `<article class="research library">
-    <h1>${g.papersTitle}</h1>${seriesLibrary(g,scene(),"papers")}${workingPaper(g,scene())}
+    <h1>${g.papersTitle}</h1>${prospectivityPaper(g,scene(),true)}${seriesLibrary(g,scene(),"papers")}${workingPaper(g,scene())}
     <div class="group-head"><h2>${g.flowPapers}</h2><p>${g.flowPapersText}</p></div>${paperFeature(w,{icon,paper,cover:paperCover})}
     <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
       <div>${[['proposal','Research proposal','Four stages to test the survey, with a stopping rule at each'],['evaluation','Technical report','Testing irrigation reasoning across records, charts and sound'],['trial','Proposed field protocol','Measuring irrigation savings while preserving tomato yield']].map(([key,kind,title])=>
@@ -279,7 +279,7 @@ function startDraft(){
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
 // What the groundwater pages need from this file.
-const groundArt={pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg',film:demo?.film??'film.mp4',filmTall:demo?.filmTall??'film-tall.mp4',filmCover:demo?.filmCover??'film.jpg',filmTallCover:demo?.filmTallCover??'film-tall.jpg'};
+const groundArt={prospectivityCover:demo?.prospectivityCover??'prospectivity.jpg',pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg',film:demo?.film??'film.mp4',filmTall:demo?.filmTall??'film-tall.mp4',filmCover:demo?.filmCover??'film.jpg',filmTallCover:demo?.filmTallCover??'film-tall.jpg'};
 const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
 function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
@@ -632,6 +632,7 @@ function render(){
   }
   if(page==='notebooks'&&$('#book'))openBook(study);
   const citing=(button,text,name)=>{if(button)button.onclick=async()=>{try{await navigator.clipboard.writeText(text);toast(t.land.cited);}catch{download(text,name);}};};
+  citing($('#cite-prospectivity'),prospectivityCitation,'zoghlami2026prospectivity.bib');
   citing($('#cite'),paperCitation,'zoghlami2026.bib');citing($('#cite-ground'),groundCitation,'zoghlami2026wells.bib');
   if(page==='recorder')disposePlate=mountTour($('.fieldwork'),t,pipes,lang==='ar',num);
   if(oldStudy&&index===0)startPipes();

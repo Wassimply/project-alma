@@ -29,6 +29,8 @@ const resources = {
   '/film-tall.mp4':['docs/film-tall.mp4','video/mp4'],
   '/film.jpg':['docs/film.jpg','image/jpeg'],
   '/film-tall.jpg':['docs/film-tall.jpg','image/jpeg'],
+  '/prospectivity.jpg':['docs/prospectivity.jpg','image/jpeg'],
+  '/prospectivity.pdf':['output/pdf/ALMA-prospectivity.pdf','application/pdf'],
   '/groundwater-paper.jpg':['docs/groundwater-paper.jpg','image/jpeg'],
   '/groundwater.pdf':['output/pdf/ALMA-groundwater.pdf','application/pdf'],
   '/groundwater-proposal.pdf':['output/pdf/ALMA-groundwater-proposal.pdf','application/pdf'],

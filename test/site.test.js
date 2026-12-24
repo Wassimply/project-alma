@@ -18,9 +18,11 @@ const script=html.split('<script type="module">')[1].split('</script>')[0];
 test('the standalone module parses and bundles the current papers',()=>{
   const {status,stderr}=spawnSync(process.execPath,['--input-type=module','--check'],{input:script,encoding:'utf8'});
   assert.equal(status,0,stderr.slice(-300));
-  for(const key of ['groundwater','groundwater-proposal','evaluation','trial','proposal','paper']){
+  for(const key of ['prospectivity','groundwater','groundwater-proposal','evaluation','trial','proposal','paper']){
     assert.ok(html.includes(read('output/pdf/ALMA-'+key+'.pdf').toString('base64')),key);
   }
+  assert.deepEqual(read('docs/ALMA-prospectivity.pdf'),read('output/pdf/ALMA-prospectivity.pdf'));
+  assert.ok(read('docs/study-05.html').toString().includes('ALMA-prospectivity.pdf'));
   assert.ok(html.includes("connect-src 'none'"));
   assert.ok(script.includes('"configured":false'));
 });
@@ -86,7 +88,7 @@ test('numbers in the landing copy match the stored results',()=>{
 const fusion=JSON.parse(read('results/groundwater/fusion/summary.json'));
 const position=JSON.parse(read('results/groundwater/position.json')),strength=JSON.parse(read('results/groundwater/strength.json'));
 const context=lang=>({icon:()=>'',paper:k=>k+'.pdf',num:n=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US').format(n),dec:(n,digits=2)=>new Intl.NumberFormat(lang==='fr'?'fr-FR':'en-US',{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n),
-  ground:{position,strength,fusion,signalMetrics},art:{pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',sensorCase:'s',sensorCaseModel:'m',groundCover:'c',film:'film.mp4',filmTall:'film-tall.mp4',filmCover:'film.jpg',filmTallCover:'film-tall.jpg'}});
+  ground:{position,strength,fusion,signalMetrics},art:{prospectivityCover:'prospectivity.jpg',pilotChart:'tug-hill.png',valley:'v',fieldKit:'k',fieldKitModel:'g',sensorCase:'s',sensorCaseModel:'m',groundCover:'c',film:'film.mp4',filmTall:'film-tall.mp4',filmCover:'film.jpg',filmTallCover:'film-tall.jpg'}});
 const groundPages=(w,x)=>({home:groundHomePage(w,x),research:experimentsPage(w,x),earth:earthPage(w,x),sense:sensePage(w,x),open:openPage(w,x,''),manifesto:principlesPage(w,x)});
 
 test('the groundwater pages have the same words in every language',()=>{
@@ -105,10 +107,13 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes(groundCopy[i].sceneNote));
     assert.equal((pages.home.match(/data-phase=/g)??[]).length,4);
     for(const value of [34.4,20.8])assert.ok(pages.home.includes(x.dec(value,1)+'%'));
-    assert.ok(pages.home.includes(groundCopy[i].paperTitle));
-    assert.ok(pages.home.includes(groundCopy[i].paperQuestion));
+    assert.ok(pages.home.includes('Groundwater Prospectivity Mapping with SI and Earth Observation'));
+    assert.ok(pages.open.includes(groundCopy[i].paperTitle));
+    assert.ok(pages.open.includes('cite-prospectivity'));
+    assert.ok(pages.home.includes('prospectivity.jpg'));
+    assert.ok(pages.home.includes(groundCopy[i].prospectivitySummary));
     assert.ok(pages.home.includes('href="#papers"'));
-    assert.equal((pages.home.match(/groundwater\.pdf/g)??[]).length,2);
+    assert.equal((pages.home.match(/prospectivity\.pdf/g)??[]).length,2);
     assert.ok(!pages.home.includes(groundCopy[i].paperState));
     assert.ok(pages.open.includes(groundCopy[i].paperText));
     assert.doesNotMatch(pages.home,/series-stats|series-row|pilot-study|scoreplot|paper-feature|tests-table/);

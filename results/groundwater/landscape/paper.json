@@ -1,0 +1,536 @@
+{
+  "pairs": 833721,
+  "regions": {
+    "broome": {
+      "wells": 261,
+      "pairs": 30866,
+      "blocks": 43,
+      "ranking": {
+        "earlier": 54.8257,
+        "new": 60.936,
+        "new_no_satellite": 60.5893,
+        "baseline_refit": 54.8257,
+        "full_refit": 60.936,
+        "matched_baseline": 53.9024,
+        "no_aquifer": 60.9522,
+        "global_inputs": 61.3896
+      }
+    },
+    "chenango": {
+      "wells": 154,
+      "pairs": 10621,
+      "blocks": 30,
+      "ranking": {
+        "earlier": 54.2934,
+        "new": 57.1651,
+        "new_no_satellite": 57.9089,
+        "baseline_refit": 54.2934,
+        "full_refit": 57.1651,
+        "matched_baseline": 55.0231,
+        "no_aquifer": 56.6095,
+        "global_inputs": 57.1368
+      }
+    },
+    "delaware": {
+      "wells": 33,
+      "pairs": 496,
+      "blocks": 12,
+      "ranking": {
+        "earlier": 52.0161,
+        "new": 58.4677,
+        "new_no_satellite": 56.4516,
+        "baseline_refit": 52.0161,
+        "full_refit": 58.4677,
+        "matched_baseline": 52.0161,
+        "no_aquifer": 65.121,
+        "global_inputs": 60.4839
+      }
+    },
+    "franklin": {
+      "wells": 66,
+      "pairs": 2053,
+      "blocks": 17,
+      "ranking": {
+        "earlier": 58.4754,
+        "new": 55.6746,
+        "new_no_satellite": 60.643,
+        "baseline_refit": 58.4754,
+        "full_refit": 55.6746,
+        "matched_baseline": 47.8324,
+        "no_aquifer": 55.4311,
+        "global_inputs": 54.4569
+      }
+    },
+    "genesee": {
+      "wells": 42,
+      "pairs": 822,
+      "blocks": 19,
+      "ranking": {
+        "earlier": 59.9757,
+        "new": 62.0438,
+        "new_no_satellite": 63.1387,
+        "baseline_refit": 59.9757,
+        "full_refit": 62.0438,
+        "matched_baseline": 62.8954,
+        "no_aquifer": 63.1387,
+        "global_inputs": 61.1922
+      }
+    },
+    "nyc_longisland": {
+      "wells": 31,
+      "pairs": 452,
+      "blocks": 17,
+      "ranking": {
+        "earlier": 46.6814,
+        "new": 62.0575,
+        "new_no_satellite": 55.6416,
+        "baseline_refit": 46.6814,
+        "full_refit": 62.0575,
+        "matched_baseline": 42.146,
+        "no_aquifer": 56.8584,
+        "global_inputs": 64.9336
+      }
+    },
+    "orange": {
+      "wells": 970,
+      "pairs": 432784,
+      "blocks": 63,
+      "ranking": {
+        "earlier": 49.0983,
+        "new": 54.6203,
+        "new_no_satellite": 53.2834,
+        "baseline_refit": 49.0983,
+        "full_refit": 54.6203,
+        "matched_baseline": 50.7873,
+        "no_aquifer": 53.3566,
+        "global_inputs": 51.9656
+      }
+    },
+    "owasco": {
+      "wells": 656,
+      "pairs": 201756,
+      "blocks": 72,
+      "ranking": {
+        "earlier": 57.3477,
+        "new": 58.7975,
+        "new_no_satellite": 58.8349,
+        "baseline_refit": 57.3477,
+        "full_refit": 58.7975,
+        "matched_baseline": 51.8508,
+        "no_aquifer": 58.5799,
+        "global_inputs": 57.317
+      }
+    },
+    "rensselaer": {
+      "wells": 468,
+      "pairs": 100643,
+      "blocks": 38,
+      "ranking": {
+        "earlier": 52.1656,
+        "new": 54.5368,
+        "new_no_satellite": 54.6536,
+        "baseline_refit": 52.1656,
+        "full_refit": 54.5368,
+        "matched_baseline": 50.2514,
+        "no_aquifer": 55.3446,
+        "global_inputs": 54.7544
+      }
+    },
+    "saratoga": {
+      "wells": 335,
+      "pairs": 53228,
+      "blocks": 33,
+      "ranking": {
+        "earlier": 48.7817,
+        "new": 56.2993,
+        "new_no_satellite": 54.709,
+        "baseline_refit": 48.7817,
+        "full_refit": 56.2993,
+        "matched_baseline": 51.0549,
+        "no_aquifer": 54.8452,
+        "global_inputs": 54.6686
+      }
+    }
+  },
+  "ranking": {
+    "earlier": [
+      51.7571,
+      49.5428,
+      54.0141
+    ],
+    "new": [
+      56.0108,
+      54.1262,
+      57.8563
+    ],
+    "new_no_satellite": [
+      55.2437,
+      53.1499,
+      57.3309
+    ],
+    "baseline_refit": [
+      51.7571,
+      49.5428,
+      54.0141
+    ],
+    "full_refit": [
+      56.0108,
+      54.1262,
+      57.8563
+    ],
+    "matched_baseline": [
+      51.1671,
+      48.8954,
+      53.4012
+    ],
+    "no_aquifer": [
+      55.302,
+      53.4089,
+      57.2575
+    ],
+    "global_inputs": [
+      54.212,
+      52.264,
+      56.3136
+    ]
+  },
+  "versus_baseline": {
+    "new": [
+      4.2536,
+      2.0989,
+      6.3665
+    ],
+    "new_no_satellite": [
+      3.4865,
+      1.3745,
+      5.6508
+    ],
+    "baseline_refit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full_refit": [
+      4.2536,
+      2.0989,
+      6.3665
+    ],
+    "matched_baseline": [
+      -0.5901,
+      -2.2143,
+      1.0533
+    ],
+    "no_aquifer": [
+      3.5448,
+      1.4344,
+      5.7406
+    ],
+    "global_inputs": [
+      2.4548,
+      0.1078,
+      4.841
+    ]
+  },
+  "gain": {
+    "earlier": [
+      4.2536,
+      2.0989,
+      6.3665
+    ],
+    "new_no_satellite": [
+      0.7671,
+      -0.2174,
+      1.7389
+    ],
+    "baseline_refit": [
+      4.2536,
+      2.0989,
+      6.3665
+    ],
+    "full_refit": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "matched_baseline": [
+      4.8437,
+      2.3369,
+      7.1552
+    ],
+    "no_aquifer": [
+      0.7088,
+      -0.0229,
+      1.4504
+    ],
+    "global_inputs": [
+      1.7988,
+      0.6239,
+      2.9674
+    ]
+  },
+  "geography": {
+    "bands": [
+      {
+        "pairs": 21058,
+        "earlier": 50.66,
+        "new": 53.61
+      },
+      {
+        "pairs": 189408,
+        "earlier": 50.28,
+        "new": 55.04
+      },
+      {
+        "pairs": 623255,
+        "earlier": 52.24,
+        "new": 56.39
+      }
+    ],
+    "orange_n": 831,
+    "orange_cells": [
+      [
+        0,
+        13,
+        26.0,
+        27.0,
+        17.0
+      ],
+      [
+        0,
+        7,
+        6.0,
+        1.0,
+        19.0
+      ],
+      [
+        0,
+        6,
+        8.0,
+        6.0,
+        20.0
+      ],
+      [
+        0,
+        5,
+        9.0,
+        17.0,
+        16.0
+      ],
+      [
+        0,
+        4,
+        17.0,
+        20.0,
+        6.0
+      ],
+      [
+        1,
+        13,
+        27.0,
+        26.0,
+        24.0
+      ],
+      [
+        1,
+        7,
+        10.0,
+        2.0,
+        2.0
+      ],
+      [
+        1,
+        6,
+        12.0,
+        10.0,
+        15.0
+      ],
+      [
+        1,
+        5,
+        11.0,
+        18.0,
+        11.0
+      ],
+      [
+        1,
+        4,
+        14.0,
+        7.0,
+        10.0
+      ],
+      [
+        2,
+        7,
+        16.0,
+        3.0,
+        4.0
+      ],
+      [
+        2,
+        6,
+        15.0,
+        11.0,
+        9.0
+      ],
+      [
+        2,
+        5,
+        7.0,
+        25.0,
+        27.0
+      ],
+      [
+        2,
+        4,
+        1.0,
+        15.0,
+        25.0
+      ],
+      [
+        3,
+        5,
+        13.0,
+        5.0,
+        22.0
+      ],
+      [
+        3,
+        4,
+        2.0,
+        4.0,
+        26.0
+      ],
+      [
+        3,
+        3,
+        3.0,
+        14.0,
+        13.0
+      ],
+      [
+        3,
+        2,
+        4.0,
+        23.0,
+        5.0
+      ],
+      [
+        4,
+        1,
+        20.0,
+        19.0,
+        8.0
+      ],
+      [
+        4,
+        0,
+        24.0,
+        13.0,
+        3.0
+      ],
+      [
+        5,
+        2,
+        21.0,
+        24.0,
+        7.0
+      ],
+      [
+        5,
+        1,
+        23.0,
+        8.0,
+        23.0
+      ],
+      [
+        5,
+        0,
+        25.0,
+        9.0,
+        12.0
+      ],
+      [
+        6,
+        2,
+        5.0,
+        21.0,
+        14.0
+      ],
+      [
+        6,
+        1,
+        19.0,
+        16.0,
+        18.0
+      ],
+      [
+        6,
+        0,
+        22.0,
+        12.0,
+        1.0
+      ],
+      [
+        7,
+        1,
+        18.0,
+        22.0,
+        21.0
+      ]
+    ]
+  },
+  "audit": {
+    "training_eligible": 107076,
+    "training_pool": 107077,
+    "zero_test_flows": 18,
+    "missing_first_embedding_test": 87,
+    "missing_first_embedding_train": 8274,
+    "refit_columns": {
+      "baseline_refit": 15,
+      "full_refit": 231,
+      "matched_baseline": 15,
+      "no_aquifer": 227,
+      "global_inputs": 200
+    },
+    "max_abs_diff": {
+      "new": 1.3322676295501878e-14,
+      "earlier": 4.440892098500626e-16
+    }
+  },
+  "five_km_gain": [
+    4.2536,
+    2.1796,
+    6.3462
+  ],
+  "equal_area": {
+    "earlier": 53.366,
+    "new": 58.06,
+    "new_no_satellite": 57.585,
+    "baseline_refit": 53.366,
+    "full_refit": 58.06,
+    "matched_baseline": 51.776,
+    "no_aquifer": 58.024,
+    "global_inputs": 57.83
+  },
+  "shortlist": {
+    "earlier": {
+      "n": 302,
+      "high": 76,
+      "low": 38,
+      "median": 10.0
+    },
+    "new": {
+      "n": 302,
+      "high": 104,
+      "low": 24,
+      "median": 15.0
+    },
+    "new_no_satellite": {
+      "n": 302,
+      "high": 99,
+      "low": 24,
+      "median": 12.0
+    }
+  },
+  "overlap": 75
+}

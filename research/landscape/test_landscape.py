@@ -3,6 +3,9 @@
 import unittest
 
 import numpy as np
+import pandas as pd
+from flow import compare
+from paper_checks import bootstrap
 
 from depth import ordered, usgs
 from recordings import parse
@@ -25,6 +28,22 @@ class Landscape(unittest.TestCase):
             got, rate = parse(b)
             np.testing.assert_array_equal(got, v[:, :3])
             self.assertEqual(rate, 128)
+
+    def test_grouped_bootstrap_matches_pair_resampling(self):
+        # Ties in flows are excluded. Predictions that tie earn half a point.
+        rng = np.random.default_rng(35)
+        w = pd.DataFrame(dict(area=np.repeat(["a","b"], 28),
+                              x=np.tile(np.arange(28)*800, 2), y=np.zeros(56),
+                              gpm=rng.integers(0,5,56), new=rng.integers(0,4,56),
+                              earlier=rng.integers(0,4,56)))
+        keys = ["earlier", "new"]
+        point, rows, _, _ = compare(w, keys, 200)
+        grouped = bootstrap(w, keys, draws=200)
+        for key in keys:
+            np.testing.assert_allclose(grouped["ranking"][key],
+                [point[key], *np.percentile(rows[key], [2.5,97.5])], atol=0.000051)
+        np.testing.assert_allclose(grouped["gain"]["earlier"][1:],
+            np.percentile(rows.new - rows.earlier, [2.5,97.5]), atol=0.000051)
 
     def test_one_well_under_two_spellings(self):
         self.assertEqual(well_name("RE 123"), well_name("RE00123"))

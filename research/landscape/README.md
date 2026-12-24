@@ -1,6 +1,6 @@
 # Can the landscape and AI-read ground recordings predict wells better?
 
-[Plan, written first](PLAN.md) · [All results](../../results/groundwater/landscape/)
+[Working paper · PDF](../../output/pdf/ALMA-prospectivity.pdf) · [Study plan and corrections](PLAN.md) · [All results](../../results/groundwater/landscape/)
 
 **Terrain, geology and drainage rank well flow a little better than ALMA's earlier recipe, on wells left out of all training.** The new model put 56.0% of well pairs in the right order against 51.8% before, where guessing gives 50%. The gain makes terrain worth testing in a new region. We still need to measure whether it helps select drilling sites.
 
@@ -70,9 +70,23 @@ At 60 upstate stations with a sealed well within 500 m, the landscape model rank
 
 ## What to try next
 
-1. Test the version that uses only inputs available worldwide (elevation, drainage and satellite embeddings, with no local maps or position). It ranked 54.2% of the same pairs correctly (52.2 to 56.4), against 51.8% for the earlier recipe and 56.0% for the full model. That score was worked out after the sealed flows were opened, and the model was still trained on New York wells. Tunisian borehole records are the real test.
+1. Test the version that uses only inputs available worldwide (elevation, drainage and satellite embeddings, with no local maps or position). It ranked 54.2% of the same pairs correctly (52.3 to 56.3 in the 4,000-draw refit), against 51.8% for the earlier recipe and 56.0% for the full model. That score was worked out after the sealed flows were opened, and the model was still trained on New York wells. Tunisian borehole records are the real test.
 2. Use recordings for what they measure, sediment thickness, and check them beside logged boreholes with the ALMA sensor.
 3. If AI reading is tested again, use Opus alone on fresh recordings, with no landscape hint, and only where the tallest peak is doubtful.
+
+## Working paper and supplementary checks
+
+[Groundwater Prospectivity Mapping with SI and Earth Observation](../../output/pdf/ALMA-prospectivity.pdf) reports the planned flow comparison, the preselected shortlist thresholds and additional retrospective analyses. SI follows [Executive Order 14434](https://www.govinfo.gov/content/pkg/DCPD-202600656/html/DCPD-202600656.htm). Both SI and AI describe the same tree models here.
+
+The training pool contained 107,077 records. The fitting code excluded a single training discharge above 5,000 US gal/min, leaving 107,076. Refitting reproduced both locked scores within 0.000001 per well. Among the 3,016 test records, 18 reported zero discharge. The registry alone does not establish which were dry holes.
+
+The [supplement](../../results/groundwater/landscape/paper.json) records these additional checks on the **same** outcomes. Scores and differences are in percent and percentage points respectively. Triples contain the estimate and the lower and upper 95% spatial bootstrap bounds.
+
+- The same ensemble on location and surface geology scored 51.2%. Removing aquifer distances while retaining all other features scored 55.3%. The model restricted to globally available inputs scored 54.2% in New York.
+- `geography.bands` groups pairs by their separation in metres, below 1,000, from 1,000 to below 5,000 and at least 5,000. These comparisons are exploratory.
+- Figure 3 uses relative grid columns and rows followed by the baseline, landscape and observed ranks among 27 Orange cells. Each cell has at least ten wells. Blank cells have no displayed score. No individual positions are included.
+
+To rebuild the paper offline, run `python evals/prospectivity.py` from the repository root with ReportLab 4, FontTools, Brotli and Poppler’s pdftoppm. The script reads the public aggregate tables and generates the PDF and its web preview. To recompute the supplement from the original local cache, run `python research/landscape/paper_checks.py` first. The cache includes the hashed original prediction CSV, training and outcome tables and feature grid. Use pandas 3.0.3 for that cached feature table, which pandas 2.3 cannot read. Neither command calls a paid model.
 
 ## Run it again
 

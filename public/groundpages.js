@@ -53,15 +53,31 @@ export function mountPairs(root,w,num){
 }
 
 // ---- Shared blocks ----
-export function workingPaper(w,x,compact=false){
+export const prospectivityTitle = 'Groundwater Prospectivity Mapping with SI and Earth Observation';
+export const prospectivityCitation = `@techreport{zoghlami2026prospectivity,
+  author = {Zoghlami, Wassim},
+  title = {{${prospectivityTitle}}},
+  institution = {Project ALMA},
+  type = {Working paper},
+  year = {2026},
+  month = dec,
+  url = {https://wassimply.github.io/project-alma/ALMA-prospectivity.pdf}
+}`;
+export function prospectivityPaper(w,x,library=false){
+  const link=x.paper('prospectivity');
+  const more=library
+    ? `<button type="button" class="textLink" id="cite-prospectivity">${w.cite}</button>`
+    : onward(x,'#papers',w.allPapers);
+  return `<section class="home-paper" aria-labelledby="home-paper-title">
+    <div><small>${w.paperLabel} · <bdi>Wassim Zoghlami</bdi></small>
+      <h2 id="home-paper-title" lang="en" dir="ltr">${prospectivityTitle}</h2>
+      <p>${w.prospectivitySummary}</p>
+      <div class="line"><a class="primary" ${link}>${x.icon('export',16)}${w.download}</a>${more}</div></div>
+    <a class="paper-cover" ${link} aria-label="${w.download} · ${prospectivityTitle}"><img src="${x.art.prospectivityCover}" width="620" height="877" alt="" loading="lazy"></a></section>`;
+}
+export function workingPaper(w,x){
   const cover=`<a class="paper-cover" ${x.paper('groundwater')}><img src="${x.art.groundCover}" width="620" height="877" alt="${w.paperAlt}" loading="lazy"></a>`;
   const download=`<a class="primary" ${x.paper('groundwater')}>${x.icon('export',16)}${w.download}</a>`;
-  if(compact)return `<section class="home-paper" aria-labelledby="home-paper-title">
-    <div><small>${w.paperLabel} · <bdi>Wassim Zoghlami</bdi></small>
-      <h2 id="home-paper-title" lang="en" dir="ltr">${w.paperTitle}</h2>
-      <p>${w.paperQuestion}</p>
-      <div class="line">${download}${onward(x,'#papers',w.allPapers)}</div></div>
-    ${cover}</section>`;
   return `<section class="paper-feature">${cover}
     <div><h2 lang="en" dir="ltr">${w.paperTitle}</h2><p class="paper-sub" lang="en" dir="ltr">${w.paperSub}</p>
       <p class="paper-author"><a href="https://de.linkedin.com/in/wassimzoghlami" target="_blank" rel="noopener author">Wassim Zoghlami</a><span>${w.paperState}</span></p>
@@ -156,12 +172,12 @@ export function groundHomePage(w,x){
   </section>
   ${filmSection(w,x)}
   ${seriesLibrary(w,x,'home')}
+  ${prospectivityPaper(w,x)}
   <section class="parts home-kit">
     <a href="#sense/kit" aria-label="${w.viewKit}"><img src="${x.art.fieldKit}" width="1600" height="1000" alt="${w.kitLabel}" loading="lazy"></a>
     <div><h2>${w.kitIntro}</h2><p>${w.kitSummary}</p>${onward(x,'#sense/kit',w.viewKit)}</div>
   </section>
   ${sensorCase(w,x,true)}
-  ${workingPaper(w,x,true)}
   <section class="help bleed"><div class="container"><h2>${w.helpTitle}</h2><div><p>${w.helpText}</p><div class="line"><a class="primary" href="#contribute">${w.help}${x.icon('arrow')}</a></div></div></div></section>`;
 }
 export function experimentsPage(w,x){
@@ -208,6 +224,7 @@ export function sensePage(w,x){
 export function openPage(w,x,books){
   return `<article class="research ground-page"><h1>${w.openTitle}</h1><p class="lead">${w.openDeck}</p>
     <ul class="open-list">${w.openRows.map(([key,name,text])=>{const away=key==='folder';return `<li><a href="${away?groundSources.folder:'#'+key}"${away?' target="_blank" rel="noopener"':''}><strong>${name}${x.icon(away?'out':'arrow',20)}</strong><span>${text}</span></a></li>`;}).join('')}</ul>
+    ${prospectivityPaper(w,x,true)}
     ${workingPaper(w,x)}<section class="full"><div class="full-head"><h2>${w.booksTitle}</h2><p>${w.booksText}</p></div>${books}</section></article>`;
 }
 export function principlesPage(w,x){

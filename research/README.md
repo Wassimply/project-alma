@@ -4,6 +4,8 @@
 
 > **Research status, December 2026.** We have run a position baseline in South Australia, simulated planned comparisons and tested real ground vibrations, satellite imagery and geology against nearby well discharges in New York. Field validation in MENA and testing of the proposed instruments are still ahead.
 
+[Groundwater Prospectivity Mapping with SI and Earth Observation](../output/pdf/ALMA-prospectivity.pdf) is the Study 05 working paper. It compares reported flows at 3,016 held-out New York wells and proposes an independent test in Tunisia.
+
 ## Field research series
 
 - [Study 01 · Satellite imagery, geology and ground vibration](fusion/README.md)
