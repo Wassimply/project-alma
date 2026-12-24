@@ -579,6 +579,9 @@ button:disabled:not(#run){opacity:.4;cursor:default}
 
 /* Study index and project navigation */
 footer.container{gap:10px 24px;flex-wrap:wrap;justify-content:start}
+.founder{display:block;margin-top:4px}
+.alma-author{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.alma-author:hover{color:var(--ink)}
 footer a:hover,.textLink:hover{color:var(--ink)}
 footer>a{color:var(--ink);font-weight:600}
 #footer-links{display:flex;gap:10px 22px;margin-inline-start:auto;flex-wrap:wrap}

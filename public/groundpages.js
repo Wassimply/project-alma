@@ -53,6 +53,7 @@ export function mountPairs(root,w,num){
 }
 
 // ---- Shared blocks ----
+export const almaAuthor = `<a class="alma-author" href="https://www.linkedin.com/in/wassimzoghlami/" target="_blank" rel="noopener author"><bdi>Wassim Zoghlami</bdi></a>`;
 export const prospectivityTitle = 'Groundwater Prospectivity Mapping with SI and Earth Observation';
 export const prospectivityCitation = `@techreport{zoghlami2026prospectivity,
   author = {Zoghlami, Wassim},
@@ -69,7 +70,7 @@ export function prospectivityPaper(w,x,library=false){
     ? `<button type="button" class="textLink" id="cite-prospectivity">${w.cite}</button>`
     : onward(x,'#papers',w.allPapers);
   return `<section class="home-paper" aria-labelledby="home-paper-title">
-    <div><small>${w.paperLabel} · <bdi>Wassim Zoghlami</bdi></small>
+    <div><small>${w.paperLabel} · ${almaAuthor}</small>
       <h2 id="home-paper-title" lang="en" dir="ltr">${prospectivityTitle}</h2>
       <p>${w.prospectivitySummary}</p>
       <div class="line"><a class="primary" ${link}>${x.icon('export',16)}${w.download}</a>${more}</div></div>

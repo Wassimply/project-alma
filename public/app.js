@@ -12,7 +12,7 @@ import { cells, paint } from './farm.js';
 import { translate } from './copy.js';
 import { seriesLibrary } from './series.js';
 import { groundCopy } from './groundcopy.js';
-import { starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, prospectivityPaper, prospectivityCitation, workingPaper, needsList, flowBar, mountPairs, mountFilm, groundCitation } from './groundpages.js';
+import { almaAuthor, starLink, groundHomePage, experimentsPage, earthPage, sensePage, openPage, principlesPage, prospectivityPaper, prospectivityCitation, workingPaper, needsList, flowBar, mountPairs, mountFilm, groundCitation } from './groundpages.js';
 import { mountGroundHero, mountGroundExplorer } from './groundtour.js';
 import { mountKit } from './kitview.js';
 import { mountCase } from './caseview.js';
@@ -610,6 +610,7 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:g.footer;
+  $('#foot').insertAdjacentHTML('beforeend', `<span class="founder">${g.foundedBy} ${almaAuthor}</span>`);
   $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a>${starLink(g)}`;
   const active=ledger||oldStudy?'results':page;
   $('#main').innerHTML=(inFlow?flowBar(g,active):'')+({home:()=>groundHomePage(g,scene()),flow:()=>ledger?results():flowHome(),earth:()=>earthPage(g,scene()),sense:()=>sensePage(g,scene()),

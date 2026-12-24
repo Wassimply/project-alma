@@ -112,6 +112,8 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.open.includes('cite-prospectivity'));
     assert.ok(pages.home.includes('prospectivity.jpg'));
     assert.ok(pages.home.includes(groundCopy[i].prospectivitySummary));
+    for(const page of [pages.home,pages.open])assert.ok(page.includes('href="https://www.linkedin.com/in/wassimzoghlami/"'));
+    assert.ok(groundCopy[i].foundedBy);
     assert.ok(pages.home.includes('href="#papers"'));
     assert.equal((pages.home.match(/prospectivity\.pdf/g)??[]).length,2);
     assert.ok(!pages.home.includes(groundCopy[i].paperState));

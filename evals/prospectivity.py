@@ -136,7 +136,7 @@ page('Working paper')
 y=85
 para('Groundwater Prospectivity Mapping<br/>with SI and Earth Observation',27.8,32.5,ink,13,face='Head')
 para(subtitle,15,20,blue,15,face='Head')
-text(L,y+11,'Wassim Zoghlami',11,'Bold')
+link(L,y+11,'Wassim Zoghlami','https://www.linkedin.com/in/wassimzoghlami/',11)
 text(L+106,y+11,'Project ALMA   /   Open research for water security in MENA',9.6,'Body',gray)
 y+=34
 line(L,y,R,y)

@@ -164,6 +164,7 @@ export const groundCopy=[{
   ideas:['Which yield, salinity and depth would make a well useful in your area? Suggest thresholds and say why.','Describe a set of well records, who holds it and whether failed wells are marked. Do not include positions or names.','Propose a place with known wells where a hidden test could run, or a fault in our plan for it.','Name a baseline or a test we have missed, or a way our scores could mislead.'],
   percent:'%',flowName:'ALMA Flow',flowNote:'Earlier work on irrigation, pipe leaks and pump sounds. It is separate from the groundwater research.',
   flowNav:{flow:'Overview',results:'Results',recorder:'3D survey',overview:'Farm simulation',about:'Brief'},
+  foundedBy:'Founded by',
   footer:'Open research for water security in MENA'
 },{
   nav:{research:'Recherche',earth:'Surface',sense:'Terrain',flow:'Flow',open:'Ressources'},
@@ -323,6 +324,7 @@ export const groundCopy=[{
   ideas:['Quels débit, salinité et profondeur rendraient un puits utile chez vous ? Proposez des seuils et dites pourquoi.','Décrivez un ensemble de dossiers de puits, qui le détient et si les échecs y sont notés. N’indiquez ni position ni nom.','Proposez un lieu avec des puits connus où mener un test à l’aveugle, ou signalez un défaut de notre plan.','Indiquez un modèle de comparaison ou un test que nous avons oublié, ou une façon dont nos scores pourraient tromper.'],
   percent:' %',flowName:'ALMA Flow',flowNote:'Travaux antérieurs sur l’irrigation, les fuites et le son des pompes. Ils sont distincts de la recherche sur l’eau souterraine.',
   flowNav:{flow:'Aperçu',results:'Résultats',recorder:'Relevé en 3D',overview:'Ferme simulée',about:'Présentation'},
+  foundedBy:'Fondé par',
   footer:'Recherche ouverte pour la sécurité hydrique en région MENA'
 },{
   nav:{research:'البحث',earth:'السطح',sense:'الميدان',flow:'Flow',open:'الموارد'},
@@ -482,5 +484,6 @@ export const groundCopy=[{
   ideas:['ما الغزارة والملوحة والعمق التي تجعل البئر مفيدة في منطقتك؟ اقترح عتبات رقمية واذكر السبب.','صف مجموعة من سجلات الآبار، ومن يحتفظ بها، وهل سُجلت فيها الآبار الفاشلة. لا تذكر مواقع أو أسماء.','اقترح مكانًا فيه آبار معروفة يمكن أن يُجرى فيه اختبار تُحجب فيه بيانات الآبار عن الفريق، أو بيّن خللًا في خطتنا له.','اذكر معيار مقارنة أو اختبارًا فاتنا، أو طريقة قد تضلل بها درجاتنا.'],
   percent:'%',flowName:'ALMA Flow',flowNote:'عمل سابق حول الري وتسرب الأنابيب وأصوات المضخات، وهو منفصل عن أبحاث المياه الجوفية.',
   flowNav:{flow:'نظرة عامة',results:'النتائج',recorder:'المسح ثلاثي الأبعاد',overview:'محاكاة المزرعة',about:'الملخص'},
+  foundedBy:'أسّسه',
   footer:'أبحاث مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا'
 }];
