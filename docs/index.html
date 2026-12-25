@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src data:; media-src data: https://wassimply.github.io/project-alma/; font-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://cloudflareinsights.com/cdn-cgi/rum; img-src data:; media-src data: https://wassimply.github.io/project-alma/; font-src data:; script-src 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#FFFFFF">
@@ -6770,5 +6770,13 @@ render();jumpTo();
   <main id="main" class="container"></main>
   <footer class="container"><a href="#home" dir="ltr">Project ALMA</a><span id="foot"></span><div id="footer-links"></div></footer>
   <div role="status" id="toast" hidden></div>
-</body>
+<script>
+if (location.origin === 'https://wassimply.github.io' && location.pathname.startsWith('/project-alma/')) {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = '{"token":"7c3a7dcdb6d14ad7ac84f83890cf54c3"}';
+  document.head.appendChild(beacon);
+}
+</script></body>
 </html>

@@ -37,7 +37,8 @@ class ResearchTests(unittest.TestCase):
     def test_static_release(self):
         html = (ROOT/"docs/index.html").read_text()
         self.assertIn("media-src data:",html)
-        self.assertIn("connect-src 'none'",html)
+        connect = "https://cloudflareinsights.com/cdn-cgi/rum" if "beacon.dataset.cfBeacon" in html else "'none'"
+        self.assertIn("connect-src " + connect + ";",html)
         self.assertIn("font-src data:",html)
         self.assertEqual(html.count("data:font/woff2;base64,"),2)
         self.assertIn("SIL OPEN FONT LICENSE",html)

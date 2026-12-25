@@ -1,3 +1,4 @@
+import {siteToken} from '../lib/analytics.js';
 import {signalMetrics} from '../lib/signals.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -23,7 +24,8 @@ test('the standalone module parses and bundles the current papers',()=>{
   }
   assert.deepEqual(read('docs/ALMA-prospectivity.pdf'),read('output/pdf/ALMA-prospectivity.pdf'));
   assert.ok(read('docs/study-05.html').toString().includes('ALMA-prospectivity.pdf'));
-  assert.ok(html.includes("connect-src 'none'"));
+  assert.ok(html.includes(siteToken ? "connect-src https://cloudflareinsights.com/cdn-cgi/rum;" : "connect-src 'none';"));
+  assert.equal(html.includes("beacon.dataset.cfBeacon"), Boolean(siteToken));
   assert.ok(script.includes('"configured":false'));
 });
 

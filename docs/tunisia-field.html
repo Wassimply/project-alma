@@ -10,4 +10,12 @@
 <script>
 const buttons=document.querySelectorAll('.filters button'), charts=document.querySelectorAll('.chart');
 buttons.forEach((b,i)=>b.onclick=()=>{buttons.forEach((a,j)=>{a.setAttribute('aria-pressed',i===j);charts[j].hidden=i!==j})});
+</script><script>
+if (location.origin === 'https://wassimply.github.io' && location.pathname.startsWith('/project-alma/')) {
+  const beacon = document.createElement('script');
+  beacon.type = 'module';
+  beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.dataset.cfBeacon = '{"token":"7c3a7dcdb6d14ad7ac84f83890cf54c3"}';
+  document.head.appendChild(beacon);
+}
 </script></body></html>
