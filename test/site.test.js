@@ -16,11 +16,12 @@ const read=path=>readFileSync(new URL('../'+path,import.meta.url));
 const html=read('docs/index.html').toString();
 const script=html.split('<script type="module">')[1].split('</script>')[0];
 
-test('the standalone module parses and bundles the current papers',()=>{
+test('the web module parses and links to the current papers',()=>{
   const {status,stderr}=spawnSync(process.execPath,['--input-type=module','--check'],{input:script,encoding:'utf8'});
   assert.equal(status,0,stderr.slice(-300));
   for(const key of ['prospectivity','groundwater','groundwater-proposal','evaluation','trial','proposal','paper']){
-    assert.ok(html.includes(read('output/pdf/ALMA-'+key+'.pdf').toString('base64')),key);
+    assert.ok(html.includes('ALMA-'+key+'.pdf'),key);
+    assert.deepEqual(read('docs/ALMA-'+key+'.pdf'),read('output/pdf/ALMA-'+key+'.pdf'));
   }
   assert.deepEqual(read('docs/ALMA-prospectivity.pdf'),read('output/pdf/ALMA-prospectivity.pdf'));
   assert.ok(read('docs/study-05.html').toString().includes('ALMA-prospectivity.pdf'));
@@ -198,6 +199,8 @@ test('the homepage and the Sense page both carry the animated sensor case',()=>{
 
 test('published URLs expose canonical research content without JavaScript',()=>{
   const read=name=>readFileSync(new URL('../docs/'+name,import.meta.url),'utf8');
+  assert.ok(Buffer.byteLength(html)<2_000_000,'Keep the homepage within Googlebot’s crawl limit');
+  assert.ok(html.indexOf('<main')<html.indexOf('<script type="module">'));
   const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
   assert.equal(new Set(urls).size,12);
   for(const url of urls){

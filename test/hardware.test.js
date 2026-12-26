@@ -31,14 +31,14 @@ test('GLB 2.0 has one valid indexed mesh per audited kit part',()=>{
   }
 });
 
-test('standalone page bundles the checked-in model, drawing and lab results',()=>{
+test('web page links to the model and drawing and bundles lab results',()=>{
   const svg=read('recorder.svg');
   assert.equal((svg.toString().match(/data-assembly=/g)||[]).length,70);
-  assert.ok(html.includes(model.toString('base64')));
-  assert.ok(html.includes(svg.toString('base64')));
+  assert.ok(html.includes('"recorder.glb"'));
+  assert.ok(html.includes('"recorder.svg"'));
   assert.ok(html.includes(JSON.stringify(pipes)));
   assert.ok(html.includes(JSON.stringify(survey)));
-  assert.ok(html.includes(read('survey.jpg').toString('base64')));
+  assert.ok(html.includes('"survey.jpg"'));
   const overview=html.split('function overview()')[1].split('function startMap()')[0];
   assert.ok(overview.includes('href="#recorder-3d"'));
   assert.ok(overview.indexOf('href="#recorder-3d"')<overview.indexOf('id="map"'));
