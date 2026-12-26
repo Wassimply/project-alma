@@ -1895,6 +1895,8 @@ function setMark(target){
     begin??=now;
     const t=still?1:Math.min(1,(now-begin)/700),eased=1-(1-t)**4;
     markLevel=from+(target-from)*eased;
+    // Center the visible waves as the crest rises from y=15 to y=2.
+    paths[0].ownerSVGElement.viewBox.baseVal.y=6-6.5*markLevel;
     paths[0].setAttribute('d',crestAt(markLevel));paths[1].setAttribute('d',middleAt(Math.min(1,markLevel)));
     if(t<1)markFrame=requestAnimationFrame(draw);
   };
