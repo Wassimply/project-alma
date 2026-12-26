@@ -5,7 +5,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#FFFFFF">
-  <title>Project ALMA — Water security in MENA</title>
+  <link rel="canonical" href="https://wassimply.github.io/project-alma/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Project ALMA — Groundwater research for water security in MENA">
+<meta property="og:description" content="ALMA studies how AI, satellite data and ground sensors can help communities find groundwater across the Middle East and North Africa.">
+<meta property="og:url" content="https://wassimply.github.io/project-alma/">
+<meta property="og:image" content="https://wassimply.github.io/project-alma/valley.jpg">
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Project ALMA","url":"https://wassimply.github.io/project-alma/","description":"ALMA studies how AI, satellite data and ground sensors can help communities find groundwater across the Middle East and North Africa.","publisher":{"@type":"Organization","name":"Project ALMA","url":"https://wassimply.github.io/project-alma/","sameAs":["https://github.com/Wassimply/project-alma"]}}</script><title>Project ALMA — Groundwater research for water security in MENA</title>
   <meta name="description" content="Open research for water security in the Middle East and North Africa. Explore how AI, satellite imagery, geology and affordable ground sensors could help communities find new groundwater sources.">
   <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCIgZmlsbD0iIzJFM0FFOCI+CiAgPHBhdGggZD0iTTMgMTVINUMxNC41IDE1IDE2LjAyIDIgMjQgMlMzMy41IDE1IDQzIDE1SDQ1VjIxSDQzQzMxLjk4IDIxIDMxLjAzIDExLjYgMjQgMTEuNlMxNi4wMiAyMSA1IDIxSDNaIi8+CiAgPHBhdGggZD0iTTMgMjdINUMxNC41IDI3IDE2LjAyIDE4LjYgMjQgMTguNlMzMy41IDI3IDQzIDI3SDQ1VjMzSDQzQzMyLjM2IDMzIDMxLjIyIDI3IDI0IDI3UzE1LjY0IDMzIDUgMzNIM1oiLz4KICA8cGF0aCBkPSJNMyAzOUg0NVY0NUgzWiIvPgo8L3N2Zz4K">
   <style>/*
@@ -683,7 +689,8 @@ button:disabled:not(#run){opacity:.4;cursor:default}
 
 /* Study index and project navigation */
 footer.container{gap:10px 24px;flex-wrap:wrap;justify-content:start}
-.founder{display:block;margin-top:4px}
+#home-paper-title a{color:inherit;text-decoration:none}
+#home-paper-title a:hover{color:#2E3AE8}
 .alma-author{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .alma-author:hover{color:var(--ink)}
 footer a:hover,.textLink:hover{color:var(--ink)}
@@ -4136,7 +4143,7 @@ const groundCopy=[{
   labels:{established:'Established',result:'Our result',proposed:'Proposed',hypothesis:'Hypothesis'},
   labelTitle:'How to read the labels',
   labelNotes:{established:'Shown by published work we cite',result:'Worked out by this project, with open code or notes',proposed:'Planned, not started',hypothesis:'An idea that a test could prove wrong'},
-  title:'Water security in MENA',
+  title:'Groundwater research for water security in MENA',
   headline:'Open research for water security in MENA.',
   deck:'ALMA studies how AI, satellite data and ground sensors can help communities find groundwater across the Middle East and North Africa.',
   starLabel:'Star us on GitHub',
@@ -4289,7 +4296,7 @@ const groundCopy=[{
   ideas:['Which yield, salinity and depth would make a well useful in your area? Suggest thresholds and say why.','Describe a set of well records, who holds it and whether failed wells are marked. Do not include positions or names.','Propose a place with known wells where a hidden test could run, or a fault in our plan for it.','Name a baseline or a test we have missed, or a way our scores could mislead.'],
   percent:'%',flowName:'ALMA Flow',flowNote:'Earlier work on irrigation, pipe leaks and pump sounds. It is separate from the groundwater research.',
   flowNav:{flow:'Overview',results:'Results',recorder:'3D survey',overview:'Farm simulation',about:'Brief'},
-  foundedBy:'Founded by',
+  aboutLabel:'About',
   footer:'Open research for water security in MENA'
 },{
   nav:{research:'Recherche',earth:'Surface',sense:'Terrain',flow:'Flow',open:'Ressources'},
@@ -4449,7 +4456,7 @@ const groundCopy=[{
   ideas:['Quels débit, salinité et profondeur rendraient un puits utile chez vous ? Proposez des seuils et dites pourquoi.','Décrivez un ensemble de dossiers de puits, qui le détient et si les échecs y sont notés. N’indiquez ni position ni nom.','Proposez un lieu avec des puits connus où mener un test à l’aveugle, ou signalez un défaut de notre plan.','Indiquez un modèle de comparaison ou un test que nous avons oublié, ou une façon dont nos scores pourraient tromper.'],
   percent:' %',flowName:'ALMA Flow',flowNote:'Travaux antérieurs sur l’irrigation, les fuites et le son des pompes. Ils sont distincts de la recherche sur l’eau souterraine.',
   flowNav:{flow:'Aperçu',results:'Résultats',recorder:'Relevé en 3D',overview:'Ferme simulée',about:'Présentation'},
-  foundedBy:'Fondé par',
+  aboutLabel:'À propos',
   footer:'Recherche ouverte pour la sécurité hydrique en région MENA'
 },{
   nav:{research:'البحث',earth:'السطح',sense:'الميدان',flow:'Flow',open:'الموارد'},
@@ -4609,7 +4616,7 @@ const groundCopy=[{
   ideas:['ما الغزارة والملوحة والعمق التي تجعل البئر مفيدة في منطقتك؟ اقترح عتبات رقمية واذكر السبب.','صف مجموعة من سجلات الآبار، ومن يحتفظ بها، وهل سُجلت فيها الآبار الفاشلة. لا تذكر مواقع أو أسماء.','اقترح مكانًا فيه آبار معروفة يمكن أن يُجرى فيه اختبار تُحجب فيه بيانات الآبار عن الفريق، أو بيّن خللًا في خطتنا له.','اذكر معيار مقارنة أو اختبارًا فاتنا، أو طريقة قد تضلل بها درجاتنا.'],
   percent:'%',flowName:'ALMA Flow',flowNote:'عمل سابق حول الري وتسرب الأنابيب وأصوات المضخات، وهو منفصل عن أبحاث المياه الجوفية.',
   flowNav:{flow:'نظرة عامة',results:'النتائج',recorder:'المسح ثلاثي الأبعاد',overview:'محاكاة المزرعة',about:'الملخص'},
-  foundedBy:'أسّسه',
+  aboutLabel:'عن المشروع',
   footer:'أبحاث مفتوحة للأمن المائي في الشرق الأوسط وشمال أفريقيا'
 }];
 
@@ -4859,7 +4866,7 @@ function prospectivityPaper(w,x,library=false){
     : onward(x,'#papers',w.allPapers);
   return `<section class="home-paper" aria-labelledby="home-paper-title">
     <div><small>${w.paperLabel} · ${almaAuthor}</small>
-      <h2 id="home-paper-title" lang="en" dir="ltr">${prospectivityTitle}</h2>
+      <h2 id="home-paper-title" lang="en" dir="ltr"><a href="https://wassimply.github.io/project-alma/groundwater-prospectivity.html">${prospectivityTitle}</a></h2>
       <p>${w.prospectivitySummary}</p>
       <div class="line"><a class="primary" ${link}>${x.icon('export',16)}${w.download}</a>${more}</div></div>
     <a class="paper-cover" ${link} aria-label="${w.download} · ${prospectivityTitle}"><img src="${x.art.prospectivityCover}" width="620" height="877" alt="" loading="lazy"></a></section>`;
@@ -6712,8 +6719,8 @@ function render(){
   $('#toast').hidden=true;
   $('#export').innerHTML=icon('export',16)+t.export;
   $('#foot').textContent=exporting?t.demo:g.footer;
-  $('#foot').insertAdjacentHTML('beforeend', `<span class="founder">${g.foundedBy} ${almaAuthor}</span>`);
-  $('#footer-links').innerHTML=`<a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a>${starLink(g)}`;
+  const aboutURL=(location.protocol==='file:'?'https://wassimply.github.io/project-alma/':'./')+'about'+(lang==='en'?'':'-'+lang)+'.html';
+  $('#footer-links').innerHTML=`<a href="${aboutURL}">${g.aboutLabel}</a><a href="#manifesto">${g.manifestoTitle}</a><a href="#papers">${g.papersTitle}</a><a href="#notebooks">${t.land.notebooks}</a><a href="#assistant">ALMA AI</a>${starLink(g)}`;
   const active=ledger||oldStudy?'results':page;
   $('#main').innerHTML=(inFlow?flowBar(g,active):'')+({home:()=>groundHomePage(g,scene()),flow:()=>ledger?results():flowHome(),earth:()=>earthPage(g,scene()),sense:()=>sensePage(g,scene()),
     open:()=>openPage(g,scene(),bookList(t.land,icon,groundBooks)),overview,recorder:kitPage,assistant,about:brief,analysis,contribute,research:()=>oldStudy?research(index):experimentsPage(g,scene()),
@@ -6767,7 +6774,12 @@ render();jumpTo();
       <a href="#assistant" id="launch" class="dark" hidden></a>
     </div>
   </div></header>
-  <main id="main" class="container"></main>
+  <main id="main" class="container"><h1>Open research for water security in MENA.</h1><p>ALMA studies how AI, satellite data and ground sensors can help communities find groundwater across the Middle East and North Africa.</p>
+<p><a href="about.html">About Project ALMA</a></p>
+<h2><a href="groundwater-prospectivity.html">Groundwater Prospectivity Mapping with SI and Earth Observation</a></h2><p>Can AI rank wells by flow? A test on 3,016 wells in New York State.</p>
+<h2>Groundwater studies and field protocols</h2>
+<p><a href="study-01.html">Can ground motion improve an estimate of well flow?</a></p><p><a href="study-02.html">Does the signal travel across aquifers?</a></p><p><a href="study-03.html">How long should we record ground motion?</a></p><p><a href="study-04.html">Can we rank flow at 50 unseen wells?</a></p><p><a href="study-05.html">Can the shape of the land help us rank wells?</a></p><p><a href="tunisia-field.html">A field test for usable groundwater in Tunisia</a></p>
+<p><a href="tug-hill.html">Tug Hill ground vibration pilot</a></p></main>
   <footer class="container"><a href="#home" dir="ltr">Project ALMA</a><span id="foot"></span><div id="footer-links"></div></footer>
   <div role="status" id="toast" hidden></div>
 <script>

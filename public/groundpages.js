@@ -71,7 +71,7 @@ export function prospectivityPaper(w,x,library=false){
     : onward(x,'#papers',w.allPapers);
   return `<section class="home-paper" aria-labelledby="home-paper-title">
     <div><small>${w.paperLabel} · ${almaAuthor}</small>
-      <h2 id="home-paper-title" lang="en" dir="ltr">${prospectivityTitle}</h2>
+      <h2 id="home-paper-title" lang="en" dir="ltr"><a href="https://wassimply.github.io/project-alma/groundwater-prospectivity.html">${prospectivityTitle}</a></h2>
       <p>${w.prospectivitySummary}</p>
       <div class="line"><a class="primary" ${link}>${x.icon('export',16)}${w.download}</a>${more}</div></div>
     <a class="paper-cover" ${link} aria-label="${w.download} · ${prospectivityTitle}"><img src="${x.art.prospectivityCover}" width="620" height="877" alt="" loading="lazy"></a></section>`;

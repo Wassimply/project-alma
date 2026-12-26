@@ -115,7 +115,7 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(pages.home.includes('prospectivity.jpg'));
     assert.ok(pages.home.includes(groundCopy[i].prospectivitySummary));
     for(const page of [pages.home,pages.open])assert.ok(page.includes('href="https://www.linkedin.com/in/wassimzoghlami/"'));
-    assert.ok(groundCopy[i].foundedBy);
+    assert.ok(groundCopy[i].aboutLabel);
     assert.ok(pages.home.includes('href="#papers"'));
     assert.equal((pages.home.match(/prospectivity\.pdf/g)??[]).length,2);
     assert.ok(!pages.home.includes(groundCopy[i].paperState));
@@ -194,4 +194,22 @@ test('the homepage and the Sense page both carry the animated sensor case',()=>{
     }
     assert.ok(home.includes('href="#sense/case"'));
   });
+});
+
+test('published URLs expose canonical research content without JavaScript',()=>{
+  const read=name=>readFileSync(new URL('../docs/'+name,import.meta.url),'utf8');
+  const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
+  assert.equal(new Set(urls).size,12);
+  for(const url of urls){
+    assert.ok(!url.includes('#'));
+    const page=read(url.split('/').pop()||'index.html');
+    assert.ok(page.includes('<link rel="canonical" href="'+url+'">'),url);
+    assert.match(page,/<meta name="description" content="[^"]+"/);
+    assert.match(page,/<main[^>]*>[\s\S]*?<h1[ >]/);
+    for(const m of page.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g))JSON.parse(m[1]);
+  }
+  assert.ok(read('index.html').includes('href="groundwater-prospectivity.html"'));
+  assert.ok(read('about.html').includes('Founding researcher'));
+  assert.ok(read('groundwater-prospectivity.html').includes('name="citation_pdf_url"'));
+  assert.ok(!script.includes('g.foundedBy'));
 });

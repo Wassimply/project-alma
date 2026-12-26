@@ -125,6 +125,10 @@ The case would hold three vibration sensors at right angles for bench tests. **I
 - Publish well positions, owners' names or community locations.
 - Claim that a promising area means safe water, a lasting well or a site to drill.
 
+## Maintainers and contributors
+
+[Wassim Zoghlami](https://www.linkedin.com/in/wassimzoghlami/) is ALMA’s founding researcher and maintainer. See [all contributors](https://github.com/Wassimply/project-alma/graphs/contributors) or [join the research](CONTRIBUTING.md). We welcome field observations, reproducibility checks and improvements to the open-source tools.
+
 ## Start the app
 
 Use Node.js 22.13+ or 24 LTS. The app has no npm dependencies.

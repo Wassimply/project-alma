@@ -19,6 +19,7 @@ const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/co
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
 for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark','ground','groundmaps','groundcopy','series','groundpages','groundtour','fieldkit','kitview','casemesh','sensorcase','caseview'])files[`/${name}.js`]=name+'.js';
 const resources = {
+  ...Object.fromEntries(['about.html','about-fr.html','about-ar.html','groundwater-prospectivity.html','studies.css','sitemap.xml'].map(name=>['/'+name,['docs/'+name,name.endsWith('.css')?'text/css':name.endsWith('.xml')?'application/xml':'text/html']])),
   '/tug-hill.png':['results/groundwater/fusion/comparison.png','image/png'],
   '/valley.jpg':['docs/valley.jpg','image/jpeg'],
   '/field-kit.jpg':['docs/field-kit.jpg','image/jpeg'],
