@@ -36,6 +36,9 @@ def read(key):
     return json.loads(Path('results/groundwater/landscape/'+key+'.json').read_text())
 
 flow, audit, data = map(read, ('flow','checks','paper'))
+dry_sets=json.loads(Path('results/groundwater/arid/sealed.json').read_text())['sets']
+dry=dry_sets['drylands']
+assert dry['wells']==15953 and [round(i,1) for i in dry['new_minus']['new - study05'][:3]]==[1.0,0.1,2.1]
 rank, gain, areas = data['ranking'], data['gain'], data['regions']
 geo, top = data['geography'], data['shortlist']
 assert [round(i,1) for i in gain['earlier']] == [4.3,2.1,6.4]
@@ -127,7 +130,7 @@ def end():
     line(L,795,R,795)
     link(L,813,'Project ALMA',site)
     text(L+73,813,'Working paper    /    December 2026',8.2,'Mono',gray)
-    text(R,813,f'{num:02d}    /    09',8.5,'Mono',gray,'right')
+    text(R,813,f'{num:02d}    /    10',8.5,'Mono',gray,'right')
     c.showPage()
 def interval(a):
     return f'{a[1]:.1f} to {a[2]:.1f}'
@@ -337,7 +340,7 @@ head('6.3   What survives stricter checks?')
 para('Older ALMA files contained 944 test outcomes even though the training pipeline excluded their wells. On the other 2,072 wells the score rose from 49.7% to 54.9% (gain 5.2 points, interval 2.6 to 8.0). Using 5 km bootstrap blocks for the full cohort gave a gain interval of 2.2 to 6.3 points across 131 occupied area-blocks.')
 
 page('Discussion','7. From New York to a test in Tunisia')
-para('The most promising result for water security in the Middle East and North Africa is the performance of the model that uses globally available data. Its 54.2% concordance is modest. It gives field partners a specific, reproducible starting point even where detailed local maps are unavailable. Transfer to a new hydrogeological setting remains an open question.')
+para('The most promising result for water security in the Middle East and North Africa is the performance of the model that uses globally available data. Its 54.2% concordance is modest. It gives field partners a specific, reproducible starting point even where detailed local maps are unavailable. Transfer to a new hydrogeological setting remains an open question. Section 8 reports a first follow-up in South Australian drylands [13].')
 head('7.1   What the model can miss')
 para('<b>Site selection.</b> Existing wells represent places someone chose to drill and report. The archive cannot tell us how many untested locations would have produced water. Screen placement, well construction and test duration can change the reported discharge. The model may learn drilling practice alongside geology.')
 para('<b>Timing and geography.</b> Elevation, geological maps and imagery differ in age and resolution. Some layers may incorporate information collected after a well was completed. Spatial buffering reduces proximity to training wells but cannot remove every historical dependency. Neither geographic resampling nor more model runs can settle this problem.')
@@ -349,7 +352,27 @@ para('<b>After drilling.</b> Record dry, saline and productive outcomes, includi
 head('Conclusion')
 para('Landscape data improved the ranking of reported well flow in this New York sample. The next question is whether the improvement changes which sites a field team would investigate and how often those sites supply usable water.')
 
-page('Documentation','8. Sources and reproducibility')
+page('Follow-up','8. A sealed test in South Australian drylands')
+label('ADDED 28 DECEMBER 2026   /   STUDY 06')
+para('After this paper was first released we tested the approach in a drier setting with open drilling records. We divided 107,146 South Australian well records by position into 50 km squares, developed on 241 squares and scored once on 88 sealed squares. A further 88 squares remain unread. Predictions were frozen before scoring. The outcome was reported yield. The measure is the share of well pairs ranked correctly inside a square, with squares resampled whole.')
+label('TABLE 6   /   15,953 SEALED DRYLAND WELLS IN 49 SQUARES')
+dm=dry['methods']
+table(['Method','Correct','95% range','Top picks'],[
+ [name,f"{dm[k]['inside']:.1f}%",f"{dm[k]['low']:.1f} to {dm[k]['high']:.1f}",f"{dm[k]['top_tenth_in_best_fifth']:.1f}%"]
+ for name,k in [('New York model, applied unchanged','ny_transfer'),('Position only','position'),('Study 05 recipe, retrained locally','study05'),('Extended method','new')]],[0,291,410,508],23,3)
+note('Drylands have an aridity index below 0.5. Top picks is the share of wells ranked in the best tenth of a square that fall in the best fifth of that square by reported yield. About 21% would do so by chance.')
+head('8.1   What transferred')
+d=dry['new_minus']['new - study05']
+ar=dry_sets['arid (index under 0.2)']
+para(f"The model trained in New York did not transfer. The recipe did: retrained on local wells it scored {dm['study05']['inside']:.1f}%, two points above position alone. An extended method added airborne geophysics, relief measured over 10 to 50 km, state geology, a more robust learner and rock attributes assigned by blinded AI readers. It gained <b>{d[0]:.1f} point</b> over the Study 05 recipe ({d[1]:+.1f} to {d[2]:+.1f}).")
+head('8.2   What limits the result')
+para(f"An independent check reproduced each score and found the gain fragile. Three squares hold half the wells. Without the largest, the gain is 0.9 points and its range includes zero. Most scored wells lie in semi-arid farming country. On the {ar['wells']:,} wells with an aridity index below 0.2, the extended method scored {ar['methods']['new']['inside']:.1f}% ({ar['methods']['new']['low']:.1f} to {ar['methods']['new']['high']:.1f}). One training seed was used.")
+sat=dry['new_minus']['new_plus_satellite - new']
+late=dry_sets['drylands, drilled 2019 or later']['new_minus']['new_plus_satellite - new']
+para(f"Annual image embeddings from 2018 added {sat[0]:.1f} points overall. On wells drilled in 2019 or later they added {late[0]:.1f} ({late[1]:+.1f} to {late[2]:+.1f}). Imagery may record irrigation from bores that already exist. We kept it out of the main method. Seasonal vegetation cover gave no reliable gain.")
+para('For the Tunisian comparison this argues for local training records, a test in the driest candidate areas, and a comparison with nearby wells wherever they exist. The follow-up does not show that the method works in the Middle East and North Africa.')
+
+page('Documentation','9. Sources and reproducibility')
 para('The original plan was recorded locally and later published with corrections [12]. Its timing was never independently registered. The flow endpoint was one of three planned questions. This paper reports the flow analysis and distinguishes subsequent checks from the original result.')
 label('REFERENCES   /   SELECT A BLUE SOURCE TO OPEN IT')
 refs=[
@@ -364,7 +387,8 @@ refs=[
  ('Google DeepMind', 'Satellite Embedding V1, annual collection. 2018 embeddings sampled through the Source Cooperative TGE-Labs archive.','https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_SATELLITE_EMBEDDING_V1_ANNUAL'),
  ('Ke, G. et al. (2017)', 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree. Advances in Neural Information Processing Systems 30.','https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html'),
  ('Geurts, P., Ernst, D. and Wehenkel, L. (2006)', 'Extremely randomized trees. Machine Learning 63, 3-42. doi.org/10.1007/s10994-006-6226-1','https://doi.org/10.1007/s10994-006-6226-1'),
- ('Project ALMA (2026)', 'Study 05. Landscape study plan, results, corrections and companion ground-motion analysis. New York State.',repo+'/tree/main/research/landscape')]
+ ('Project ALMA (2026)', 'Study 05. Landscape study plan, results, corrections and companion ground-motion analysis. New York State.',repo+'/tree/main/research/landscape'),
+ ('Project ALMA (2026)', 'Study 06. Dryland plan, sealed scores and independent check. Well records from WaterConnect, Government of South Australia.',repo+'/tree/main/research/arid')]
 for i,(author,desc,url) in enumerate(refs,1):
     para(f'<a href="{url}" color="{blue}"><b>[{i}] {author}.</b></a> {desc}',9.4,12.8,gap=7)
 line(L,y+3,R,y+3)
@@ -380,7 +404,7 @@ link(L+327,y+5,'Aggregate results',repo+'/blob/main/results/groundwater/landscap
 y+=21
 note('AI assistance was used to prepare code, run statistical checks and draft this paper. The well rankings came from the tree models described in Section 2. Project ALMA releases this manuscript as a working paper.')
 end()
-assert num==9
+assert num==10
 c.save()
 copyfile(path,'docs/'+path.name)
 run(['pdftoppm','-f','1','-l','1','-singlefile','-scale-to','877','-jpeg','-jpegopt','quality=92',str(path),'docs/prospectivity'],check=True)

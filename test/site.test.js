@@ -125,7 +125,7 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     {
       const html=pages.research;
       for (const value of [x.dec(34.4,1)+'%', x.dec(20.8,1)+'%', x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
-      for (const id of ['study-01','study-02','study-03','study-04','study-05','tunisia-field']){
+      for (const id of ['study-01','study-02','study-03','study-04','study-05','study-06','tunisia-field']){
         for (const ext of ['html','pdf']) {
           assert.ok(html.includes('/'+id+'.'+ext));
           assert.ok(read('docs/'+id+'.'+ext).subarray(0,24).toString().startsWith(ext==='pdf'?'%PDF':'<!doctype html>'));
@@ -202,7 +202,7 @@ test('published URLs expose canonical research content without JavaScript',()=>{
   assert.ok(Buffer.byteLength(html)<2_000_000,'Keep the homepage within Googlebot’s crawl limit');
   assert.ok(html.indexOf('<main')<html.indexOf('<script type="module">'));
   const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(urls).size,12);
+  assert.equal(new Set(urls).size,13);
   for(const url of urls){
     assert.ok(!url.includes('#'));
     const page=read(url.split('/').pop()||'index.html');

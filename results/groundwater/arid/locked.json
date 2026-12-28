@@ -1,0 +1,18 @@
+{
+ "sha256": "f6cb4675def8bfc079a5250e6504547a084481779257e53cec69e9c8f3c98d4b",
+ "wells": 34179,
+ "methods": [
+  "position",
+  "earlier",
+  "study05",
+  "ny_transfer",
+  "trained_part",
+  "ai_student",
+  "new",
+  "sat_model",
+  "new_plus_satellite",
+  "veg_model",
+  "new_plus_vegetation"
+ ],
+ "training_wells": 34688
+}

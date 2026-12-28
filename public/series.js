@@ -3,7 +3,7 @@ import { groundCopy, projectRepo } from './groundcopy.js';
 const seriesLanguages = [
   {
     latest: [
-      'Latest study 05 · New York',
+      'Study 05 · New York',
       'Can terrain point to higher-flow wells?',
       'Adding terrain, drainage and geology improved rankings in nine of ten areas. Across 3,016 wells held out of training, the model ranked 56.0% of pairs correctly, up from 51.8%.',
       'Wells yielding at least 20 US gal/min',
@@ -32,6 +32,7 @@ const seriesLanguages = [
       'A field protocol for Tunisia',
     ],
     tag: 'Research briefs · English',
+    dry: 'Does the method hold up in dry country?',
     field: 'Next',
     lab: 'Open research laboratory',
     books: [
@@ -74,6 +75,7 @@ const seriesLanguages = [
       'Protocole de terrain pour la Tunisie',
     ],
     tag: 'Notes de recherche · en anglais',
+    dry: 'La méthode tient-elle en milieu aride ?',
     field: 'Suite',
     lab: 'Laboratoire de recherche ouvert',
     books: [
@@ -116,6 +118,7 @@ const seriesLanguages = [
       'بروتوكول الدراسة الميدانية في تونس',
     ],
     tag: 'ملخّصات بحثية · بالإنجليزية',
+    dry: 'هل تصمد الطريقة في المناطق الجافة؟',
     field: 'لاحقًا',
     lab: 'مختبر الأبحاث المفتوح',
     books: [
@@ -142,10 +145,10 @@ ${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values
 ${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
   if (home) return `<section class="series home-study">${latest}</section>`;
   const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
-  const rows = [...t.studies.slice(0, 4), t.latest[8], t.studies[4]]
+  const rows = [...t.studies.slice(0, 4), t.latest[8], t.dry, t.studies[4]]
     .map((title, i) => {
-      const slug = i === 5 ? 'tunisia-field' : 'study-0' + (i + 1);
-      return `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${i === 5 ? t.field : '0' + (i + 1)}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`;
+      const slug = i === 6 ? 'tunisia-field' : 'study-0' + (i + 1);
+      return `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${i === 6 ? t.field : '0' + (i + 1)}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`;
     })
     .join('');
   const resources = ['fusion', 'raw', 'duration', 'landscape']

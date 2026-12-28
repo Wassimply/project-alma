@@ -1,0 +1,454 @@
+{
+ "position": {
+  "inside_drylands": 52.78,
+  "region_drylands": 61.74,
+  "inside_all": 52.23,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.1
+ },
+ "shape_only05": {
+  "inside_drylands": 54.68,
+  "region_drylands": 58.91,
+  "inside_all": 54.16,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 6.4
+ },
+ "terrain05": {
+  "inside_drylands": 56.55,
+  "region_drylands": 62.45,
+  "inside_all": 55.88,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 4.8
+ },
+ "ny_transfer": {
+  "inside_drylands": 50.21,
+  "region_drylands": 47.54,
+  "inside_all": 50.65,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.0
+ },
+ "f_position": {
+  "inside_drylands": 51.22,
+  "region_drylands": 62.24,
+  "inside_all": 50.72,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.7
+ },
+ "f_terrain": {
+  "inside_drylands": 55.69,
+  "region_drylands": 64.13,
+  "inside_all": 55.19,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "f_terrain_noxy": {
+  "inside_drylands": 54.49,
+  "region_drylands": 60.67,
+  "inside_all": 53.9,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.1
+ },
+ "earlier": {
+  "inside_drylands": 54.48,
+  "region_drylands": 61.82,
+  "inside_all": 53.93,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.1
+ },
+ "f_study05": {
+  "inside_drylands": 56.31,
+  "region_drylands": 64.27,
+  "inside_all": 55.71,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_wide": {
+  "inside_drylands": 56.23,
+  "region_drylands": 63.91,
+  "inside_all": 55.56,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "f_sat": {
+  "inside_drylands": 56.91,
+  "region_drylands": 66.94,
+  "inside_all": 56.93,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.5
+ },
+ "f_world": {
+  "inside_drylands": 53.86,
+  "region_drylands": 64.95,
+  "inside_all": 53.16,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.5
+ },
+ "f_geo": {
+  "inside_drylands": 56.84,
+  "region_drylands": 65.18,
+  "inside_all": 56.08,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_gp": {
+  "inside_drylands": 56.02,
+  "region_drylands": 63.92,
+  "inside_all": 55.37,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_core": {
+  "inside_drylands": 56.71,
+  "region_drylands": 63.57,
+  "inside_all": 56.04,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_core_sat": {
+  "inside_drylands": 58.06,
+  "region_drylands": 66.88,
+  "inside_all": 57.71,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_llm_only": {
+  "inside_drylands": 54.97,
+  "region_drylands": 61.68,
+  "inside_all": 54.47,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_llm": {
+  "inside_drylands": 56.45,
+  "region_drylands": 64.56,
+  "inside_all": 55.96,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.7
+ },
+ "f_study05_llm": {
+  "inside_drylands": 56.35,
+  "region_drylands": 64.27,
+  "inside_all": 56.03,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.6
+ },
+ "f_core_llm": {
+  "inside_drylands": 56.86,
+  "region_drylands": 64.32,
+  "inside_all": 56.26,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.6
+ },
+ "f_terrain_lag": {
+  "inside_drylands": 53.4,
+  "region_drylands": 62.76,
+  "inside_all": 53.29,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_core_lag": {
+  "inside_drylands": 56.77,
+  "region_drylands": 64.57,
+  "inside_all": 56.23,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "f_core_llm_lag": {
+  "inside_drylands": 56.8,
+  "region_drylands": 64.42,
+  "inside_all": 56.38,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.3
+ },
+ "f_s05_nuis": {
+  "inside_drylands": 55.46,
+  "region_drylands": 63.7,
+  "inside_all": 55.0,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "f_s05_reg": {
+  "inside_drylands": 56.09,
+  "region_drylands": 64.43,
+  "inside_all": 55.74,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.1
+ },
+ "f_s05_big": {
+  "inside_drylands": 55.72,
+  "region_drylands": 64.02,
+  "inside_all": 55.16,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 3.5
+ },
+ "f_s05_huber": {
+  "inside_drylands": 56.89,
+  "region_drylands": 64.56,
+  "inside_all": 56.34,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "f_s05_col1": {
+  "inside_drylands": 55.3,
+  "region_drylands": 63.53,
+  "inside_all": 54.72,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.4
+ },
+ "f_s05_l1": {
+  "inside_drylands": 56.92,
+  "region_drylands": 64.92,
+  "inside_all": 56.32,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "f_s05_gauss": {
+  "inside_drylands": 56.7,
+  "region_drylands": 66.21,
+  "inside_all": 55.98,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "f_s05_gauss_huber": {
+  "inside_drylands": 57.4,
+  "region_drylands": 66.38,
+  "inside_all": 56.67,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "f_s05_huber_col6": {
+  "inside_drylands": 56.88,
+  "region_drylands": 65.01,
+  "inside_all": 56.35,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "f_s05_huber_1000": {
+  "inside_drylands": 57.22,
+  "region_drylands": 64.89,
+  "inside_all": 56.62,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.6
+ },
+ "f_s05_huber_a03": {
+  "inside_drylands": 57.58,
+  "region_drylands": 64.22,
+  "inside_all": 56.97,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.7
+ },
+ "f_s05_fair": {
+  "inside_drylands": 56.61,
+  "region_drylands": 64.73,
+  "inside_all": 56.1,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.6
+ },
+ "h_s05": {
+  "inside_drylands": 57.58,
+  "region_drylands": 64.22,
+  "inside_all": 56.97,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_s05_llm": {
+  "inside_drylands": 57.16,
+  "region_drylands": 64.61,
+  "inside_all": 56.78,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.7
+ },
+ "h_s05_clim": {
+  "inside_drylands": 56.2,
+  "region_drylands": 64.5,
+  "inside_all": 55.66,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_core": {
+  "inside_drylands": 57.87,
+  "region_drylands": 62.12,
+  "inside_all": 57.1,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_core_llm": {
+  "inside_drylands": 57.82,
+  "region_drylands": 62.1,
+  "inside_all": 57.31,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_all_nollm": {
+  "inside_drylands": 56.99,
+  "region_drylands": 61.58,
+  "inside_all": 56.43,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.9
+ },
+ "h_all": {
+  "inside_drylands": 56.75,
+  "region_drylands": 61.78,
+  "inside_all": 56.16,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.4
+ },
+ "h_all_sat": {
+  "inside_drylands": 58.42,
+  "region_drylands": 63.88,
+  "inside_all": 57.99,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.5
+ },
+ "h_s05_centred": {
+  "inside_drylands": 57.22,
+  "region_drylands": 51.88,
+  "inside_all": 56.5,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.3
+ },
+ "h_s05_centred_scaled": {
+  "inside_drylands": 56.79,
+  "region_drylands": 55.55,
+  "inside_all": 56.33,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.1
+ },
+ "r_s05": {
+  "inside_drylands": 55.08,
+  "region_drylands": 53.3,
+  "inside_all": 54.18,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_s05_weighted": {
+  "inside_drylands": 56.94,
+  "region_drylands": 64.33,
+  "inside_all": 56.57,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.7
+ },
+ "e_s05": {
+  "inside_drylands": 57.81,
+  "region_drylands": 63.91,
+  "inside_all": 57.13,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 3.2
+ },
+ "e_core": {
+  "inside_drylands": 58.06,
+  "region_drylands": 62.33,
+  "inside_all": 57.47,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 2.9
+ },
+ "e_core_llm": {
+  "inside_drylands": 58.33,
+  "region_drylands": 62.47,
+  "inside_all": 57.66,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 3.4
+ },
+ "s05_core_llm": {
+  "inside_drylands": 57.55,
+  "region_drylands": 62.62,
+  "inside_all": 56.89,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 3.0
+ },
+ "h_core_llm_veg": {
+  "inside_drylands": 58.32,
+  "region_drylands": 64.24,
+  "inside_all": 57.77,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.1
+ },
+ "h_core_llm_veg1990": {
+  "inside_drylands": 57.99,
+  "region_drylands": 62.24,
+  "inside_all": 57.4,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 1.0
+ },
+ "h_veg_only": {
+  "inside_drylands": 55.69,
+  "region_drylands": 65.07,
+  "inside_all": 55.68,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.8
+ },
+ "h_veg1990_only": {
+  "inside_drylands": 54.19,
+  "region_drylands": 65.09,
+  "inside_all": 53.59,
+  "squares": 141,
+  "wells": 30103,
+  "minutes": 0.6
+ },
+ "study05": {
+  "inside_drylands": 57.55,
+  "region_drylands": 63.45,
+  "wells": 30103,
+  "note": "added after the run; the first study05 entry was overwritten by a parallel run"
+ },
+ "frozen_new_blend": {
+  "inside_drylands": 58.59,
+  "region_drylands": 63.6,
+  "wells": 30103,
+  "note": "e_core_llm + 0.3 x AI student, ranks within drylands"
+ }
+}

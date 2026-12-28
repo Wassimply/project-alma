@@ -1,0 +1,1677 @@
+{
+ "locked_sha256": "f6cb4675def8bfc079a5250e6504547a084481779257e53cec69e9c8f3c98d4b",
+ "sets": {
+  "drylands": {
+   "wells": 15953,
+   "wells_in_scored_squares": 15871,
+   "squares": 49,
+   "methods": {
+    "position": {
+     "inside": 53.32,
+     "low": 49.19,
+     "high": 56.65,
+     "region": 62.34,
+     "top_tenth_in_best_fifth": 30.8
+    },
+    "earlier": {
+     "inside": 54.37,
+     "low": 50.4,
+     "high": 57.58,
+     "region": 62.95,
+     "top_tenth_in_best_fifth": 33.2
+    },
+    "study05": {
+     "inside": 55.34,
+     "low": 50.96,
+     "high": 58.62,
+     "region": 62.32,
+     "top_tenth_in_best_fifth": 35.3
+    },
+    "ny_transfer": {
+     "inside": 49.95,
+     "low": 47.29,
+     "high": 52.82,
+     "region": 46.24,
+     "top_tenth_in_best_fifth": 22.1
+    },
+    "trained_part": {
+     "inside": 55.94,
+     "low": 52.17,
+     "high": 59.48,
+     "region": 64.36,
+     "top_tenth_in_best_fifth": 36.8
+    },
+    "ai_student": {
+     "inside": 53.35,
+     "low": 51.27,
+     "high": 54.62,
+     "region": 58.0,
+     "top_tenth_in_best_fifth": 35.6
+    },
+    "new": {
+     "inside": 56.31,
+     "low": 52.72,
+     "high": 59.58,
+     "region": 63.98,
+     "top_tenth_in_best_fifth": 37.7
+    },
+    "sat_model": {
+     "inside": 58.47,
+     "low": 54.39,
+     "high": 61.44,
+     "region": 66.41,
+     "top_tenth_in_best_fifth": 43.7
+    },
+    "new_plus_satellite": {
+     "inside": 58.14,
+     "low": 54.14,
+     "high": 61.29,
+     "region": 65.88,
+     "top_tenth_in_best_fifth": 42.8
+    },
+    "veg_model": {
+     "inside": 56.75,
+     "low": 53.44,
+     "high": 59.59,
+     "region": 65.2,
+     "top_tenth_in_best_fifth": 37.8
+    },
+    "new_plus_vegetation": {
+     "inside": 56.69,
+     "low": 53.7,
+     "high": 59.14,
+     "region": 64.64,
+     "top_tenth_in_best_fifth": 38.6
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     1.01,
+     0.09,
+     2.06,
+     0.016
+    ],
+    "new - earlier": [
+     1.98,
+     1.05,
+     3.2,
+     0.0
+    ],
+    "new - position": [
+     3.02,
+     1.85,
+     4.36,
+     0.0
+    ],
+    "new_plus_satellite - study05": [
+     2.84,
+     1.92,
+     4.23,
+     0.0
+    ],
+    "new_plus_satellite - earlier": [
+     3.82,
+     2.45,
+     5.43,
+     0.0
+    ],
+    "new_plus_satellite - position": [
+     4.85,
+     3.08,
+     6.86,
+     0.0
+    ],
+    "new_plus_satellite - new": [
+     1.83,
+     0.85,
+     2.94,
+     0.0
+    ],
+    "new_plus_vegetation - study05": [
+     1.5,
+     0.36,
+     3.08,
+     0.0013
+    ],
+    "new_plus_vegetation - earlier": [
+     2.48,
+     1.2,
+     4.31,
+     0.0
+    ],
+    "new_plus_vegetation - position": [
+     3.51,
+     2.02,
+     5.48,
+     0.0
+    ],
+    "new_plus_vegetation - new": [
+     0.49,
+     -0.57,
+     1.53,
+     0.21
+    ]
+   }
+  },
+  "arid (index under 0.2)": {
+   "wells": 2175,
+   "wells_in_scored_squares": 2098,
+   "squares": 30,
+   "methods": {
+    "position": {
+     "inside": 49.06,
+     "low": 43.62,
+     "high": 54.26,
+     "region": 55.53,
+     "top_tenth_in_best_fifth": 14.3
+    },
+    "earlier": {
+     "inside": 50.65,
+     "low": 47.62,
+     "high": 54.02,
+     "region": 56.27,
+     "top_tenth_in_best_fifth": 16.4
+    },
+    "study05": {
+     "inside": 50.12,
+     "low": 46.02,
+     "high": 54.34,
+     "region": 55.12,
+     "top_tenth_in_best_fifth": 19.6
+    },
+    "ny_transfer": {
+     "inside": 49.22,
+     "low": 46.03,
+     "high": 52.72,
+     "region": 47.81,
+     "top_tenth_in_best_fifth": 16.4
+    },
+    "trained_part": {
+     "inside": 51.43,
+     "low": 48.49,
+     "high": 54.74,
+     "region": 58.25,
+     "top_tenth_in_best_fifth": 25.9
+    },
+    "ai_student": {
+     "inside": 50.83,
+     "low": 47.66,
+     "high": 53.96,
+     "region": 52.33,
+     "top_tenth_in_best_fifth": 24.9
+    },
+    "new": {
+     "inside": 51.63,
+     "low": 48.45,
+     "high": 55.06,
+     "region": 57.85,
+     "top_tenth_in_best_fifth": 20.6
+    },
+    "sat_model": {
+     "inside": 54.95,
+     "low": 51.47,
+     "high": 58.26,
+     "region": 59.3,
+     "top_tenth_in_best_fifth": 30.2
+    },
+    "new_plus_satellite": {
+     "inside": 54.08,
+     "low": 51.49,
+     "high": 56.11,
+     "region": 58.74,
+     "top_tenth_in_best_fifth": 24.9
+    },
+    "veg_model": {
+     "inside": 52.69,
+     "low": 50.54,
+     "high": 55.07,
+     "region": 59.12,
+     "top_tenth_in_best_fifth": 28.6
+    },
+    "new_plus_vegetation": {
+     "inside": 52.77,
+     "low": 50.25,
+     "high": 55.52,
+     "region": 58.03,
+     "top_tenth_in_best_fifth": 24.3
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     1.4,
+     -0.89,
+     3.4,
+     0.108
+    ],
+    "new - earlier": [
+     0.9,
+     -1.67,
+     2.95,
+     0.2092
+    ],
+    "new - position": [
+     2.41,
+     -2.5,
+     6.64,
+     0.1525
+    ],
+    "new_plus_satellite - study05": [
+     3.73,
+     -0.72,
+     8.42,
+     0.0612
+    ],
+    "new_plus_satellite - earlier": [
+     3.23,
+     -0.57,
+     6.95,
+     0.0493
+    ],
+    "new_plus_satellite - position": [
+     4.74,
+     -0.73,
+     10.96,
+     0.0607
+    ],
+    "new_plus_satellite - new": [
+     2.33,
+     -0.36,
+     5.45,
+     0.0795
+    ],
+    "new_plus_vegetation - study05": [
+     2.47,
+     -0.81,
+     5.93,
+     0.0803
+    ],
+    "new_plus_vegetation - earlier": [
+     1.97,
+     -1.16,
+     4.67,
+     0.1015
+    ],
+    "new_plus_vegetation - position": [
+     3.48,
+     -1.84,
+     8.82,
+     0.1125
+    ],
+    "new_plus_vegetation - new": [
+     1.07,
+     -0.58,
+     2.89,
+     0.1278
+    ]
+   }
+  },
+  "semi-arid (0.2 to 0.5)": {
+   "wells": 13778,
+   "wells_in_scored_squares": 13764,
+   "squares": 26,
+   "methods": {
+    "position": {
+     "inside": 53.99,
+     "low": 49.97,
+     "high": 57.38,
+     "region": 63.34,
+     "top_tenth_in_best_fifth": 32.6
+    },
+    "earlier": {
+     "inside": 54.92,
+     "low": 50.39,
+     "high": 58.28,
+     "region": 63.67,
+     "top_tenth_in_best_fifth": 35.2
+    },
+    "study05": {
+     "inside": 56.27,
+     "low": 51.73,
+     "high": 59.6,
+     "region": 63.14,
+     "top_tenth_in_best_fifth": 37.7
+    },
+    "ny_transfer": {
+     "inside": 50.11,
+     "low": 47.08,
+     "high": 53.42,
+     "region": 46.74,
+     "top_tenth_in_best_fifth": 22.6
+    },
+    "trained_part": {
+     "inside": 56.65,
+     "low": 52.45,
+     "high": 60.41,
+     "region": 64.78,
+     "top_tenth_in_best_fifth": 38.1
+    },
+    "ai_student": {
+     "inside": 53.77,
+     "low": 51.78,
+     "high": 55.15,
+     "region": 58.73,
+     "top_tenth_in_best_fifth": 37.2
+    },
+    "new": {
+     "inside": 57.04,
+     "low": 53.19,
+     "high": 60.49,
+     "region": 64.49,
+     "top_tenth_in_best_fifth": 40.3
+    },
+    "sat_model": {
+     "inside": 58.99,
+     "low": 54.39,
+     "high": 62.07,
+     "region": 67.01,
+     "top_tenth_in_best_fifth": 45.2
+    },
+    "new_plus_satellite": {
+     "inside": 58.74,
+     "low": 54.24,
+     "high": 62.1,
+     "region": 66.49,
+     "top_tenth_in_best_fifth": 45.5
+    },
+    "veg_model": {
+     "inside": 57.36,
+     "low": 53.69,
+     "high": 60.4,
+     "region": 65.6,
+     "top_tenth_in_best_fifth": 39.1
+    },
+    "new_plus_vegetation": {
+     "inside": 57.28,
+     "low": 54.04,
+     "high": 59.85,
+     "region": 65.11,
+     "top_tenth_in_best_fifth": 40.1
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     0.8,
+     -0.21,
+     1.93,
+     0.0643
+    ],
+    "new - earlier": [
+     2.23,
+     1.17,
+     3.93,
+     0.0
+    ],
+    "new - position": [
+     3.12,
+     1.91,
+     4.48,
+     0.0
+    ],
+    "new_plus_satellite - study05": [
+     2.48,
+     1.8,
+     3.23,
+     0.0
+    ],
+    "new_plus_satellite - earlier": [
+     3.9,
+     2.38,
+     5.75,
+     0.0
+    ],
+    "new_plus_satellite - position": [
+     4.8,
+     2.96,
+     6.57,
+     0.0
+    ],
+    "new_plus_satellite - new": [
+     1.68,
+     0.66,
+     2.73,
+     0.0
+    ],
+    "new_plus_vegetation - study05": [
+     1.14,
+     0.12,
+     2.6,
+     0.0123
+    ],
+    "new_plus_vegetation - earlier": [
+     2.57,
+     1.19,
+     4.88,
+     0.0
+    ],
+    "new_plus_vegetation - position": [
+     3.46,
+     2.05,
+     5.42,
+     0.0
+    ],
+    "new_plus_vegetation - new": [
+     0.34,
+     -0.78,
+     1.4,
+     0.3217
+    ]
+   }
+  },
+  "latitude 26 to 32 S, drylands": {
+   "wells": 1126,
+   "wells_in_scored_squares": 1048,
+   "squares": 19,
+   "methods": {
+    "position": {
+     "inside": 53.1,
+     "low": 48.78,
+     "high": 57.42,
+     "region": 61.29,
+     "top_tenth_in_best_fifth": 21.1
+    },
+    "earlier": {
+     "inside": 54.16,
+     "low": 51.19,
+     "high": 57.58,
+     "region": 62.2,
+     "top_tenth_in_best_fifth": 24.4
+    },
+    "study05": {
+     "inside": 54.36,
+     "low": 50.94,
+     "high": 56.76,
+     "region": 62.08,
+     "top_tenth_in_best_fifth": 30.0
+    },
+    "ny_transfer": {
+     "inside": 52.71,
+     "low": 48.07,
+     "high": 55.74,
+     "region": 50.65,
+     "top_tenth_in_best_fifth": 17.8
+    },
+    "trained_part": {
+     "inside": 55.04,
+     "low": 50.05,
+     "high": 58.08,
+     "region": 63.78,
+     "top_tenth_in_best_fifth": 33.3
+    },
+    "ai_student": {
+     "inside": 53.09,
+     "low": 46.6,
+     "high": 56.6,
+     "region": 58.48,
+     "top_tenth_in_best_fifth": 28.9
+    },
+    "new": {
+     "inside": 55.49,
+     "low": 49.92,
+     "high": 58.57,
+     "region": 63.79,
+     "top_tenth_in_best_fifth": 26.7
+    },
+    "sat_model": {
+     "inside": 54.61,
+     "low": 50.46,
+     "high": 57.5,
+     "region": 62.8,
+     "top_tenth_in_best_fifth": 34.4
+    },
+    "new_plus_satellite": {
+     "inside": 55.83,
+     "low": 50.16,
+     "high": 58.85,
+     "region": 63.97,
+     "top_tenth_in_best_fifth": 30.0
+    },
+    "veg_model": {
+     "inside": 55.15,
+     "low": 50.93,
+     "high": 58.12,
+     "region": 64.18,
+     "top_tenth_in_best_fifth": 27.8
+    },
+    "new_plus_vegetation": {
+     "inside": 55.89,
+     "low": 50.25,
+     "high": 59.01,
+     "region": 64.02,
+     "top_tenth_in_best_fifth": 24.4
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     0.88,
+     -2.97,
+     3.38,
+     0.2455
+    ],
+    "new - earlier": [
+     0.9,
+     -4.17,
+     4.33,
+     0.2995
+    ],
+    "new - position": [
+     2.03,
+     -3.11,
+     5.76,
+     0.1722
+    ],
+    "new_plus_satellite - study05": [
+     1.25,
+     -2.83,
+     3.89,
+     0.195
+    ],
+    "new_plus_satellite - earlier": [
+     1.26,
+     -3.61,
+     4.58,
+     0.2502
+    ],
+    "new_plus_satellite - position": [
+     2.39,
+     -2.33,
+     5.92,
+     0.1353
+    ],
+    "new_plus_satellite - new": [
+     0.37,
+     -0.51,
+     1.52,
+     0.2382
+    ],
+    "new_plus_vegetation - study05": [
+     1.2,
+     -2.97,
+     3.79,
+     0.2035
+    ],
+    "new_plus_vegetation - earlier": [
+     1.22,
+     -3.64,
+     4.68,
+     0.2672
+    ],
+    "new_plus_vegetation - position": [
+     2.35,
+     -2.77,
+     5.99,
+     0.149
+    ],
+    "new_plus_vegetation - new": [
+     0.32,
+     -1.4,
+     1.81,
+     0.31
+    ]
+   }
+  },
+  "all sealed wells": {
+   "wells": 34179,
+   "wells_in_scored_squares": 34093,
+   "squares": 52,
+   "methods": {
+    "position": {
+     "inside": 51.35,
+     "low": 49.97,
+     "high": 52.21,
+     "region": 61.75,
+     "top_tenth_in_best_fifth": 26.5
+    },
+    "earlier": {
+     "inside": 53.34,
+     "low": 51.5,
+     "high": 54.74,
+     "region": 62.72,
+     "top_tenth_in_best_fifth": 29.8
+    },
+    "study05": {
+     "inside": 55.09,
+     "low": 52.35,
+     "high": 57.05,
+     "region": 62.51,
+     "top_tenth_in_best_fifth": 35.4
+    },
+    "ny_transfer": {
+     "inside": 51.64,
+     "low": 49.86,
+     "high": 53.76,
+     "region": 49.33,
+     "top_tenth_in_best_fifth": 28.0
+    },
+    "trained_part": {
+     "inside": 55.59,
+     "low": 52.57,
+     "high": 57.7,
+     "region": 64.12,
+     "top_tenth_in_best_fifth": 32.6
+    },
+    "ai_student": {
+     "inside": 51.51,
+     "low": 49.99,
+     "high": 54.26,
+     "region": 56.15,
+     "top_tenth_in_best_fifth": 29.8
+    },
+    "new": {
+     "inside": 55.68,
+     "low": 53.3,
+     "high": 57.91,
+     "region": 63.61,
+     "top_tenth_in_best_fifth": 35.2
+    },
+    "sat_model": {
+     "inside": 57.66,
+     "low": 54.72,
+     "high": 59.19,
+     "region": 65.55,
+     "top_tenth_in_best_fifth": 42.4
+    },
+    "new_plus_satellite": {
+     "inside": 57.29,
+     "low": 54.55,
+     "high": 59.05,
+     "region": 65.05,
+     "top_tenth_in_best_fifth": 40.9
+    },
+    "veg_model": {
+     "inside": 56.71,
+     "low": 53.58,
+     "high": 58.71,
+     "region": 65.1,
+     "top_tenth_in_best_fifth": 35.8
+    },
+    "new_plus_vegetation": {
+     "inside": 56.61,
+     "low": 54.13,
+     "high": 58.82,
+     "region": 64.48,
+     "top_tenth_in_best_fifth": 37.0
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     0.66,
+     -0.05,
+     1.71,
+     0.0355
+    ],
+    "new - earlier": [
+     2.33,
+     1.19,
+     3.45,
+     0.0
+    ],
+    "new - position": [
+     4.29,
+     2.59,
+     6.11,
+     0.0
+    ],
+    "new_plus_satellite - study05": [
+     2.19,
+     1.31,
+     3.06,
+     0.0
+    ],
+    "new_plus_satellite - earlier": [
+     3.86,
+     2.43,
+     4.84,
+     0.0
+    ],
+    "new_plus_satellite - position": [
+     5.82,
+     3.81,
+     7.27,
+     0.0
+    ],
+    "new_plus_satellite - new": [
+     1.53,
+     0.61,
+     2.3,
+     0.0003
+    ],
+    "new_plus_vegetation - study05": [
+     1.59,
+     0.95,
+     2.55,
+     0.0
+    ],
+    "new_plus_vegetation - earlier": [
+     3.26,
+     2.07,
+     4.37,
+     0.0
+    ],
+    "new_plus_vegetation - position": [
+     5.22,
+     3.52,
+     6.94,
+     0.0
+    ],
+    "new_plus_vegetation - new": [
+     0.93,
+     0.48,
+     1.34,
+     0.0005
+    ]
+   }
+  },
+  "drylands, drilled 2019 or later": {
+   "wells": 885,
+   "wells_in_scored_squares": 826,
+   "squares": 19,
+   "methods": {
+    "position": {
+     "inside": 54.41,
+     "low": 50.37,
+     "high": 56.21,
+     "region": 55.79,
+     "top_tenth_in_best_fifth": 26.1
+    },
+    "earlier": {
+     "inside": 55.6,
+     "low": 51.04,
+     "high": 57.85,
+     "region": 57.11,
+     "top_tenth_in_best_fifth": 24.6
+    },
+    "study05": {
+     "inside": 58.51,
+     "low": 54.53,
+     "high": 61.5,
+     "region": 59.63,
+     "top_tenth_in_best_fifth": 42.0
+    },
+    "ny_transfer": {
+     "inside": 49.72,
+     "low": 44.41,
+     "high": 56.92,
+     "region": 51.34,
+     "top_tenth_in_best_fifth": 18.8
+    },
+    "trained_part": {
+     "inside": 58.53,
+     "low": 54.38,
+     "high": 61.62,
+     "region": 57.43,
+     "top_tenth_in_best_fifth": 44.9
+    },
+    "ai_student": {
+     "inside": 49.8,
+     "low": 45.32,
+     "high": 56.35,
+     "region": 53.68,
+     "top_tenth_in_best_fifth": 42.0
+    },
+    "new": {
+     "inside": 58.06,
+     "low": 55.61,
+     "high": 61.19,
+     "region": 57.02,
+     "top_tenth_in_best_fifth": 50.7
+    },
+    "sat_model": {
+     "inside": 56.79,
+     "low": 52.52,
+     "high": 60.32,
+     "region": 56.63,
+     "top_tenth_in_best_fifth": 44.9
+    },
+    "new_plus_satellite": {
+     "inside": 58.41,
+     "low": 55.58,
+     "high": 62.14,
+     "region": 57.21,
+     "top_tenth_in_best_fifth": 43.5
+    },
+    "veg_model": {
+     "inside": 58.36,
+     "low": 54.86,
+     "high": 62.2,
+     "region": 57.6,
+     "top_tenth_in_best_fifth": 43.5
+    },
+    "new_plus_vegetation": {
+     "inside": 57.94,
+     "low": 55.57,
+     "high": 62.64,
+     "region": 56.85,
+     "top_tenth_in_best_fifth": 50.7
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     -0.13,
+     -2.44,
+     3.72,
+     0.608
+    ],
+    "new - earlier": [
+     2.99,
+     -0.51,
+     8.81,
+     0.0585
+    ],
+    "new - position": [
+     4.1,
+     0.91,
+     9.67,
+     0.004
+    ],
+    "new_plus_satellite - study05": [
+     0.21,
+     -1.73,
+     3.64,
+     0.5212
+    ],
+    "new_plus_satellite - earlier": [
+     3.32,
+     -0.33,
+     9.31,
+     0.043
+    ],
+    "new_plus_satellite - position": [
+     4.44,
+     1.17,
+     9.99,
+     0.0022
+    ],
+    "new_plus_satellite - new": [
+     0.33,
+     -0.71,
+     1.4,
+     0.2253
+    ],
+    "new_plus_vegetation - study05": [
+     -0.05,
+     -2.72,
+     4.43,
+     0.5815
+    ],
+    "new_plus_vegetation - earlier": [
+     3.07,
+     -1.33,
+     10.15,
+     0.133
+    ],
+    "new_plus_vegetation - position": [
+     4.18,
+     0.48,
+     10.46,
+     0.0077
+    ],
+    "new_plus_vegetation - new": [
+     0.08,
+     -2.41,
+     3.32,
+     0.5242
+    ]
+   }
+  },
+  "drylands, drilled 2010 or later": {
+   "wells": 1799,
+   "wells_in_scored_squares": 1734,
+   "squares": 26,
+   "methods": {
+    "position": {
+     "inside": 53.53,
+     "low": 50.13,
+     "high": 55.16,
+     "region": 59.02,
+     "top_tenth_in_best_fifth": 31.2
+    },
+    "earlier": {
+     "inside": 54.07,
+     "low": 50.48,
+     "high": 56.03,
+     "region": 59.67,
+     "top_tenth_in_best_fifth": 26.6
+    },
+    "study05": {
+     "inside": 55.85,
+     "low": 52.27,
+     "high": 58.2,
+     "region": 61.18,
+     "top_tenth_in_best_fifth": 29.9
+    },
+    "ny_transfer": {
+     "inside": 51.12,
+     "low": 47.45,
+     "high": 55.57,
+     "region": 50.59,
+     "top_tenth_in_best_fifth": 27.9
+    },
+    "trained_part": {
+     "inside": 56.02,
+     "low": 52.55,
+     "high": 58.68,
+     "region": 60.03,
+     "top_tenth_in_best_fifth": 34.4
+    },
+    "ai_student": {
+     "inside": 52.18,
+     "low": 48.71,
+     "high": 56.63,
+     "region": 56.66,
+     "top_tenth_in_best_fifth": 42.2
+    },
+    "new": {
+     "inside": 56.76,
+     "low": 54.26,
+     "high": 59.27,
+     "region": 60.1,
+     "top_tenth_in_best_fifth": 37.0
+    },
+    "sat_model": {
+     "inside": 56.34,
+     "low": 52.04,
+     "high": 59.02,
+     "region": 60.36,
+     "top_tenth_in_best_fifth": 44.8
+    },
+    "new_plus_satellite": {
+     "inside": 57.02,
+     "low": 53.98,
+     "high": 59.37,
+     "region": 60.66,
+     "top_tenth_in_best_fifth": 39.0
+    },
+    "veg_model": {
+     "inside": 56.22,
+     "low": 52.39,
+     "high": 58.62,
+     "region": 60.46,
+     "top_tenth_in_best_fifth": 39.0
+    },
+    "new_plus_vegetation": {
+     "inside": 56.71,
+     "low": 54.22,
+     "high": 58.79,
+     "region": 60.34,
+     "top_tenth_in_best_fifth": 38.3
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     1.1,
+     -0.72,
+     3.75,
+     0.1472
+    ],
+    "new - earlier": [
+     3.0,
+     0.45,
+     7.08,
+     0.0055
+    ],
+    "new - position": [
+     3.54,
+     0.65,
+     7.93,
+     0.006
+    ],
+    "new_plus_satellite - study05": [
+     1.25,
+     0.21,
+     2.72,
+     0.0085
+    ],
+    "new_plus_satellite - earlier": [
+     3.15,
+     0.62,
+     6.75,
+     0.0055
+    ],
+    "new_plus_satellite - position": [
+     3.69,
+     0.84,
+     7.38,
+     0.0067
+    ],
+    "new_plus_satellite - new": [
+     0.15,
+     -1.65,
+     1.36,
+     0.3558
+    ],
+    "new_plus_vegetation - study05": [
+     1.01,
+     -0.98,
+     3.61,
+     0.1968
+    ],
+    "new_plus_vegetation - earlier": [
+     2.91,
+     0.14,
+     6.79,
+     0.0187
+    ],
+    "new_plus_vegetation - position": [
+     3.44,
+     0.72,
+     7.34,
+     0.008
+    ],
+    "new_plus_vegetation - new": [
+     -0.09,
+     -2.1,
+     1.69,
+     0.5258
+    ]
+   }
+  },
+  "drylands, mostly sand": {
+   "wells": 9659,
+   "wells_in_scored_squares": 9578,
+   "squares": 44,
+   "methods": {
+    "position": {
+     "inside": 52.95,
+     "low": 47.81,
+     "high": 57.24,
+     "region": 64.39,
+     "top_tenth_in_best_fifth": 30.9
+    },
+    "earlier": {
+     "inside": 53.57,
+     "low": 48.43,
+     "high": 57.78,
+     "region": 64.29,
+     "top_tenth_in_best_fifth": 30.9
+    },
+    "study05": {
+     "inside": 55.13,
+     "low": 49.28,
+     "high": 59.6,
+     "region": 63.69,
+     "top_tenth_in_best_fifth": 32.1
+    },
+    "ny_transfer": {
+     "inside": 48.29,
+     "low": 45.57,
+     "high": 51.37,
+     "region": 44.63,
+     "top_tenth_in_best_fifth": 19.2
+    },
+    "trained_part": {
+     "inside": 55.29,
+     "low": 49.74,
+     "high": 60.27,
+     "region": 65.75,
+     "top_tenth_in_best_fifth": 33.9
+    },
+    "ai_student": {
+     "inside": 54.77,
+     "low": 50.67,
+     "high": 57.99,
+     "region": 62.94,
+     "top_tenth_in_best_fifth": 34.2
+    },
+    "new": {
+     "inside": 55.62,
+     "low": 50.08,
+     "high": 60.53,
+     "region": 65.84,
+     "top_tenth_in_best_fifth": 35.0
+    },
+    "sat_model": {
+     "inside": 58.82,
+     "low": 53.88,
+     "high": 62.51,
+     "region": 67.99,
+     "top_tenth_in_best_fifth": 43.6
+    },
+    "new_plus_satellite": {
+     "inside": 58.17,
+     "low": 52.98,
+     "high": 62.4,
+     "region": 67.4,
+     "top_tenth_in_best_fifth": 41.0
+    },
+    "veg_model": {
+     "inside": 56.3,
+     "low": 51.4,
+     "high": 60.5,
+     "region": 66.43,
+     "top_tenth_in_best_fifth": 35.4
+    },
+    "new_plus_vegetation": {
+     "inside": 56.48,
+     "low": 51.64,
+     "high": 60.66,
+     "region": 66.41,
+     "top_tenth_in_best_fifth": 36.3
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     0.48,
+     -0.8,
+     1.69,
+     0.2245
+    ],
+    "new - earlier": [
+     1.97,
+     -0.01,
+     3.49,
+     0.0255
+    ],
+    "new - position": [
+     2.55,
+     0.59,
+     4.02,
+     0.0092
+    ],
+    "new_plus_satellite - study05": [
+     3.05,
+     1.84,
+     4.58,
+     0.0
+    ],
+    "new_plus_satellite - earlier": [
+     4.54,
+     2.46,
+     6.47,
+     0.0008
+    ],
+    "new_plus_satellite - position": [
+     5.13,
+     2.96,
+     7.01,
+     0.001
+    ],
+    "new_plus_satellite - new": [
+     2.57,
+     1.2,
+     4.22,
+     0.0
+    ],
+    "new_plus_vegetation - study05": [
+     1.42,
+     0.5,
+     2.81,
+     0.0015
+    ],
+    "new_plus_vegetation - earlier": [
+     2.91,
+     1.27,
+     4.62,
+     0.002
+    ],
+    "new_plus_vegetation - position": [
+     3.5,
+     1.78,
+     5.03,
+     0.0015
+    ],
+    "new_plus_vegetation - new": [
+     0.95,
+     -0.03,
+     2.06,
+     0.0302
+    ]
+   }
+  },
+  "drylands, mostly carb": {
+   "wells": 1060,
+   "wells_in_scored_squares": 1031,
+   "squares": 17,
+   "methods": {
+    "position": {
+     "inside": 49.05,
+     "low": 44.42,
+     "high": 53.07,
+     "region": 54.27,
+     "top_tenth_in_best_fifth": 24.7
+    },
+    "earlier": {
+     "inside": 52.1,
+     "low": 47.88,
+     "high": 55.77,
+     "region": 58.79,
+     "top_tenth_in_best_fifth": 23.7
+    },
+    "study05": {
+     "inside": 52.61,
+     "low": 49.59,
+     "high": 55.76,
+     "region": 56.14,
+     "top_tenth_in_best_fifth": 23.7
+    },
+    "ny_transfer": {
+     "inside": 49.83,
+     "low": 44.77,
+     "high": 55.54,
+     "region": 42.05,
+     "top_tenth_in_best_fifth": 23.7
+    },
+    "trained_part": {
+     "inside": 54.13,
+     "low": 50.18,
+     "high": 58.07,
+     "region": 60.43,
+     "top_tenth_in_best_fifth": 29.0
+    },
+    "ai_student": {
+     "inside": 52.19,
+     "low": 48.13,
+     "high": 56.49,
+     "region": 48.83,
+     "top_tenth_in_best_fifth": 30.1
+    },
+    "new": {
+     "inside": 54.48,
+     "low": 51.37,
+     "high": 58.19,
+     "region": 59.34,
+     "top_tenth_in_best_fifth": 32.3
+    },
+    "sat_model": {
+     "inside": 55.54,
+     "low": 52.71,
+     "high": 57.99,
+     "region": 63.13,
+     "top_tenth_in_best_fifth": 36.6
+    },
+    "new_plus_satellite": {
+     "inside": 55.7,
+     "low": 52.73,
+     "high": 58.89,
+     "region": 61.76,
+     "top_tenth_in_best_fifth": 40.9
+    },
+    "veg_model": {
+     "inside": 54.0,
+     "low": 51.24,
+     "high": 56.89,
+     "region": 61.87,
+     "top_tenth_in_best_fifth": 33.3
+    },
+    "new_plus_vegetation": {
+     "inside": 53.82,
+     "low": 50.72,
+     "high": 57.17,
+     "region": 59.86,
+     "top_tenth_in_best_fifth": 37.6
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     1.89,
+     -0.44,
+     4.28,
+     0.0625
+    ],
+    "new - earlier": [
+     2.59,
+     -1.66,
+     7.63,
+     0.1393
+    ],
+    "new - position": [
+     5.61,
+     0.96,
+     10.31,
+     0.0073
+    ],
+    "new_plus_satellite - study05": [
+     3.07,
+     1.05,
+     5.22,
+     0.0037
+    ],
+    "new_plus_satellite - earlier": [
+     3.77,
+     0.46,
+     7.83,
+     0.0112
+    ],
+    "new_plus_satellite - position": [
+     6.79,
+     3.04,
+     10.58,
+     0.0
+    ],
+    "new_plus_satellite - new": [
+     1.18,
+     -0.1,
+     2.37,
+     0.0387
+    ],
+    "new_plus_vegetation - study05": [
+     1.18,
+     -1.22,
+     3.3,
+     0.1378
+    ],
+    "new_plus_vegetation - earlier": [
+     1.87,
+     -1.89,
+     6.77,
+     0.2147
+    ],
+    "new_plus_vegetation - position": [
+     4.9,
+     0.77,
+     9.5,
+     0.0083
+    ],
+    "new_plus_vegetation - new": [
+     -0.71,
+     -2.82,
+     1.18,
+     0.7532
+    ]
+   }
+  },
+  "drylands, mostly clay": {
+   "wells": 1257,
+   "wells_in_scored_squares": 1182,
+   "squares": 16,
+   "methods": {
+    "position": {
+     "inside": 54.21,
+     "low": 50.55,
+     "high": 56.34,
+     "region": 57.86,
+     "top_tenth_in_best_fifth": 25.7
+    },
+    "earlier": {
+     "inside": 56.28,
+     "low": 51.04,
+     "high": 59.57,
+     "region": 59.06,
+     "top_tenth_in_best_fifth": 28.6
+    },
+    "study05": {
+     "inside": 58.84,
+     "low": 53.95,
+     "high": 61.32,
+     "region": 61.16,
+     "top_tenth_in_best_fifth": 38.1
+    },
+    "ny_transfer": {
+     "inside": 52.66,
+     "low": 49.18,
+     "high": 57.0,
+     "region": 51.04,
+     "top_tenth_in_best_fifth": 27.6
+    },
+    "trained_part": {
+     "inside": 58.55,
+     "low": 54.81,
+     "high": 61.14,
+     "region": 60.66,
+     "top_tenth_in_best_fifth": 36.2
+    },
+    "ai_student": {
+     "inside": 52.0,
+     "low": 46.44,
+     "high": 59.17,
+     "region": 54.67,
+     "top_tenth_in_best_fifth": 30.5
+    },
+    "new": {
+     "inside": 58.16,
+     "low": 54.12,
+     "high": 60.87,
+     "region": 60.54,
+     "top_tenth_in_best_fifth": 31.4
+    },
+    "sat_model": {
+     "inside": 57.27,
+     "low": 52.24,
+     "high": 60.19,
+     "region": 60.7,
+     "top_tenth_in_best_fifth": 35.2
+    },
+    "new_plus_satellite": {
+     "inside": 58.86,
+     "low": 54.06,
+     "high": 61.65,
+     "region": 62.2,
+     "top_tenth_in_best_fifth": 38.1
+    },
+    "veg_model": {
+     "inside": 57.61,
+     "low": 53.93,
+     "high": 61.09,
+     "region": 59.31,
+     "top_tenth_in_best_fifth": 29.5
+    },
+    "new_plus_vegetation": {
+     "inside": 57.64,
+     "low": 54.72,
+     "high": 61.17,
+     "region": 59.25,
+     "top_tenth_in_best_fifth": 26.7
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     -0.5,
+     -3.32,
+     2.99,
+     0.6522
+    ],
+    "new - earlier": [
+     2.12,
+     -1.16,
+     6.1,
+     0.13
+    ],
+    "new - position": [
+     4.04,
+     1.56,
+     6.89,
+     0.0027
+    ],
+    "new_plus_satellite - study05": [
+     0.06,
+     -2.16,
+     2.68,
+     0.4965
+    ],
+    "new_plus_satellite - earlier": [
+     2.68,
+     0.74,
+     5.42,
+     0.006
+    ],
+    "new_plus_satellite - position": [
+     4.6,
+     2.6,
+     6.24,
+     0.001
+    ],
+    "new_plus_satellite - new": [
+     0.56,
+     -1.69,
+     2.5,
+     0.2993
+    ],
+    "new_plus_vegetation - study05": [
+     -0.79,
+     -3.59,
+     4.07,
+     0.722
+    ],
+    "new_plus_vegetation - earlier": [
+     1.83,
+     -1.51,
+     6.52,
+     0.2085
+    ],
+    "new_plus_vegetation - position": [
+     3.76,
+     1.41,
+     7.25,
+     0.0
+    ],
+    "new_plus_vegetation - new": [
+     -0.28,
+     -2.0,
+     2.75,
+     0.6743
+    ]
+   }
+  },
+  "drylands, mostly sedrock": {
+   "wells": 3886,
+   "wells_in_scored_squares": 3865,
+   "squares": 15,
+   "methods": {
+    "position": {
+     "inside": 53.84,
+     "low": 51.06,
+     "high": 56.09,
+     "region": 60.24,
+     "top_tenth_in_best_fifth": 23.5
+    },
+    "earlier": {
+     "inside": 53.45,
+     "low": 50.47,
+     "high": 55.78,
+     "region": 60.43,
+     "top_tenth_in_best_fifth": 20.8
+    },
+    "study05": {
+     "inside": 52.8,
+     "low": 49.29,
+     "high": 56.69,
+     "region": 59.81,
+     "top_tenth_in_best_fifth": 27.4
+    },
+    "ny_transfer": {
+     "inside": 51.86,
+     "low": 48.98,
+     "high": 55.55,
+     "region": 50.52,
+     "top_tenth_in_best_fifth": 23.5
+    },
+    "trained_part": {
+     "inside": 53.98,
+     "low": 50.46,
+     "high": 57.28,
+     "region": 60.3,
+     "top_tenth_in_best_fifth": 28.5
+    },
+    "ai_student": {
+     "inside": 51.36,
+     "low": 47.74,
+     "high": 56.88,
+     "region": 54.5,
+     "top_tenth_in_best_fifth": 24.5
+    },
+    "new": {
+     "inside": 54.28,
+     "low": 50.74,
+     "high": 58.14,
+     "region": 60.52,
+     "top_tenth_in_best_fifth": 31.4
+    },
+    "sat_model": {
+     "inside": 55.84,
+     "low": 52.56,
+     "high": 59.13,
+     "region": 60.17,
+     "top_tenth_in_best_fifth": 32.5
+    },
+    "new_plus_satellite": {
+     "inside": 55.4,
+     "low": 51.75,
+     "high": 59.42,
+     "region": 61.13,
+     "top_tenth_in_best_fifth": 30.9
+    },
+    "veg_model": {
+     "inside": 55.65,
+     "low": 52.65,
+     "high": 59.01,
+     "region": 61.25,
+     "top_tenth_in_best_fifth": 29.6
+    },
+    "new_plus_vegetation": {
+     "inside": 55.48,
+     "low": 52.32,
+     "high": 59.29,
+     "region": 61.21,
+     "top_tenth_in_best_fifth": 30.1
+    }
+   },
+   "new_minus": {
+    "new - study05": [
+     1.43,
+     0.22,
+     2.5,
+     0.0152
+    ],
+    "new - earlier": [
+     1.12,
+     -0.85,
+     4.39,
+     0.1928
+    ],
+    "new - position": [
+     0.72,
+     -1.4,
+     3.91,
+     0.3297
+    ],
+    "new_plus_satellite - study05": [
+     2.53,
+     1.51,
+     3.23,
+     0.0
+    ],
+    "new_plus_satellite - earlier": [
+     2.22,
+     0.13,
+     5.51,
+     0.016
+    ],
+    "new_plus_satellite - position": [
+     1.83,
+     -0.49,
+     5.35,
+     0.0795
+    ],
+    "new_plus_satellite - new": [
+     1.1,
+     0.48,
+     1.67,
+     0.0055
+    ],
+    "new_plus_vegetation - study05": [
+     2.61,
+     1.03,
+     3.94,
+     0.007
+    ],
+    "new_plus_vegetation - earlier": [
+     2.29,
+     0.53,
+     5.45,
+     0.0
+    ],
+    "new_plus_vegetation - position": [
+     1.9,
+     0.01,
+     5.06,
+     0.024
+    ],
+    "new_plus_vegetation - new": [
+     1.18,
+     0.48,
+     1.74,
+     0.003
+    ]
+   }
+  }
+ }
+}

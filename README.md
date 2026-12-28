@@ -2,7 +2,7 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-05.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-06.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
@@ -17,6 +17,8 @@ In a test on **3,016 New York wells** held out of training, the landscape model 
 The strongest lead came from terrain, drainage and geology. Ground recordings showed no added benefit for flow in a separate 60-site check. The next step for MENA is an independent test against Tunisian drilling records, including dry holes and salinity measurements.
 
 [Explore Study 05](https://wassimply.github.io/project-alma/study-05.html) · [Methods and corrections](research/landscape/README.md) · [Results](results/groundwater/landscape/)
+
+A follow-up in South Australian drylands retrained the method and scored it once on **15,953 sealed wells**. It ranked **56.3%** of pairs correctly inside an area, against **55.3%** for the Study 05 recipe (gain 1.0 point, 95% range +0.1 to +2.1). The gain is fragile, the New York model did not transfer (50.0%), and in arid country no method beat chance. [Explore Study 06](https://wassimply.github.io/project-alma/study-06.html) · [Methods and independent check](research/arid/README.md)
 
 ## What longer ground recordings revealed
 
@@ -33,6 +35,7 @@ In New York, vibration measurements correctly ranked bedrock depth in **75%** of
 | [03 · How long should we record?](https://wassimply.github.io/project-alma/study-03.html) | [Notebook 09](notebooks/09_duration_and_transfer.ipynb) | [PDF](docs/study-03.pdf) |
 | [04 · Independent test on 50 wells](https://wassimply.github.io/project-alma/study-04.html) | [Predictions and scores](results/groundwater/duration/) | [PDF](docs/study-04.pdf) |
 | [05 · Landscape and well flow](https://wassimply.github.io/project-alma/study-05.html) | [Notebook 10](notebooks/10_landscape.ipynb) | [PDF](docs/study-05.pdf) |
+| [06 · Dryland test in South Australia](https://wassimply.github.io/project-alma/study-06.html) | [Methods and scores](research/arid/README.md) | [PDF](docs/study-06.pdf) |
 | [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
 
 All 99 matched New York wells in Studies 01–04 produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).

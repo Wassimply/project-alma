@@ -1,0 +1,35 @@
+{
+ "rain under 250 mm": {
+  "wells": 1004,
+  "squares": 25,
+  "position": 53.41,
+  "study05": 53.31,
+  "new": 53.63,
+  "new_minus_study05": [
+   -3.4,
+   2.84
+  ]
+ },
+ "rain 250 to 400 mm": {
+  "wells": 4064,
+  "squares": 20,
+  "position": 47.9,
+  "study05": 49.42,
+  "new": 51.99,
+  "new_minus_study05": [
+   0.9,
+   4.85
+  ]
+ },
+ "rain 400 to 600 mm, drylands": {
+  "wells": 8564,
+  "squares": 18,
+  "position": 54.59,
+  "study05": 57.75,
+  "new": 58.07,
+  "new_minus_study05": [
+   -1.55,
+   1.6
+  ]
+ }
+}
