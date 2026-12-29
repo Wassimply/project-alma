@@ -1318,6 +1318,7 @@ html:lang(ar) :is(.known,.parts,.help,.full,.split,.kit) h2{line-height:1.3}
 
 /* Homepage highlights and supporting research */
 .home-study .landscape-lead{margin:0;padding:0;border:0}
+.home-study>.textLink{margin-block-start:24px;padding-block:5px;line-height:1.5;text-wrap:pretty}
 .home-kit p{font-size:18px;max-width:42ch;margin-bottom:22px;text-wrap:pretty}
 .home-kit > a{display:block}
 .research-background{border-block:1px solid var(--line);margin-top:32px}

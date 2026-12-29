@@ -2,6 +2,7 @@ import { groundCopy, projectRepo } from './groundcopy.js';
 
 const seriesLanguages = [
   {
+    sensing: ['How AI reads ground vibrations', 'Study 08', 'Ground vibration and salinity'],
     latest: [
       'Study 05 · New York',
       'Can terrain point to higher-flow wells?',
@@ -45,6 +46,7 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    sensing: ['Comment l’IA interprète les vibrations du sol', 'Étude 08', 'Vibrations du sol et salinité'],
     latest: [
       'Étude 05 · État de New York',
       'Le relief aide-t-il à repérer les puits à fort débit ?',
@@ -88,6 +90,7 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    sensing: ['كيف يقرأ الذكاء الاصطناعي اهتزازات الأرض؟', 'الدراسة 08', 'اهتزازات الأرض والملوحة'],
     latest: [
       'الدراسة 05 · ولاية نيويورك',
       'هل تساعد التضاريس في تحديد الآبار الأعلى تدفّقًا؟',
@@ -143,14 +146,18 @@ export function seriesLibrary(w, x, view = 'overview') {
 <figure><figcaption>${t.latest[3]}</figcaption>
 ${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
 ${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
-  if (home) return `<section class="series home-study">${latest}</section>`;
+  const newStudy = `<a class="textLink" href="${seriesBase}study-08.html">${t.sensing[1]} · ${t.sensing[0]}${x.icon('out', 15)}</a>`;
+  if (home) return `<section class="series home-study">${latest}${newStudy}</section>`;
   const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
-  const rows = [...t.studies.slice(0, 4), t.latest[8], t.dry, t.studies[4]]
-    .map((title, i) => {
-      const slug = i === 6 ? 'tunisia-field' : 'study-0' + (i + 1);
-      return `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${i === 6 ? t.field : '0' + (i + 1)}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`;
-    })
-    .join('');
+  const titles = [...t.studies.slice(0, 4), t.latest[8], t.dry];
+  const rows = [
+    ['study-08', '08', t.sensing[0]],
+    ...titles.map((title, i) => ['study-0' + (i + 1), '0' + (i + 1), title]),
+    ['tunisia-field', t.field, t.studies[4]],
+  ].map(([slug, num, title]) =>
+    `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${num}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`
+  ).join('');
+  const fieldStudy = `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/12_field_benchmarks.ipynb', `<small>12</small><span>${t.sensing[2]}</span>`)}<div>${link(projectRepo + '/tree/main/research/fieldbench/astra', t.code)}${link(projectRepo + '/tree/main/results/groundwater/fieldbench/astra', t.results)}${link(projectRepo + '/blob/main/test/test_fieldbench.py', t.tests)}</div></div>`;
   const resources = ['fusion', 'raw', 'duration', 'landscape']
     .map((folder, i) => {
       const file = [
@@ -163,7 +170,7 @@ ${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
       return `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/' + file + '.ipynb', `<small>${String(i + 7).padStart(2, '0')}</small><span>${t.books[i] ?? t.latest[8]}</span>`)}<div>${link(projectRepo + '/tree/main/research/' + folder, t.code)}${link(projectRepo + '/tree/main/results/groundwater/' + folder, t.results)}${link(projectRepo + '/blob/main/research/' + folder + '/' + testfile + '.py', t.tests)}</div></div>`;
     })
     .join('');
-  if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${resources}</section>`;
+  if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${fieldStudy}${resources}</section>`;
   return `<section class="series">${
     view === 'overview'
       ? `${latest}

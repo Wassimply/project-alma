@@ -1,0 +1,105 @@
+{
+  "jangany": {
+    "stations": 38,
+    "flagged": 4,
+    "misses": 5,
+    "flagged_misses": 2,
+    "accepted": 34,
+    "accepted_hits": 31,
+    "unflagged_rule_hits": 31,
+    "areas": {
+      "L1": {
+        "stations": 12,
+        "flagged": 1,
+        "misses": 1,
+        "flagged_misses": 0,
+        "accepted": 11,
+        "accepted_hits": 10,
+        "unflagged_rule_hits": 10
+      },
+      "L2": {
+        "stations": 7,
+        "flagged": 1,
+        "misses": 1,
+        "flagged_misses": 1,
+        "accepted": 6,
+        "accepted_hits": 6,
+        "unflagged_rule_hits": 6
+      },
+      "L3": {
+        "stations": 6,
+        "flagged": 0,
+        "misses": 0,
+        "flagged_misses": 0,
+        "accepted": 6,
+        "accepted_hits": 6,
+        "unflagged_rule_hits": 6
+      },
+      "L4": {
+        "stations": 8,
+        "flagged": 0,
+        "misses": 2,
+        "flagged_misses": 0,
+        "accepted": 8,
+        "accepted_hits": 6,
+        "unflagged_rule_hits": 6
+      },
+      "L5": {
+        "stations": 5,
+        "flagged": 2,
+        "misses": 1,
+        "flagged_misses": 1,
+        "accepted": 3,
+        "accepted_hits": 3,
+        "unflagged_rule_hits": 3
+      }
+    }
+  },
+  "new_york": {
+    "stations": 122,
+    "flagged": 16,
+    "misses": 18,
+    "flagged_misses": 7,
+    "accepted": 106,
+    "accepted_hits": 95,
+    "unflagged_rule_hits": 95,
+    "areas": {
+      "enfield": {
+        "stations": 9,
+        "flagged": 1,
+        "misses": 1,
+        "flagged_misses": 0,
+        "accepted": 8,
+        "accepted_hits": 7,
+        "unflagged_rule_hits": 7
+      },
+      "fallcreek": {
+        "stations": 51,
+        "flagged": 7,
+        "misses": 5,
+        "flagged_misses": 0,
+        "accepted": 44,
+        "accepted_hits": 39,
+        "unflagged_rule_hits": 39
+      },
+      "newfield": {
+        "stations": 42,
+        "flagged": 4,
+        "misses": 6,
+        "flagged_misses": 3,
+        "accepted": 38,
+        "accepted_hits": 35,
+        "unflagged_rule_hits": 35
+      },
+      "salmon": {
+        "stations": 20,
+        "flagged": 4,
+        "misses": 6,
+        "flagged_misses": 4,
+        "accepted": 16,
+        "accepted_hits": 14,
+        "unflagged_rule_hits": 14
+      }
+    }
+  }
+}

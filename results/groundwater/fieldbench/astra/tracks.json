@@ -1,0 +1,60 @@
+{
+  "usage": {
+    "n": 76,
+    "input": 64068,
+    "output": 5521,
+    "cache_write_30m": 40318,
+    "estimated_usd": 0.81402
+  },
+  "axes_600": {
+    "median_abs_octaves": 2.529128143307732,
+    "median_shuffled": 2.6459930034535346,
+    "within_20pct": 1,
+    "shuffle_fraction": 0.0029985007496251873,
+    "vs_sequential": {
+      "units": 5,
+      "n": 38,
+      "gain": -0.05263157894736842,
+      "interval": [
+        -0.10714285714285714,
+        0.0
+      ],
+      "leave_one": [
+        -0.06666666666666667,
+        -0.03125
+      ],
+      "wins": 0,
+      "ties": 36,
+      "losses": 2
+    }
+  },
+  "axes_1200": {
+    "median_abs_octaves": 2.6596642832891453,
+    "median_shuffled": 2.7287385376467466,
+    "within_20pct": 3,
+    "shuffle_fraction": 0.09895052473763119,
+    "vs_sequential": {
+      "units": 5,
+      "n": 38,
+      "gain": 0.0,
+      "interval": [
+        -0.061224489795918366,
+        0.08823529411764706
+      ],
+      "leave_one": [
+        -0.03225806451612903,
+        0.038461538461538464
+      ],
+      "wins": 1,
+      "ties": 36,
+      "losses": 1
+    }
+  },
+  "integrity": {
+    "TRACKS.md": "14f9976130c2eb64a39f0bd7485a56376dcfed51921427f4bbf70890532dc2c2",
+    "tracks.py": "b7aa5dbe9ef5559752e99fbdc5eef0a46a754d972785c7559db493b9d2375df3",
+    "tracks_plan.json": "4f045f07e5e4a3337d2efcd65bc2755813ac88019193523eb9c5d1031da875af",
+    "tracks_responses.json": "ed3f02401462b3f878f9eedce8d598b4576d75eee97bb46cb75bec5a15098684",
+    "tracks.csv": "a10309f38e713812ee6ab7f0ce55fd593f272877835eedee5efb794d83f684cb"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "model": "gpt-6.3-astra",
+  "index": "7da469826c1da4e129e0d41549f89abf827e5c138071019dc5e06325e74bc0f0",
+  "request_plan": "cc9d9e88bdbd60a75b0918810ac9049ca244493f2863d72ee689a4be1209e555",
+  "rows": [
+    {
+      "image": "18d0af119c488cc3ef8eeb1e39fa612055df12f25ec9750b029f0da92f7665d5",
+      "upper": 2.5,
+      "lower": 4,
+      "choice": "B"
+    },
+    {
+      "image": "5687d38d7e8e3c6c657cf8a3af8884bde7dfc0542d4e13ca350e7019fb9f4be6",
+      "upper": 6.3,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "394db1ea4a0952a77559271ad9ac5b90675dd04799d63e285f8745c04b134349",
+      "upper": 2.5,
+      "lower": 2.5,
+      "choice": "B"
+    },
+    {
+      "image": "db7cfc923cc03f644409f1486e724c044c6c578f9214fe22f00731f699bbf2c8",
+      "upper": 2.5,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "849da3077351b4bcd43c995b6bdb529af1fb9babf765e5de4561f0dd049a4f9c",
+      "upper": 7.9,
+      "lower": 7.9,
+      "choice": "B"
+    },
+    {
+      "image": "a4a05d1ced09b97df493eea20950734cc67d1a7f03f596ca0854fc6506649583",
+      "upper": 4,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "454158f14ea6b1db0a5ad0eb4272e207285cc7c793bec335d886daefd319b0d9",
+      "upper": 5,
+      "lower": 4,
+      "choice": "A"
+    },
+    {
+      "image": "628b7055c1aee9066956d1f82bb88e90e400c71a7bdbbd62abdaa0e056085a0f",
+      "upper": 3.2,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "bfadd9cb279e3b658c78db26cab0124ad8150ae3a4a2ceee2b78140ba1bf0860",
+      "upper": 3.2,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "209fd684198e1fc95504db245d79008b6c28820104457ca522ea17943b6dd477",
+      "upper": 5,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "1fc4c11f02ae4dbfc08f54bba25c42ff4991a3e6b334fcbe20307f3f54f220b7",
+      "upper": 2,
+      "lower": 3.2,
+      "choice": "B"
+    },
+    {
+      "image": "490f65a35f5dbe862b92927e68085b27d7ca88dc5dcdd7923730d5acb35ffa51",
+      "upper": 2,
+      "lower": 4,
+      "choice": "B"
+    },
+    {
+      "image": "dd326c36427e71d35baed749f71a5c765ece44686e553cf4467c8d01e56a2a72",
+      "upper": 6.3,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "42b1eef0f72fc245d99b70b6a6d01afd17e2ea9c89840ed5b022eb9bcef1210c",
+      "upper": 4,
+      "lower": 2.5,
+      "choice": "A"
+    },
+    {
+      "image": "c24cff98c21a5043830e845f539f1a1e84c2734873567b7290cd5dfae5e53d39",
+      "upper": 6.3,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "481d5d9533547161686289f6d7339dd704f23a9a68a7030333785eef433e1f29",
+      "upper": 5,
+      "lower": 4,
+      "choice": "A"
+    },
+    {
+      "image": "ebbc55eed77193623926504e99bd8aa4e1844eb83b56a1308a5c32db0ea1ae8c",
+      "upper": 6.3,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "eb64e4853c801e3e4b9d62731477499a628b8f7ab00896715a77dc2ddf816ccd",
+      "upper": 5,
+      "lower": 10,
+      "choice": "B"
+    },
+    {
+      "image": "ba0df6d121ec11a849ed1d1053c4254cdd2617513039d3439f26e1bcccfbfe88",
+      "upper": 5,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "7aaf5455c36aeef864a785164c57d2028b9dcbb60cf0b52c189113c3bca8999f",
+      "upper": 2.5,
+      "lower": 4,
+      "choice": "B"
+    },
+    {
+      "image": "0a3dd6716405e5be5b122b9361c72aa782b165a125cbca058e5325667235b901",
+      "upper": 6.3,
+      "lower": 4,
+      "choice": "A"
+    },
+    {
+      "image": "8390fb69a05da50b6c7571f75978385a036c209d27e4321e98c8d777fcbf8fea",
+      "upper": 13,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "b52b7e3ff1ccca85187f6c48b0a81aa861171eb71456a17e429876ff9571e6ab",
+      "upper": 1.6,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "e8f35598496dde81628376686547b00ffc5eaddb34cfa0a4ae85ce1749003d16",
+      "upper": 3.2,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "30e825b69dd5b6baef842b328c441dfabcbdc5bae9494b4a8e03788fec883b27",
+      "upper": 4,
+      "lower": 2.5,
+      "choice": "A"
+    },
+    {
+      "image": "01856a3f1a48d3d5b7e037c34d0242a4b96128a942c75ed9d5d159d13c23948a",
+      "upper": 5,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "5e88df346c86ba5c7c41a0e256ac9025e8c38f789983b0abea3e9375a31be0c3",
+      "upper": 2.5,
+      "lower": 2.5,
+      "choice": "A"
+    },
+    {
+      "image": "0240c38e4e8ac9177bbe1d7f95f9228117da357f7824f49ace18d6d1efc0b8c1",
+      "upper": 5,
+      "lower": 2.5,
+      "choice": "A"
+    },
+    {
+      "image": "bc455f6e4095bf6dff01aa79ff397ace0093e1753b37ec9f0aa65dbeb244aaab",
+      "upper": 7.9,
+      "lower": 7.9,
+      "choice": "A"
+    },
+    {
+      "image": "128ccc1f0789b4bacd82a27c97a42a2e986b5b3c941de84c68cd72f27f4b4c9d",
+      "upper": 5,
+      "lower": 4,
+      "choice": "A"
+    },
+    {
+      "image": "4914b76abfd8cd670a57540927f42e89540f0b6787e4c2aad3c1cd9495333665",
+      "upper": 4,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "1c140e94488ef325d3f2b59d2a56ba59f0b9a68fcc6dbfe25510072b8bbcb306",
+      "upper": 5,
+      "lower": 3.2,
+      "choice": "A"
+    },
+    {
+      "image": "25a2afa4d632b9ec033853006bf3d68bb5298c8baf0400f782985b25f2a21e16",
+      "upper": 5,
+      "lower": 3.2,
+      "choice": "A"
+    },
+    {
+      "image": "fd195dfeb628f39d0ffdaba9d53db125c05422f2ab5438e5ff8fa44fa3b5f650",
+      "upper": 5,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "8cceb23aa2b0af3b9186f04f0b05b33bebadf131b861c2a7526bc7dc60ac13a3",
+      "upper": 3.2,
+      "lower": 2,
+      "choice": "A"
+    },
+    {
+      "image": "deb26b2aa60ec701ac76a9898ac90bd47b05fe401d7f0a34154be5f9583a928f",
+      "upper": 4,
+      "lower": 2,
+      "choice": "A"
+    },
+    {
+      "image": "4cdc1fffbb537fdd2946c6188f4bf7960bc0a7f81f93d5c8c2f474ed8991f4d2",
+      "upper": 5,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "b94de128b249d9f92c328eeaa87f8251072049cb2a7b392ee2e790e08e2b4417",
+      "upper": 2.5,
+      "lower": 4,
+      "choice": "B"
+    },
+    {
+      "image": "c601ba3eb94b457aa203d379d575dfaff74cbe1c993ec5849d637b912885f91f",
+      "upper": 5,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "f1dce836d7fda183691729bb3dd80bada77153ab0ded8426f3d17e580ae2fa0f",
+      "upper": 4,
+      "lower": 5,
+      "choice": "B"
+    },
+    {
+      "image": "e2771aae1619a8cf5dab46bd641bd78c0773a7bf26afcff76b738b753c61dc16",
+      "upper": 5,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "29fbeb73f47dd9bacc923a6aeb8685b22b27d611c26ccc01d61acf55a64defcd",
+      "upper": 10,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "63fa4e7cf478a8e807f863075edbd059d52a400e8908dcd10c2c097943aaa88e",
+      "upper": 6.3,
+      "lower": 5,
+      "choice": "A"
+    },
+    {
+      "image": "2921ef907b989e351f474ca8cab06b1ec8f848f0ebcef9380c226c890b4e24ce",
+      "upper": 4,
+      "lower": 2.5,
+      "choice": "A"
+    },
+    {
+      "image": "de0eb13f9398846c93abdde34e0452a8cac823d00f58334bc97dfc278683576b",
+      "upper": 4,
+      "lower": 6.3,
+      "choice": "B"
+    },
+    {
+      "image": "59562f53ed96c8e6bc6c3ee2ffef5f87d07d022dca91b0ae5dc3b36b6a425f1c",
+      "upper": 5,
+      "lower": 13,
+      "choice": "B"
+    },
+    {
+      "image": "ce3b5513e7acf9ee73592a8db079aeb9b9aed8432e2b145dde3afc59cf0b93af",
+      "upper": 5,
+      "lower": 1.6,
+      "choice": "A"
+    },
+    {
+      "image": "6322d65ea7ac84dc36fc19771fa80868ce5fa254630a0954b3e4502c1149d8a5",
+      "upper": 5,
+      "lower": 3.2,
+      "choice": "A"
+    }
+  ]
+}

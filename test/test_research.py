@@ -36,20 +36,28 @@ class ResearchTests(unittest.TestCase):
 
     def test_static_release(self):
         html = (ROOT/"docs/index.html").read_text()
-        self.assertIn("media-src data:",html)
+        self.assertIn("media-src 'self' data: https://wassimply.github.io/project-alma/;",html)
         connect = "https://cloudflareinsights.com/cdn-cgi/rum" if "beacon.dataset.cfBeacon" in html else "'none'"
         self.assertIn("connect-src " + connect + ";",html)
         self.assertIn("font-src data:",html)
-        self.assertEqual(html.count("data:font/woff2;base64,"),2)
-        self.assertIn("SIL OPEN FONT LICENSE",html)
+        self.assertIn('href="alma.css"',html)
+        css = (ROOT/"docs/alma.css").read_text()
+        self.assertEqual(css.count("data:font/woff2;base64,"),2)
+        self.assertIn("SIL OPEN FONT LICENSE",css)
         self.assertIn("npm run live",html)
         self.assertNotIn("api.openai.com",html)
         self.assertIn('"configured":false',html)
         self.assertNotIn("Bearer ",html)
         self.assertNotIn("ALMA_KEY_FILE",html)
         self.assertNotIn("sk-proj-",html)
-        self.assertEqual(html.count("data:application/pdf;base64,"),7)
-        self.assertEqual(html.count("data:audio/wav;base64,"),4)
+        assets,_ = json.JSONDecoder().raw_decode(html.split("globalThis.almaDemo=",1)[1])
+        papers = list(assets["papers"].values())
+        sounds = assets["clips"] + assets["pumpClips"]
+        self.assertEqual(len(set(papers)),7)
+        self.assertEqual(len(set(sounds)),4)
+        for name in papers + sounds:
+            self.assertEqual(Path(name).name,name)
+            self.assertTrue((ROOT/"docs"/name).read_bytes().startswith(b"%PDF" if name in papers else b"RIFF"))
         self.assertIn("creativecommons.org/licenses/by-sa/4.0/",html)
 
     def test_research_navigation(self):

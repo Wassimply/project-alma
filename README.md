@@ -2,11 +2,17 @@
 
 **Open research for water security in MENA.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-06.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-08.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+
+## How multimodal AI reads ground vibrations
+
+**[Study 08](https://wassimply.github.io/project-alma/study-08.html)** compares the same ten minutes of ground motion as audio and as a frequency plot. Across 160 stations in Madagascar and New York, GPT-6.3 Astra matched the reported resonance within 20% at **137 stations from plots** and **17 from audio**. A numerical peak rule matched 133. This helps us design a recorder and check its readings. Finding usable water still needs independent drilling evidence.
+
+[Working paper](docs/study-08.pdf) · [Notebook](notebooks/12_field_benchmarks.ipynb) · [Matched comparisons](research/fieldbench/astra/README.md)
 
 ## Groundwater Prospectivity Mapping with SI and Earth Observation
 
@@ -36,6 +42,7 @@ In New York, vibration measurements correctly ranked bedrock depth in **75%** of
 | [04 · Independent test on 50 wells](https://wassimply.github.io/project-alma/study-04.html) | [Predictions and scores](results/groundwater/duration/) | [PDF](docs/study-04.pdf) |
 | [05 · Landscape and well flow](https://wassimply.github.io/project-alma/study-05.html) | [Notebook 10](notebooks/10_landscape.ipynb) | [PDF](docs/study-05.pdf) |
 | [06 · Dryland test in South Australia](https://wassimply.github.io/project-alma/study-06.html) | [Methods and scores](research/arid/README.md) | [PDF](docs/study-06.pdf) |
+| [08 · Reading ground vibration and electrical surveys](https://wassimply.github.io/project-alma/study-08.html) | [Notebook 12](notebooks/12_field_benchmarks.ipynb) | [PDF](docs/study-08.pdf) |
 | [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
 
 All 99 matched New York wells in Studies 01–04 produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).

@@ -1,0 +1,1023 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "max_output_tokens": 4096,
+  "design": "40cc949635a57578acefdfbfef1128fcdb8c25719708467282cc03fd3b756ef9",
+  "index": "06c29e36d0c224421e9e76dab86471c4c976244424e322632c6e8dd0919e22de",
+  "counts": {
+    "enfield": {
+      "audited": 12,
+      "missing": 3,
+      "outside": 0,
+      "flat": 0,
+      "retained": 9,
+      "approx": 0
+    },
+    "fallcreek": {
+      "audited": 60,
+      "missing": 0,
+      "outside": 0,
+      "flat": 9,
+      "retained": 51,
+      "approx": 0
+    },
+    "newfield": {
+      "audited": 49,
+      "missing": 0,
+      "outside": 7,
+      "flat": 0,
+      "retained": 42,
+      "approx": 0
+    },
+    "salmon": {
+      "audited": 21,
+      "missing": 0,
+      "outside": 1,
+      "flat": 0,
+      "retained": 20,
+      "approx": 7
+    }
+  },
+  "prompts": {
+    "audio": "This is three ground velocity channels at one station, each played 125 times faster. First vertical, then north, then east, each 4.8 seconds. Estimate the strongest sustained horizontal resonance relative to the vertical, ignoring momentary spikes. Divide the heard frequency by 125. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400). For example, 500 Hz at playback gives score 40.",
+    "curve": "A three-component station recorded ten minutes of ground velocity. The graph shows the median horizontal-to-vertical spectral ratio by frequency on a log frequency axis. Estimate the main physical resonance peak. Use the most prominent sustained horizontal amplification, discounting narrow spikes and edge effects. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400)."
+  },
+  "tasks": [
+    {
+      "task": "audio",
+      "file": "af3a2c03b84b6770d14453032294384f8bfef9faf1fc663bf695c13bc7d38bb5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0d99c44cf6c4fad6fb400a12a875abfb16880cac58b64c3a7e369268c6f7b385.png"
+    },
+    {
+      "task": "audio",
+      "file": "3f22b1bb82dd874aa378510269e94d5a2755b739f35f0f31356f3c5d84be28d2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d051884570b9b3faa08fe22568a5b1dc08d75faf577f0c2b383f3da691e00c10.png"
+    },
+    {
+      "task": "audio",
+      "file": "22da6a5f6686292626e59135f6a28124ac04cc85fb75a06949c4392c82667a8f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "2a9bcbdda9c02af0538c31ef545c69ba09e438b3e53c2e1e17e3b01582ee3360.png"
+    },
+    {
+      "task": "audio",
+      "file": "0fdbdc0e91abde4dadbff6bd250fa52a6706f26f2d582e032eb48399b90955d3.wav"
+    },
+    {
+      "task": "curve",
+      "file": "938e0d0003774d8bd977e58e7c4fc37a837d5e085816558383b082b5b0ef1dc5.png"
+    },
+    {
+      "task": "audio",
+      "file": "a9a46584d2c1aacef04e9b32341e3f8be1a6fa1fef68e87208121cb4b9eff180.wav"
+    },
+    {
+      "task": "curve",
+      "file": "eccc35a6eb3f91c5a23f6ba1844f993d052ce607f3274a5c3692fa10664ff3ac.png"
+    },
+    {
+      "task": "audio",
+      "file": "128bf9bcb0c1ee7dcc3d0a210849b9c4145e34d4dfcbb6adc41d5e283bd9a96c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ae5142c5b750ee6c5a55a62af0f971d77b461048b97940772b7b2a762f99acf8.png"
+    },
+    {
+      "task": "audio",
+      "file": "352bbef1f3b34513a514c1a5343e69dda5742d9c1f67f33c425d2c4d332254fe.wav"
+    },
+    {
+      "task": "curve",
+      "file": "25c3ede58c93e05d2bd3f8bf7281dcaaf0f53d1ee905fe34dacba4c09c72035c.png"
+    },
+    {
+      "task": "audio",
+      "file": "fd2ac9131da56c2723ec5bf2485b211a526f0fdf214bdab6b69f366670dfd436.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b1eced35c31ab8135a4d0a788ec310f43051610fb2ad00d2b1853518b719045f.png"
+    },
+    {
+      "task": "audio",
+      "file": "960348521fd5217426a98288e60484d67bd790d0e7065e1369c79ca5bc9eb344.wav"
+    },
+    {
+      "task": "curve",
+      "file": "102a9bbad44edd9c6cadd9f4a631d720293429ed1ac42f024d2159ee20fce2ef.png"
+    },
+    {
+      "task": "audio",
+      "file": "dc0c60a6bdb238759d57f0a5a596d38123b686272433c49b0c800c5755134cfa.wav"
+    },
+    {
+      "task": "curve",
+      "file": "88723d2dc0d188db3a63645a29612ab0ec72fe131550dedda055c5b2f282fcf8.png"
+    },
+    {
+      "task": "audio",
+      "file": "3ad1cfea061fe6436b58f4ccaf465c0963bb4cf6911ce77ef9d5d5952b50ed0f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3053ebc10f92dc62996c91e1b2574d2783ccc29100cdd900f4a37ea896296918.png"
+    },
+    {
+      "task": "audio",
+      "file": "a26712b258177565dabe65b7c72d7bc5943b7f8fe7bf661f79b977268b4fa6d6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b7db972aab1228b2fd36d316c490306464f6c1e5b1387107991a06afa0398e91.png"
+    },
+    {
+      "task": "audio",
+      "file": "da236e178174fba4bd8f50e4a6676e550ccadcfbb5273bb3ca265d05df81ae56.wav"
+    },
+    {
+      "task": "curve",
+      "file": "86a82d7e4c6eee62676ce8939488f07715cc77907c39ffc52e500325f2a9646f.png"
+    },
+    {
+      "task": "audio",
+      "file": "64af7fb6cac209fa0de75c28f548066d4e59640b9e387c3bbb80c3b0f89c1fb5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "59d34a1fa1dd5e7e2292e780f03cbbf7ae997251dcf8a8e98cab9294275de11b.png"
+    },
+    {
+      "task": "audio",
+      "file": "5f68e189de18e6544fe3dc1a3d9dd9738eb3a8e3f6a37b449bcbf09eb5087613.wav"
+    },
+    {
+      "task": "curve",
+      "file": "6e01ad3e5cb864bf9f216dadf17e9af4ca85c9b9b634c41e72c736d6c72ffa74.png"
+    },
+    {
+      "task": "audio",
+      "file": "c7e453d86c2416dd652527fd638cd3f305b63b9344a7315cfd1a9dcdde8ad0d5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "c6ab78da2a7187a3ca173dc5358f58634c4761df299d86ae4ca7e1ca8911061d.png"
+    },
+    {
+      "task": "audio",
+      "file": "f3521c265014014e0b3dab0c8faf5ac9df046abc94030fa9ffcb28badb10dd78.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d343427430b60917a0c7b6df8816ce275db39a95bd8101b3edfe4eedc3f9a54c.png"
+    },
+    {
+      "task": "audio",
+      "file": "dfbb469262c7b6ed4b685a78e37e8479cd8fcfb896a5d0a10ce0dfb118032fb7.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0259506be1b0e9591acc0eeef7c65aa33f86d23445aaaaea260f4515e634b3ea.png"
+    },
+    {
+      "task": "audio",
+      "file": "9e03a2b1ee1392c968f7adf0d67676465f640b5fe6c4ea97a471539cb7fe0d63.wav"
+    },
+    {
+      "task": "curve",
+      "file": "34b0c45112a0f24e3d630b6cd11cdd58128a04b7e4b97ffce22de9aed8d22ef2.png"
+    },
+    {
+      "task": "audio",
+      "file": "8b5abdfa07a2119ca0f8104c420f575794ea733ecd8b05c611754fc9487deec3.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a6c320833971c418ec1842d2fe8fa988230b8d35e04b40fe136a0c765df00bcd.png"
+    },
+    {
+      "task": "audio",
+      "file": "7fb66ff083a3147b5d4d02650009d99504f57ae41512ce7dea127128c3aabeed.wav"
+    },
+    {
+      "task": "curve",
+      "file": "529404fbd29fa51ac6c0d2cc97bb112da5ec5965915c7995d1b2338c7136306e.png"
+    },
+    {
+      "task": "audio",
+      "file": "5eb5d4be0f587e8413e12a5b93807f4fed8f1e4368a9e796dd00bd490f7ecc96.wav"
+    },
+    {
+      "task": "curve",
+      "file": "07a5bc82c911f8340eef84ed00495ea61ef5554af5c4f19d4b9995024bfa8f4a.png"
+    },
+    {
+      "task": "audio",
+      "file": "6c6a94907089fd825fdb1fe8f21f4c3c5e30d537549264faf57c28b496a36d33.wav"
+    },
+    {
+      "task": "curve",
+      "file": "4597c01a97e98993e1aee3687d6e0c8d97c378f3547c33f1ecb5c39bb303007d.png"
+    },
+    {
+      "task": "audio",
+      "file": "f192ab0e0f40703fdfcbfd1a648d0c6ec0e3974c323fa824d1670b6d66ecc90e.wav"
+    },
+    {
+      "task": "curve",
+      "file": "e093bf4aa67fd80c24067dfc78e3a84af45d15f35f941fddc7d55d90f683fb5c.png"
+    },
+    {
+      "task": "audio",
+      "file": "de6e6981abde1ab13fe78697cce793b88140ea1b7441618459f23cd6ab99dd7c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "617a52728de4547936dc3ffc74cf582c6e9620f88f5f3b118a9ea1d1cf4643b6.png"
+    },
+    {
+      "task": "audio",
+      "file": "c26a5b63ab62a177e3952d2b51969465725d368e1d42aded94213334c3ee5456.wav"
+    },
+    {
+      "task": "curve",
+      "file": "00871839134a597e3697e9ae99c1f7380055719a1a9772e0e8f496c053eac3c3.png"
+    },
+    {
+      "task": "audio",
+      "file": "3edcf26201f775128010a431469d427c8337a269f6d2b379662d35e479d30e3c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d638f65cd2475ce415500564167b8760dcb1e845090718fe103ee6e3e6f87999.png"
+    },
+    {
+      "task": "audio",
+      "file": "31ae251de08dfdd35c0e4bad95e517445f9ef7e3e1b0404669263a95915407f6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3aa23a6f99790d50740ccda0dceaf922320c1de7201ad27ce5f41a81520dbe3d.png"
+    },
+    {
+      "task": "audio",
+      "file": "642c3c9ae7b64f94510811256a2ab125c2433526af1245ac0367587689ce0ca6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0ee1eab069b6e89ece289690b284c58e514db57dfb8d4692d1bffbf910bb50c6.png"
+    },
+    {
+      "task": "audio",
+      "file": "c8cd44a81c082f77a498b5370283c5ce75d077e783664809769918d73f001e25.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f060f12f2d6dc97df384489d3bd8c6a2c92da13fecddf58a2afee40c1c4fcdf6.png"
+    },
+    {
+      "task": "audio",
+      "file": "b8298134a4aa6f885df28c609ea8ba355f6de2679625dcf9d497d9fcfd2e3e4f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "82f85fb23fa8e4053cde9c94038d8f80b5b148449ba3c93704325a1d9807ad52.png"
+    },
+    {
+      "task": "audio",
+      "file": "9eec12fd2c13a41494540fd8685a1367d0ae6476ae9b556440be7028a37571cf.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9b8604fe4149978b1653acd30a8228918b5842681ed5b3a59a76982962546f75.png"
+    },
+    {
+      "task": "audio",
+      "file": "68ada3c6dcb7795c5dcc0e359aa635c4b4a314375b7f59ddb3f1daa0b2feb4ae.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a5a5185bbf96166e93e2b1d3506128b35b600391acd92e849fb300b507c72923.png"
+    },
+    {
+      "task": "audio",
+      "file": "2634ebb717b86192352fbf5712307f2e913d4508691f3bf7134ee9663de702b2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a304bb01180999bca24cd5a4f3ea840c635c8fe898e94ebcbbe701e18062744e.png"
+    },
+    {
+      "task": "audio",
+      "file": "fbd3119c4f956e21b569550e553cb557f0ba17010b1a918d253f3177c10b680a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b31fadc6b92083e74b3cd76bdaa5b67b073690310b9f5f4ff175c6d84e30dc18.png"
+    },
+    {
+      "task": "audio",
+      "file": "95c7df7f21cb00c0fc91555da1bb064b53df9ddec9a63d34e55bd8008a8f1d2a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "7d5160bf62190c67a4eb17d502242dd80a0d8e772b23ab82b046232c24e0dfe5.png"
+    },
+    {
+      "task": "audio",
+      "file": "6c8f82b642907cba0a8fb892130d4786fb05591e74b9247257e8aa3167e905f5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d5e14c88da3208ea64a6eae934960b7d046bbf34d6ad612f17ca2b924bb709e8.png"
+    },
+    {
+      "task": "audio",
+      "file": "84cc06650c6b8d17a2bb6573565f121a23a687d6a3fb249bfe22de13e8e6c29f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "495c0eec4f6c15727ba6d4154125001833b8e0e27927234bb9f4d7154ea54d1e.png"
+    },
+    {
+      "task": "audio",
+      "file": "2eed68ec03f312b7e7f02c2978cd0842c6ed9072d9a9d7cd1111e0528fdae1a4.wav"
+    },
+    {
+      "task": "curve",
+      "file": "e2f1e9b18ef4209bfbafb221c26a02b44123f534b742b990bb6679b22e77f75f.png"
+    },
+    {
+      "task": "audio",
+      "file": "aed5f13d64ba0fab9b8e62936905f4500097390a5b547b5b835834217892af87.wav"
+    },
+    {
+      "task": "curve",
+      "file": "1ef7a53acafd41d32d2f27e5c79a937f2676acdea752a5651f230b9f48df076f.png"
+    },
+    {
+      "task": "audio",
+      "file": "9ceea22402e04288095b4cc1431144e876ef234e8b7d76848b5cbefc31e2cd86.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ecec04b87d4ea92f16fff421f84c4a050437851883aefc3d9f71e10bafb721d3.png"
+    },
+    {
+      "task": "audio",
+      "file": "45960571bc4f29632bed0241c70a704270dabef18aa8d923a5988cfc0265269f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3a949dec75d95962bafdd7a2ac81867772e64ba5d23518ba8b2cc53100bdfa03.png"
+    },
+    {
+      "task": "audio",
+      "file": "3417c230dcf0ca1b5944f169a9578878e5b4a299b2e9cfadc96c890fdbea0252.wav"
+    },
+    {
+      "task": "curve",
+      "file": "cc738c539bf3f1df9788ee92dc4a97da595f7b4844b0daaef23275324fd733fa.png"
+    },
+    {
+      "task": "audio",
+      "file": "e4aad284afbc86150f3d99294f560668b2611af3ba37fe7803d19bbf23e8d7e2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "67e99491a6da892841d3ac1acf6619b1d076f8687b495d79aca9e8eb2e7e1eb3.png"
+    },
+    {
+      "task": "audio",
+      "file": "14077d97b62420d64f35b520b2de91978fcb40cf5dbf2ae0c226e625994881d5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "c35f731e4aca2c17ad17949733cb926c2cab88b5a3e401edefd1e277e1b72aa6.png"
+    },
+    {
+      "task": "audio",
+      "file": "1d024fa1dd3dd4cead72425e81106147affdf74f6832a87a533aacd5b9dc19dd.wav"
+    },
+    {
+      "task": "curve",
+      "file": "238fe9c31e71614fcd5f769adbc8a430e9862dd991d18f8be5d29c20e787c3c3.png"
+    },
+    {
+      "task": "audio",
+      "file": "bc4abd3fe8d72c39e1bc814a014dc0a6bd41dc47b3ebd41135dba57e37e36330.wav"
+    },
+    {
+      "task": "curve",
+      "file": "c8cf2fc06749195ddfc4a35155df0f477a440711e62515f6de85189e2d9a1c3f.png"
+    },
+    {
+      "task": "audio",
+      "file": "c5e609a4551f4dace9f5bde298999e6b78ccdabf39e94659fb64d0a00e087f2e.wav"
+    },
+    {
+      "task": "curve",
+      "file": "85cf46d5e9f458aa851fe55f851e8fc8079e14628cea7ff92d018164919bd64a.png"
+    },
+    {
+      "task": "audio",
+      "file": "b99bb04c843b65657ee4779f5e0ee1774f64cbcf59b42537a151a129ced370cd.wav"
+    },
+    {
+      "task": "curve",
+      "file": "e2c34135d87a49b108717ad871ae3f03b8c43827dbd155c4d9498a8d9e470f1f.png"
+    },
+    {
+      "task": "audio",
+      "file": "def51cfa937a1759ff260c8f58c51af1784ad7ab22ec650b9d3502855ee41e15.wav"
+    },
+    {
+      "task": "curve",
+      "file": "7d8ee97deb008e53434a6de3ce7b94f39a26ae4277a3fc927f3f92e1d3faa5e2.png"
+    },
+    {
+      "task": "audio",
+      "file": "1c0253383ed24938b8e01c115aa1a06e4722291a30707cd7865c51c18dd7e351.wav"
+    },
+    {
+      "task": "curve",
+      "file": "5bdd4bb7737555dd0fdce00827be189e399fc16a5baf3eef5de3030dfce5a48e.png"
+    },
+    {
+      "task": "audio",
+      "file": "477562d3de88ad2257e3d74bbacfbdedc851687c7b287d3b5320eaf4caf4ea1a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a49a29c8a26ffcd670f099760f8f22d0969162f838ccc11b184af4ea18e8e3ea.png"
+    },
+    {
+      "task": "audio",
+      "file": "8a04c47586b3ced2b8067129b043dab7172c23410ee471d5ad3c86c08997ee47.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d58f14d91bc80aad9a1c43c7a91714e68787e83f94faaa33e88042220d78e181.png"
+    },
+    {
+      "task": "audio",
+      "file": "c49b0e12b25fc7baa47a6a117c1560cea9f5b4cf13e14a79f6327dc4605ccb01.wav"
+    },
+    {
+      "task": "curve",
+      "file": "7e4e08fd4d9d00c0fac657ed86aa128a5af9153ba09cb2e72ac01fd963aecabf.png"
+    },
+    {
+      "task": "audio",
+      "file": "a19c92f613cc20282aa86cd8f92564f2db747fdc56c78467302d5d2b718571ae.wav"
+    },
+    {
+      "task": "curve",
+      "file": "8fbf83da6d898acb8e5ea64674b43b0c26686dea2216517c0c4ddce4b6ef198e.png"
+    },
+    {
+      "task": "audio",
+      "file": "df9436b7006a23b4c95cf7dff6eb68698344595b5282585d671d188589567f5c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "5c9cc3dee61e9d630e3004b3c3e82a0318135df5f9631f7f7df57f2ac5b48c26.png"
+    },
+    {
+      "task": "audio",
+      "file": "e9f3c43ebee8e3226c2e39e0ce8916c6318c9237500ce4b1c86b7156e55f76bc.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ddbd3b8d80131f1d3c3ca29b01b1a6d977eb5c876db4cec0c1197b9838469ee2.png"
+    },
+    {
+      "task": "audio",
+      "file": "e75abc7fa0bc8255b5909c42e058d34dfb658fd0e38bfde776685ca410525758.wav"
+    },
+    {
+      "task": "curve",
+      "file": "e72fdcbb6b9155ef3655e2fdeb7e485723306f07c49b4898a28f364272fa2eca.png"
+    },
+    {
+      "task": "audio",
+      "file": "ffdf874bf97a365953dc3f88eb8d021d343abceed9d3b479c8bd93f9041fb1c8.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f21581508c7b94c580b743bb1c77ad7cedae681d17ee6be162f990c1269f9541.png"
+    },
+    {
+      "task": "audio",
+      "file": "f543936aab48cec3bcfa7637f09526f8e6f3cdf0651bb536212e41afa0e0f0d9.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ff951661ec461ee4dfc02e664263e5c35511dbe3b8178844dbba09ec88d92cdf.png"
+    },
+    {
+      "task": "audio",
+      "file": "78fcac123e147923587dac01e4ba134d33ed49565f43a245e656b8069b00e160.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9a9f3f9d60c708a0257b9cb43b9214f55f7629fe6cd4999ca101d5b95b7e10a4.png"
+    },
+    {
+      "task": "audio",
+      "file": "c1198931c13a9356b9ec5ff3b4c290e0b2c49a23f856b34b62c2337e315cd6f3.wav"
+    },
+    {
+      "task": "curve",
+      "file": "db667206ac289faeaf69c8263686a764fac0cf3498677d21a4744784e836a044.png"
+    },
+    {
+      "task": "audio",
+      "file": "7255d889333f71540a0989933321670e5793b2724d7a18c9ca09e8d265a4db55.wav"
+    },
+    {
+      "task": "curve",
+      "file": "5ddb37853f8326054f4cc25c6c7e1b7c3c5560adea746aff3063c48a2907653e.png"
+    },
+    {
+      "task": "audio",
+      "file": "822b4c19dd6295aa001e8fde4ca15b804adea6a56c07c511b039f8996dcda9ad.wav"
+    },
+    {
+      "task": "curve",
+      "file": "6b74d00c32e7cbfcd0530697f7eb2a799107b0c3be58beabf1ebd176b2fca065.png"
+    },
+    {
+      "task": "audio",
+      "file": "91cf3dc634b4c2bd750bb4d1b296c35d1ce1081ac6602d01765adc50e749b1c1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b6e3d7c4c8041f80d2694a0bc3ae377740fa25bf65bab12d4a8a5dbcab923687.png"
+    },
+    {
+      "task": "audio",
+      "file": "64f30befb535f2fcc550554d955a40be5839e407beb9868f611ccb7837e6eec4.wav"
+    },
+    {
+      "task": "curve",
+      "file": "71dc7a01f711a8e21f295eeb6ad8b2b63eb93e07da72f106429cee5bd28aba4d.png"
+    },
+    {
+      "task": "audio",
+      "file": "34c2abc58522a85b4f81b667a19ac202b8cd40192b5c2f2ef06c07d6ecd73513.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d59bddde11ce57d7ddf536ba6b6519c98f46219838f5ad821cca500147a9b55c.png"
+    },
+    {
+      "task": "audio",
+      "file": "e3d1c6f342db7de212af97b5a52a9c66783b940442638a8da533dd11882fa3b9.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d6a5a606666f1e09cb8b75654591bda93fe848308c241bd4a4c79b295599a73e.png"
+    },
+    {
+      "task": "audio",
+      "file": "98c515596de9449b535ba242f88eeb2366ccbc9f75bcbf0083d1b845ff9b7579.wav"
+    },
+    {
+      "task": "curve",
+      "file": "36d4cbab1e305628359f9dceb240cc61cc68f2ae0b72bc845de16bf97d2200ba.png"
+    },
+    {
+      "task": "audio",
+      "file": "8ac97eda8b8a5a3bd137054c104ac3b7c5666bd99c320ce9330e676a5a8d9451.wav"
+    },
+    {
+      "task": "curve",
+      "file": "81201609241034c146fe4d741ec457eee5bbee0ec0543bcbe7ab3b05b0e1832e.png"
+    },
+    {
+      "task": "audio",
+      "file": "bca45a90af54fe97604f2ef811aa9240fc6b86304e18878a26d1111ab1aaf50f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "42138ed7cb7cba155a0e4aae3912648dd079572ca19f5576e426fd0aeb6cd416.png"
+    },
+    {
+      "task": "audio",
+      "file": "8a187b7e88a94c0760b40bc62160b2c326e16302ffe466f90ee2d4444d7432ae.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b2ce6884d82b9d42be56b0897ff2e056c8dd5a36a32db9c0fe331369f6490048.png"
+    },
+    {
+      "task": "audio",
+      "file": "a53fc95d157cde2da796fd847bef8b95743d1246cb17c1c97c702a2cc7c27b4d.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ab5bc50b7332fd343b581b8fabcafa25ac218be6e4340acc93c4095204779000.png"
+    },
+    {
+      "task": "audio",
+      "file": "de7a953cb0aecadb51b9209862dfcf381ea465f1f8521726d3622fe1e25ec9f2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "714a804f4217b86786d446dd8429d8c2d9918d4ee26ffb5d371e1f5b52e1be17.png"
+    },
+    {
+      "task": "audio",
+      "file": "8ddb14a4f0fdc31febe847ae1ce7fa265800c95f9dbc4848b3ca42e9fa540475.wav"
+    },
+    {
+      "task": "curve",
+      "file": "777d7b97a9602692d2904cca72da3796fb68982b438fe0a898e37d55e1ec4b92.png"
+    },
+    {
+      "task": "audio",
+      "file": "655e161b29ea06fadd2f1afc78f136973ac4f58ccb318e543253cf5adbbdc5de.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ca78b2fba8a4a14cf01691179a1783f6893ee1d26792a6592e97dc691635a7d0.png"
+    },
+    {
+      "task": "audio",
+      "file": "98e19780fcda6746e1ea5915c2e4c5ceff0a5ec7e1580b2b97cb28bfb5263490.wav"
+    },
+    {
+      "task": "curve",
+      "file": "aeda21894696f66d340efa417a782710f9b52615ca0f5b723d55c049176e2d79.png"
+    },
+    {
+      "task": "audio",
+      "file": "4dd223da7aba2d3a33465e58ee36ec4dafa53054dc3fbb214b7bfcaca9d854c6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "82568efc4e2c36a90bf5dddcb9ba4f638712405de9fdad988d3d12f5f2189797.png"
+    },
+    {
+      "task": "audio",
+      "file": "2b7807d70763739230d13950b8fd6a1eea884eebb3147b22aa28cc45344a2cbe.wav"
+    },
+    {
+      "task": "curve",
+      "file": "fdb04f5d63c34cd8cc290514e319c1aedc4118b0fc9b2dc9c83ab89b41fb36ac.png"
+    },
+    {
+      "task": "audio",
+      "file": "7559b2b8aea27344c94923d2cd5bcd847a072b57385e3dd256a45b32269b5b11.wav"
+    },
+    {
+      "task": "curve",
+      "file": "158ad7fc5099c93fb00912b08831ded20294ba312eb1d4a68c837560228f7fe7.png"
+    },
+    {
+      "task": "audio",
+      "file": "56411dbd9558c68bb1676d6a05270b2c323db1bee46262378c2164c97d1bdb82.wav"
+    },
+    {
+      "task": "curve",
+      "file": "706ba3ac09589d34a57c6e636e5858d618e4ebc00628886bc562284cebedb400.png"
+    },
+    {
+      "task": "audio",
+      "file": "3a8db7bfebf6ebe4250c96b6ddedbe396b5ba4b8357a1f4c8054513ae64314e5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a6af9d90b28cca63edfcd33f22deb4fa1ecfce735ff93b9ac65918dc87167030.png"
+    },
+    {
+      "task": "audio",
+      "file": "33c1f80f98b40ba67108b915370750f504ede92ae40f189d73d1404497f56bde.wav"
+    },
+    {
+      "task": "curve",
+      "file": "50778b22bbf6420007b2983b8e9d5349754d0d23d319dd6c5d656f48746dc4a4.png"
+    },
+    {
+      "task": "audio",
+      "file": "f31a2414caf7bbf7a0ab5f80a00d03d2cb5189156bb4ddc8d7a36b7ef91ff88a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "638d4c52a78b2f8bb4c66b690ce2989ea82a42a53cdf8d5f5849306f4ea660e3.png"
+    },
+    {
+      "task": "audio",
+      "file": "6a31108d9fdae826a6bd5f994b001cb0acc9c2bdab6c4a3883e29f3238a8515d.wav"
+    },
+    {
+      "task": "curve",
+      "file": "05239b108162915e92a822e54b6ee2984b15f551d187bae95ba1a9110818623e.png"
+    },
+    {
+      "task": "audio",
+      "file": "9337c0feb7de94a7f087c5e14c82de738c497b553d0116cf970ef54f31d84e33.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b59c36a2e836bbad7ef6a93816d249aede10cc6c099f624fe39c08abedd5310d.png"
+    },
+    {
+      "task": "audio",
+      "file": "681fffe65adbf5b5b361acf555dd930ed99c5d50a7bd134e381059528eff724e.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b2d46830c1a7da9454b58463aa52ffb801a9a4d294387d481ae97f0b397f1f3c.png"
+    },
+    {
+      "task": "audio",
+      "file": "ce3cd7c3dea65887f7801ec392e93d66bdf14f60d3ec0bde24e21accda02d6a6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3adb16bb6c104081f696ad1427fb83378f6a4675febf28c2df7fcea8af045945.png"
+    },
+    {
+      "task": "audio",
+      "file": "2bdea6c974c9d68e3372cad287330f44302621c073dcd3f4442dbf919418e5e1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "cde54eaaa7632a7e4ce7a56d3d32e9baabf005d5556b2030f5fb0c9037a30b58.png"
+    },
+    {
+      "task": "audio",
+      "file": "a0fafb4ebcbd9f7d8d84c78c72188a2d4d705e1944d8479b6516f2546ed02fa2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "615ebd1276168b62f068e7432ceaffdfa742621d694090235210242f41d32988.png"
+    },
+    {
+      "task": "audio",
+      "file": "10ee7c9c7f486032c5ca80c72a23eeac4abadc7c78eceaf94e24d08b94690d36.wav"
+    },
+    {
+      "task": "curve",
+      "file": "665f21bad7c4136c8ac042e05b9c5516f5e71cb33cc4f0ddcbac94b18405fbc3.png"
+    },
+    {
+      "task": "audio",
+      "file": "765bb1fe2759026a6428049249628a30c0e0ac43e5d36babeb8855cd006c3d6f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "80e6848f60fd76335257006e4edc05a1c45b55bbba2540cf65e5736498162d05.png"
+    },
+    {
+      "task": "audio",
+      "file": "2056255f957ff5bc8037726ac5ec2fbc3441a9d5d5d5097f18f044ee5531b0f8.wav"
+    },
+    {
+      "task": "curve",
+      "file": "1e34e98d005e6542d34db5b38f99f86fcaa12444a00f474db688787b8a33730b.png"
+    },
+    {
+      "task": "audio",
+      "file": "8af51170028b7c610afee4622fe2e8e5dc21fadcb17ef2a6920e1ffa1f42444c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "7eacae0fe40b027347a51041d75bc16a9384aa0606ce2ad3351c0cb93cf132dc.png"
+    },
+    {
+      "task": "audio",
+      "file": "bf1cd28411dfd00e5012d67a4aca4d5f6dc44d5cc24c0e55935272a90c011082.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ca3870a8302274561198dbafaea9aec0249da421636902eda0aa02f7a4d50a9d.png"
+    },
+    {
+      "task": "audio",
+      "file": "c60a662312fdd4d9b95e9856008af7c2892c50396c91eb172ca6aeb404a7bee8.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3e57fb3ab74c3d95ea390fd11b1442af49e69811eb0bc6777ec52929dbfb6c9e.png"
+    },
+    {
+      "task": "audio",
+      "file": "0f848329af5cd1fcae18435a916bac61b1055171ed8854d8d4b0efe018166efb.wav"
+    },
+    {
+      "task": "curve",
+      "file": "eec40378d9e12103c463e4a92b374a8550d4536ad4d9a6cfc7ebc929525144f6.png"
+    },
+    {
+      "task": "audio",
+      "file": "d3c2785b96f3c6f7283ae679bff1636015782e12ab35912d730cd58824205423.wav"
+    },
+    {
+      "task": "curve",
+      "file": "463b2ac3231a45205876611ea0901069011731b9380b91eca2db544fcaef0ea4.png"
+    },
+    {
+      "task": "audio",
+      "file": "f1621b841fa7cdb0231f5c8d3db7c4367f40f877298af1c49b22004b016e4c79.wav"
+    },
+    {
+      "task": "curve",
+      "file": "34349366c1620ab462088e9043055bd9c3f2a2de337c82d352523ea322f13f85.png"
+    },
+    {
+      "task": "audio",
+      "file": "b966ba3cb7408c6ca3f0812e60d8f29193154a3c42eaf5ef162f2890dda41936.wav"
+    },
+    {
+      "task": "curve",
+      "file": "800029128d8e39413d63bf26a2136cd743be80673b75fc9db696372e58ba65a9.png"
+    },
+    {
+      "task": "audio",
+      "file": "4fc309d693639f57f0767a3d9334d8b1a18dc155fead208b3bcf12b37117bd24.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d1db4a952a2fb33feb765c8bf31fbd4d3fd894af090880f02ef193762a20cac6.png"
+    },
+    {
+      "task": "audio",
+      "file": "1fe0712a891aff0b64227c26d6e9caf0dfc51660a2549aca0b1ef9e555dac3e8.wav"
+    },
+    {
+      "task": "curve",
+      "file": "aaac71d6319edf42faee65fa8495192eaa25d8ddd1f3f144c4c9a9e3b39571b1.png"
+    },
+    {
+      "task": "audio",
+      "file": "19ca61b845e22be2253ace4ea140ef7d2af3562e14a29ee56917f60da65b4ab6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "bf7e4311b6dffe4d109e3d608e283df2b7d271ea06ee91a78522df3144f355f8.png"
+    },
+    {
+      "task": "audio",
+      "file": "e37852922893d0321a3d480756102d31e335358d7fe3bf6ca6f6bfe2ec54ea36.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a2667b2e59bcadcfb773923ac54ab9c4a41de11be6f726e576cd961ff81646a8.png"
+    },
+    {
+      "task": "audio",
+      "file": "666da2d99553fe1d06995e2d60de4b6cdc6113e8a88f6ab71f6bd4812d9a5422.wav"
+    },
+    {
+      "task": "curve",
+      "file": "89403b583d4e566189aff43fe3daccf84c48bb93af39661371ba180d8794cfaa.png"
+    },
+    {
+      "task": "audio",
+      "file": "73c1c051b64fbf646a6aed8f1814cd3dfa00abe3c837e950a02b1b61ee8ab20f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f3e7287aa4022b110a44fc40e23364616d70288ace6f2a491ae3397f6b258ec8.png"
+    },
+    {
+      "task": "audio",
+      "file": "8b52a8c047bf87274c55e7d2e0681ae1fbe53d3db94e7c9653706df3ac874fbd.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ae1d177df996ae469bb5a0925d6b363f6fca6ddc6bf3333b3ae83ae106eb8372.png"
+    },
+    {
+      "task": "audio",
+      "file": "66a07ffd844d81fea93d9aff3327b5e08464fd169c62c62215216d2161d54ff5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9fcbdbe9a52adc1effda30beaceb21582f0234e46db94a4b843b4948e958d64b.png"
+    },
+    {
+      "task": "audio",
+      "file": "0eb284bcd377c7e57aad583f17e102179c0d159220e69a4de58df4e713535840.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b0866f8d2b56c25217ed47de14f6da11c6d8f95ebde433f379f9ed2721fca981.png"
+    },
+    {
+      "task": "audio",
+      "file": "2c07fcc8778d7342f5b859fed8208aed75f2481e3cce9133e441b12b82e077b5.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9619583a2bd0aa1b3d8f52ab05539c9bf633fc55147444b34225e4d177220bc7.png"
+    },
+    {
+      "task": "audio",
+      "file": "ff480638fb4d016df295e86372ea5a8afca23ac0e4d8aee475cb6e85fc743cde.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d7e523f1af396bab81d7661a6bad6c13330fa96063aa4abb6ea5555419561847.png"
+    },
+    {
+      "task": "audio",
+      "file": "ac7178604123446d80ab38b254952912711c3a940544706d921e971b487bf35f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "2929845613247fc3fd506b1061869756602f86f22cfb3e46a3c831386921f3b7.png"
+    },
+    {
+      "task": "audio",
+      "file": "7974c62f01c072b8ad83b26943b8866450393298705310a17d9b8ad59eb0e331.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9ca51eebb378fc2a0d1d46ef5461ccd67d21bf71f0dd8641121d20c91cba296a.png"
+    },
+    {
+      "task": "audio",
+      "file": "84ec491d7606468436c4a5d5828c3001c688219ba9b553cd454f6c11360f3da2.wav"
+    },
+    {
+      "task": "curve",
+      "file": "285b7cd89d0a4ec3bea6b4528ba8960d5096d263db284e1ea97efd63eca40ae3.png"
+    },
+    {
+      "task": "audio",
+      "file": "78d1abbac27c21c1242225f4e54abb8830e9e7d57e008fab98d555fd0b860fd1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "20855be7e9362a7938ac2c7b91fe386f8e88261b391490b27a91462258520672.png"
+    },
+    {
+      "task": "audio",
+      "file": "d59be7eefa5f210264630e750529f4e5c575528913640d02dea1ed987a537555.wav"
+    },
+    {
+      "task": "curve",
+      "file": "cf93f852753037a103a5d6c37d156aa292dcac0d07b1a5b37a27b1857b8e8bd8.png"
+    },
+    {
+      "task": "audio",
+      "file": "9f39321414f69e3cf03ba406077707d5cc1fa1c174bfd27d4ce74f2c9f69b8a3.wav"
+    },
+    {
+      "task": "curve",
+      "file": "010fd715c6dc9eefb95db2e6c228e90012ba831297ba4e87927a4bd43111cccb.png"
+    },
+    {
+      "task": "audio",
+      "file": "37ea23977b946250094f4ea7d9d2659952d782b4e27875996bc52ee8ab8c7809.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0ec351bad6434dcc0f4aec7768e43d24582ab58c263441d85e4dead022810eb0.png"
+    },
+    {
+      "task": "audio",
+      "file": "8d8e6ad8d25a137aa5b86bb3559110dee8ddd55e1c38e82b037d0e99d41f8125.wav"
+    },
+    {
+      "task": "curve",
+      "file": "c4827054d00bd5c066296d09e81228ee96ddf3e816f1c29606e05ad3032fd565.png"
+    },
+    {
+      "task": "audio",
+      "file": "bf66b0f04fa9339866c68e27c11b546e0bfe215536278862d1f07ef716feb566.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b8756a396d414ff443987e5d9a1ca8adc189e4a4eeaa179fe5c1185e494ca96c.png"
+    },
+    {
+      "task": "audio",
+      "file": "25a52d389c0baad38953091db28066c60e847fb6fa6784a903351cc0b19ef338.wav"
+    },
+    {
+      "task": "curve",
+      "file": "9edbcc8fa5e25b9060f7610bc67f03ab70dcc50c9c84e7e306b887aaa724deb4.png"
+    },
+    {
+      "task": "audio",
+      "file": "8bd34830faa85bb81ea291776140dba85322bcd3c34a5f994473d5b9312ae931.wav"
+    },
+    {
+      "task": "curve",
+      "file": "6241329df683e24c71e9efdc109b8fdd158a8353bece7a33a09fe19b388f8371.png"
+    }
+  ]
+}

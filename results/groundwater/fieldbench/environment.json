@@ -1,0 +1,29 @@
+{
+  "python": "3.12.16",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.10.0",
+  "sources": {
+    "benchmark.py": "57ffee0f2af753daf835086e55662b31091fffdb6c26ab7481826bd92ae32c86",
+    "challenge.py": "634cf010b21b7bc46cb522a8f5df9275f92278d0cce503afdcf686c04dfb33ca",
+    "earth.py": "82ce90fb70595d65b4656d56dcb37423a8946a8220f6f326b242abe24d10153d",
+    "fetch.py": "9d0a956e8b35cd023d8d51450328002c2194f728b6042c9ea9b5485318671139",
+    "instruments.py": "c1d53392a9eeba3468745d8a5657a44d610750119b2973b4eccdffead12ba21f",
+    "kenya.py": "c21d50d11224efc6778283120d3ce25004dad219cb8e7425595673c8d4ab047a",
+    "make_notebook.py": "f059e3c1cea6940a5cb755f70a9452ef9cdfcc522489903716267a95db374acb",
+    "pairs.py": "4ad974b8ba29108b3e6545533f9ce20a5c43e6db7c1c153eb86434ee57514a9b",
+    "reader.py": "b3056024414dc48f85a2b0ee57b6a689276e26c26e2bfcc1ab086e94e470f052",
+    "run.py": "2d74253ea5d0e848341cac593bf4f38e181b7885a9d5f384e9e3b15e85f5437a",
+    "sensitivity.py": "3ac00abffd25bd8734b91c5231578d8df05df95de6db16fa282c5e8b6443096f",
+    "sensors.py": "fefffbec39196aa9e83dfd000e3713e934cf67d27450262c975eda70e534f30f",
+    "surveys.py": "6875bb45859b934f0d5a4fc9286d59e72829551ceda03c11ef8b77432eb6c519",
+    "PROTOCOL.md": "673f27cc18336cadd8064ad4aad7bb749aa98f4653eb31d387095783dc3f95d3",
+    "sources.json": "5d7e4cb8ca14ef3d1e15a9edf97a8ec53bc1694b0dacf3dd22f2f617918bc98a",
+    "scenes.json": "3b7ef925fad4ac5fe6ae587e03605356ac1040050d2fd6121b15c35c8ecde6ab",
+    "reader.json": "65a75b66227e70670633cc11fac0fc78b1086803ab8989ab14c244e817ab811b",
+    "pairs.json": "ae4e95716bbd8272cc6f0e7bcb1dd5778791db508d0e318b23c103560db99b9c",
+    "satellite.csv": "8973897cd82709d99dba1f5739402ab243eba600060f17cc7a1ae653ffe111b1",
+    "index.csv": "7da469826c1da4e129e0d41549f89abf827e5c138071019dc5e06325e74bc0f0"
+  }
+}

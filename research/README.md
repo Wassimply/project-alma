@@ -13,6 +13,7 @@
 - [Studies 03 and 04 · Tunisian recording duration, bedrock depth and testing on 50 new wells](duration/README.md)
 - [Study 05 · Terrain, geology and flow across 3,016 held-out wells](landscape/README.md)
 - [Study 06 · A sealed test on 15,953 dryland wells in South Australia](arid/README.md)
+- [Study 08 · How multimodal AI reads ground vibrations](fieldbench/astra/README.md) · [Paper](../docs/study-08.pdf) · [Six-country benchmarks](fieldbench/README.md) · [Interactive results](../results/groundwater/fieldbench/study-08.html) · [Notebook](../notebooks/12_field_benchmarks.ipynb)
 - [Proposed Tunisia field comparison](duration/FIELD.md)
 
 ## Start here

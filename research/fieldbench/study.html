@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALMA · Study 08 · Groundwater and salinity</title>
+<style>
+@font-face{font-family:Geist;src:url(data:font/woff2;base64,FONTDATA) format("woff2");font-weight:100 900}
+*{box-sizing:border-box}
+body{margin:auto;padding:0 6% 5rem;max-width:1080px;font:17px/1.55 Geist,"Helvetica Neue",sans-serif;color:#171818}
+header,section,footer{padding:32px 0;border-bottom:1px solid #e8e8e8}
+header,nav,.controls,.outputs{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+a{color:#2e3ae8;text-underline-offset:4px}
+header strong{letter-spacing:.36em}
+nav,small,footer,p.muted{font-size:14px;color:#616363}
+h1,h2{font-weight:550;line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(40px,6.5vw,72px);max-width:780px;margin:.36em 0}
+h2{font-size:clamp(28px,4vw,39px);margin:.38em 0}
+p{max-width:72ch}
+section>small{font-family:monospace;letter-spacing:.1em;color:#2e3ae8}
+img{display:block;width:100%;height:auto}
+aside{padding:24px;background:#fafafa;border:1px solid #e8e8e8;border-radius:10px}
+.controls label{flex:1 1 220px;min-width:0}
+select,input{display:block;width:100%;margin:8px 0 0;font:inherit;accent-color:#2e3ae8;min-height:42px}
+select{border:1px solid #ddd;border-radius:6px;background:white;padding:6px 9px;color:inherit}
+.outputs{gap:10px;margin:20px 0 5px}
+.outputs div{flex:1 1 155px}
+output{display:block;font-size:31px;font-variant-numeric:tabular-nums;font-weight:550}
+#difference{color:#2e3ae8}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid #eee}
+th{font-weight:500;color:#555}
+td:first-child{font-weight:550}
+@media(max-width:640px){body{font-size:16px}header,section{padding:22px 0}nav{gap:12px}table{font-size:14px}aside{padding:16px}#sources a{display:inline-block;margin:4px}td,th{padding:10px 7px 10px 0}}
+@media print{section,aside,figure,img{break-inside:avoid}select,input,nav{display:none}}
+</style>
+<header><strong>ALMA</strong><nav><a href="https://wassimply.github.io/project-alma/study-08.pdf">Paper ↗</a><a href="#selection">Selection</a><a href="#sensors">Recordings</a><a href="#cost">Costs</a><a href="#sources">Sources</a></nav></header>
+<main>
+<section><small>STUDY 08 &nbsp; / &nbsp; PUBLIC FIELD DATA</small>
+<h1>Which measurements help us find water?</h1>
+<p>Electrical surveys gave the strongest lead for choosing drilling sites. In Iraq, existing well depth was useful for selecting wells to test for salinity. Both findings need independent confirmation before a field trial in Tunisia.</p>
+<p class="muted">Retrospective benchmarks for water security in the Middle East and North Africa. No drilling recommendations.</p></section>
+<section id="selection"><small>01 &nbsp; / &nbsp; SITE SELECTION</small>
+<h2>Three results worth following</h2>
+<p>ALMA ranked historical candidates and picked a quarter within each group, rounding up. A result like 74 out of 81 counts successes among the selected wells. It does not give the probability of finding water on a new property.</p>
+<a href="data:image/png;base64,SHORTFIG" download="alma-shortlists.png"><img src="data:image/png;base64,SHORTFIG" alt="Bagoué, Kenya and Maysan equal-budget shortlist comparison"></a>
+<table><tr><th>Study</th><th>What we learned</th></tr>
+<tr><td>Côte d’Ivoire</td><td>370 of 431 boreholes had positive flow. A simple width rule matched the electrical model’s 110 of 110. The authors masked locations, so we could not test transfer to a new area.</td></tr>
+<tr><td>Kenya</td><td>The terrain model gained five picks over a simple rule. Its 95% interval includes a loss. Only four retained dry records explicitly said “dry hole”.</td></tr>
+<tr><td>Iraq</td><td>22 of 120 eligible wells met the salinity limit. The advantage of existing depth over five nearby wells was uncertain. Excluding flagged analyses changed the ranking.</td></tr>
+<tr><td>California</td><td>Adding electrical readings to terrain and screen depth reduced average absolute error from 6,523 to 5,945 mg/L. Both approaches selected two qualifying wells in 14 tests.</td></tr></table>
+<p class="muted">TDS means total dissolved solids. The 2,000 mg/L comparison follows the upper boundary of FAO’s slight to moderate restriction category. A full suitability assessment requires additional tests.</p>
+</section>
+<section id="sensors"><small>02 &nbsp; / &nbsp; GROUND SENSING</small>
+<h2>How AI reads ground vibrations</h2>
+<p>In Madagascar, the numerical analysis reproduced the researchers’ resonance frequency within 20% at 33 of 38 stations with the full recording. That is a measurement check. The archive lacks enough verified drilling outcomes to test whether the vibrations predict water.</p>
+<img src="data:image/png;base64,RECFIG" alt="In Madagascar, Astra recovered 33 of 38 peaks from the plot, 3 from sequential audio, TRACK600 from three ten-minute files and TRACK1200 from three twenty-minute files.">
+<p>We gave GPT-6.3 Astra ten minutes of measured ground motion twice. In one request it heard three axes in sequence, played 80 times faster. In another it saw a graph showing how strong horizontal motion was relative to vertical motion at each frequency. Two more tests kept the axes in separate files.</p>
+<table><tr><th>Within 20% of the reported peak</th><th>Madagascar</th><th>New York</th></tr>
+<tr><td>Astra · sequential audio</td><td>3 / 38</td><td>NYAUDIO / 122</td></tr>
+<tr><td>Astra · frequency plot</td><td>33 / 38</td><td>NYCHART / 122</td></tr>
+<tr><td>Highest value on the curve</td><td>30 / 38</td><td>NYMAX / 122</td></tr>
+<tr><td>Highest interior peak</td><td>MGLOCAL / 38</td><td>NYLOCAL / 122</td></tr>
+<tr><td>Most prominent peak</td><td>34 / 38</td><td>NYPROM / 122</td></tr></table>
+<p class="muted">The second region combines four USGS surveys. Some of the numerical maximum’s errors in Madagascar occurred at the edge of the graph. We added two interior peak rules before scoring New York. The five-station lead over peak prominence reversed when we left out Lower Fall Creek.</p>
+<h2>Which of two wells has lower salinity?</h2>
+<p>Astra read all 96 target cells correctly. It chose the lower-salinity well in 16 of 24 California pairs and kept the same choice in every reversed pair. A simple resistivity rule earned 15.5 out of 24 with half credit for ties. The small difference is uncertain.</p>
+<p>Choosing wells under a specific limit was harder. Only three of 43 eligible wells met the salinity screen. Astra alone picked none of them in 14 choices. The full numerical model picked two, with or without Astra.</p>
+</section>
+<section id="cost"><small>03 &nbsp; / &nbsp; SENSITIVITY</small><h2>What would an improvement be worth?</h2>
+<p>Set the extra cost of collecting and analysing the candidate method’s data across the whole campaign. The alternative method starts at 100 budget units. The calculation holds observed successes fixed.</p>
+<aside>
+<div class="controls">
+<label>Comparison<select id="scenario"></select></label>
+<label>Additional campaign cost <b id="premium"></b><input id="price" type="range" min="0" max="100" value="10" step="1"></label>
+</div>
+<div class="outputs" aria-live="polite">
+<div><small>Reference per success</small><output id="ref"></output></div>
+<div><small>Candidate per success</small><output id="cand"></output></div>
+<div><small>Break-even extra cost</small><output id="difference"></output></div></div>
+<p id="explain"></p><p class="muted" id="caution"></p></aside>
+<p>An observed gain can justify a more expensive method only if the gain holds in an independent survey. No comparison cleared both the reliability and cost checks.</p>
+</section>
+</main>
+<footer id="sources">Project ALMA &nbsp; / &nbsp; Research sources<br>
+<a href="https://zenodo.org/records/5571534">Bagoué</a> · <a href="https://ihp-wins.unesco.org/en/dataset/boreholes-kenya-rural-focus">Kenya</a> · <a href="https://data.mendeley.com/datasets/rg23vtdw8s/1">Iraq</a> · <a href="https://zenodo.org/records/12570786">Madagascar</a> · <a href="https://doi.org/10.5066/P90SWJAV">California</a> · <a href="https://www.fao.org/4/T0234e/T0234E01.htm">FAO</a>
+</footer>
+<script>
+const data=SCENARIOS
+const byId=id=>document.getElementById(id)
+for(const [i,row] of data.entries()) byId('scenario').add(new Option(row[0],String(i)))
+function update(){
+ const [,title,method,base,num,lim]=data[Number(byId('scenario').value)]
+ const extra=Number(byId('price').value)
+ const pct=100*(num/base-1)
+ byId('premium').textContent='+'+extra+'%'
+ byId('ref').textContent=(100/base).toFixed(2)
+ byId('cand').textContent=((100+extra)/num).toFixed(2)
+ byId('difference').textContent=pct.toFixed(1)+'%'
+ byId('explain').textContent=title+' recorded '+base+' successes and '+method+' recorded '+num+'. At this price the candidate costs '+(extra<pct?'less':extra===pct?'the same':'more')+' per observed success.'
+ byId('caution').textContent=lim
+}
+byId('scenario').addEventListener('change',update)
+byId('price').addEventListener('input',update)
+update()
+</script>
+</html>

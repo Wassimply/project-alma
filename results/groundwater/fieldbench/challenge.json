@@ -1,0 +1,628 @@
+{
+  "electrical": {
+    "positive_groups": {
+      "records": 431,
+      "observed": 431,
+      "eligible": 431,
+      "eligible_successes": 370,
+      "reference": "product",
+      "methods": {
+        "width": {
+          "selected": 110,
+          "wins": 110,
+          "reference_wins": 110,
+          "gain_per_100": 0.0,
+          "groups": 10,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 100.0,
+          "false_selections": 0,
+          "missed": 260,
+          "auc": 0.8920691182986265
+        },
+        "magnitude": {
+          "selected": 110,
+          "wins": 109,
+          "reference_wins": 110,
+          "gain_per_100": -0.9090909090909091,
+          "groups": 10,
+          "different_groups": 1,
+          "equal_group_gain": -0.9090909090909091,
+          "interval": [
+            -2.727272727272727,
+            0.0
+          ],
+          "omit_one_range": [
+            -1.0101010101010102,
+            0.0
+          ],
+          "break_even_budget_ratio": 0.990909090909091,
+          "success_per_100": 99.0909090909091,
+          "false_selections": 1,
+          "missed": 261,
+          "auc": 0.8529685423128046
+        },
+        "product": {
+          "selected": 110,
+          "wins": 110,
+          "reference_wins": 110,
+          "gain_per_100": 0.0,
+          "groups": 10,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 100.0,
+          "false_selections": 0,
+          "missed": 260,
+          "auc": 0.9103455914931324
+        },
+        "held_rock": {
+          "selected": 110,
+          "wins": 109,
+          "reference_wins": 110,
+          "gain_per_100": -0.9090909090909091,
+          "groups": 10,
+          "different_groups": 1,
+          "equal_group_gain": -0.9090909090909091,
+          "interval": [
+            -2.727272727272727,
+            0.0
+          ],
+          "omit_one_range": [
+            -1.0101010101010102,
+            0.0
+          ],
+          "break_even_budget_ratio": 0.990909090909091,
+          "success_per_100": 99.0909090909091,
+          "false_selections": 1,
+          "missed": 261,
+          "auc": 0.9013291980505095,
+          "brier": 0.0986148312279758,
+          "mean_forecast": 0.8896721883035885
+        },
+        "grouped_learner": {
+          "selected": 110,
+          "wins": 110,
+          "reference_wins": 110,
+          "gain_per_100": 0.0,
+          "groups": 10,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 100.0,
+          "false_selections": 0,
+          "missed": 260,
+          "auc": 0.920934869295525,
+          "brier": 0.08851850164645822,
+          "mean_forecast": 0.8595543525721043
+        }
+      },
+      "holdouts": [
+        {
+          "held_out": "GEOSYN. GRANITES",
+          "train": 287,
+          "test": 74
+        },
+        {
+          "held_out": "GNEISS-MIGMATITES",
+          "train": 343,
+          "test": 36
+        },
+        {
+          "held_out": "GRANITES",
+          "train": 123,
+          "test": 239
+        },
+        {
+          "held_out": "VOLCANO-SEDIM. SCHISTS",
+          "train": 272,
+          "test": 82
+        }
+      ]
+    },
+    "positive_lithology": {
+      "records": 431,
+      "observed": 431,
+      "eligible": 431,
+      "eligible_successes": 370,
+      "reference": "product",
+      "methods": {
+        "width": {
+          "selected": 109,
+          "wins": 108,
+          "reference_wins": 109,
+          "gain_per_100": -0.9174311926605505,
+          "groups": 4,
+          "different_groups": 1,
+          "equal_group_gain": -0.4166666666666667,
+          "interval": [
+            -1.5075376884422111,
+            0.0
+          ],
+          "omit_one_range": [
+            -1.1363636363636365,
+            0.0
+          ],
+          "break_even_budget_ratio": 0.9908256880733946,
+          "success_per_100": 99.08256880733946,
+          "false_selections": 1,
+          "missed": 262,
+          "auc": 0.8920691182986265
+        },
+        "magnitude": {
+          "selected": 109,
+          "wins": 108,
+          "reference_wins": 109,
+          "gain_per_100": -0.9174311926605505,
+          "groups": 4,
+          "different_groups": 1,
+          "equal_group_gain": -1.3157894736842104,
+          "interval": [
+            -3.8461538461538463,
+            0.0
+          ],
+          "omit_one_range": [
+            -2.0408163265306123,
+            0.0
+          ],
+          "break_even_budget_ratio": 0.9908256880733946,
+          "success_per_100": 99.08256880733946,
+          "false_selections": 1,
+          "missed": 262,
+          "auc": 0.8529685423128046
+        },
+        "product": {
+          "selected": 109,
+          "wins": 109,
+          "reference_wins": 109,
+          "gain_per_100": 0.0,
+          "groups": 4,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 100.0,
+          "false_selections": 0,
+          "missed": 261,
+          "auc": 0.9103455914931324
+        },
+        "held_rock": {
+          "selected": 109,
+          "wins": 109,
+          "reference_wins": 109,
+          "gain_per_100": 0.0,
+          "groups": 4,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 100.0,
+          "false_selections": 0,
+          "missed": 261,
+          "auc": 0.9013291980505095,
+          "brier": 0.0986148312279758,
+          "mean_forecast": 0.8896721883035885
+        }
+      },
+      "holdouts": [
+        {
+          "held_out": "GEOSYN. GRANITES",
+          "train": 287,
+          "test": 74
+        },
+        {
+          "held_out": "GNEISS-MIGMATITES",
+          "train": 343,
+          "test": 36
+        },
+        {
+          "held_out": "GRANITES",
+          "train": 123,
+          "test": 239
+        },
+        {
+          "held_out": "VOLCANO-SEDIM. SCHISTS",
+          "train": 272,
+          "test": 82
+        }
+      ]
+    },
+    "above_one_groups": {
+      "records": 431,
+      "observed": 431,
+      "eligible": 431,
+      "eligible_successes": 217,
+      "reference": "product",
+      "methods": {
+        "width": {
+          "selected": 110,
+          "wins": 101,
+          "reference_wins": 106,
+          "gain_per_100": -4.545454545454546,
+          "groups": 10,
+          "different_groups": 6,
+          "equal_group_gain": -4.545454545454546,
+          "interval": [
+            -9.090909090909092,
+            0.0
+          ],
+          "omit_one_range": [
+            -6.0606060606060606,
+            -3.0303030303030303
+          ],
+          "break_even_budget_ratio": 0.9528301886792453,
+          "success_per_100": 91.81818181818181,
+          "false_selections": 9,
+          "missed": 116,
+          "auc": 0.8718614066066583
+        },
+        "magnitude": {
+          "selected": 110,
+          "wins": 104,
+          "reference_wins": 106,
+          "gain_per_100": -1.8181818181818181,
+          "groups": 10,
+          "different_groups": 5,
+          "equal_group_gain": -1.8181818181818181,
+          "interval": [
+            -7.2727272727272725,
+            2.727272727272727
+          ],
+          "omit_one_range": [
+            -3.0303030303030303,
+            0.0
+          ],
+          "break_even_budget_ratio": 0.9811320754716981,
+          "success_per_100": 94.54545454545455,
+          "false_selections": 6,
+          "missed": 113,
+          "auc": 0.8257784572979026
+        },
+        "product": {
+          "selected": 110,
+          "wins": 106,
+          "reference_wins": 106,
+          "gain_per_100": 0.0,
+          "groups": 10,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 96.36363636363636,
+          "false_selections": 4,
+          "missed": 111,
+          "auc": 0.882628450837676
+        },
+        "held_rock": {
+          "selected": 110,
+          "wins": 103,
+          "reference_wins": 106,
+          "gain_per_100": -2.727272727272727,
+          "groups": 10,
+          "different_groups": 5,
+          "equal_group_gain": -2.727272727272727,
+          "interval": [
+            -6.363636363636363,
+            0.9090909090909091
+          ],
+          "omit_one_range": [
+            -4.040404040404041,
+            -2.0202020202020203
+          ],
+          "break_even_budget_ratio": 0.9716981132075472,
+          "success_per_100": 93.63636363636364,
+          "false_selections": 7,
+          "missed": 114,
+          "auc": 0.8431887678194582,
+          "brier": 0.18742974021971204,
+          "mean_forecast": 0.5751406173146142
+        },
+        "grouped_learner": {
+          "selected": 110,
+          "wins": 106,
+          "reference_wins": 106,
+          "gain_per_100": 0.0,
+          "groups": 10,
+          "different_groups": 2,
+          "equal_group_gain": 0.0,
+          "interval": [
+            -2.727272727272727,
+            2.727272727272727
+          ],
+          "omit_one_range": [
+            -1.0101010101010102,
+            1.0101010101010102
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 96.36363636363636,
+          "false_selections": 4,
+          "missed": 111,
+          "auc": 0.9058206641112881,
+          "brier": 0.1511908628443843,
+          "mean_forecast": 0.5047196502444663
+        }
+      },
+      "holdouts": [
+        {
+          "held_out": "GEOSYN. GRANITES",
+          "train": 287,
+          "test": 74
+        },
+        {
+          "held_out": "GNEISS-MIGMATITES",
+          "train": 343,
+          "test": 36
+        },
+        {
+          "held_out": "GRANITES",
+          "train": 123,
+          "test": 239
+        },
+        {
+          "held_out": "VOLCANO-SEDIM. SCHISTS",
+          "train": 272,
+          "test": 82
+        }
+      ]
+    },
+    "above_one_lithology": {
+      "records": 431,
+      "observed": 431,
+      "eligible": 431,
+      "eligible_successes": 217,
+      "reference": "product",
+      "methods": {
+        "width": {
+          "selected": 109,
+          "wins": 97,
+          "reference_wins": 96,
+          "gain_per_100": 0.9174311926605505,
+          "groups": 4,
+          "different_groups": 3,
+          "equal_group_gain": 0.5419799498746867,
+          "interval": [
+            -3.3333333333333335,
+            3.5714285714285716
+          ],
+          "omit_one_range": [
+            0.0,
+            2.272727272727273
+          ],
+          "break_even_budget_ratio": 1.0104166666666667,
+          "success_per_100": 88.9908256880734,
+          "false_selections": 12,
+          "missed": 120,
+          "auc": 0.8718614066066583
+        },
+        "magnitude": {
+          "selected": 109,
+          "wins": 96,
+          "reference_wins": 96,
+          "gain_per_100": 0.0,
+          "groups": 4,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 88.07339449541284,
+          "false_selections": 13,
+          "missed": 121,
+          "auc": 0.8257784572979026
+        },
+        "product": {
+          "selected": 109,
+          "wins": 96,
+          "reference_wins": 96,
+          "gain_per_100": 0.0,
+          "groups": 4,
+          "different_groups": 0,
+          "equal_group_gain": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "omit_one_range": [
+            0.0,
+            0.0
+          ],
+          "break_even_budget_ratio": 1.0,
+          "success_per_100": 88.07339449541284,
+          "false_selections": 13,
+          "missed": 121,
+          "auc": 0.882628450837676
+        },
+        "held_rock": {
+          "selected": 109,
+          "wins": 101,
+          "reference_wins": 96,
+          "gain_per_100": 4.587155963302752,
+          "groups": 4,
+          "different_groups": 2,
+          "equal_group_gain": 2.982456140350877,
+          "interval": [
+            0.0,
+            6.349206349206349
+          ],
+          "omit_one_range": [
+            2.0408163265306123,
+            5.681818181818182
+          ],
+          "break_even_budget_ratio": 1.0520833333333333,
+          "success_per_100": 92.66055045871559,
+          "false_selections": 8,
+          "missed": 116,
+          "auc": 0.8431887678194582,
+          "brier": 0.18742974021971204,
+          "mean_forecast": 0.5751406173146142
+        }
+      },
+      "holdouts": [
+        {
+          "held_out": "GEOSYN. GRANITES",
+          "train": 287,
+          "test": 74
+        },
+        {
+          "held_out": "GNEISS-MIGMATITES",
+          "train": 343,
+          "test": 36
+        },
+        {
+          "held_out": "GRANITES",
+          "train": 123,
+          "test": 239
+        },
+        {
+          "held_out": "VOLCANO-SEDIM. SCHISTS",
+          "train": 272,
+          "test": 82
+        }
+      ]
+    }
+  },
+  "salinity": {
+    "position": {
+      "selected": 34,
+      "wins": 7,
+      "reference_wins": 11,
+      "gain_per_100": -11.764705882352942,
+      "groups": 10,
+      "different_groups": 4,
+      "equal_group_gain": -9.999999999999998,
+      "interval": [
+        -29.26829268292683,
+        3.8461538461538463
+      ],
+      "omit_one_range": [
+        -15.625,
+        -6.451612903225806
+      ],
+      "break_even_budget_ratio": 0.6363636363636364
+    },
+    "terrain_depth": {
+      "selected": 34,
+      "wins": 7,
+      "reference_wins": 11,
+      "gain_per_100": -11.764705882352942,
+      "groups": 10,
+      "different_groups": 2,
+      "equal_group_gain": -10.0,
+      "interval": [
+        -27.586206896551722,
+        0.0
+      ],
+      "omit_one_range": [
+        -14.814814814814815,
+        -6.451612903225806
+      ],
+      "break_even_budget_ratio": 0.6363636363636364
+    },
+    "map_satellite": {
+      "selected": 34,
+      "wins": 9,
+      "reference_wins": 11,
+      "gain_per_100": -5.882352941176471,
+      "groups": 10,
+      "different_groups": 1,
+      "equal_group_gain": -3.3333333333333335,
+      "interval": [
+        -16.666666666666668,
+        0.0
+      ],
+      "omit_one_range": [
+        -7.407407407407407,
+        0.0
+      ],
+      "break_even_budget_ratio": 0.8181818181818182
+    },
+    "map_satellite_depth": {
+      "selected": 34,
+      "wins": 9,
+      "reference_wins": 11,
+      "gain_per_100": -5.882352941176471,
+      "groups": 10,
+      "different_groups": 1,
+      "equal_group_gain": -3.3333333333333335,
+      "interval": [
+        -16.666666666666668,
+        0.0
+      ],
+      "omit_one_range": [
+        -7.407407407407407,
+        0.0
+      ],
+      "break_even_budget_ratio": 0.8181818181818182
+    },
+    "nearby_5": {
+      "selected": 34,
+      "wins": 6,
+      "reference_wins": 11,
+      "gain_per_100": -14.705882352941176,
+      "groups": 10,
+      "different_groups": 4,
+      "equal_group_gain": -11.666666666666666,
+      "interval": [
+        -34.375,
+        3.8461538461538463
+      ],
+      "omit_one_range": [
+        -18.75,
+        -7.142857142857143
+      ],
+      "break_even_budget_ratio": 0.5454545454545454
+    }
+  }
+}

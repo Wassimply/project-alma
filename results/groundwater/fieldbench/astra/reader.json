@@ -1,0 +1,353 @@
+{
+  "info": {
+    "model": "gpt-6.3-astra",
+    "index": "7da469826c1da4e129e0d41549f89abf827e5c138071019dc5e06325e74bc0f0",
+    "request_plan": "cc9d9e88bdbd60a75b0918810ac9049ca244493f2863d72ee689a4be1209e555"
+  },
+  "rows": [
+    {
+      "file": "64a7731b003a2332fe3bc2d08c0d73d5cacccdf121971883b2f5b66a9e2bca90.wav",
+      "score": 145
+    },
+    {
+      "file": "76e09bac188d6b054d7ba727dde2d61e17e3a5f763e07c32a321529f5f126e58.png",
+      "score": 12
+    },
+    {
+      "file": "260697e1952d8485e406e73a2daf656fd5ed82335328671dc8d4a17bb09b06e4.png",
+      "score": 9
+    },
+    {
+      "file": "aca83e7272609ae414db731d31329c2665aed7e9768645c8cf30b0fe3d5cf006.wav",
+      "score": 350
+    },
+    {
+      "file": "67865aaadcc48260148ce7bcaaf5b4a28216326f463a65217a306f34b1b1ab25.png",
+      "score": 6
+    },
+    {
+      "file": "0e709a70b4d75bb62f244f81900491d56cd2bd246fe9ff6c4a1331a0dc0ff983.wav",
+      "score": 312
+    },
+    {
+      "file": "efdce18ab7b31353ff47e13f61d8d014c4a5a5bb4b53e9133c5ca99bb1fdc790.png",
+      "score": 20
+    },
+    {
+      "file": "346b0f1689b9dac122e9de2d5615c76b1502e4ac57ef38213e38af56329cc293.wav",
+      "score": 185
+    },
+    {
+      "file": "19b3a4a436d97dc225c458ab25a8a1206c8cad145fe7573b89cacae7940508ec.wav",
+      "score": 340
+    },
+    {
+      "file": "2540f2266a8a324ba4fb5d303450e3c5227eed5335c36c0274a626939c2cdb37.png",
+      "score": 15
+    },
+    {
+      "file": "6951bfab45d056b42b40dfa94b0c530a3d2c33468a9678bcff994082ae455b95.png",
+      "score": 14
+    },
+    {
+      "file": "c91b9b1e9d83616a79cd6b2856bb539e3e9c26031367e37d9b99823fe2b12520.wav",
+      "score": 305
+    },
+    {
+      "file": "c102d3c2bdf8ea45d36b0d47a7734a90a3fd43437c39397116570fad0456c47f.wav",
+      "score": 183
+    },
+    {
+      "file": "b5d8e5150d8f33e364984c4476be83279d63ba94477bb74a84076ca093bddc97.png",
+      "score": 8
+    },
+    {
+      "file": "481bf14179c84ca6623deb53e944aafe22e759e8aa19527d045bfda0cc4d317b.wav",
+      "score": 317
+    },
+    {
+      "file": "578eb0978b0da26a14308c36348cce6b30a5a416541e32bf904fab9d244cf399.png",
+      "score": 15
+    },
+    {
+      "file": "70b45391497161124f56b728f815fe00d6ff892f05027072e9b2a0a8bbcb283a.wav",
+      "score": 237
+    },
+    {
+      "file": "a43751276e43626b7cb50d08cd31a686ac1ec1c3db81f8ebe5c61bc6faca30bc.wav",
+      "score": 306
+    },
+    {
+      "file": "e8fad65483de1a0272aafb921b3b6bd8c04067b48a3f28e6b01cc2acd021576d.wav",
+      "score": 48
+    },
+    {
+      "file": "7ca16f9d8434a0c5e5af36f826a9ce496b014dc53c66cc4120705dc729deb7e4.wav",
+      "score": 337
+    },
+    {
+      "file": "5ee4008720a64826cbaf28c9b0e21f98613d0bf80389cc293c41770995752a08.png",
+      "score": 12
+    },
+    {
+      "file": "0fa956aef5e507df078518de00d3ab45f786b8350be2702d17e34d8060636dda.wav",
+      "score": 285
+    },
+    {
+      "file": "6a9518ad7efcb5280f18788984205a81a8ec7a0a6a64ecc00ed9a03ffbf7f4fd.png",
+      "score": 17
+    },
+    {
+      "file": "31718eed9f8aaecf3dc18b5383b8215cae8372dbde6bb5ca06b6aa662b4b9663.png",
+      "score": 17
+    },
+    {
+      "file": "bac6bc7bb3998ed0f20232009758465f462585d0ccbb4d11d7068779e8379c1c.png",
+      "score": 15
+    },
+    {
+      "file": "4f81a53c0b2f61598e72caa2367783889ce9a6e8e8fb678f76b77863915e1b7a.png",
+      "score": 7
+    },
+    {
+      "file": "e232a3e9f1cf3047e45ced3a9931c11edcf3143d1c3d9abc948324a1666f7610.wav",
+      "score": 49
+    },
+    {
+      "file": "3e66e32b53be8b6ad600fd93b55c61838b969e2501a4046b4c88cfd55610097a.wav",
+      "score": 285
+    },
+    {
+      "file": "2f776f3cc23bd4c176368468a0f2314e68e30c999186de958b791e13d7f3eff0.png",
+      "score": 18
+    },
+    {
+      "file": "bd41ab14c18e4eaf3e08d4df25c55c0ce0a07cf13c1f3255bc047a859a0cd781.png",
+      "score": 13
+    },
+    {
+      "file": "47faddbc51ae5fdd01ced1b2268242c33c56c410076c45597a5d7874390061a1.wav",
+      "score": 312
+    },
+    {
+      "file": "d872bbee1705979e675a30b646f6144443ddfd4d99c11b963b52c356f6440e6d.wav",
+      "score": 331
+    },
+    {
+      "file": "6df6421c268028f2620946b5f0d7db6955e427e1337720d07a7d6741768eb443.wav",
+      "score": 276
+    },
+    {
+      "file": "5c4536743a376c2591b7a4324d60bc19830fb865d30630f1d73bba7b6485d68a.png",
+      "score": 8
+    },
+    {
+      "file": "f5de3275abee1884ba0fca33a087d7b2d116304243f7b0be9bec8d2dda9ecb87.png",
+      "score": 15
+    },
+    {
+      "file": "47dee3c2b9ba253b50b04df3894847220855b90f34d25a0eee1f8378b32af08c.wav",
+      "score": 325
+    },
+    {
+      "file": "499b42fa5216f03d1fdb8da97eae08083f8907c100585207e68b09de657251fc.wav",
+      "score": 285
+    },
+    {
+      "file": "787dade4e52be9b5301a9eeb3f8a31e8bc1a808fc961497b182d98c4c7df4745.wav",
+      "score": 287
+    },
+    {
+      "file": "54df00c08e85ec249f26d3ef18e7383de8dfab3cf4c1155e54f1a0a6faebae08.wav",
+      "score": 305
+    },
+    {
+      "file": "80f5e6b06deb3be4cddf724d5e45f714ed286191c14250195f78aa36319d57eb.png",
+      "score": 7
+    },
+    {
+      "file": "aadab5a3409f0eeec452a2a5e68e5aa5588ee021c521adb3f8b4c360f8dfd71e.png",
+      "score": 12
+    },
+    {
+      "file": "8037d2be3e886d11f1d6ce7e84c66a968fcbe032cfc51072b8253fd1c676819f.wav",
+      "score": 318
+    },
+    {
+      "file": "9813ea54596f41a378dd86d1ab17f74a673bd3dbe082f03ef4e046faaef1107c.png",
+      "score": 8
+    },
+    {
+      "file": "2338ef105d62761448be26f891b8a505dd46cb9b3f3892e3c82c30735a319dae.png",
+      "score": 16
+    },
+    {
+      "file": "4a9bb62ff485e509034b1240ec049ae79c7eaaa682aee5e420d6e733ea1e2fc1.wav",
+      "score": 350
+    },
+    {
+      "file": "30507c576c303ded191895849cf7200fdeb22af148019da48aa4e1139774286b.wav",
+      "score": 273
+    },
+    {
+      "file": "99a16a4f47bf706160038cdc9b07dd2ae2a773426515a8858832bd4c4b8e8df0.png",
+      "score": 59
+    },
+    {
+      "file": "ab6fa38f88d253d365cbc983eaf076c91d976ce494ce6b936724089916e40324.png",
+      "score": 8
+    },
+    {
+      "file": "5cc0fcee6a4180babf8f43bcdf9d98742575c0764ca384a43e5f8ad0ea3d8395.wav",
+      "score": 165
+    },
+    {
+      "file": "9a998e2d074f50f7b49dc66790e2caa91b1f0f69cf779de77e058a37d4cc8083.wav",
+      "score": 335
+    },
+    {
+      "file": "0743919d28ca16524fdb2e7d414487a9e1646e4d197251738f67ab7837f63754.wav",
+      "score": 285
+    },
+    {
+      "file": "1b26fd1dd9d56867b4b58474b83845c88f2a0e6a89b862c90f8a17ad90f02f1f.wav",
+      "score": 302
+    },
+    {
+      "file": "ed4498f7139c86cc8752e061a2719162ed44b7d543f0e667de15927bce151dab.png",
+      "score": 8
+    },
+    {
+      "file": "af3e10e3f16ddda44b59c0c0e32fa0f16f0be459652352d5258eb02b815e962f.png",
+      "score": 7
+    },
+    {
+      "file": "41428162cc5778c6440dad230d99f0c4b96c72045004a8b6266507b6e9c0cad0.png",
+      "score": 16
+    },
+    {
+      "file": "3293e82c7bbaa13741606243ff5b324e70116f7f164482efb75df2252171a8a6.png",
+      "score": 9
+    },
+    {
+      "file": "114be92c068048154ce6d096ef179069b046f88cd8efb38e1117e7f61b3c920a.png",
+      "score": 18
+    },
+    {
+      "file": "45dc2a2cbe6b7baf6ec25be8d3dc21d0bc5f71ff8b87a9e7fe51b2acf2e8d963.png",
+      "score": 16
+    },
+    {
+      "file": "f4a7be5c9b1a0d805963a123338cf8ab3125443f8f378dbbdac0cf6b9e650943.png",
+      "score": 12
+    },
+    {
+      "file": "e568b677e1913937d0fa6f338d0b308183fc0a4cae596e2de36e19c2bb33c6a8.png",
+      "score": 30
+    },
+    {
+      "file": "61e3adb63cc683eac9e15ef1a82201a9ef368c2f79e2b77b7ef4f8cf6eed925f.png",
+      "score": 5
+    },
+    {
+      "file": "27451ff64b4b3291657ec1d732c6aff28643092b0657904331522d28049a7fc6.wav",
+      "score": 341
+    },
+    {
+      "file": "b20a579098ccba5c06a75776f4e81c6db3e630ea3126bab85c697cb0f3c70dd7.png",
+      "score": 10
+    },
+    {
+      "file": "a198ced4d179fa5f1e106ca5ef1068af5915ca29a5f8f3755b0e52e08e709d76.png",
+      "score": 12
+    },
+    {
+      "file": "bac8a52660e98723e5c546b51e0f1669ac1393b9f7ff77d6fd8f68a318f02eb9.png",
+      "score": 15
+    },
+    {
+      "file": "c6eb1c971f979b6868065774b81e6323434caa0a4daffbd49187877a2ebddd88.png",
+      "score": 19
+    },
+    {
+      "file": "537369dee21a770ff412bf7dd9034ed231a8ee90bd264c4e78a5e39312c2e0d5.png",
+      "score": 18
+    },
+    {
+      "file": "c799bc126d6b9969d902b00c9549f999467281810947cfe3709808afd450d2cf.png",
+      "score": 12
+    },
+    {
+      "file": "a68ab5ca328e63cdb60cba23d4e99562aa8c9ce4e260bf3067cb3479879208ba.png",
+      "score": 30
+    },
+    {
+      "file": "9b230db839949ed7523f5812daa7f478e4822ec434c523a4c94fb1f425e08d60.wav",
+      "score": 312
+    },
+    {
+      "file": "2982484958c70570f8c87a3b05f84bbf292bc352d7af7db867e28003de3274dd.wav",
+      "score": 348
+    },
+    {
+      "file": "567f7b0e6116f101c7eee23f3e6cd49c17dbcecbc710d893a609d2f5036259de.png",
+      "score": 22
+    },
+    {
+      "file": "b1039fa94826252720abe9e26a23b0dd52d547acd742d1071638ae8c88000bb6.png",
+      "score": 19
+    },
+    {
+      "file": "1bcdbe60f8338d018216afa6c7cd4752215fbf258d7f480b81df451c9e8d6384.png",
+      "score": 17
+    },
+    {
+      "file": "c65f2ae1a02869a489d24346d109957d1d621aca1542f6b5a76007ef316a6151.png",
+      "score": 23
+    },
+    {
+      "file": "5a5b2908acfc9895fdc775aca80fad2a1e6a8ca9472399339d0af1d3754d4d9f.png",
+      "score": 37
+    },
+    {
+      "file": "2707c494cb17d4555b469a56aeebf7feb625712c9c97b808bd7fe616c1c0f3e2.png",
+      "score": 14
+    },
+    {
+      "file": "dd4c642f01cf7bc3969c398d4b0e44885b49dc0b3403b06ce97f348030df6f58.wav",
+      "score": 345
+    },
+    {
+      "file": "a133aab7812ff001affe9c60c721c701ed14d29794d2103c037380d8e961b822.wav",
+      "score": 316
+    },
+    {
+      "file": "b6b7a019b473395953b36b76475669641e5235ae6e0b30f78e415f1b4b1e3714.wav",
+      "score": 232
+    },
+    {
+      "file": "37ad62dab6f895d18764f3642d32b8085204ef8265787b768e6f8d3eab9170e8.wav",
+      "score": 29
+    },
+    {
+      "file": "eebcfebc52cf2c4a30593b4836587b987cadb70214c449574d57d6a2b8eb58d5.png",
+      "score": 8
+    },
+    {
+      "file": "005f0767e7b52ba023b6a19c260e3f664a0ae0492951aca8d28abaca9b175476.png",
+      "score": 21
+    },
+    {
+      "file": "30987b588a30562d1c159f98944308b0e1d5331f311b6102aad2c51ab0fe96e1.wav",
+      "score": 285
+    },
+    {
+      "file": "27c35f3c2fa0efdaf93492997732ba6f6f3f67f8789e027ec90a9d0022cb7532.wav",
+      "score": 350
+    },
+    {
+      "file": "e92b86a8b4e843fbf0db822a0c25a0a645d87e60d474f9f838bd176858fe3466.png",
+      "score": 17
+    }
+  ]
+}

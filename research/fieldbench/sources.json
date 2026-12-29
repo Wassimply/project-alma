@@ -1,0 +1,87 @@
+[
+  {
+    "file": "madagascar.zip",
+    "url": "https://zenodo.org/records/12570786/files/Supplementary_materials.zip?download=1",
+    "sha256": "e516ffadbd8484ac8d0ae652d587132870e4ea0c5d40192fd896b13102422548"
+  },
+  {
+    "file": "bagoue.zip",
+    "url": "https://zenodo.org/records/5571534/files/BagoueCIV__dataset__main.zip?download=1",
+    "sha256": "11e51c5d04fc5e0b80417ce30f88122212e9bbda8e30c680865b1a432f97af34"
+  },
+  {
+    "file": "maysan.zip",
+    "url": "https://data.mendeley.com/public-api/zip/rg23vtdw8s/download/1",
+    "sha256": "edc11dc7d489acbb09cecea3e50f9fc1e62696b82d71e95e9963b2ee7a1bb0c3",
+    "members": {
+      "Major-ion hydrochemistry of 125 groundwater wells,/README.txt": "c848608759665c2955442d1897eb509be941413f713e3ef448a0fe19199eb2c5",
+      "Major-ion hydrochemistry of 125 groundwater wells,/Maysan_groundwater_125wells.csv": "a17762f6e3faad1c1c3b0a4fbe5df537c9bae969796a62b8b410ddb81835b0ca",
+      "Major-ion hydrochemistry of 125 groundwater wells,/Maysan_groundwater_125wells.xlsx": "12f95fe416e4cfb86ddf6b8dc475a076387a15d88e458eacfe9e131c6611b60b"
+    }
+  },
+  {
+    "file": "turkana.pdf",
+    "url": "https://openjicareport.jica.go.jp/pdf/12246922_02.pdf",
+    "sha256": "07a34f5a3bd1c3f8f32d669f512b6058f15d841c990e41091f770eb117154b22"
+  },
+  {
+    "file": "dict.csv",
+    "url": "https://www.sciencebase.gov/catalog/file/get/5c12c8ece4b034bf6a85ec5e?f=__disk__e2%2Fba%2F3a%2Fe2ba3a311f8e8c695b1f67e832c50b46607ad374",
+    "sha256": "f3a8bc2f264c0825d57fd95861123b9d1ce43d01b8b5232e5c95ca0fa45a3914"
+  },
+  {
+    "file": "res.csv",
+    "url": "https://www.sciencebase.gov/catalog/file/get/5c12c8ece4b034bf6a85ec5e?f=__disk__20%2Fdf%2F46%2F20df46a32457ecd7b2ae7c1c97a2f0e268371bdf",
+    "sha256": "0a6e07970447befa4a7db82f785d325b9400603e72d73d4eb0fdf88f9523ed66"
+  },
+  {
+    "file": "res.xml",
+    "url": "https://www.sciencebase.gov/catalog/file/get/5c12c8ece4b034bf6a85ec5e?f=__disk__3a%2F3d%2F10%2F3a3d1081980f7b97e8586239d541b3a40f3c2914",
+    "sha256": "4d391b1ad11c1cb4e53d00602f898e31762c166a96e1f5266982da4fe3cda295"
+  },
+  {
+    "file": "cal.csv",
+    "url": "https://www.sciencebase.gov/catalog/file/get/6616fe4fd34e7eb9eb7d70a7?f=__disk__70%2F7b%2Fe0%2F707be0de7b34fbe31694de58aab366ffc860549c",
+    "sha256": "ad98bf36702b10ad70bbeea2e282a223046d163685d545243bfe7e0631db8046"
+  },
+  {
+    "file": "cal.xml",
+    "url": "https://www.sciencebase.gov/catalog/file/get/6616fe4fd34e7eb9eb7d70a7?f=__disk__e4%2Fcf%2F83%2Fe4cf834de232e672f9af9018f3756d1fb9531011",
+    "sha256": "3aa66d478ed9db4a8b02225ac0512b26bcf9b7432916d7f089b27365abd38ff5"
+  },
+  {
+    "file": "lost.csv",
+    "url": "https://www.sciencebase.gov/catalog/file/get/5dc2150ce4b069579750e421?f=__disk__98%2F39%2F42%2F983942047ee98d297f169f140c3390c57ea9a9b6",
+    "sha256": "a27b7819dc407c2e74cc92ddbf8bf516b59396e8f72f807fcf47c47d7cfa3b52"
+  },
+  {
+    "file": "lost.xml",
+    "url": "https://www.sciencebase.gov/catalog/file/get/5dc2150ce4b069579750e421?f=__disk__3f%2F52%2F49%2F3f5249eefb8239d112cdc838283d683074c15c11",
+    "sha256": "f8bdecbf49768d2eccac7b91c86e04f53ae664a6f608b661ca729eec1675a08d"
+  },
+  {
+    "file": "N31E046.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N31/N31E046.hgt.gz",
+    "sha256": "19918c41113bd92c3569c31d8885c1fe3712b08c4e5932b2f2717c90ab7182d1"
+  },
+  {
+    "file": "N31E047.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N31/N31E047.hgt.gz",
+    "sha256": "c17900bf8c04b3c4e3edb9e66052c985b7a208a8fe9d56501a549bf912f33400"
+  },
+  {
+    "file": "N32E046.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N32/N32E046.hgt.gz",
+    "sha256": "0988efccd0e08ba53f8d3c5099397106a9fab2621ff41e410e750f8110a7eb70"
+  },
+  {
+    "file": "N32E047.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N32/N32E047.hgt.gz",
+    "sha256": "ccd9dab8f7691fb3ef51f6f1120992b688b9444eacd7c01c67f6e172a1b11539"
+  },
+  {
+    "file": "N35W120.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N35/N35W120.hgt.gz",
+    "sha256": "9349fa6e9ccdf776e2e3157a4382b2ea9c54c71ff69b0e85085c154025ca279f"
+  }
+]

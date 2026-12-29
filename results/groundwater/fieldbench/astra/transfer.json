@@ -1,0 +1,375 @@
+{
+  "ny": {
+    "n": 122,
+    "agree": {
+      "audio_hz": 14,
+      "curve_hz": 104,
+      "maximum": 93,
+      "interior": 95,
+      "prominence": 99
+    },
+    "median_octaves": {
+      "audio_hz": 2.1469028844611477,
+      "curve_hz": 0.06066278190662417,
+      "maximum": 0.08177913898863694,
+      "interior": 0.07733527330344155,
+      "prominence": 0.0755774396505347
+    },
+    "by_area": {
+      "enfield": {
+        "audio_hz": 1,
+        "curve_hz": 8,
+        "maximum": 5,
+        "interior": 5,
+        "prominence": 7,
+        "n": 9
+      },
+      "fallcreek": {
+        "audio_hz": 2,
+        "curve_hz": 46,
+        "maximum": 43,
+        "interior": 45,
+        "prominence": 39,
+        "n": 51
+      },
+      "newfield": {
+        "audio_hz": 10,
+        "curve_hz": 36,
+        "maximum": 36,
+        "interior": 35,
+        "prominence": 36,
+        "n": 42
+      },
+      "salmon": {
+        "audio_hz": 1,
+        "curve_hz": 14,
+        "maximum": 9,
+        "interior": 10,
+        "prominence": 17,
+        "n": 20
+      }
+    },
+    "contrasts": {
+      "audio_hz": {
+        "units": 4,
+        "n": 122,
+        "gain": 0.7377049180327869,
+        "interval": [
+          0.6290322580645161,
+          0.85
+        ],
+        "leave_one": [
+          0.647887323943662,
+          0.8
+        ],
+        "wins": 91,
+        "ties": 30,
+        "losses": 1
+      },
+      "maximum": {
+        "units": 4,
+        "n": 122,
+        "gain": 0.09016393442622951,
+        "interval": [
+          0.022222222222222223,
+          0.27586206896551724
+        ],
+        "leave_one": [
+          0.058823529411764705,
+          0.1375
+        ],
+        "wins": 13,
+        "ties": 107,
+        "losses": 2
+      },
+      "interior": {
+        "units": 4,
+        "n": 122,
+        "gain": 0.07377049180327869,
+        "interval": [
+          0.021505376344086023,
+          0.2413793103448276
+        ],
+        "leave_one": [
+          0.049019607843137254,
+          0.11267605633802817
+        ],
+        "wins": 10,
+        "ties": 111,
+        "losses": 1
+      },
+      "prominence": {
+        "units": 4,
+        "n": 122,
+        "gain": 0.040983606557377046,
+        "interval": [
+          -0.08823529411764706,
+          0.13333333333333333
+        ],
+        "leave_one": [
+          -0.028169014084507043,
+          0.0784313725490196
+        ],
+        "wins": 9,
+        "ties": 109,
+        "losses": 4
+      }
+    }
+  },
+  "exact": {
+    "n": 115,
+    "agree": {
+      "audio_hz": 14,
+      "curve_hz": 99,
+      "maximum": 93,
+      "interior": 94,
+      "prominence": 94
+    },
+    "median_octaves": {
+      "audio_hz": 2.0987339535853597,
+      "curve_hz": 0.06066278190662417,
+      "maximum": 0.06654927829706044,
+      "interior": 0.06654927829706044,
+      "prominence": 0.0749135636357473
+    },
+    "by_area": {
+      "enfield": {
+        "audio_hz": 1,
+        "curve_hz": 8,
+        "maximum": 5,
+        "interior": 5,
+        "prominence": 7,
+        "n": 9
+      },
+      "fallcreek": {
+        "audio_hz": 2,
+        "curve_hz": 46,
+        "maximum": 43,
+        "interior": 45,
+        "prominence": 39,
+        "n": 51
+      },
+      "newfield": {
+        "audio_hz": 10,
+        "curve_hz": 36,
+        "maximum": 36,
+        "interior": 35,
+        "prominence": 36,
+        "n": 42
+      },
+      "salmon": {
+        "audio_hz": 1,
+        "curve_hz": 9,
+        "maximum": 9,
+        "interior": 9,
+        "prominence": 12,
+        "n": 13
+      }
+    },
+    "contrasts": {
+      "audio_hz": {
+        "units": 4,
+        "n": 115,
+        "gain": 0.7391304347826086,
+        "interval": [
+          0.6181818181818182,
+          0.85
+        ],
+        "leave_one": [
+          0.640625,
+          0.8082191780821918
+        ],
+        "wins": 86,
+        "ties": 28,
+        "losses": 1
+      },
+      "maximum": {
+        "units": 4,
+        "n": 115,
+        "gain": 0.05217391304347826,
+        "interval": [
+          0.0,
+          0.15384615384615385
+        ],
+        "leave_one": [
+          0.02830188679245283,
+          0.0821917808219178
+        ],
+        "wins": 8,
+        "ties": 105,
+        "losses": 2
+      },
+      "interior": {
+        "units": 4,
+        "n": 115,
+        "gain": 0.043478260869565216,
+        "interval": [
+          0.012345679012345678,
+          0.14492753623188406
+        ],
+        "leave_one": [
+          0.018867924528301886,
+          0.0625
+        ],
+        "wins": 6,
+        "ties": 108,
+        "losses": 1
+      },
+      "prominence": {
+        "units": 4,
+        "n": 115,
+        "gain": 0.043478260869565216,
+        "interval": [
+          -0.1111111111111111,
+          0.13333333333333333
+        ],
+        "leave_one": [
+          -0.03125,
+          0.0784313725490196
+        ],
+        "wins": 9,
+        "ties": 102,
+        "losses": 4
+      }
+    }
+  },
+  "jangany": {
+    "n": 38,
+    "agree": {
+      "audio_hz": 3,
+      "curve_hz": 33,
+      "maximum": 30,
+      "interior": 32,
+      "prominence": 34
+    },
+    "median_octaves": {
+      "audio_hz": 2.5305544517560365,
+      "curve_hz": 0.05006705572118596,
+      "maximum": 0.06073327733694972,
+      "interior": 0.043802840988533445,
+      "prominence": 0.035027348359911024
+    },
+    "by_area": {
+      "L1": {
+        "audio_hz": 1,
+        "curve_hz": 11,
+        "maximum": 10,
+        "interior": 11,
+        "prominence": 11,
+        "n": 12
+      },
+      "L2": {
+        "audio_hz": 0,
+        "curve_hz": 6,
+        "maximum": 5,
+        "interior": 6,
+        "prominence": 7,
+        "n": 7
+      },
+      "L3": {
+        "audio_hz": 1,
+        "curve_hz": 6,
+        "maximum": 6,
+        "interior": 6,
+        "prominence": 6,
+        "n": 6
+      },
+      "L4": {
+        "audio_hz": 0,
+        "curve_hz": 6,
+        "maximum": 5,
+        "interior": 5,
+        "prominence": 6,
+        "n": 8
+      },
+      "L5": {
+        "audio_hz": 1,
+        "curve_hz": 4,
+        "maximum": 4,
+        "interior": 4,
+        "prominence": 4,
+        "n": 5
+      }
+    },
+    "contrasts": {
+      "audio_hz": {
+        "units": 5,
+        "n": 38,
+        "gain": 0.7894736842105263,
+        "interval": [
+          0.7058823529411765,
+          0.8421052631578947
+        ],
+        "leave_one": [
+          0.7692307692307693,
+          0.8181818181818182
+        ],
+        "wins": 31,
+        "ties": 6,
+        "losses": 1
+      },
+      "maximum": {
+        "units": 5,
+        "n": 38,
+        "gain": 0.07894736842105263,
+        "interval": [
+          0.029411764705882353,
+          0.11904761904761904
+        ],
+        "leave_one": [
+          0.06451612903225806,
+          0.09375
+        ],
+        "wins": 4,
+        "ties": 33,
+        "losses": 1
+      },
+      "interior": {
+        "units": 5,
+        "n": 38,
+        "gain": 0.02631578947368421,
+        "interval": [
+          0.0,
+          0.08108108108108109
+        ],
+        "leave_one": [
+          0.0,
+          0.038461538461538464
+        ],
+        "wins": 2,
+        "ties": 35,
+        "losses": 1
+      },
+      "prominence": {
+        "units": 5,
+        "n": 38,
+        "gain": -0.02631578947368421,
+        "interval": [
+          -0.08823529411764706,
+          0.0
+        ],
+        "leave_one": [
+          -0.038461538461538464,
+          0.0
+        ],
+        "wins": 1,
+        "ties": 35,
+        "losses": 2
+      }
+    }
+  },
+  "usage": {
+    "n": 244,
+    "input": 140910,
+    "output": 16913,
+    "estimated_usd": 1.8038
+  },
+  "integrity": {
+    "TRANSFER.md": "40cc949635a57578acefdfbfef1128fcdb8c25719708467282cc03fd3b756ef9",
+    "transfer.py": "b9191762674b02d3da396aa8f3f3d5a3f88d7d227f406c89b95839783fdd72f0",
+    "transfer_plan.json": "d35e4aea1c35ce02c3b0f8d92aafd59752e8b7b4879a0406fb187bba3ab22daa",
+    "transfer_responses.json": "cf28124d6e0a29b6ba3f2b0115a2f05181402a9c4607ecc136bd43de716406c7",
+    "jangany.csv": "a1da6847203463701bceafc0a3d3d7f635a161a61f239ca5e376e39701b8d482",
+    "new_york.csv": "f4dc24ce66a0c694f83b7133d6e4d699131dc7b3bbd5a12f8fe1166b27aa10b0"
+  }
+}

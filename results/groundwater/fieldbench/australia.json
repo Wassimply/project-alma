@@ -1,0 +1,385 @@
+{
+  "australia": {
+    "records": 2083,
+    "observed": 2083,
+    "eligible": 1998,
+    "eligible_successes": 1658,
+    "reference": "nearby_5",
+    "methods": {
+      "training_rate": {
+        "selected": 518,
+        "wins": 436,
+        "reference_wins": 436,
+        "gain_per_100": 0.0,
+        "groups": 52,
+        "different_groups": 0,
+        "equal_group_gain": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "omit_one_range": [
+          0.0,
+          0.0
+        ],
+        "break_even_budget_ratio": 1.0,
+        "success_per_100": 84.16988416988417,
+        "false_selections": 82,
+        "missed": 1222,
+        "auc": 0.07773451358830626,
+        "brier": 0.17857249652783902,
+        "mean_forecast": 0.8361388042429749,
+        "mae": 11.69250750750751,
+        "median_ae": 2.0
+      },
+      "nearby_5": {
+        "selected": 518,
+        "wins": 436,
+        "reference_wins": 436,
+        "gain_per_100": 0.0,
+        "groups": 52,
+        "different_groups": 0,
+        "equal_group_gain": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "omit_one_range": [
+          0.0,
+          0.0
+        ],
+        "break_even_budget_ratio": 1.0,
+        "success_per_100": 84.16988416988417,
+        "false_selections": 82,
+        "missed": 1222,
+        "auc": 0.4938728446746612,
+        "brier": 0.17155155155155155,
+        "mean_forecast": 0.9924924924924925,
+        "mae": 14.593733733733734,
+        "median_ae": 4.625
+      },
+      "position": {
+        "selected": 518,
+        "wins": 469,
+        "reference_wins": 436,
+        "gain_per_100": 6.370656370656371,
+        "groups": 52,
+        "different_groups": 6,
+        "equal_group_gain": 0.18389832215441024,
+        "interval": [
+          -1.2106904395039988,
+          17.003452896310037
+        ],
+        "omit_one_range": [
+          0.0,
+          7.951807228915663
+        ],
+        "break_even_budget_ratio": 1.0756880733944953,
+        "success_per_100": 90.54054054054055,
+        "false_selections": 49,
+        "missed": 1189,
+        "auc": 0.2626800539274817,
+        "brier": 0.16466057704095205,
+        "mean_forecast": 0.9128833004604886,
+        "mae": 11.982271985255574,
+        "median_ae": 3.3191941292614087
+      },
+      "land": {
+        "selected": 518,
+        "wins": 418,
+        "reference_wins": 436,
+        "gain_per_100": -3.474903474903475,
+        "groups": 52,
+        "different_groups": 11,
+        "equal_group_gain": -1.3323474443859367,
+        "interval": [
+          -7.870404114026563,
+          0.43391052297549365
+        ],
+        "omit_one_range": [
+          -4.337349397590361,
+          -0.9456264775413712
+        ],
+        "break_even_budget_ratio": 0.9587155963302753,
+        "success_per_100": 80.6949806949807,
+        "false_selections": 100,
+        "missed": 1240,
+        "auc": 0.40915348045128785,
+        "brier": 0.16753066619987747,
+        "mean_forecast": 0.9516508509998093,
+        "mae": 11.641128361028287,
+        "median_ae": 2.5184470794514366
+      },
+      "satellite": {
+        "selected": 518,
+        "wins": 446,
+        "reference_wins": 436,
+        "gain_per_100": 1.9305019305019304,
+        "groups": 52,
+        "different_groups": 5,
+        "equal_group_gain": 0.31497011760169646,
+        "interval": [
+          -0.7712330398705719,
+          4.957300275482093
+        ],
+        "omit_one_range": [
+          0.2364066193853428,
+          2.4096385542168677
+        ],
+        "break_even_budget_ratio": 1.0229357798165137,
+        "success_per_100": 86.1003861003861,
+        "false_selections": 72,
+        "missed": 1212,
+        "auc": 0.867918470162492,
+        "brier": 0.09873448734386683,
+        "mean_forecast": 0.8890043286093632,
+        "mae": 11.456013751577808,
+        "median_ae": 2.658682450907094
+      },
+      "maps_satellite": {
+        "selected": 518,
+        "wins": 446,
+        "reference_wins": 436,
+        "gain_per_100": 1.9305019305019304,
+        "groups": 52,
+        "different_groups": 6,
+        "equal_group_gain": 0.1429053402737613,
+        "interval": [
+          -1.1080588425046467,
+          5.328062836827401
+        ],
+        "omit_one_range": [
+          0.0,
+          2.4096385542168677
+        ],
+        "break_even_budget_ratio": 1.0229357798165137,
+        "success_per_100": 86.1003861003861,
+        "false_selections": 72,
+        "missed": 1212,
+        "auc": 0.8638224650535727,
+        "brier": 0.10350115235376676,
+        "mean_forecast": 0.9100254768657546,
+        "mae": 11.367906099467268,
+        "median_ae": 2.87079062388935
+      },
+      "maps_satellite_rock_reader": {
+        "selected": 518,
+        "wins": 450,
+        "reference_wins": 436,
+        "gain_per_100": 2.7027027027027026,
+        "groups": 52,
+        "different_groups": 6,
+        "equal_group_gain": 0.2238770001927897,
+        "interval": [
+          -1.1080588425046467,
+          7.352988614800758
+        ],
+        "omit_one_range": [
+          0.0,
+          3.3734939759036147
+        ],
+        "break_even_budget_ratio": 1.0321100917431192,
+        "success_per_100": 86.87258687258688,
+        "false_selections": 68,
+        "missed": 1208,
+        "auc": 0.8690271766125026,
+        "brier": 0.11076828941058874,
+        "mean_forecast": 0.9213338338338338,
+        "mae": 11.422174179289613,
+        "median_ae": 2.919830312414085
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1671,
+        "test": 412,
+        "gap_m": 51266.81242506453
+      },
+      {
+        "fold": 1,
+        "train": 1706,
+        "test": 377,
+        "gap_m": 1847.5138796954952
+      },
+      {
+        "fold": 2,
+        "train": 1758,
+        "test": 324,
+        "gap_m": 1676.957954857172
+      },
+      {
+        "fold": 3,
+        "train": 1758,
+        "test": 324,
+        "gap_m": 1441.7002106692046
+      },
+      {
+        "fold": 4,
+        "train": 1758,
+        "test": 323,
+        "gap_m": 1676.957954857172
+      },
+      {
+        "fold": 5,
+        "train": 1758,
+        "test": 323,
+        "gap_m": 1273.5699890595072
+      }
+    ],
+    "audit": {
+      "dev": 78519,
+      "dated_depth": 5547,
+      "duplicate_rows_removed": 152,
+      "dry_status": 391,
+      "conflict": 42,
+      "positive": 1750,
+      "negative": 349,
+      "unknown": 3296,
+      "scored_dry": 347,
+      "largest_dry_square": 280,
+      "missing_inputs": 2661,
+      "flow_units": "L/s"
+    }
+  },
+  "coverage": {
+    "records": 5395,
+    "observed": 2099,
+    "eligible": 2019,
+    "eligible_successes": 1677,
+    "reference": "nearby_5",
+    "methods": {
+      "training_rate": {
+        "selected": 523,
+        "wins": 442,
+        "reference_wins": 442,
+        "gain_per_100": 0.0,
+        "groups": 54,
+        "different_groups": 0,
+        "equal_group_gain": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "omit_one_range": [
+          0.0,
+          0.0
+        ],
+        "break_even_budget_ratio": 1.0,
+        "success_per_100": 84.51242829827916,
+        "false_selections": 81,
+        "missed": 1235,
+        "auc": 0.07573047107930829,
+        "brier": 0.1781446698471779,
+        "mean_forecast": 0.8362471703630008,
+        "mae": 11.700292223873204,
+        "median_ae": 1.9,
+        "unknown_bounds_per_100": [
+          -1.9202363367799113,
+          1.846381093057607
+        ],
+        "all_quota": 1354
+      },
+      "nearby_5": {
+        "selected": 523,
+        "wins": 442,
+        "reference_wins": 442,
+        "gain_per_100": 0.0,
+        "groups": 54,
+        "different_groups": 0,
+        "equal_group_gain": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "omit_one_range": [
+          0.0,
+          0.0
+        ],
+        "break_even_budget_ratio": 1.0,
+        "success_per_100": 84.51242829827916,
+        "false_selections": 81,
+        "missed": 1235,
+        "auc": 0.4743136413883048,
+        "brier": 0.1825854383358098,
+        "mean_forecast": 0.9667161961367013,
+        "mae": 14.189886082218921,
+        "median_ae": 4.0,
+        "unknown_bounds_per_100": [
+          0.0,
+          0.0
+        ],
+        "all_quota": 1354
+      },
+      "position": {
+        "selected": 523,
+        "wins": 464,
+        "reference_wins": 442,
+        "gain_per_100": 4.2065009560229445,
+        "groups": 54,
+        "different_groups": 10,
+        "equal_group_gain": -0.3857539786447879,
+        "interval": [
+          -0.819672131147541,
+          10.440266164689401
+        ],
+        "omit_one_range": [
+          0.4672897196261682,
+          5.250596658711217
+        ],
+        "break_even_budget_ratio": 1.0497737556561086,
+        "success_per_100": 88.7189292543021,
+        "false_selections": 59,
+        "missed": 1213,
+        "auc": 0.3288819843287408,
+        "brier": 0.17010524444595204,
+        "mean_forecast": 0.9007834871646432,
+        "mae": 11.92503549004215,
+        "median_ae": 3.1007304671737597,
+        "unknown_bounds_per_100": [
+          -41.21122599704579,
+          43.574593796159526
+        ],
+        "all_quota": 1354
+      }
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "train": 1719,
+        "test": 2455,
+        "gap_m": 1816.3016849521935
+      },
+      {
+        "fold": 1,
+        "train": 1685,
+        "test": 668,
+        "gap_m": 51266.81242506453
+      },
+      {
+        "fold": 2,
+        "train": 1681,
+        "test": 568,
+        "gap_m": 1431.1965668705623
+      },
+      {
+        "fold": 3,
+        "train": 1752,
+        "test": 568,
+        "gap_m": 1431.1965668705623
+      },
+      {
+        "fold": 4,
+        "train": 1789,
+        "test": 568,
+        "gap_m": 1361.0087639519227
+      },
+      {
+        "fold": 5,
+        "train": 1865,
+        "test": 568,
+        "gap_m": 1361.0087639519227
+      }
+    ]
+  }
+}

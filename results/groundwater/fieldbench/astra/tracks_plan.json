@@ -1,0 +1,773 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "index": "7da469826c1da4e129e0d41549f89abf827e5c138071019dc5e06325e74bc0f0",
+  "max_output_tokens": 4096,
+  "design": "14f9976130c2eb64a39f0bd7485a56376dcfed51921427f4bbf70890532dc2c2",
+  "prompts": {
+    "axes_600": "This is three ground velocity channels at one station, each played 80 times faster. Three separate synchronized tracks starting at the same instant. First vertical, then north, then east, each 7.5 seconds. Estimate the strongest sustained horizontal resonance relative to the vertical, ignoring momentary spikes. Divide the heard frequency by 80. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400). For example, 320 Hz at playback gives score 40.",
+    "axes_1200": "This is three ground velocity channels at one station, each played 80 times faster. Three separate synchronized tracks starting at the same instant. First vertical, then north, then east, each 15 seconds. Estimate the strongest sustained horizontal resonance relative to the vertical, ignoring momentary spikes. Divide the heard frequency by 80. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400). For example, 320 Hz at playback gives score 40."
+  },
+  "tasks": [
+    {
+      "task": "axes_600",
+      "file": "2f1f8d1923787b291b632ab9e770e3ad6eb37410032bb6a613ec30289a8c313d.wav",
+      "tracks": [
+        "2f1f8d1923787b291b632ab9e770e3ad6eb37410032bb6a613ec30289a8c313d.wav",
+        "0d0b5907aa6ec9d7187a3a922d472adbea400fa213685228c006269e4ae93ae6.wav",
+        "ced5a0ceee1fe404fd3d8b19433de7095f23de6323c529f99c20f11d0e81ba05.wav"
+      ],
+      "source": "64a7731b003a2332fe3bc2d08c0d73d5cacccdf121971883b2f5b66a9e2bca90.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "7d982f13d8bc7d06fe1fc0c49bf7c7f9b38816cdba6ddc379e05ef14d8def4ef.wav",
+      "tracks": [
+        "7d982f13d8bc7d06fe1fc0c49bf7c7f9b38816cdba6ddc379e05ef14d8def4ef.wav",
+        "1f0ea7f1db5afe6e37bf86132e2fe1ebb0d3b060f5062d7ca17620a046807956.wav",
+        "b73c8a4df6455966b070d1e353d77023962339840c469530bbe1ecd2b6397861.wav"
+      ],
+      "source": "64a7731b003a2332fe3bc2d08c0d73d5cacccdf121971883b2f5b66a9e2bca90.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "29979354f3aa1b12f33082a32fc4fb26420022038be331e94979f526134dfe56.wav",
+      "tracks": [
+        "29979354f3aa1b12f33082a32fc4fb26420022038be331e94979f526134dfe56.wav",
+        "eab51d7224637acdfd2b17a4a169d20fe0fe1758cd2e291f3a3605c8bd5f1214.wav",
+        "e8f8b4c097373d06795a20b83e3e1c2f49dfcd08dc5ed3da01848b233e849a89.wav"
+      ],
+      "source": "aca83e7272609ae414db731d31329c2665aed7e9768645c8cf30b0fe3d5cf006.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "c8c4c6497d4b5d60ebf06425a54c4770543b426366af738d72b5487f6ac2b41e.wav",
+      "tracks": [
+        "c8c4c6497d4b5d60ebf06425a54c4770543b426366af738d72b5487f6ac2b41e.wav",
+        "27b8a46282389c357ab3bf5808d53d1b7e2ee973823e6ae982f6afeb2a960a63.wav",
+        "612f0051bf8ab9bacb73666d49a9ac6a8b8dbe72028e61fe86def0496b110029.wav"
+      ],
+      "source": "aca83e7272609ae414db731d31329c2665aed7e9768645c8cf30b0fe3d5cf006.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "0c4e2a3dc65dee3f833036d30cfb770a8c755e291aec0ccacfda9921f6dd9ac4.wav",
+      "tracks": [
+        "0c4e2a3dc65dee3f833036d30cfb770a8c755e291aec0ccacfda9921f6dd9ac4.wav",
+        "85bb69aa4154f99e1c9f55d7feb9184518209e767cab5ad2b9dcbab76240708a.wav",
+        "161fc8fd1e181e5cd9b9c05e6ce4a51afac28ac877e6ed26b91b36d039b38c18.wav"
+      ],
+      "source": "0e709a70b4d75bb62f244f81900491d56cd2bd246fe9ff6c4a1331a0dc0ff983.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "afe44df61720ab8a08b8ab461ec55cee0bb552ddbd25617f073e88f5fb2d0a67.wav",
+      "tracks": [
+        "afe44df61720ab8a08b8ab461ec55cee0bb552ddbd25617f073e88f5fb2d0a67.wav",
+        "9267297f1f9894325b4f0851efe1d00a5e2b244ac31f5aa0c55ff56d7d3b7d93.wav",
+        "c9c647b004535f090aacc7272bb333dbe48d870f69014512e2f53e7f17481132.wav"
+      ],
+      "source": "0e709a70b4d75bb62f244f81900491d56cd2bd246fe9ff6c4a1331a0dc0ff983.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "c05f1dbfaa3b56214b4adf226a4c173304b295f6eac96cfbdc8fe52b26ce2185.wav",
+      "tracks": [
+        "c05f1dbfaa3b56214b4adf226a4c173304b295f6eac96cfbdc8fe52b26ce2185.wav",
+        "dad73c13b688c20f51e3d7c7d5c21d583d17873cf3d1c1c491176750e5d75217.wav",
+        "350cc4c507ea0778248beac462e6d74bfb8827765ef9b5e1aca6d142c20801b0.wav"
+      ],
+      "source": "346b0f1689b9dac122e9de2d5615c76b1502e4ac57ef38213e38af56329cc293.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "2dc3ac34c5f8c75396a4e43320a94232f8e2dadde1271e1f48054e4d58392c3a.wav",
+      "tracks": [
+        "2dc3ac34c5f8c75396a4e43320a94232f8e2dadde1271e1f48054e4d58392c3a.wav",
+        "d9fef14f7627caea33034021b4074698cbb99f9930bc9f32b7b32781de4ae70c.wav",
+        "9cddcc8715a74c7818ba2ab9c889bad8b3d7c25ee4d34ba01736af89950c41f1.wav"
+      ],
+      "source": "346b0f1689b9dac122e9de2d5615c76b1502e4ac57ef38213e38af56329cc293.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "a246975e3e06a95e2bff22fe2b766bb8b0526cf7304385407fa921d11d31fb91.wav",
+      "tracks": [
+        "a246975e3e06a95e2bff22fe2b766bb8b0526cf7304385407fa921d11d31fb91.wav",
+        "8b521bf4b7dceae160263e514544c044f8a3a2d856740e71cc7a6dc347874e4c.wav",
+        "a3ff78f5deb0bd9a7b7eb7b07fd06b7496451d2f5c87c75b06f605347716a291.wav"
+      ],
+      "source": "19b3a4a436d97dc225c458ab25a8a1206c8cad145fe7573b89cacae7940508ec.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "26bdae643bce51bd788c4c0c798059f95fa970430c1581a5aaaaeea802102128.wav",
+      "tracks": [
+        "26bdae643bce51bd788c4c0c798059f95fa970430c1581a5aaaaeea802102128.wav",
+        "f6a79046e334bb254470d62a00cbde35b0e4d94451300d1644fecfef8ad1abab.wav",
+        "ef2125037f74a2b9182dba21bc99a7eb8f499c0cd8a47ff27fb27f780a77a51c.wav"
+      ],
+      "source": "19b3a4a436d97dc225c458ab25a8a1206c8cad145fe7573b89cacae7940508ec.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "11767570d631592c67e6126b4800e057846a635e3ad40dafeb3903e746e59b4e.wav",
+      "tracks": [
+        "11767570d631592c67e6126b4800e057846a635e3ad40dafeb3903e746e59b4e.wav",
+        "498a6bca06814a5d92014cb8006b130f09ff6ffbba80c8884321c6a04addf6f9.wav",
+        "c906be7c58a1bb3697db5a748f366bf34bebdc60be6c73739594f837db546f3d.wav"
+      ],
+      "source": "c91b9b1e9d83616a79cd6b2856bb539e3e9c26031367e37d9b99823fe2b12520.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "c35460e4625105f1ed75c815f7eac4ee72b00434994dc9b88bfdbf1660aed88a.wav",
+      "tracks": [
+        "c35460e4625105f1ed75c815f7eac4ee72b00434994dc9b88bfdbf1660aed88a.wav",
+        "7820010ba6139d8a4b62aaecb394f8ec34e343202df85dade221ab3cb6063464.wav",
+        "f2a2b2ceecbb542d06817eed54bbdaea7bd0bf39a990b5b623cab04cc2f23b43.wav"
+      ],
+      "source": "c91b9b1e9d83616a79cd6b2856bb539e3e9c26031367e37d9b99823fe2b12520.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "a8931cd3864f853935f4758ab62f17f0300c5b733d9b90f584fa3b5900d1a773.wav",
+      "tracks": [
+        "a8931cd3864f853935f4758ab62f17f0300c5b733d9b90f584fa3b5900d1a773.wav",
+        "23670f97d7d47f7260d7e1cc3f59ec1b24198e222d4b2d29287016ad56e3a5a5.wav",
+        "864d777815dcc1d2c4a0576095bf92f1cbf64ba7e939316e9ee3a6025fd96058.wav"
+      ],
+      "source": "c102d3c2bdf8ea45d36b0d47a7734a90a3fd43437c39397116570fad0456c47f.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "b350949f14b98acaac9565cca0a549bf804d1336329540e8c8599bb02f5dc37f.wav",
+      "tracks": [
+        "b350949f14b98acaac9565cca0a549bf804d1336329540e8c8599bb02f5dc37f.wav",
+        "bbc4cb17787fb2f5922b5965faa19968dadc2b2200311d47ebd563c166bd594a.wav",
+        "781c93f7512df03918c9c1eb0f8c6ca0c97d81fb30afebbdff214218882c3170.wav"
+      ],
+      "source": "c102d3c2bdf8ea45d36b0d47a7734a90a3fd43437c39397116570fad0456c47f.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "1f26d8388aee82f2757464f04b12992bf281ef09c599384f8f26b16e640603dc.wav",
+      "tracks": [
+        "1f26d8388aee82f2757464f04b12992bf281ef09c599384f8f26b16e640603dc.wav",
+        "9708ed98bfc9bcf5f42f2ec17a2ea2790a8e7d7425533760f16ae5984271e919.wav",
+        "0f58fd41b02ecd8ac0220edaf12e73374c2b0232d650f3f11bbe02d9f7c77c86.wav"
+      ],
+      "source": "481bf14179c84ca6623deb53e944aafe22e759e8aa19527d045bfda0cc4d317b.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "453e92cf53b1cb890514b24519477543e5fbb27efebf0bc796b4edecec7687f7.wav",
+      "tracks": [
+        "453e92cf53b1cb890514b24519477543e5fbb27efebf0bc796b4edecec7687f7.wav",
+        "91ac7be1e4b47bac5354a5a621a64ac5e688c9029cab9e6a82edf572d1cf1ae2.wav",
+        "22ec55df9c059f1f817d91f0c85369dc97b2f8bca0640de1215ecba968e12441.wav"
+      ],
+      "source": "481bf14179c84ca6623deb53e944aafe22e759e8aa19527d045bfda0cc4d317b.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "1b7f63a1d3fcf2bde2965fddc69ea33528f570cc9a851b54f9987e85753ebb19.wav",
+      "tracks": [
+        "1b7f63a1d3fcf2bde2965fddc69ea33528f570cc9a851b54f9987e85753ebb19.wav",
+        "a954c35b7c0ce9e96c4adb967771285c6a6ffe05061f664a35a8ce8829316848.wav",
+        "54e37c5223c7ad7cb861bade945a0ed4c5a9da803017ef764afcf37fc19fab2e.wav"
+      ],
+      "source": "70b45391497161124f56b728f815fe00d6ff892f05027072e9b2a0a8bbcb283a.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "0af05e3cd2ffc8649242a23476ddc19b7daf5227a0b0b023654835d53d2b132d.wav",
+      "tracks": [
+        "0af05e3cd2ffc8649242a23476ddc19b7daf5227a0b0b023654835d53d2b132d.wav",
+        "b95849e67b96467f2e89931a1fa26e68482fbdab334d665dbf58437fe01e7d77.wav",
+        "cb6497ecaec3ad20adec3ec50136916609464c3afe6917978a06714947c0f204.wav"
+      ],
+      "source": "70b45391497161124f56b728f815fe00d6ff892f05027072e9b2a0a8bbcb283a.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "f7332ddb8fdb3d5b7e8fa5ceaa262a2e1b784a868502876d40a3a689138e8e10.wav",
+      "tracks": [
+        "f7332ddb8fdb3d5b7e8fa5ceaa262a2e1b784a868502876d40a3a689138e8e10.wav",
+        "59332de4d2365e182fe66a71a2260bc6cb8807a07a68b6eb91cd4fec258c6db9.wav",
+        "40f6538da87284dadcd2b2a6b8122a07f59f99211ade9f4ad9fdf76635fd40df.wav"
+      ],
+      "source": "a43751276e43626b7cb50d08cd31a686ac1ec1c3db81f8ebe5c61bc6faca30bc.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "c5b595c23d04737a28fe398ae554f87b0aa782a99243cb6a0b39999c0acdedef.wav",
+      "tracks": [
+        "c5b595c23d04737a28fe398ae554f87b0aa782a99243cb6a0b39999c0acdedef.wav",
+        "8c8321aad6db08a86bb36c2efcfdf1e65d809d1baaef67054f0504b08592e4c7.wav",
+        "4f9928de27e26c115e609ea65dd798180e9d48317dd706b51fdc5eeea3bc2261.wav"
+      ],
+      "source": "a43751276e43626b7cb50d08cd31a686ac1ec1c3db81f8ebe5c61bc6faca30bc.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "bdcc79ae730025765728bc3b52e537dbad988231a4a8b4bc7f0323ff9f387401.wav",
+      "tracks": [
+        "bdcc79ae730025765728bc3b52e537dbad988231a4a8b4bc7f0323ff9f387401.wav",
+        "130114c9a3104e0a20f2216d75e5c68a280a4c349a88b89f89dd7bf3ee5c3cdf.wav",
+        "b4b5a1edb9abcb5fdc56b9f9c90eb39ba8f63d618e27111e3757ea2818679619.wav"
+      ],
+      "source": "e8fad65483de1a0272aafb921b3b6bd8c04067b48a3f28e6b01cc2acd021576d.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "dcddf34d175fe9bf993e4935e74f9e1207d7691e5bfc015462c1c1e4abb63e1d.wav",
+      "tracks": [
+        "dcddf34d175fe9bf993e4935e74f9e1207d7691e5bfc015462c1c1e4abb63e1d.wav",
+        "3a20f545357eb822cc139e32d917176276165ea1f6322bafe54399c058752823.wav",
+        "59c7cc65b6856bf2c696aa099c76087e094eaae19d63f29fbcec8da5f44ec21f.wav"
+      ],
+      "source": "e8fad65483de1a0272aafb921b3b6bd8c04067b48a3f28e6b01cc2acd021576d.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "7763935eee5b02359560f6f21df60e19aec8faac2db134255f382adf42e5ad65.wav",
+      "tracks": [
+        "7763935eee5b02359560f6f21df60e19aec8faac2db134255f382adf42e5ad65.wav",
+        "e6bcd9711f99f5843f632bc4dc93e6de5bd840c72da7db8da7744137a3b390b7.wav",
+        "955cc218d732b871908d5525ad01e2194f4ae369bf7ea17b512181da42911bd6.wav"
+      ],
+      "source": "7ca16f9d8434a0c5e5af36f826a9ce496b014dc53c66cc4120705dc729deb7e4.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "a886da37f477e53a5ecb175c192b2f0699fc4a6ba2d0db07ab0aff6e5a8a871e.wav",
+      "tracks": [
+        "a886da37f477e53a5ecb175c192b2f0699fc4a6ba2d0db07ab0aff6e5a8a871e.wav",
+        "f427e4c106fe6a920f283e566dd1dd232dd0f404d1fa7c5edb0f7b8a37008e18.wav",
+        "6a0981ea5bdfd113ec19f5c0db62d64cce0c98376911729697e387dcbd75731a.wav"
+      ],
+      "source": "7ca16f9d8434a0c5e5af36f826a9ce496b014dc53c66cc4120705dc729deb7e4.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "b3e61e9140d4e2b8d755ccf35f6ccd7eddb31ca3f5a02112e15d5ff57dfb7b8c.wav",
+      "tracks": [
+        "b3e61e9140d4e2b8d755ccf35f6ccd7eddb31ca3f5a02112e15d5ff57dfb7b8c.wav",
+        "c3809db13b1f81bb531a3b1c23ceab757decc143875a6c62fb8a4db6b40ae918.wav",
+        "8bb420be729e032a502bf2e122a3baad54283464bdbb002941450c41f3d99344.wav"
+      ],
+      "source": "0fa956aef5e507df078518de00d3ab45f786b8350be2702d17e34d8060636dda.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "f42d6714f83b99fc7bb49a8697862734807e7af24f01d172ff8eaeb485210244.wav",
+      "tracks": [
+        "f42d6714f83b99fc7bb49a8697862734807e7af24f01d172ff8eaeb485210244.wav",
+        "315238adb4b26cc610b9b4d632d7a843d020de2c2955000ba80d4b23f34c0696.wav",
+        "7693d1c7f477d5f22f27e1a3b3d3143d95d8fa810e7dd57bfb6b536ad6e2cf04.wav"
+      ],
+      "source": "0fa956aef5e507df078518de00d3ab45f786b8350be2702d17e34d8060636dda.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "96147ebb70c4bb1a1e331587fd75dc15a68bb81047d7b610ebed2a55d4c37d29.wav",
+      "tracks": [
+        "96147ebb70c4bb1a1e331587fd75dc15a68bb81047d7b610ebed2a55d4c37d29.wav",
+        "70d2912803c6f69aeec436a9640e6988e3c2f8288870888d02f501fca58a0233.wav",
+        "4776fc90bb0f4bcf9bbed3a8e1d2a7e037f946db68a44154e29cf3b18588f127.wav"
+      ],
+      "source": "e232a3e9f1cf3047e45ced3a9931c11edcf3143d1c3d9abc948324a1666f7610.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "03e8176e9d6b0a5da3146f281820abd39556ce5d731e707046d19ef4983c4d9a.wav",
+      "tracks": [
+        "03e8176e9d6b0a5da3146f281820abd39556ce5d731e707046d19ef4983c4d9a.wav",
+        "6d8339ecfe59f7410814d9006dec06e047df80477de29fa7f1da1a197176436a.wav",
+        "0e0d2c0f46db16028f9c651b56bb951a4018165b8a12637a469ef14561565ccf.wav"
+      ],
+      "source": "e232a3e9f1cf3047e45ced3a9931c11edcf3143d1c3d9abc948324a1666f7610.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "a761885c91d54edd2ed0786c1c50ed7044aa1fc4bdccd633ecdd7cea36860ebc.wav",
+      "tracks": [
+        "a761885c91d54edd2ed0786c1c50ed7044aa1fc4bdccd633ecdd7cea36860ebc.wav",
+        "ad46a832dcc0d9209f11f40c94f467c0f06e1f295c0a73de0601c1df45742af8.wav",
+        "4a255438801322a35bcf2961ce5aa5ec5d2a2e05de08a8ae8eb58e6523fba4c2.wav"
+      ],
+      "source": "3e66e32b53be8b6ad600fd93b55c61838b969e2501a4046b4c88cfd55610097a.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "2c7507f24d5022a02c7f575d4dbe23ea569fea979032a644676237a318022966.wav",
+      "tracks": [
+        "2c7507f24d5022a02c7f575d4dbe23ea569fea979032a644676237a318022966.wav",
+        "926782c6f3da8dae8075a8371df7ef0a1c1685ea62ce2906804546800bc9dd9a.wav",
+        "50318d860dac996ceb5e97cc2a60c7619d81c83473fc6b56d09f4f690a8f14fc.wav"
+      ],
+      "source": "3e66e32b53be8b6ad600fd93b55c61838b969e2501a4046b4c88cfd55610097a.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "cd5f4a6095c845b7b14a45139c73a71d995e282bb177e39d2f6594b088b1ade5.wav",
+      "tracks": [
+        "cd5f4a6095c845b7b14a45139c73a71d995e282bb177e39d2f6594b088b1ade5.wav",
+        "41cd80f2fc7c36a22e9e374f931a2d19d6a21900999469b4c8902fe3113d96da.wav",
+        "3616c1bfd96ae79f6f161070f56e600aab4fbce1d8f7cf2783b0bacf2667f0e7.wav"
+      ],
+      "source": "47faddbc51ae5fdd01ced1b2268242c33c56c410076c45597a5d7874390061a1.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "a698847714c1cccc56eabdc40b0af15612ef7fa8fa834de93c2386ed1bfdb17a.wav",
+      "tracks": [
+        "a698847714c1cccc56eabdc40b0af15612ef7fa8fa834de93c2386ed1bfdb17a.wav",
+        "d63067b5fdf8a5c3fa520314e972c436051e2921e15ec10871a542b6eac97819.wav",
+        "e9b6ec2a54272a33702513c3e18188238cf0c3b5a7883b3675a42c9a34769ea0.wav"
+      ],
+      "source": "47faddbc51ae5fdd01ced1b2268242c33c56c410076c45597a5d7874390061a1.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "ae9943136c50f229be0ec726b1a7b628b3b43362fb0abde287473bdbccec70f4.wav",
+      "tracks": [
+        "ae9943136c50f229be0ec726b1a7b628b3b43362fb0abde287473bdbccec70f4.wav",
+        "b4f1244ef0161604c83198c01643ea4566f0f0aae9e1c78fef8f9ddb5850be93.wav",
+        "3f9e811200c3628b05019c0eccbe56d0336a1f56a8fe86636fb76d2df453b4d3.wav"
+      ],
+      "source": "d872bbee1705979e675a30b646f6144443ddfd4d99c11b963b52c356f6440e6d.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "e8c843e84db96384a373bfe8b71ea6ad19c019f95e97a766246868955ff605e7.wav",
+      "tracks": [
+        "e8c843e84db96384a373bfe8b71ea6ad19c019f95e97a766246868955ff605e7.wav",
+        "6aeecba29acc68deb79891416865a0a1f280e816bcf2318106d7e5f26eb902c1.wav",
+        "d92cbe6d8b6f3e73ddf993a8f7ef54639608a4e2e8e9cbb177cc8821934a47ff.wav"
+      ],
+      "source": "d872bbee1705979e675a30b646f6144443ddfd4d99c11b963b52c356f6440e6d.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "8d6f5ced177ac4f7f308bf56c9464cef91fa81eaa1793bbd9c70204e5392c1c5.wav",
+      "tracks": [
+        "8d6f5ced177ac4f7f308bf56c9464cef91fa81eaa1793bbd9c70204e5392c1c5.wav",
+        "13ced99a553ce9c64a513ce55a3d238462b7c5b0c11f48c073a6f0849cf92797.wav",
+        "fb06c2d4faf210eeedfb8c4708f2e33e7d537be92664f8bbe7709c875762bb66.wav"
+      ],
+      "source": "6df6421c268028f2620946b5f0d7db6955e427e1337720d07a7d6741768eb443.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "16a8dc07eeef83387b0624ffc401791e2529473a8855f67b9572aa47cfde5789.wav",
+      "tracks": [
+        "16a8dc07eeef83387b0624ffc401791e2529473a8855f67b9572aa47cfde5789.wav",
+        "064ce6d33c4d12b1924cf9d5ed4f728884f649dad7b3d382d963941be25382b2.wav",
+        "22b5ca407cd10e2d11dc40791b12eb091f9470738ee3547ef8e8f64c0829db29.wav"
+      ],
+      "source": "6df6421c268028f2620946b5f0d7db6955e427e1337720d07a7d6741768eb443.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "84607b32a1e64fe1e3d51be8f48dfb4703ae4c9c5f0f83b6ccf7429469bc4c33.wav",
+      "tracks": [
+        "84607b32a1e64fe1e3d51be8f48dfb4703ae4c9c5f0f83b6ccf7429469bc4c33.wav",
+        "4a0deff1a2def8f6ab9b6cebe4528025c2bd505d9b8cc0d7ab750e4c21aea80c.wav",
+        "86baf873c0fa9f3973d65786d78394211023adb9a736fe9c9949c246640c4330.wav"
+      ],
+      "source": "47dee3c2b9ba253b50b04df3894847220855b90f34d25a0eee1f8378b32af08c.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "38c997b11d28279cd7b9cc83196d5741eb4035eedba7ba0e97b43e852e196e43.wav",
+      "tracks": [
+        "38c997b11d28279cd7b9cc83196d5741eb4035eedba7ba0e97b43e852e196e43.wav",
+        "4b7ec080e6b9776cc35933058c1c716d7ea94c969c21fd1be2eef2a9bfa092b3.wav",
+        "2a35a73fc62bd4534fbbafdb3e25437533c1c635ebf1e7cfe4a64a9a66bf8a23.wav"
+      ],
+      "source": "47dee3c2b9ba253b50b04df3894847220855b90f34d25a0eee1f8378b32af08c.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "f5d6b5af9bfc6be777dfb0f6b3909cfd0f2e5e7ce7af688be57e884652dbfee9.wav",
+      "tracks": [
+        "f5d6b5af9bfc6be777dfb0f6b3909cfd0f2e5e7ce7af688be57e884652dbfee9.wav",
+        "a4132d8e566c9e364073c580bff7bb1209c3485df2a751d847ba7a0087efd916.wav",
+        "2cacc94c0cb8b1c37286c8d66ee16bdf6e50c9d6c11ccf4874a55664bfb2895f.wav"
+      ],
+      "source": "499b42fa5216f03d1fdb8da97eae08083f8907c100585207e68b09de657251fc.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "ff6d8cf66654363859a93f1a8c860c294d8ca2bcb827c9481d1e0c897870e52f.wav",
+      "tracks": [
+        "ff6d8cf66654363859a93f1a8c860c294d8ca2bcb827c9481d1e0c897870e52f.wav",
+        "745634cdae0450efbf270f6aa59b533213fb12cb2c09c92b980016c9d32689b4.wav",
+        "bbcc2b4d179f8fceabca77f4c39e510ad7dc39d22f39b5f99cdd9b646d7b4377.wav"
+      ],
+      "source": "499b42fa5216f03d1fdb8da97eae08083f8907c100585207e68b09de657251fc.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "449baacbd290129c2441b4112ecbff4033df0008bdbb857a641619a53e05e84b.wav",
+      "tracks": [
+        "449baacbd290129c2441b4112ecbff4033df0008bdbb857a641619a53e05e84b.wav",
+        "cce797528577daf15a74bb536e7fc3b557e56d7bd5ce805590b8bbb995771773.wav",
+        "e43a32c83770ef6947dc38f8169b27b6e1f9afeb95c4d465d6488d3f963641a2.wav"
+      ],
+      "source": "787dade4e52be9b5301a9eeb3f8a31e8bc1a808fc961497b182d98c4c7df4745.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "6411edf60483f011277814e5449853444a990fe6e5037af6979770c42fa9d673.wav",
+      "tracks": [
+        "6411edf60483f011277814e5449853444a990fe6e5037af6979770c42fa9d673.wav",
+        "7ca32f5ee4c81f9dd3bff886745f3d57a8cf84913ce572f954533b5099509574.wav",
+        "23d9c2f46403bceb463a1d27e11f32719f6f957977b6c74db9969c2202c61fab.wav"
+      ],
+      "source": "787dade4e52be9b5301a9eeb3f8a31e8bc1a808fc961497b182d98c4c7df4745.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "189123cd877fe75229feeba14753e363f8c4ebf16887aee64fbc952f358815c6.wav",
+      "tracks": [
+        "189123cd877fe75229feeba14753e363f8c4ebf16887aee64fbc952f358815c6.wav",
+        "48be99e39ff55d924fba2ed35c9f7ba3dd79f66f01e71e6260a36ce45a63f8d6.wav",
+        "e175eca5a967aeec71eb71588bb875fcc0ad5b950a88bab3abc94321d80eeedf.wav"
+      ],
+      "source": "54df00c08e85ec249f26d3ef18e7383de8dfab3cf4c1155e54f1a0a6faebae08.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "7673267af969b3c604ddb36a45954559ab001dbb0ff639bca5eeb40e808c8687.wav",
+      "tracks": [
+        "7673267af969b3c604ddb36a45954559ab001dbb0ff639bca5eeb40e808c8687.wav",
+        "9774e83e9afa46872ea037ebd33aaaa83050226e75176963a807a8b604d194e4.wav",
+        "5df0f44d6c0fae7a20eb50a32e04861c3f7089b09175c41080b7480de44f2c86.wav"
+      ],
+      "source": "54df00c08e85ec249f26d3ef18e7383de8dfab3cf4c1155e54f1a0a6faebae08.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "f2533dd84785a79b81c2a3e3f26a8aada8cfd5d7175c06d82ecde41d56b71779.wav",
+      "tracks": [
+        "f2533dd84785a79b81c2a3e3f26a8aada8cfd5d7175c06d82ecde41d56b71779.wav",
+        "a1e88637981c98df34af3b76d4cf70b5288aba990633dbb1238b1757232c33ff.wav",
+        "bcf1e3cbd19bf94228a37f19b39611cbbc0a2ad9079299617d108ae30067229b.wav"
+      ],
+      "source": "8037d2be3e886d11f1d6ce7e84c66a968fcbe032cfc51072b8253fd1c676819f.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "debc050ef9e58547f69f5eaaea2b94c4587c94b09a428a5490f27b2779cd3d44.wav",
+      "tracks": [
+        "debc050ef9e58547f69f5eaaea2b94c4587c94b09a428a5490f27b2779cd3d44.wav",
+        "6b1ea5ee85178f941f5855689a6f39e8ee9bbaea92781c2b5b28e695abf86999.wav",
+        "98fdec90a2f088a1910cf21bd0a4ab57b08b6599878d79ded7985d2726fa5848.wav"
+      ],
+      "source": "8037d2be3e886d11f1d6ce7e84c66a968fcbe032cfc51072b8253fd1c676819f.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "22a8287b96709aefd5cc36798547d90073f28f8395ed50997603faae309144b1.wav",
+      "tracks": [
+        "22a8287b96709aefd5cc36798547d90073f28f8395ed50997603faae309144b1.wav",
+        "4534eb8a4233b96566f5b0b34e9f976d5d4d61a9c471d98648922b9ceb9a29b7.wav",
+        "27059ba808bd1f99d4c654305c5e3d65a10cab9c3def773f0be35502ea733df0.wav"
+      ],
+      "source": "4a9bb62ff485e509034b1240ec049ae79c7eaaa682aee5e420d6e733ea1e2fc1.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "cf5875101c6562a098f40f95332d85beefdcd367ff6fb65ec46c437af236297e.wav",
+      "tracks": [
+        "cf5875101c6562a098f40f95332d85beefdcd367ff6fb65ec46c437af236297e.wav",
+        "a678e519c4241210c0deea868d72d4c2016df00fe0ca719cb883d9613bf7d027.wav",
+        "b9d973a9602bd5bb90bdce1b9c5c02cede4e38273483c0744928bd2961205802.wav"
+      ],
+      "source": "4a9bb62ff485e509034b1240ec049ae79c7eaaa682aee5e420d6e733ea1e2fc1.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "1098c85b4ea15f5c354cd7f4005b7e70ff8813cf7adfeaae321f825c59846ad1.wav",
+      "tracks": [
+        "1098c85b4ea15f5c354cd7f4005b7e70ff8813cf7adfeaae321f825c59846ad1.wav",
+        "8e8dcd7521d98f797ec9e60d354591332e893e2bb308a7554d511d7ef1f85f17.wav",
+        "201139f51306bae770bd8730ac13128bfb20d97b07a14d46ea2af142b07ab40a.wav"
+      ],
+      "source": "30507c576c303ded191895849cf7200fdeb22af148019da48aa4e1139774286b.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "f95cc78ec125ea31da773100a76b3f0f67a27690298f0fb760432b92ab7f50ab.wav",
+      "tracks": [
+        "f95cc78ec125ea31da773100a76b3f0f67a27690298f0fb760432b92ab7f50ab.wav",
+        "d3b2a1b6765d535b21ee4080c02aad9c4b4452a206ec398735dc8a9eb9d63ab3.wav",
+        "1632ed3626e44da54beea28e336d44febb0454892c1bd7ce994e313f9e575e1e.wav"
+      ],
+      "source": "30507c576c303ded191895849cf7200fdeb22af148019da48aa4e1139774286b.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "caa0a3ccbd65a44871233131c21a7ac47def0ba02275ac8491ae488ed8003267.wav",
+      "tracks": [
+        "caa0a3ccbd65a44871233131c21a7ac47def0ba02275ac8491ae488ed8003267.wav",
+        "383924b6aeae95ebf2e100b6e38a49b086c1087a3681ea5d907270a255dcffe1.wav",
+        "e16342bfe2db60b9110a9c7434c620db6136375d58e6d0ae82c0283662089c14.wav"
+      ],
+      "source": "5cc0fcee6a4180babf8f43bcdf9d98742575c0764ca384a43e5f8ad0ea3d8395.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "94255164700b2be45166e001afecd8e48a0800d6f9ccf353c2ba988f419ea0b4.wav",
+      "tracks": [
+        "94255164700b2be45166e001afecd8e48a0800d6f9ccf353c2ba988f419ea0b4.wav",
+        "21d90cac36a73efca115e4861e7f99ecec34e3ee33419d17aded6712246f1671.wav",
+        "c31c38b237b8b6222877f88f11bfd92686a12e3f8fdab5641ec697a1e4ef3f12.wav"
+      ],
+      "source": "5cc0fcee6a4180babf8f43bcdf9d98742575c0764ca384a43e5f8ad0ea3d8395.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "90895509ef435e671d8f6f662e075deb604b433c117d2988461cfc136fc68b07.wav",
+      "tracks": [
+        "90895509ef435e671d8f6f662e075deb604b433c117d2988461cfc136fc68b07.wav",
+        "3f48782a2b33bb04e3ae19c6c310de6605907e6502b0115274440f86a3458c4e.wav",
+        "9adf94ffd806ad01a5b70f0c84dc15e7d645c0b27307c3e5012a65e4d8128e76.wav"
+      ],
+      "source": "9a998e2d074f50f7b49dc66790e2caa91b1f0f69cf779de77e058a37d4cc8083.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "3defd9ae7f063c9028fb210c96f5ff757a4a3307a5faea7afff745eac041caf0.wav",
+      "tracks": [
+        "3defd9ae7f063c9028fb210c96f5ff757a4a3307a5faea7afff745eac041caf0.wav",
+        "0cbe09c8164eba2ac0fa6ebbe820eb9d5ee0c80de2d30e93e1207994b5f266f9.wav",
+        "89c581d9ac5142eea0d248c599906262fea56fbe05331bdce97265f06823de8f.wav"
+      ],
+      "source": "9a998e2d074f50f7b49dc66790e2caa91b1f0f69cf779de77e058a37d4cc8083.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "bdd80e32bf658d03b75943db19162f5c00f6af5ceb73fc1013e508c520099cb8.wav",
+      "tracks": [
+        "bdd80e32bf658d03b75943db19162f5c00f6af5ceb73fc1013e508c520099cb8.wav",
+        "0e0c14eea72869f3bd3d49f3e2f5cc206d0cc8a9b992b77ac33603f141fc01f7.wav",
+        "8b85586780dd52dc73a0e6018dddcd16fc8e0362e55d936866104d9e330af5b2.wav"
+      ],
+      "source": "0743919d28ca16524fdb2e7d414487a9e1646e4d197251738f67ab7837f63754.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "d6974ddf7b43cc4e21080d5117b83b741a189c73d6544833417746062f70471c.wav",
+      "tracks": [
+        "d6974ddf7b43cc4e21080d5117b83b741a189c73d6544833417746062f70471c.wav",
+        "9318cf37969ec5fe5d18faa121be2c1e51e8f9f3b1c7659e2862818bc0d9da5f.wav",
+        "ed58434a6b601821f06a990af3f738c4d4933170950dcbf1a3d38f317e388fc7.wav"
+      ],
+      "source": "0743919d28ca16524fdb2e7d414487a9e1646e4d197251738f67ab7837f63754.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "1c10c90bca88aaba247e12a5e49f52b1f1f9193952898c84379ab539694b30f7.wav",
+      "tracks": [
+        "1c10c90bca88aaba247e12a5e49f52b1f1f9193952898c84379ab539694b30f7.wav",
+        "dc44dd6c4f2b13c4844068f6558df3f244936b14cbc110ec55ce5d917fc8714f.wav",
+        "57c2d9c051950af4efdfc66ee5327c08da099bfafbe9bdac452ddc079268a3f3.wav"
+      ],
+      "source": "1b26fd1dd9d56867b4b58474b83845c88f2a0e6a89b862c90f8a17ad90f02f1f.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "bc1ce80a6406cfdaeae85362fc1e985e26bf100dae3433f971aea210cf6c73e6.wav",
+      "tracks": [
+        "bc1ce80a6406cfdaeae85362fc1e985e26bf100dae3433f971aea210cf6c73e6.wav",
+        "d43eaa6fb21aba282fd8bc4bdf169f733c5f20721ee220bce31b3a2554de2b0b.wav",
+        "88424ccbda3c206a4ab92a813de0fc5e63982fb28d54524edec076e77966e278.wav"
+      ],
+      "source": "1b26fd1dd9d56867b4b58474b83845c88f2a0e6a89b862c90f8a17ad90f02f1f.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "8f5349da02b3d477d2e9da0bba0ae0076058c2451274c45f244236c1c58afa3f.wav",
+      "tracks": [
+        "8f5349da02b3d477d2e9da0bba0ae0076058c2451274c45f244236c1c58afa3f.wav",
+        "9aff94a54133207973ecc88506c39b3b7c57361a9a87c7c84326e23662f61361.wav",
+        "dd1d78aa189ad9ce8209936ba1b156f5c562ff6ff27b09429c65daf8aa7df923.wav"
+      ],
+      "source": "27451ff64b4b3291657ec1d732c6aff28643092b0657904331522d28049a7fc6.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "9e0f379a71a193b7a307a05b4c20158b0dcf3f82498b7958557292cf9470ecd9.wav",
+      "tracks": [
+        "9e0f379a71a193b7a307a05b4c20158b0dcf3f82498b7958557292cf9470ecd9.wav",
+        "bfd6ae1b464dd836d44265004e85b66c5a83fe95926faa8032e43cc16bf89427.wav",
+        "22a7d29c913835b7bbccb4502e18ff52b451aab1a102f8dda3afbbfa675dc80c.wav"
+      ],
+      "source": "27451ff64b4b3291657ec1d732c6aff28643092b0657904331522d28049a7fc6.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "af794588e12e93f9bfffb8d34572e2d7d4c11f1724a5f7652efbe5759cf9ba26.wav",
+      "tracks": [
+        "af794588e12e93f9bfffb8d34572e2d7d4c11f1724a5f7652efbe5759cf9ba26.wav",
+        "5a65dee96513647eb6cac0b80afd62bc7986a2e06852dc8049954a94ecec335c.wav",
+        "edfbc7376b9ccd1148db4b4041bc90efba1422b29f4b7783ecbbb6d0cdb41586.wav"
+      ],
+      "source": "9b230db839949ed7523f5812daa7f478e4822ec434c523a4c94fb1f425e08d60.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "ddd17c21c348c624035feb5076a2ae16901e742faeebe90114725bb182af869e.wav",
+      "tracks": [
+        "ddd17c21c348c624035feb5076a2ae16901e742faeebe90114725bb182af869e.wav",
+        "8d362228730c5995768f49cbd8712c7dcc69766c02cb8f39dbd20d0323567b9b.wav",
+        "65a31389673d1c85ffb5ea87a8a1bbf780542c57bdc9713345ed0ae65260dc9a.wav"
+      ],
+      "source": "9b230db839949ed7523f5812daa7f478e4822ec434c523a4c94fb1f425e08d60.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "0c6e305575705d580c8a52ecb5e22d0b20399680deafc99833eaa3da256f8441.wav",
+      "tracks": [
+        "0c6e305575705d580c8a52ecb5e22d0b20399680deafc99833eaa3da256f8441.wav",
+        "c2bdc576b40e4aabe866e0c9ddca8f82d4e1dc8d000dd9f7a653154289dc00a0.wav",
+        "b014b71d98c9d82e9c651ad1359940d31bb92a88ce495da1783f09746afc0b70.wav"
+      ],
+      "source": "2982484958c70570f8c87a3b05f84bbf292bc352d7af7db867e28003de3274dd.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "1ae72adaffb7a555c40b1003ebe591f2aa737fe001311b26b934173f6674f181.wav",
+      "tracks": [
+        "1ae72adaffb7a555c40b1003ebe591f2aa737fe001311b26b934173f6674f181.wav",
+        "4f130bb1c46a84b4896f076afad58c064e1216956f53f977c026d99204586f54.wav",
+        "9ca8686d0230f780f25a533158e14594b2372c7dbe4122053578e4b534ed938e.wav"
+      ],
+      "source": "2982484958c70570f8c87a3b05f84bbf292bc352d7af7db867e28003de3274dd.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "a789d4063b9b3a4818e1a373ae6e5a33a1dca50f9345f7228a198a45aee9af44.wav",
+      "tracks": [
+        "a789d4063b9b3a4818e1a373ae6e5a33a1dca50f9345f7228a198a45aee9af44.wav",
+        "808c789cfa4ccaeb337688082e8bb5d1097801a295422df26d42874516d544f4.wav",
+        "50cbe9f1650d195d1e9c5a97ca0b07e74945249db6917da312a62d742e620742.wav"
+      ],
+      "source": "dd4c642f01cf7bc3969c398d4b0e44885b49dc0b3403b06ce97f348030df6f58.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "4388aaba8e2de5664cc65038534d1857858d383ec1420ffc2abe2fafb981b42c.wav",
+      "tracks": [
+        "4388aaba8e2de5664cc65038534d1857858d383ec1420ffc2abe2fafb981b42c.wav",
+        "72082db3ce1e506991d89e8f42fcd0496f514f41f5e127d758120a450c9ea069.wav",
+        "5479cd7d0ad52bc3de2ace860a3af4c4c4a805dc6e62db3e88c3aa247ab799a4.wav"
+      ],
+      "source": "dd4c642f01cf7bc3969c398d4b0e44885b49dc0b3403b06ce97f348030df6f58.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "9e654077ef38f40a6fd09f778933baa910ee52ad40ba63bfdd02671e9aa36bd3.wav",
+      "tracks": [
+        "9e654077ef38f40a6fd09f778933baa910ee52ad40ba63bfdd02671e9aa36bd3.wav",
+        "34c084bf26ce84bf74a67449f44741291e928398531155464c49d7467f6f0e05.wav",
+        "7585d99160b31ada58e2d8c80f98dcd3dac517cc53973037b571825d45146875.wav"
+      ],
+      "source": "a133aab7812ff001affe9c60c721c701ed14d29794d2103c037380d8e961b822.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "d4a6f608e41fcdd44355d91d4f2facd0cf9ccd0cea54324674ae43a03d3832fa.wav",
+      "tracks": [
+        "d4a6f608e41fcdd44355d91d4f2facd0cf9ccd0cea54324674ae43a03d3832fa.wav",
+        "d570b247986dc02cdb0deb553307c474a130f1c4f11fbde0e1ad071b8377db50.wav",
+        "2c8eb1ca8b44b380cb95f4d6df8f483c99b7254dd09d58e58709367d860b8a02.wav"
+      ],
+      "source": "a133aab7812ff001affe9c60c721c701ed14d29794d2103c037380d8e961b822.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "9cab14cc1c2668b06e1bc48d3f7d45668e9033f0fb903b34aace82a176c71f5b.wav",
+      "tracks": [
+        "9cab14cc1c2668b06e1bc48d3f7d45668e9033f0fb903b34aace82a176c71f5b.wav",
+        "893b53780282af0c7ce0b127d69b414d357ce354d137c14f8fbf1026891f4154.wav",
+        "7f51a24391b4c4cbba3491a545525dc9ef672c780a8b28496e30bddc8b10831a.wav"
+      ],
+      "source": "b6b7a019b473395953b36b76475669641e5235ae6e0b30f78e415f1b4b1e3714.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "7a109bcb7f418c93fb5e90977eedbe5df88a2f14bd5e5080fc6bb15c1dad01f4.wav",
+      "tracks": [
+        "7a109bcb7f418c93fb5e90977eedbe5df88a2f14bd5e5080fc6bb15c1dad01f4.wav",
+        "7d7ee12f2ac45edf9a44f322f3f8544d301ae7f1fbe78792b284fef3f89c32bb.wav",
+        "f216e6f36d214f775d2d287e4bfc9003a56c3fcbd7434dd381d404daa35d81d4.wav"
+      ],
+      "source": "b6b7a019b473395953b36b76475669641e5235ae6e0b30f78e415f1b4b1e3714.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "e6b7f5850ab7ff55001f12f3816cb49aedd65ff6c80f2962e9084509b3fe45c5.wav",
+      "tracks": [
+        "e6b7f5850ab7ff55001f12f3816cb49aedd65ff6c80f2962e9084509b3fe45c5.wav",
+        "72877a65636c31d8c505b06b0c506692dd22478eb24e8c7f1e5455283f59a49d.wav",
+        "c1c5bc947dc233c39e0d81a4c9d2d4be6daf5e53fdd173f2499da0edd5a467ba.wav"
+      ],
+      "source": "37ad62dab6f895d18764f3642d32b8085204ef8265787b768e6f8d3eab9170e8.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "1b3016579d3ea47863c251aa80632948f9111de43127d43a99d079892d4bb3fb.wav",
+      "tracks": [
+        "1b3016579d3ea47863c251aa80632948f9111de43127d43a99d079892d4bb3fb.wav",
+        "f8533f7fad8d27a3266baa2aa1b3e9c59edd77a9a0e63e0991cea5bfc86756dc.wav",
+        "3f14fbab211aac7f1e599d6e174bad164ecdf62cec869d3bc0372150df9203c7.wav"
+      ],
+      "source": "37ad62dab6f895d18764f3642d32b8085204ef8265787b768e6f8d3eab9170e8.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "0d554aa76a978a74ee67abf12d0d8e9733e99e165b6785fe2c7163b9d7ef0ba9.wav",
+      "tracks": [
+        "0d554aa76a978a74ee67abf12d0d8e9733e99e165b6785fe2c7163b9d7ef0ba9.wav",
+        "1322e30803a5143c2195aad87c1ec2e2d996961bb534e396ec85e1bc4c1ef26a.wav",
+        "93cd0603216f77bd36b45156de333e5f077dedc307b969c0f2a9be0e9b2143d8.wav"
+      ],
+      "source": "30987b588a30562d1c159f98944308b0e1d5331f311b6102aad2c51ab0fe96e1.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "e9cf3e2ca712ead080b876d80b4b356907aa9bfaa9f1d91c4606a72c53d07de3.wav",
+      "tracks": [
+        "e9cf3e2ca712ead080b876d80b4b356907aa9bfaa9f1d91c4606a72c53d07de3.wav",
+        "bdf39e7bd727480af9134cb98b37351c707ecd14930a8f6c4876ebe3a9fa2430.wav",
+        "30dc0435652cf86658554e4c655337915262f245e8154f9212e587dce01656f4.wav"
+      ],
+      "source": "30987b588a30562d1c159f98944308b0e1d5331f311b6102aad2c51ab0fe96e1.wav"
+    },
+    {
+      "task": "axes_600",
+      "file": "796df9de45a7e1be0d4a52009781abe44f91f36d9c63687cb9a2bcd86ceb93cd.wav",
+      "tracks": [
+        "796df9de45a7e1be0d4a52009781abe44f91f36d9c63687cb9a2bcd86ceb93cd.wav",
+        "8e3847f79d07a02d49cf13d0c379297ceeac88de31172e9d6ae881f76973fb0b.wav",
+        "49d758cbbafcca0efe897b40bbacb0aa37fc99e363421718e56664527b352398.wav"
+      ],
+      "source": "27c35f3c2fa0efdaf93492997732ba6f6f3f67f8789e027ec90a9d0022cb7532.wav"
+    },
+    {
+      "task": "axes_1200",
+      "file": "d6deac96ef4aa18a9ac89270cf44d0763568a074a2a7c3eb684469429f4b5628.wav",
+      "tracks": [
+        "d6deac96ef4aa18a9ac89270cf44d0763568a074a2a7c3eb684469429f4b5628.wav",
+        "599791ce74537cf43ea085725c35c486aedf2c6ebcf2cd682ce8f2b743b634a9.wav",
+        "d96a1a1a0dc4295df33ea870063c7a1d5306f3baee55b1f7e158b99b849d5dc2.wav"
+      ],
+      "source": "27c35f3c2fa0efdaf93492997732ba6f6f3f67f8789e027ec90a9d0022cb7532.wav"
+    }
+  ]
+}

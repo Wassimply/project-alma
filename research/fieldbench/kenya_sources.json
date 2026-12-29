@@ -1,0 +1,117 @@
+[
+  {
+    "file": "rural_focus_marsabit_cleaned.csv",
+    "url": "https://ihp-wins.unesco.org/dataset/604aca33-10ba-40b9-8949-ffabdf1ed4c8/resource/a5547346-930c-4eb8-b7d6-e506f3c8e4a7/download/rural_focus_marsabit_cleaned.csv",
+    "sha256": "a1c9b8b7fc92af979d32dd8950a24f4d61b445ed9b37639176a1e0554f461122"
+  },
+  {
+    "file": "rural_focus_turkana_cleaned.csv",
+    "url": "https://ihp-wins.unesco.org/dataset/604aca33-10ba-40b9-8949-ffabdf1ed4c8/resource/65b81f3e-4d63-48dc-be89-90e1448ae9a0/download/rural_focus_turkana_cleaned.csv",
+    "sha256": "a3b283d49b067c68660702a2c4d51a52db7051b48997603ba00994a1be77787e"
+  },
+  {
+    "file": "rural_focus_water_quality_lab_results.csv",
+    "url": "https://ihp-wins.unesco.org/dataset/604aca33-10ba-40b9-8949-ffabdf1ed4c8/resource/e04df6ac-065f-4780-86a9-ab9238660b11/download/rural_focus_water_quality_lab_results.csv",
+    "sha256": "4bd6927678f211a7e119efe98ae71128286a950eb8cebd8f1749d853e91bde54"
+  },
+  {
+    "file": "rural_focus_ves_points.csv",
+    "url": "https://ihp-wins.unesco.org/dataset/604aca33-10ba-40b9-8949-ffabdf1ed4c8/resource/6566c1e9-c11a-4ea2-8c5e-925af2f1fcda/download/rural_focus_ves_points.csv",
+    "sha256": "6cacf757360b2ed84f4b1c876d81f7ce4448e11a5002c155060a67414a992057"
+  },
+  {
+    "file": "N01E035.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N01/N01E035.hgt.gz",
+    "sha256": "f3925de5f1a40ec7dbb36bd4b7dbf4bdcef922aa4d47a5c25c8fe9eed66d2fcd"
+  },
+  {
+    "file": "N01E036.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N01/N01E036.hgt.gz",
+    "sha256": "2ba84747c35e203b31c3cfb2ecb0e241449d82f2488de7e6f201957c8d96de1c"
+  },
+  {
+    "file": "N01E037.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N01/N01E037.hgt.gz",
+    "sha256": "ca1b16e7a2a2a8102ed6cf8f0f8c065ccbcfd6882449c5da990ea1640d868d37"
+  },
+  {
+    "file": "N01E038.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N01/N01E038.hgt.gz",
+    "sha256": "cd64052ed89cfc79e250fe3b54e77a50d487d37db5dc87bc7e2c4435d3a68abb"
+  },
+  {
+    "file": "N02E034.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N02/N02E034.hgt.gz",
+    "sha256": "1f722dcf2db61184c36b907150e9bb227a9092b0ea4553e560d6ab6c1dced1f1"
+  },
+  {
+    "file": "N02E035.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N02/N02E035.hgt.gz",
+    "sha256": "a618e0d32e657fddad7d5054c3a8fdffa2c75259888db38ac97304018bdc0327"
+  },
+  {
+    "file": "N02E036.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N02/N02E036.hgt.gz",
+    "sha256": "7e595d3ba89ae8bf51736c249c8fd5e4c85cb4c9e7e6c74067bade5d20dedff7"
+  },
+  {
+    "file": "N02E037.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N02/N02E037.hgt.gz",
+    "sha256": "9a9dec4a1a5daf0663329204aea3f9ef00aeb55bd86d01306976027b36e1a697"
+  },
+  {
+    "file": "N02E038.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N02/N02E038.hgt.gz",
+    "sha256": "373d0a38b75f080051f7ce16d8d8cbdd1201e6c2f1a3c40110c3acb2a916ca27"
+  },
+  {
+    "file": "N03E034.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E034.hgt.gz",
+    "sha256": "b97f1be5da9deb4e845be96a69bab08e7276268ea2dfbf82a5b65cfed36cc706"
+  },
+  {
+    "file": "N03E035.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E035.hgt.gz",
+    "sha256": "af90ae5a6ebf0b39f79e857f0e5ae6ea38e09e67ebd6612bb0b80fe432df3c63"
+  },
+  {
+    "file": "N03E036.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E036.hgt.gz",
+    "sha256": "f6f3d1034832a439dffab9ac378dae562ab335339c061151afe9417e652dacec"
+  },
+  {
+    "file": "N03E037.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E037.hgt.gz",
+    "sha256": "2c74718b131cf7072bc2d8a9581ced05c6d36a881a736b6ec8e9745ebf04b252"
+  },
+  {
+    "file": "N03E038.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E038.hgt.gz",
+    "sha256": "9faabd0bd6a73f66824a1755d96e0c89ba7cd7cea55bd8d6dd0559fe45ae634c"
+  },
+  {
+    "file": "N03E039.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N03/N03E039.hgt.gz",
+    "sha256": "ba69866e06372e8f85e90ce6fc58230c58d51eaaae1d96d6b926479e701ff4b2"
+  },
+  {
+    "file": "N04E034.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N04/N04E034.hgt.gz",
+    "sha256": "85670a58fc42d828d566c98e2bb2c694635b0123f55274a42d17d87f745231a5"
+  },
+  {
+    "file": "N04E035.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N04/N04E035.hgt.gz",
+    "sha256": "aba5bf4e7fae66c1f9a5b578f06579a0dd26941d84e74a0324bb8d058630297d"
+  },
+  {
+    "file": "N04E038.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N04/N04E038.hgt.gz",
+    "sha256": "e9e6a401b254150ec53810c65ad995e601b7990ec5a5ea9470113484b6437964"
+  },
+  {
+    "file": "N05E035.hgt.gz",
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N05/N05E035.hgt.gz",
+    "sha256": "01b1b8f5ea402c2b2d43407121fdf179d06c0cf25b78340bc5c562d7340bffd8"
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "records": 124,
+  "observed": 124,
+  "eligible": 120,
+  "eligible_successes": 22,
+  "reference": "higher_elevation",
+  "methods": {
+    "terrain": {
+      "selected": 34,
+      "wins": 6,
+      "reference_wins": 10,
+      "gain_per_100": -11.764705882352942,
+      "groups": 10,
+      "different_groups": 5,
+      "equal_group_gain": -9.52380952380952,
+      "interval": [
+        -23.80952380952381,
+        3.3362068965516825
+      ],
+      "omit_one_range": [
+        -15.625,
+        -7.407407407407407
+      ],
+      "break_even_budget_ratio": 0.6,
+      "success_per_100": 17.647058823529413,
+      "false_selections": 28,
+      "missed": 16,
+      "auc": 0.31493506493506496,
+      "brier": 0.1936260813018422,
+      "mean_forecast": 0.25008246527777783,
+      "mae": 2257.719343451724,
+      "median_ae": 1282.844134889443
+    },
+    "higher_elevation": {
+      "selected": 34,
+      "wins": 10,
+      "reference_wins": 10,
+      "gain_per_100": 0.0,
+      "groups": 10,
+      "different_groups": 0,
+      "equal_group_gain": 0.0,
+      "interval": [
+        0.0,
+        0.0
+      ],
+      "omit_one_range": [
+        0.0,
+        0.0
+      ],
+      "break_even_budget_ratio": 1.0,
+      "success_per_100": 29.41176470588235,
+      "false_selections": 24,
+      "missed": 12,
+      "auc": 0.7569573283858998
+    },
+    "training_rate": {
+      "selected": 34,
+      "wins": 3,
+      "reference_wins": 10,
+      "gain_per_100": -20.58823529411765,
+      "groups": 10,
+      "different_groups": 6,
+      "equal_group_gain": -19.523809523809522,
+      "interval": [
+        -37.5,
+        -3.3333333333333335
+      ],
+      "omit_one_range": [
+        -25.0,
+        -15.625
+      ],
+      "break_even_budget_ratio": 0.3,
+      "success_per_100": 8.823529411764707,
+      "false_selections": 31,
+      "missed": 19,
+      "auc": 0.5,
+      "brier": 0.1610453648915188,
+      "mean_forecast": 0.0769230769230769,
+      "mae": 3052.85,
+      "median_ae": 2845.5
+    }
+  },
+  "audit": {
+    "training": 78,
+    "test": 124,
+    "predictions": "10462bcd63ed8f5cc15597990b6b9a592455aadfa66f4c838eef4f9238e4dd3d",
+    "outside_elevation": 111
+  }
+}

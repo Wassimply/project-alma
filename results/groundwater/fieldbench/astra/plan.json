@@ -1,0 +1,741 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "max_output_tokens": 4096,
+  "design": "dee6475537f056f6b7d936065faca2d755afe8dbc99cdf25ddfa0297f5548d81",
+  "index": "7da469826c1da4e129e0d41549f89abf827e5c138071019dc5e06325e74bc0f0",
+  "prompts": {
+    "vision": "You are assessing groundwater salinity from an airborne resistivity section in alluvial sediments. Each column is a nearby sounding. The centre column at the screen row is the target well interval. Higher resistivity can favour lower salinity, though clay or dry material may confound it. Use the section to estimate the probability in percent (integer 0 to 100) that sampled water TDS is at most 2000 mg/L. Give your best probability as score, without explanation.",
+    "audio": "This is three ground velocity channels at one station, each played 80 times faster. First vertical, then north, then east, each 7.5 seconds. Estimate the strongest sustained horizontal resonance relative to the vertical, ignoring momentary spikes. Divide the heard frequency by 80. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400). For example, 320 Hz at playback gives score 40.",
+    "pair": "These are two separate airborne electrical cross sections. Read the black-outlined screen cell in each. Record its resistivity in ohm metres for the upper (A) and lower (B) sites. Then choose which well is more likely to have LOWER dissolved solids in groundwater, using the target cell and its surroundings. Higher resistivity may suggest fresher water, though clay can also conduct. Answer even if uncertain.",
+    "curve": "A three-component station recorded ten minutes of ground velocity. The graph shows the median horizontal-to-vertical spectral ratio by frequency on a log frequency axis. Estimate the main physical resonance peak. Use the most prominent sustained horizontal amplification, discounting narrow spikes and edge effects. Output the physical peak between 1 and 40 Hz in tenths of a Hz as integer score (10 to 400)."
+  },
+  "tasks": [
+    {
+      "task": "audio",
+      "file": "64a7731b003a2332fe3bc2d08c0d73d5cacccdf121971883b2f5b66a9e2bca90.wav"
+    },
+    {
+      "task": "vision",
+      "file": "76e09bac188d6b054d7ba727dde2d61e17e3a5f763e07c32a321529f5f126e58.png"
+    },
+    {
+      "task": "vision",
+      "file": "260697e1952d8485e406e73a2daf656fd5ed82335328671dc8d4a17bb09b06e4.png"
+    },
+    {
+      "task": "audio",
+      "file": "aca83e7272609ae414db731d31329c2665aed7e9768645c8cf30b0fe3d5cf006.wav"
+    },
+    {
+      "task": "vision",
+      "file": "67865aaadcc48260148ce7bcaaf5b4a28216326f463a65217a306f34b1b1ab25.png"
+    },
+    {
+      "task": "audio",
+      "file": "0e709a70b4d75bb62f244f81900491d56cd2bd246fe9ff6c4a1331a0dc0ff983.wav"
+    },
+    {
+      "task": "vision",
+      "file": "efdce18ab7b31353ff47e13f61d8d014c4a5a5bb4b53e9133c5ca99bb1fdc790.png"
+    },
+    {
+      "task": "audio",
+      "file": "346b0f1689b9dac122e9de2d5615c76b1502e4ac57ef38213e38af56329cc293.wav"
+    },
+    {
+      "task": "audio",
+      "file": "19b3a4a436d97dc225c458ab25a8a1206c8cad145fe7573b89cacae7940508ec.wav"
+    },
+    {
+      "task": "vision",
+      "file": "2540f2266a8a324ba4fb5d303450e3c5227eed5335c36c0274a626939c2cdb37.png"
+    },
+    {
+      "task": "vision",
+      "file": "6951bfab45d056b42b40dfa94b0c530a3d2c33468a9678bcff994082ae455b95.png"
+    },
+    {
+      "task": "audio",
+      "file": "c91b9b1e9d83616a79cd6b2856bb539e3e9c26031367e37d9b99823fe2b12520.wav"
+    },
+    {
+      "task": "audio",
+      "file": "c102d3c2bdf8ea45d36b0d47a7734a90a3fd43437c39397116570fad0456c47f.wav"
+    },
+    {
+      "task": "vision",
+      "file": "b5d8e5150d8f33e364984c4476be83279d63ba94477bb74a84076ca093bddc97.png"
+    },
+    {
+      "task": "audio",
+      "file": "481bf14179c84ca6623deb53e944aafe22e759e8aa19527d045bfda0cc4d317b.wav"
+    },
+    {
+      "task": "vision",
+      "file": "578eb0978b0da26a14308c36348cce6b30a5a416541e32bf904fab9d244cf399.png"
+    },
+    {
+      "task": "audio",
+      "file": "70b45391497161124f56b728f815fe00d6ff892f05027072e9b2a0a8bbcb283a.wav"
+    },
+    {
+      "task": "audio",
+      "file": "a43751276e43626b7cb50d08cd31a686ac1ec1c3db81f8ebe5c61bc6faca30bc.wav"
+    },
+    {
+      "task": "audio",
+      "file": "e8fad65483de1a0272aafb921b3b6bd8c04067b48a3f28e6b01cc2acd021576d.wav"
+    },
+    {
+      "task": "audio",
+      "file": "7ca16f9d8434a0c5e5af36f826a9ce496b014dc53c66cc4120705dc729deb7e4.wav"
+    },
+    {
+      "task": "vision",
+      "file": "5ee4008720a64826cbaf28c9b0e21f98613d0bf80389cc293c41770995752a08.png"
+    },
+    {
+      "task": "audio",
+      "file": "0fa956aef5e507df078518de00d3ab45f786b8350be2702d17e34d8060636dda.wav"
+    },
+    {
+      "task": "vision",
+      "file": "6a9518ad7efcb5280f18788984205a81a8ec7a0a6a64ecc00ed9a03ffbf7f4fd.png"
+    },
+    {
+      "task": "vision",
+      "file": "31718eed9f8aaecf3dc18b5383b8215cae8372dbde6bb5ca06b6aa662b4b9663.png"
+    },
+    {
+      "task": "vision",
+      "file": "bac6bc7bb3998ed0f20232009758465f462585d0ccbb4d11d7068779e8379c1c.png"
+    },
+    {
+      "task": "vision",
+      "file": "4f81a53c0b2f61598e72caa2367783889ce9a6e8e8fb678f76b77863915e1b7a.png"
+    },
+    {
+      "task": "audio",
+      "file": "e232a3e9f1cf3047e45ced3a9931c11edcf3143d1c3d9abc948324a1666f7610.wav"
+    },
+    {
+      "task": "audio",
+      "file": "3e66e32b53be8b6ad600fd93b55c61838b969e2501a4046b4c88cfd55610097a.wav"
+    },
+    {
+      "task": "vision",
+      "file": "2f776f3cc23bd4c176368468a0f2314e68e30c999186de958b791e13d7f3eff0.png"
+    },
+    {
+      "task": "vision",
+      "file": "bd41ab14c18e4eaf3e08d4df25c55c0ce0a07cf13c1f3255bc047a859a0cd781.png"
+    },
+    {
+      "task": "audio",
+      "file": "47faddbc51ae5fdd01ced1b2268242c33c56c410076c45597a5d7874390061a1.wav"
+    },
+    {
+      "task": "audio",
+      "file": "d872bbee1705979e675a30b646f6144443ddfd4d99c11b963b52c356f6440e6d.wav"
+    },
+    {
+      "task": "audio",
+      "file": "6df6421c268028f2620946b5f0d7db6955e427e1337720d07a7d6741768eb443.wav"
+    },
+    {
+      "task": "vision",
+      "file": "5c4536743a376c2591b7a4324d60bc19830fb865d30630f1d73bba7b6485d68a.png"
+    },
+    {
+      "task": "vision",
+      "file": "f5de3275abee1884ba0fca33a087d7b2d116304243f7b0be9bec8d2dda9ecb87.png"
+    },
+    {
+      "task": "audio",
+      "file": "47dee3c2b9ba253b50b04df3894847220855b90f34d25a0eee1f8378b32af08c.wav"
+    },
+    {
+      "task": "audio",
+      "file": "499b42fa5216f03d1fdb8da97eae08083f8907c100585207e68b09de657251fc.wav"
+    },
+    {
+      "task": "audio",
+      "file": "787dade4e52be9b5301a9eeb3f8a31e8bc1a808fc961497b182d98c4c7df4745.wav"
+    },
+    {
+      "task": "audio",
+      "file": "54df00c08e85ec249f26d3ef18e7383de8dfab3cf4c1155e54f1a0a6faebae08.wav"
+    },
+    {
+      "task": "vision",
+      "file": "80f5e6b06deb3be4cddf724d5e45f714ed286191c14250195f78aa36319d57eb.png"
+    },
+    {
+      "task": "vision",
+      "file": "aadab5a3409f0eeec452a2a5e68e5aa5588ee021c521adb3f8b4c360f8dfd71e.png"
+    },
+    {
+      "task": "audio",
+      "file": "8037d2be3e886d11f1d6ce7e84c66a968fcbe032cfc51072b8253fd1c676819f.wav"
+    },
+    {
+      "task": "vision",
+      "file": "9813ea54596f41a378dd86d1ab17f74a673bd3dbe082f03ef4e046faaef1107c.png"
+    },
+    {
+      "task": "vision",
+      "file": "2338ef105d62761448be26f891b8a505dd46cb9b3f3892e3c82c30735a319dae.png"
+    },
+    {
+      "task": "audio",
+      "file": "4a9bb62ff485e509034b1240ec049ae79c7eaaa682aee5e420d6e733ea1e2fc1.wav"
+    },
+    {
+      "task": "audio",
+      "file": "30507c576c303ded191895849cf7200fdeb22af148019da48aa4e1139774286b.wav"
+    },
+    {
+      "task": "vision",
+      "file": "99a16a4f47bf706160038cdc9b07dd2ae2a773426515a8858832bd4c4b8e8df0.png"
+    },
+    {
+      "task": "vision",
+      "file": "ab6fa38f88d253d365cbc983eaf076c91d976ce494ce6b936724089916e40324.png"
+    },
+    {
+      "task": "audio",
+      "file": "5cc0fcee6a4180babf8f43bcdf9d98742575c0764ca384a43e5f8ad0ea3d8395.wav"
+    },
+    {
+      "task": "audio",
+      "file": "9a998e2d074f50f7b49dc66790e2caa91b1f0f69cf779de77e058a37d4cc8083.wav"
+    },
+    {
+      "task": "audio",
+      "file": "0743919d28ca16524fdb2e7d414487a9e1646e4d197251738f67ab7837f63754.wav"
+    },
+    {
+      "task": "audio",
+      "file": "1b26fd1dd9d56867b4b58474b83845c88f2a0e6a89b862c90f8a17ad90f02f1f.wav"
+    },
+    {
+      "task": "vision",
+      "file": "ed4498f7139c86cc8752e061a2719162ed44b7d543f0e667de15927bce151dab.png"
+    },
+    {
+      "task": "vision",
+      "file": "af3e10e3f16ddda44b59c0c0e32fa0f16f0be459652352d5258eb02b815e962f.png"
+    },
+    {
+      "task": "vision",
+      "file": "41428162cc5778c6440dad230d99f0c4b96c72045004a8b6266507b6e9c0cad0.png"
+    },
+    {
+      "task": "vision",
+      "file": "3293e82c7bbaa13741606243ff5b324e70116f7f164482efb75df2252171a8a6.png"
+    },
+    {
+      "task": "vision",
+      "file": "114be92c068048154ce6d096ef179069b046f88cd8efb38e1117e7f61b3c920a.png"
+    },
+    {
+      "task": "vision",
+      "file": "45dc2a2cbe6b7baf6ec25be8d3dc21d0bc5f71ff8b87a9e7fe51b2acf2e8d963.png"
+    },
+    {
+      "task": "vision",
+      "file": "f4a7be5c9b1a0d805963a123338cf8ab3125443f8f378dbbdac0cf6b9e650943.png"
+    },
+    {
+      "task": "vision",
+      "file": "e568b677e1913937d0fa6f338d0b308183fc0a4cae596e2de36e19c2bb33c6a8.png"
+    },
+    {
+      "task": "vision",
+      "file": "61e3adb63cc683eac9e15ef1a82201a9ef368c2f79e2b77b7ef4f8cf6eed925f.png"
+    },
+    {
+      "task": "audio",
+      "file": "27451ff64b4b3291657ec1d732c6aff28643092b0657904331522d28049a7fc6.wav"
+    },
+    {
+      "task": "vision",
+      "file": "b20a579098ccba5c06a75776f4e81c6db3e630ea3126bab85c697cb0f3c70dd7.png"
+    },
+    {
+      "task": "vision",
+      "file": "a198ced4d179fa5f1e106ca5ef1068af5915ca29a5f8f3755b0e52e08e709d76.png"
+    },
+    {
+      "task": "vision",
+      "file": "bac8a52660e98723e5c546b51e0f1669ac1393b9f7ff77d6fd8f68a318f02eb9.png"
+    },
+    {
+      "task": "vision",
+      "file": "c6eb1c971f979b6868065774b81e6323434caa0a4daffbd49187877a2ebddd88.png"
+    },
+    {
+      "task": "vision",
+      "file": "537369dee21a770ff412bf7dd9034ed231a8ee90bd264c4e78a5e39312c2e0d5.png"
+    },
+    {
+      "task": "vision",
+      "file": "c799bc126d6b9969d902b00c9549f999467281810947cfe3709808afd450d2cf.png"
+    },
+    {
+      "task": "vision",
+      "file": "a68ab5ca328e63cdb60cba23d4e99562aa8c9ce4e260bf3067cb3479879208ba.png"
+    },
+    {
+      "task": "audio",
+      "file": "9b230db839949ed7523f5812daa7f478e4822ec434c523a4c94fb1f425e08d60.wav"
+    },
+    {
+      "task": "audio",
+      "file": "2982484958c70570f8c87a3b05f84bbf292bc352d7af7db867e28003de3274dd.wav"
+    },
+    {
+      "task": "vision",
+      "file": "567f7b0e6116f101c7eee23f3e6cd49c17dbcecbc710d893a609d2f5036259de.png"
+    },
+    {
+      "task": "vision",
+      "file": "b1039fa94826252720abe9e26a23b0dd52d547acd742d1071638ae8c88000bb6.png"
+    },
+    {
+      "task": "vision",
+      "file": "1bcdbe60f8338d018216afa6c7cd4752215fbf258d7f480b81df451c9e8d6384.png"
+    },
+    {
+      "task": "vision",
+      "file": "c65f2ae1a02869a489d24346d109957d1d621aca1542f6b5a76007ef316a6151.png"
+    },
+    {
+      "task": "vision",
+      "file": "5a5b2908acfc9895fdc775aca80fad2a1e6a8ca9472399339d0af1d3754d4d9f.png"
+    },
+    {
+      "task": "vision",
+      "file": "2707c494cb17d4555b469a56aeebf7feb625712c9c97b808bd7fe616c1c0f3e2.png"
+    },
+    {
+      "task": "audio",
+      "file": "dd4c642f01cf7bc3969c398d4b0e44885b49dc0b3403b06ce97f348030df6f58.wav"
+    },
+    {
+      "task": "audio",
+      "file": "a133aab7812ff001affe9c60c721c701ed14d29794d2103c037380d8e961b822.wav"
+    },
+    {
+      "task": "audio",
+      "file": "b6b7a019b473395953b36b76475669641e5235ae6e0b30f78e415f1b4b1e3714.wav"
+    },
+    {
+      "task": "audio",
+      "file": "37ad62dab6f895d18764f3642d32b8085204ef8265787b768e6f8d3eab9170e8.wav"
+    },
+    {
+      "task": "vision",
+      "file": "eebcfebc52cf2c4a30593b4836587b987cadb70214c449574d57d6a2b8eb58d5.png"
+    },
+    {
+      "task": "vision",
+      "file": "005f0767e7b52ba023b6a19c260e3f664a0ae0492951aca8d28abaca9b175476.png"
+    },
+    {
+      "task": "audio",
+      "file": "30987b588a30562d1c159f98944308b0e1d5331f311b6102aad2c51ab0fe96e1.wav"
+    },
+    {
+      "task": "audio",
+      "file": "27c35f3c2fa0efdaf93492997732ba6f6f3f67f8789e027ec90a9d0022cb7532.wav"
+    },
+    {
+      "task": "vision",
+      "file": "e92b86a8b4e843fbf0db822a0c25a0a645d87e60d474f9f838bd176858fe3466.png"
+    },
+    {
+      "task": "pair",
+      "file": "18d0af119c488cc3ef8eeb1e39fa612055df12f25ec9750b029f0da92f7665d5.png"
+    },
+    {
+      "task": "pair",
+      "file": "5687d38d7e8e3c6c657cf8a3af8884bde7dfc0542d4e13ca350e7019fb9f4be6.png"
+    },
+    {
+      "task": "pair",
+      "file": "394db1ea4a0952a77559271ad9ac5b90675dd04799d63e285f8745c04b134349.png"
+    },
+    {
+      "task": "pair",
+      "file": "db7cfc923cc03f644409f1486e724c044c6c578f9214fe22f00731f699bbf2c8.png"
+    },
+    {
+      "task": "pair",
+      "file": "849da3077351b4bcd43c995b6bdb529af1fb9babf765e5de4561f0dd049a4f9c.png"
+    },
+    {
+      "task": "pair",
+      "file": "a4a05d1ced09b97df493eea20950734cc67d1a7f03f596ca0854fc6506649583.png"
+    },
+    {
+      "task": "pair",
+      "file": "454158f14ea6b1db0a5ad0eb4272e207285cc7c793bec335d886daefd319b0d9.png"
+    },
+    {
+      "task": "pair",
+      "file": "628b7055c1aee9066956d1f82bb88e90e400c71a7bdbbd62abdaa0e056085a0f.png"
+    },
+    {
+      "task": "pair",
+      "file": "bfadd9cb279e3b658c78db26cab0124ad8150ae3a4a2ceee2b78140ba1bf0860.png"
+    },
+    {
+      "task": "pair",
+      "file": "209fd684198e1fc95504db245d79008b6c28820104457ca522ea17943b6dd477.png"
+    },
+    {
+      "task": "pair",
+      "file": "1fc4c11f02ae4dbfc08f54bba25c42ff4991a3e6b334fcbe20307f3f54f220b7.png"
+    },
+    {
+      "task": "pair",
+      "file": "490f65a35f5dbe862b92927e68085b27d7ca88dc5dcdd7923730d5acb35ffa51.png"
+    },
+    {
+      "task": "pair",
+      "file": "dd326c36427e71d35baed749f71a5c765ece44686e553cf4467c8d01e56a2a72.png"
+    },
+    {
+      "task": "pair",
+      "file": "42b1eef0f72fc245d99b70b6a6d01afd17e2ea9c89840ed5b022eb9bcef1210c.png"
+    },
+    {
+      "task": "pair",
+      "file": "c24cff98c21a5043830e845f539f1a1e84c2734873567b7290cd5dfae5e53d39.png"
+    },
+    {
+      "task": "pair",
+      "file": "481d5d9533547161686289f6d7339dd704f23a9a68a7030333785eef433e1f29.png"
+    },
+    {
+      "task": "pair",
+      "file": "ebbc55eed77193623926504e99bd8aa4e1844eb83b56a1308a5c32db0ea1ae8c.png"
+    },
+    {
+      "task": "pair",
+      "file": "eb64e4853c801e3e4b9d62731477499a628b8f7ab00896715a77dc2ddf816ccd.png"
+    },
+    {
+      "task": "pair",
+      "file": "ba0df6d121ec11a849ed1d1053c4254cdd2617513039d3439f26e1bcccfbfe88.png"
+    },
+    {
+      "task": "pair",
+      "file": "7aaf5455c36aeef864a785164c57d2028b9dcbb60cf0b52c189113c3bca8999f.png"
+    },
+    {
+      "task": "pair",
+      "file": "0a3dd6716405e5be5b122b9361c72aa782b165a125cbca058e5325667235b901.png"
+    },
+    {
+      "task": "pair",
+      "file": "8390fb69a05da50b6c7571f75978385a036c209d27e4321e98c8d777fcbf8fea.png"
+    },
+    {
+      "task": "pair",
+      "file": "b52b7e3ff1ccca85187f6c48b0a81aa861171eb71456a17e429876ff9571e6ab.png"
+    },
+    {
+      "task": "pair",
+      "file": "e8f35598496dde81628376686547b00ffc5eaddb34cfa0a4ae85ce1749003d16.png"
+    },
+    {
+      "task": "pair",
+      "file": "30e825b69dd5b6baef842b328c441dfabcbdc5bae9494b4a8e03788fec883b27.png"
+    },
+    {
+      "task": "pair",
+      "file": "01856a3f1a48d3d5b7e037c34d0242a4b96128a942c75ed9d5d159d13c23948a.png"
+    },
+    {
+      "task": "pair",
+      "file": "5e88df346c86ba5c7c41a0e256ac9025e8c38f789983b0abea3e9375a31be0c3.png"
+    },
+    {
+      "task": "pair",
+      "file": "0240c38e4e8ac9177bbe1d7f95f9228117da357f7824f49ace18d6d1efc0b8c1.png"
+    },
+    {
+      "task": "pair",
+      "file": "bc455f6e4095bf6dff01aa79ff397ace0093e1753b37ec9f0aa65dbeb244aaab.png"
+    },
+    {
+      "task": "pair",
+      "file": "128ccc1f0789b4bacd82a27c97a42a2e986b5b3c941de84c68cd72f27f4b4c9d.png"
+    },
+    {
+      "task": "pair",
+      "file": "4914b76abfd8cd670a57540927f42e89540f0b6787e4c2aad3c1cd9495333665.png"
+    },
+    {
+      "task": "pair",
+      "file": "1c140e94488ef325d3f2b59d2a56ba59f0b9a68fcc6dbfe25510072b8bbcb306.png"
+    },
+    {
+      "task": "pair",
+      "file": "25a2afa4d632b9ec033853006bf3d68bb5298c8baf0400f782985b25f2a21e16.png"
+    },
+    {
+      "task": "pair",
+      "file": "fd195dfeb628f39d0ffdaba9d53db125c05422f2ab5438e5ff8fa44fa3b5f650.png"
+    },
+    {
+      "task": "pair",
+      "file": "8cceb23aa2b0af3b9186f04f0b05b33bebadf131b861c2a7526bc7dc60ac13a3.png"
+    },
+    {
+      "task": "pair",
+      "file": "deb26b2aa60ec701ac76a9898ac90bd47b05fe401d7f0a34154be5f9583a928f.png"
+    },
+    {
+      "task": "pair",
+      "file": "4cdc1fffbb537fdd2946c6188f4bf7960bc0a7f81f93d5c8c2f474ed8991f4d2.png"
+    },
+    {
+      "task": "pair",
+      "file": "b94de128b249d9f92c328eeaa87f8251072049cb2a7b392ee2e790e08e2b4417.png"
+    },
+    {
+      "task": "pair",
+      "file": "c601ba3eb94b457aa203d379d575dfaff74cbe1c993ec5849d637b912885f91f.png"
+    },
+    {
+      "task": "pair",
+      "file": "f1dce836d7fda183691729bb3dd80bada77153ab0ded8426f3d17e580ae2fa0f.png"
+    },
+    {
+      "task": "pair",
+      "file": "e2771aae1619a8cf5dab46bd641bd78c0773a7bf26afcff76b738b753c61dc16.png"
+    },
+    {
+      "task": "pair",
+      "file": "29fbeb73f47dd9bacc923a6aeb8685b22b27d611c26ccc01d61acf55a64defcd.png"
+    },
+    {
+      "task": "pair",
+      "file": "63fa4e7cf478a8e807f863075edbd059d52a400e8908dcd10c2c097943aaa88e.png"
+    },
+    {
+      "task": "pair",
+      "file": "2921ef907b989e351f474ca8cab06b1ec8f848f0ebcef9380c226c890b4e24ce.png"
+    },
+    {
+      "task": "pair",
+      "file": "de0eb13f9398846c93abdde34e0452a8cac823d00f58334bc97dfc278683576b.png"
+    },
+    {
+      "task": "pair",
+      "file": "59562f53ed96c8e6bc6c3ee2ffef5f87d07d022dca91b0ae5dc3b36b6a425f1c.png"
+    },
+    {
+      "task": "pair",
+      "file": "ce3b5513e7acf9ee73592a8db079aeb9b9aed8432e2b145dde3afc59cf0b93af.png"
+    },
+    {
+      "task": "pair",
+      "file": "6322d65ea7ac84dc36fc19771fa80868ce5fa254630a0954b3e4502c1149d8a5.png"
+    },
+    {
+      "task": "curve",
+      "file": "3e74c5e9f9fdfdb5f60349d34ce687b840e4d6f11401955b8d3ab4bdbbeaef00.png",
+      "source": "64a7731b003a2332fe3bc2d08c0d73d5cacccdf121971883b2f5b66a9e2bca90.wav"
+    },
+    {
+      "task": "curve",
+      "file": "c4c00fe250316d51cf737bb1b00968b142818007263af41c73446832530ab8d4.png",
+      "source": "aca83e7272609ae414db731d31329c2665aed7e9768645c8cf30b0fe3d5cf006.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f04b16c064ac6fd4507669298b3d10d93d2df1493d700f03cc95e6a1f3458ef5.png",
+      "source": "0e709a70b4d75bb62f244f81900491d56cd2bd246fe9ff6c4a1331a0dc0ff983.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f5db8675e8d5faeb4f996be4e369b7c975a8028d4c0f924295d80ac7835c710d.png",
+      "source": "346b0f1689b9dac122e9de2d5615c76b1502e4ac57ef38213e38af56329cc293.wav"
+    },
+    {
+      "task": "curve",
+      "file": "da8a9a8ccce4085442a940ec2d3f2d8974ddc86d0225dbe547a5025cba45d0ed.png",
+      "source": "19b3a4a436d97dc225c458ab25a8a1206c8cad145fe7573b89cacae7940508ec.wav"
+    },
+    {
+      "task": "curve",
+      "file": "24caedf36cb3c294fd41812f2dd71bb212b878dfdbb1b492a83b40aa91046f1b.png",
+      "source": "c91b9b1e9d83616a79cd6b2856bb539e3e9c26031367e37d9b99823fe2b12520.wav"
+    },
+    {
+      "task": "curve",
+      "file": "af86a6901b55e6e3886a39c08ece288707c18189c4e78d9819956921384297c6.png",
+      "source": "c102d3c2bdf8ea45d36b0d47a7734a90a3fd43437c39397116570fad0456c47f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "bfca5b4c8eafb62b4f58dc3f736155fb1becb65961178abc1f991f1de2d79fec.png",
+      "source": "481bf14179c84ca6623deb53e944aafe22e759e8aa19527d045bfda0cc4d317b.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ad14365ff8468f6d304f93366108a0856c6509ee90418aefd0ee8632add9073a.png",
+      "source": "70b45391497161124f56b728f815fe00d6ff892f05027072e9b2a0a8bbcb283a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "3fb89533f5f294d809e282acd78c9ca1ef2a9ddd705db3c0c5197d5fe3e24ef6.png",
+      "source": "a43751276e43626b7cb50d08cd31a686ac1ec1c3db81f8ebe5c61bc6faca30bc.wav"
+    },
+    {
+      "task": "curve",
+      "file": "d644e350ded304c7d967f9e646981f655eb707ee391c7574db3649821c514bc9.png",
+      "source": "e8fad65483de1a0272aafb921b3b6bd8c04067b48a3f28e6b01cc2acd021576d.wav"
+    },
+    {
+      "task": "curve",
+      "file": "489d70458bf401f56f74ef4dd8745a0df90b4be8f2f8f9b72501617c8ea7f453.png",
+      "source": "7ca16f9d8434a0c5e5af36f826a9ce496b014dc53c66cc4120705dc729deb7e4.wav"
+    },
+    {
+      "task": "curve",
+      "file": "26547f34d3e0b76e7e2542b09af05752c45f5ad33195f3ba51c78451f8476092.png",
+      "source": "0fa956aef5e507df078518de00d3ab45f786b8350be2702d17e34d8060636dda.wav"
+    },
+    {
+      "task": "curve",
+      "file": "550398acf5b1e5aba1f42b4986f6318beb75d9e26484f8c81ac673542a6dda8e.png",
+      "source": "e232a3e9f1cf3047e45ced3a9931c11edcf3143d1c3d9abc948324a1666f7610.wav"
+    },
+    {
+      "task": "curve",
+      "file": "31d2e2824cfe82af04fbd88fce44be9983f8e37c5a1df4f4e4809007bf82b499.png",
+      "source": "3e66e32b53be8b6ad600fd93b55c61838b969e2501a4046b4c88cfd55610097a.wav"
+    },
+    {
+      "task": "curve",
+      "file": "da3879b71d66221254c35d4a8eb1e3b95fd9a36f3dc4a0e56ed929616a35016d.png",
+      "source": "47faddbc51ae5fdd01ced1b2268242c33c56c410076c45597a5d7874390061a1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "7cd0a8eb573df5412573efcef117bc148c3dfd445dcf25cd27a5369ede519070.png",
+      "source": "d872bbee1705979e675a30b646f6144443ddfd4d99c11b963b52c356f6440e6d.wav"
+    },
+    {
+      "task": "curve",
+      "file": "575c073f5238e2f86a4bf86e26d3019f742276015897f5b89c35fdf34cdb5d08.png",
+      "source": "6df6421c268028f2620946b5f0d7db6955e427e1337720d07a7d6741768eb443.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ce547d6506af2d2ce1f0a9b53e23f77e246a7e9efbdb9f1879b4cc77076fafc9.png",
+      "source": "47dee3c2b9ba253b50b04df3894847220855b90f34d25a0eee1f8378b32af08c.wav"
+    },
+    {
+      "task": "curve",
+      "file": "2add61648842513d1615dbb66f43c5dea00d98d6009ada77ba0be091c97b8c3b.png",
+      "source": "499b42fa5216f03d1fdb8da97eae08083f8907c100585207e68b09de657251fc.wav"
+    },
+    {
+      "task": "curve",
+      "file": "33f86b9d5ecf161cd2ed81f85c3b474a70d088760748b653cd3d8632ddffe8c5.png",
+      "source": "787dade4e52be9b5301a9eeb3f8a31e8bc1a808fc961497b182d98c4c7df4745.wav"
+    },
+    {
+      "task": "curve",
+      "file": "730f01faf33cf2087042b76bdaf50949f3728e81f03d4c6cbffb226eff353948.png",
+      "source": "54df00c08e85ec249f26d3ef18e7383de8dfab3cf4c1155e54f1a0a6faebae08.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f20d5d69a03a72564d520d76435230333622cb129ae9d7da2c56e9048c213cc7.png",
+      "source": "8037d2be3e886d11f1d6ce7e84c66a968fcbe032cfc51072b8253fd1c676819f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "e5a2be253a404e222db71ad178ba42d0b943f6f38b3fd7725226ba8f1585993c.png",
+      "source": "4a9bb62ff485e509034b1240ec049ae79c7eaaa682aee5e420d6e733ea1e2fc1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "287b8753e1f1d3ec0c87afafd4701bb4399bb1ef36061e84f00956a9f34daf5e.png",
+      "source": "30507c576c303ded191895849cf7200fdeb22af148019da48aa4e1139774286b.wav"
+    },
+    {
+      "task": "curve",
+      "file": "4a9507ca3106ddada9836a67970923b5cc9afd031a9e12ba7aafe39ecaa31cd6.png",
+      "source": "5cc0fcee6a4180babf8f43bcdf9d98742575c0764ca384a43e5f8ad0ea3d8395.wav"
+    },
+    {
+      "task": "curve",
+      "file": "fb437fa41bf2777d60899fcc526fea0583479154858a678bff8e065b9f7062f5.png",
+      "source": "9a998e2d074f50f7b49dc66790e2caa91b1f0f69cf779de77e058a37d4cc8083.wav"
+    },
+    {
+      "task": "curve",
+      "file": "ee58b640310ba71114fb200c48d951f301852af7e1f28ebfe3acc9dd86c86b2f.png",
+      "source": "0743919d28ca16524fdb2e7d414487a9e1646e4d197251738f67ab7837f63754.wav"
+    },
+    {
+      "task": "curve",
+      "file": "aeee88018bce0237b5130892aeefedf0d41f444ecf3132fd89e36be745e75bee.png",
+      "source": "1b26fd1dd9d56867b4b58474b83845c88f2a0e6a89b862c90f8a17ad90f02f1f.wav"
+    },
+    {
+      "task": "curve",
+      "file": "84f57238e53c6de6d6996afb3dc371fc581d5ed7bd868300eed3fd2c5b82949e.png",
+      "source": "27451ff64b4b3291657ec1d732c6aff28643092b0657904331522d28049a7fc6.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0de12327c77cceac157a96da01ea63d33bc882437b4fb90ec8e152671f511b67.png",
+      "source": "9b230db839949ed7523f5812daa7f478e4822ec434c523a4c94fb1f425e08d60.wav"
+    },
+    {
+      "task": "curve",
+      "file": "0d0a96b938149f9179f2d919a2586a88b10f155bc8e671eb1688739d0ea4947d.png",
+      "source": "2982484958c70570f8c87a3b05f84bbf292bc352d7af7db867e28003de3274dd.wav"
+    },
+    {
+      "task": "curve",
+      "file": "8dcd3d21774cfb50fff30a923d3a1d5abb17b632730b828c3b3e78bf160d324c.png",
+      "source": "dd4c642f01cf7bc3969c398d4b0e44885b49dc0b3403b06ce97f348030df6f58.wav"
+    },
+    {
+      "task": "curve",
+      "file": "a3e01c21abff8663b17d398daeedac2d4059e10184ee99d3ec073c9fd6e9c586.png",
+      "source": "a133aab7812ff001affe9c60c721c701ed14d29794d2103c037380d8e961b822.wav"
+    },
+    {
+      "task": "curve",
+      "file": "f8586bb0e0e057092d6593a4823aa8a46ed100ce80fc37c48cf3f457c238382d.png",
+      "source": "b6b7a019b473395953b36b76475669641e5235ae6e0b30f78e415f1b4b1e3714.wav"
+    },
+    {
+      "task": "curve",
+      "file": "b2a1c6703d418e635b18e5086665086363f295d1d0873c8b067b8b82dc35ff6d.png",
+      "source": "37ad62dab6f895d18764f3642d32b8085204ef8265787b768e6f8d3eab9170e8.wav"
+    },
+    {
+      "task": "curve",
+      "file": "df736b16c7088fd99022b5a4b8be535ffc1f86d30078555ee77f47c6cab898d6.png",
+      "source": "30987b588a30562d1c159f98944308b0e1d5331f311b6102aad2c51ab0fe96e1.wav"
+    },
+    {
+      "task": "curve",
+      "file": "da9a1a953fe33003c44f09349058583902899dcb3796cc8fc7ddef7343821b25.png",
+      "source": "27c35f3c2fa0efdaf93492997732ba6f6f3f67f8789e027ec90a9d0022cb7532.wav"
+    }
+  ]
+}
