@@ -1,0 +1,336 @@
+{
+  "protocol": "f7bc20240704894f5b0e7d006804bd209640a0b73a36decfe2316a63ee72589e",
+  "inventory": {
+    "rows": 1414,
+    "eligible": 465,
+    "positive_depth_by_county": {
+      "marsabit": 0,
+      "turkana": 490
+    },
+    "positive": 260,
+    "dry_status": 40,
+    "explicit_dry": 4,
+    "unknown": 165,
+    "missing_geology": 15,
+    "nearest_active_fault_km_median": 33.380337325655375
+  },
+  "spatial": {
+    "minimum_m": 2050.2007601967107,
+    "fold_sizes_train_test_negatives": [
+      [
+        249,
+        79,
+        34
+      ],
+      [
+        251,
+        77,
+        37
+      ],
+      [
+        240,
+        78,
+        30
+      ],
+      [
+        251,
+        77,
+        34
+      ],
+      [
+        244,
+        77,
+        35
+      ],
+      [
+        262,
+        77,
+        30
+      ]
+    ],
+    "cells": 22,
+    "resolved_in_pool": 285,
+    "positives_in_pool": 246,
+    "slots": 81,
+    "hits": {
+      "position": 69,
+      "terrain": 72,
+      "expanded": 68,
+      "omit_drainage": 69,
+      "omit_rain": 68,
+      "omit_geology": 67,
+      "omit_fault": 66,
+      "low": 69
+    },
+    "all_resolved_brier": {
+      "position": 0.12060871988446446,
+      "terrain": 0.1267530893501816,
+      "expanded": 0.13996710062985698,
+      "omit_drainage": 0.1427593526907257,
+      "omit_rain": 0.13232147592788196,
+      "omit_geology": 0.1367145092832899,
+      "omit_fault": 0.13845313883402027
+    },
+    "delta_per_100": -4.938271604938271,
+    "interval_per_100": [
+      -12.5,
+      0.0
+    ],
+    "additional_hits_per_candidate": -0.014035087719298246,
+    "changed_slots": 38,
+    "all_candidates": {
+      "n": 455,
+      "slots": 123,
+      "unknown_picks": {
+        "terrain": 50,
+        "expanded": 41
+      },
+      "extra_hits_bounds": [
+        -25,
+        22
+      ]
+    }
+  },
+  "cross_county": {
+    "status": "unavailable",
+    "reason": "No positive recorded depth in Marsabit."
+  },
+  "explicit_only": {
+    "minimum_m": 2050.2007601967107,
+    "fold_sizes_train_test_negatives": [
+      [
+        219,
+        79,
+        4
+      ],
+      [
+        218,
+        77,
+        4
+      ],
+      [
+        214,
+        78,
+        4
+      ],
+      [
+        220,
+        77,
+        3
+      ],
+      [
+        213,
+        77,
+        4
+      ],
+      [
+        233,
+        77,
+        1
+      ]
+    ],
+    "cells": 21,
+    "resolved_in_pool": 248,
+    "positives_in_pool": 244,
+    "slots": 67,
+    "hits": {
+      "position": 66,
+      "terrain": 67,
+      "expanded": 67,
+      "omit_drainage": 67,
+      "omit_rain": 67,
+      "omit_geology": 67,
+      "omit_fault": 67,
+      "low": 66
+    },
+    "all_resolved_brier": {
+      "position": 0.015518633265398464,
+      "terrain": 0.015536145594911916,
+      "expanded": 0.016413701118443556,
+      "omit_drainage": 0.016519263194187776,
+      "omit_rain": 0.016156284319431297,
+      "omit_geology": 0.016133937050776228,
+      "omit_fault": 0.016596179206861135
+    },
+    "delta_per_100": 0.0,
+    "interval_per_100": [
+      0.0,
+      0.0
+    ],
+    "additional_hits_per_candidate": 0.0,
+    "changed_slots": 33,
+    "all_candidates": {
+      "n": 455,
+      "slots": 123,
+      "unknown_picks": {
+        "terrain": 50,
+        "expanded": 51
+      },
+      "extra_hits_bounds": [
+        -25,
+        24
+      ]
+    }
+  },
+  "exploratory_no_depth": {
+    "inventory": {
+      "rows": 1414,
+      "eligible": 1381,
+      "positive_depth_by_county": {
+        "marsabit": 0,
+        "turkana": 490
+      },
+      "positive": 506,
+      "dry_status": 117,
+      "explicit_dry": 4,
+      "unknown": 758,
+      "missing_geology": 35,
+      "nearest_active_fault_km_median": 44.49214646645217
+    },
+    "minimum_m": 4271.652784036746,
+    "fold_sizes_train_test_negatives": [
+      [
+        152,
+        1031,
+        77
+      ],
+      [
+        471,
+        350,
+        40
+      ]
+    ],
+    "cells": 36,
+    "resolved_in_pool": 596,
+    "positives_in_pool": 485,
+    "slots": 160,
+    "hits": {
+      "position": 124,
+      "terrain": 138,
+      "expanded": 133,
+      "omit_drainage": 135,
+      "omit_rain": 137,
+      "omit_geology": 132,
+      "omit_fault": 135,
+      "low": 126
+    },
+    "all_resolved_brier": {
+      "position": 0.29300090501998194,
+      "terrain": 0.28694517818251936,
+      "expanded": 0.2456790555854158,
+      "omit_drainage": 0.28980182239739977,
+      "omit_rain": 0.23625200618851863,
+      "omit_geology": 0.2620969240240645,
+      "omit_fault": 0.24552290121613807
+    },
+    "delta_per_100": -3.125,
+    "interval_per_100": [
+      -8.484848484848484,
+      1.4599430300872338
+    ],
+    "additional_hits_per_candidate": -0.008389261744966443,
+    "changed_slots": 88,
+    "all_candidates": {
+      "n": 1365,
+      "slots": 360,
+      "unknown_picks": {
+        "terrain": 213,
+        "expanded": 221
+      },
+      "extra_hits_bounds": [
+        -111,
+        105
+      ]
+    },
+    "areas": {
+      "marsabit": {
+        "cells": 12,
+        "resolved_in_pool": 135,
+        "positives_in_pool": 63,
+        "slots": 38,
+        "hits": {
+          "position": 14,
+          "terrain": 21,
+          "expanded": 20,
+          "omit_drainage": 21,
+          "omit_rain": 21,
+          "omit_geology": 19,
+          "omit_fault": 22,
+          "low": 17
+        },
+        "all_resolved_brier": {
+          "position": 0.46006140776222126,
+          "terrain": 0.4147185954398727,
+          "expanded": 0.37920326356844436,
+          "omit_drainage": 0.40906764812191,
+          "omit_rain": 0.3891950527521535,
+          "omit_geology": 0.38987045382275987,
+          "omit_fault": 0.39535344213996204
+        },
+        "delta_per_100": -2.6315789473684212,
+        "interval_per_100": [
+          -18.91891891891892,
+          12.820512820512821
+        ],
+        "additional_hits_per_candidate": -0.007407407407407408,
+        "changed_slots": 24,
+        "all_candidates": {
+          "n": 337,
+          "slots": 93,
+          "unknown_picks": {
+            "terrain": 54,
+            "expanded": 59
+          },
+          "extra_hits_bounds": [
+            -30,
+            29
+          ]
+        }
+      },
+      "turkana": {
+        "cells": 24,
+        "resolved_in_pool": 461,
+        "positives_in_pool": 422,
+        "slots": 122,
+        "hits": {
+          "position": 110,
+          "terrain": 117,
+          "expanded": 113,
+          "omit_drainage": 114,
+          "omit_rain": 116,
+          "omit_geology": 113,
+          "omit_fault": 113,
+          "low": 109
+        },
+        "all_resolved_brier": {
+          "position": 0.2390875368314036,
+          "terrain": 0.24571044480010382,
+          "expanded": 0.20258844069492674,
+          "omit_drainage": 0.25131263872409715,
+          "omit_rain": 0.18689458988772775,
+          "omit_geology": 0.2208621543225747,
+          "omit_fault": 0.19716994533413965
+        },
+        "delta_per_100": -3.278688524590164,
+        "interval_per_100": [
+          -7.8016954787234045,
+          0.0
+        ],
+        "additional_hits_per_candidate": -0.008676789587852495,
+        "changed_slots": 64,
+        "all_candidates": {
+          "n": 1027,
+          "slots": 267,
+          "unknown_picks": {
+            "terrain": 159,
+            "expanded": 162
+          },
+          "extra_hits_bounds": [
+            -80,
+            75
+          ]
+        }
+      }
+    }
+  }
+}

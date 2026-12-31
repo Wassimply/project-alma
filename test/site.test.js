@@ -106,11 +106,12 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     assert.ok(starLink(groundCopy[i]).includes('class="textLink repo-star" href="https://github.com/Wassimply/project-alma"'));
     assert.ok(starLink(groundCopy[i]).includes(groundCopy[i].starLabel));
     assert.ok(script.includes("$('#header-star').innerHTML=starLink(g)"));
-    for(const href of ['#manifesto','#contribute','#research','#sense/kit','https://wassimply.github.io/project-alma/study-05.html'])assert.ok(pages.home.includes('href="'+href+'"'));
+    for(const href of ['#manifesto','#contribute','#research','#sense/kit','https://wassimply.github.io/project-alma/study-10.html'])assert.ok(pages.home.includes('href="'+href+'"'));
     assert.ok(pages.home.includes(groundCopy[i].sceneNote));
-    assert.ok(pages.home.includes('href="https://wassimply.github.io/project-alma/study-08.html"'));
+    assert.ok(pages.home.includes('href="https://wassimply.github.io/project-alma/study-10.pdf"'));
     assert.equal((pages.home.match(/data-phase=/g)??[]).length,4);
-    for(const value of [34.4,20.8])assert.ok(pages.home.includes(x.dec(value,1)+'%'));
+    const scores=JSON.parse(read('results/groundwater/study10/ghana.json')).transfer.macro;
+    for(const value of [scores.map,scores.profile,scores.resistivity])assert.ok(pages.home.includes(x.dec(value*100,1)+'%'));
     assert.ok(pages.home.includes('Groundwater Prospectivity Mapping with SI and Earth Observation'));
     assert.ok(pages.open.includes(groundCopy[i].paperTitle));
     assert.ok(pages.open.includes('cite-prospectivity'));
@@ -126,7 +127,7 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
     {
       const html=pages.research;
       for (const value of [x.dec(34.4,1)+'%', x.dec(20.8,1)+'%', x.dec(56.8,1)+'%', '75%', x.dec(65.2,1)+'%']) assert.ok(html.includes(value));
-      for (const id of ['study-01','study-02','study-03','study-04','study-05','study-06','study-08','tunisia-field']){
+      for (const id of ['study-01','study-02','study-03','study-04','study-05','study-06','study-08','study-09','study-10','tunisia-field']){
         for (const ext of ['html','pdf']) {
           assert.ok(html.includes('/'+id+'.'+ext));
           assert.ok(read('docs/'+id+'.'+ext).subarray(0,24).toString().startsWith(ext==='pdf'?'%PDF':'<!doctype html>'));
@@ -203,7 +204,7 @@ test('published URLs expose canonical research content without JavaScript',()=>{
   assert.ok(Buffer.byteLength(html)<2_000_000,'Keep the homepage within Googlebot’s crawl limit');
   assert.ok(html.indexOf('<main')<html.indexOf('<script type="module">'));
   const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(urls).size,14);
+  assert.equal(new Set(urls).size,16);
   for(const url of urls){
     assert.ok(!url.includes('#'));
     const page=read(url.split('/').pop()||'index.html');

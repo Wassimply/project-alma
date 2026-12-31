@@ -1,0 +1,38 @@
+{
+  "gh.pdf": {
+    "url": "https://ir.knust.edu.gh/server/api/core/bitstreams/2cfbf71f-e0fe-43bb-8899-65123fc22b14/content",
+    "sha256": "38c2c157a8072d864a77b3e77d3f26ad7912df23e66ff5318160724c4a36f766"
+  },
+  "acc.zip": {
+    "url": "https://data.hydrosheds.org/file/hydrosheds-v1-acc/hyd_af_acc_15s.zip",
+    "sha256": "dece94bccc9c0acf8a551ae50b4fb0173df44b0578c7397b4716d1b0ece88375"
+  },
+  "hoa.zip": {
+    "url": "https://ihp-wins.unesco.org/dataset/b7fec45f-0053-4ea7-8108-7088ceca96ba/resource/21b9854c-d7e8-4f82-bf6a-9106eb4d63e7/download/hoa_geo_hgeo_harm.zip",
+    "sha256": "5b05e1628efb8c418ba4cfdd905138f1f095070992947b3ccbca7f6705611ce6"
+  },
+  "gem.geojson": {
+    "url": "https://raw.githubusercontent.com/GEMScienceTools/gem-global-active-faults/master/geojson/gem_active_faults.geojson",
+    "sha256": "603513086b4693de6008e3444959995c34683b30dac291856340522a76d8505e"
+  },
+  "batch.pdf": {
+    "url": "https://tenders.go.ke/storage/Documents/1794918447922-drilling-development-and-test-pumping-of-production-boreholes-batch-2-sites-in-turkana.pdf",
+    "sha256": "77e0713267183762c4e3895ee08b8938494721d46c5ce4cc362c9444587c63e0"
+  },
+  "N10W001.hgt.gz": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N10/N10W001.hgt.gz",
+    "sha256": "1060ad0eb16f017f0fb0a92af2c80fe4bd84d63a2ca8b4b865675636ac6dcdd9"
+  },
+  "N11W001.hgt.gz": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N11/N11W001.hgt.gz",
+    "sha256": "c2c0318de787daed0c733f5029b0faef81b5e3b638c49f02260e691cb46fe492"
+  },
+  "N10E000.hgt.gz": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N10/N10E000.hgt.gz",
+    "sha256": "4951bc0b40d9efef132fab6a7f2aac7cd3d5ba4b82cd21fbfff6978b1e825ddc"
+  },
+  "N11E000.hgt.gz": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N11/N11E000.hgt.gz",
+    "sha256": "f07fc67cb39a54034bdaa179b6df77903d57b8c21980d96b8c6ca6bd3c3f3c3c"
+  }
+}

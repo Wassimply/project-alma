@@ -1,0 +1,236 @@
+{
+  "protocol": "f7bc20240704894f5b0e7d006804bd209640a0b73a36decfe2316a63ee72589e",
+  "lodwar": {
+    "sites": 55,
+    "visits": 55,
+    "above": 6,
+    "previous": {
+      "mae": 209.34545454545454,
+      "above_correct": 6,
+      "below_or_equal_correct": 49,
+      "classification_agreement": 55
+    },
+    "others": {
+      "mae": 843.6,
+      "above_correct": 0,
+      "below_or_equal_correct": 49,
+      "classification_agreement": 49
+    },
+    "mean_saving": 634.2545454545455,
+    "site_interval": [
+      284.8318181818182,
+      1047.4413636363633
+    ],
+    "rank_same_site_by_round": [
+      0.8794602641983253
+    ]
+  },
+  "lodwar_depth_check": {
+    "sites": 51,
+    "visits": 51,
+    "above": 6,
+    "previous": {
+      "mae": 209.0392156862745,
+      "above_correct": 6,
+      "below_or_equal_correct": 45,
+      "classification_agreement": 51
+    },
+    "others": {
+      "mae": 887.6666666666666,
+      "above_correct": 0,
+      "below_or_equal_correct": 45,
+      "classification_agreement": 45
+    },
+    "mean_saving": 678.6274509803922,
+    "site_interval": [
+      310.4617647058824,
+      1114.5524509803918
+    ],
+    "rank_same_site_by_round": [
+      0.872542148360393
+    ]
+  },
+  "linkage": {
+    "source_sha256": {
+      "ves": "29062558b29cd6a2101cd4c446dd221ea32f231b5340cdb253aef826ae323c97",
+      "quality": "1337ded918344316f31743c4222904427db41ef65402ba010b428fa7cc7f1dc4"
+    },
+    "status": "Descriptive, reused field results. No confirmed survey-to-well links.",
+    "electrical_locations": 26,
+    "wet_sample_inventory": 94,
+    "wet_sample_with_position": 93,
+    "dry_rows": 58,
+    "proximity_by_metres": {
+      "25": {
+        "pairs": 1,
+        "soundings": 1,
+        "one_to_one": 1
+      },
+      "50": {
+        "pairs": 1,
+        "soundings": 1,
+        "one_to_one": 1
+      },
+      "100": {
+        "pairs": 3,
+        "soundings": 3,
+        "one_to_one": 3
+      },
+      "250": {
+        "pairs": 11,
+        "soundings": 6,
+        "one_to_one": 3
+      },
+      "500": {
+        "pairs": 20,
+        "soundings": 9,
+        "one_to_one": 5
+      }
+    },
+    "nearest_distances_m_rounded": [
+      14,
+      72,
+      80
+    ],
+    "matched_type_counts": {
+      "Bh": 27,
+      "Hp": 28
+    },
+    "same_sample_name_and_type": {
+      "n": 55,
+      "spearman_field_vs_dry_ec": 0.8794602641983253,
+      "at_most_3000_both": 49,
+      "above_3000_both": 6,
+      "same_class_by_threshold": {
+        "2700": 53,
+        "3000": 55,
+        "3300": 55
+      }
+    },
+    "excluding_disagreements_in_reported_depth": {
+      "n": 51,
+      "spearman_field_vs_dry_ec": 0.872542148360393,
+      "at_most_3000_both": 45,
+      "above_3000_both": 6,
+      "same_class_by_threshold": {
+        "2700": 49,
+        "3000": 51,
+        "3300": 51
+      }
+    },
+    "wet_season_known_depth": {
+      "n": 50,
+      "at_most_3000": 44,
+      "picks_per_rule": 13,
+      "at_most_3000_by_rule": {
+        "deepest": 13,
+        "shallowest": 13
+      }
+    },
+    "dry_tds_within_0_1_of_0_62_times_ec": 53
+  },
+  "mosul": {
+    "sites": 8,
+    "visits": 24,
+    "above": 9,
+    "previous": {
+      "mae": 351.4291666666666,
+      "above_correct": 7,
+      "below_or_equal_correct": 13,
+      "classification_agreement": 20
+    },
+    "others": {
+      "mae": 590.1533333333333,
+      "above_correct": 0,
+      "below_or_equal_correct": 11,
+      "classification_agreement": 11
+    },
+    "mean_saving": 238.72416666666666,
+    "site_interval": [
+      -47.44226041666669,
+      596.9104166666666
+    ],
+    "rank_same_site_by_round": [
+      0.9047619047619048,
+      0.6428571428571429,
+      0.6666666666666669
+    ]
+  },
+  "transitions": [
+    {
+      "sites": 8,
+      "visits": 8,
+      "above": 4,
+      "previous": {
+        "mae": 307.54125,
+        "above_correct": 3,
+        "below_or_equal_correct": 4,
+        "classification_agreement": 7
+      },
+      "others": {
+        "mae": 674.2075,
+        "above_correct": 0,
+        "below_or_equal_correct": 4,
+        "classification_agreement": 4
+      },
+      "mean_saving": 366.66625,
+      "site_interval": [
+        79.91765625000005,
+        694.45625
+      ],
+      "rank_same_site_by_round": [
+        0.9047619047619048
+      ]
+    },
+    {
+      "sites": 8,
+      "visits": 8,
+      "above": 2,
+      "previous": {
+        "mae": 502.04375,
+        "above_correct": 2,
+        "below_or_equal_correct": 4,
+        "classification_agreement": 6
+      },
+      "others": {
+        "mae": 565.10625,
+        "above_correct": 0,
+        "below_or_equal_correct": 2,
+        "classification_agreement": 2
+      },
+      "mean_saving": 63.0625,
+      "site_interval": [
+        -362.62934375000003,
+        556.7007812499992
+      ],
+      "rank_same_site_by_round": [
+        0.6428571428571429
+      ]
+    },
+    {
+      "sites": 8,
+      "visits": 8,
+      "above": 3,
+      "previous": {
+        "mae": 244.70250000000001,
+        "above_correct": 2,
+        "below_or_equal_correct": 5,
+        "classification_agreement": 7
+      },
+      "others": {
+        "mae": 531.14625,
+        "above_correct": 0,
+        "below_or_equal_correct": 5,
+        "classification_agreement": 5
+      },
+      "mean_saving": 286.44375,
+      "site_interval": [
+        -10.333500000000022,
+        618.4775312499999
+      ],
+      "rank_same_site_by_round": [
+        0.6666666666666669
+      ]
+    }
+  ]
+}

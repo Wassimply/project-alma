@@ -2,11 +2,17 @@
 
 **Open research for water security in MENA and across Africa.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](research/study09/README.md) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](research/study10/README.md) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
 Project ALMA brings together open-source research on water security across the Middle East and Africa. Our first question is where communities could find new sources of groundwater.
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+
+## Study 10 · Can electrical surveys help rank borehole flow?
+
+In northern Ghana, a rule from a local thesis ranked the higher-flow well first **84.9%** of the time, averaged across two districts. All 12 shortlisted wells reached 60 L/min. The test covered 46 producing wells. The next step is to repeat it with independent electrical interpretations recorded before drilling and include dry holes.
+
+[Study and charts](https://wassimply.github.io/project-alma/study-10.html) · [Paper](output/pdf/ALMA-Study-10.pdf) · [Methods and limitations](research/study10/README.md) · [Notebook](notebooks/19_study10_benchmark.ipynb)
 
 ## Study 09 · Which sites should a water survey team prioritize?
 
@@ -49,7 +55,8 @@ In New York, vibration measurements correctly ranked bedrock depth in **75%** of
 | [05 · Landscape and well flow](https://wassimply.github.io/project-alma/study-05.html) | [Notebook 10](notebooks/10_landscape.ipynb) | [PDF](docs/study-05.pdf) |
 | [06 · Dryland test in South Australia](https://wassimply.github.io/project-alma/study-06.html) | [Methods and scores](research/arid/README.md) | [PDF](docs/study-06.pdf) |
 | [08 · Reading ground vibration and electrical surveys](https://wassimply.github.io/project-alma/study-08.html) | [Notebook 12](notebooks/12_field_benchmarks.ipynb) | [PDF](docs/study-08.pdf) |
-| [09 · Groundwater surveys in MENA and Africa](research/study09/README.md) | [Notebooks 13–18](research/study09/README.md#reproduce-the-results) | [Draft PDF](output/pdf/ALMA-Study-09.pdf) |
+| [09 · Groundwater surveys in MENA and Africa](https://wassimply.github.io/project-alma/study-09.html) | [Notebooks 13–18](research/study09/README.md#reproduce-the-results) | [Draft PDF](output/pdf/ALMA-Study-09.pdf) |
+| [10 · Electrical surveys and borehole flow](https://wassimply.github.io/project-alma/study-10.html) | [Notebook 19](notebooks/19_study10_benchmark.ipynb) | [PDF](docs/study-10.pdf) |
 | [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
 
 All 99 matched New York wells in Studies 01–04 produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).

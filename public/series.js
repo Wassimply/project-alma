@@ -2,6 +2,18 @@ import { groundCopy, projectRepo } from './groundcopy.js';
 
 const seriesLanguages = [
   {
+    feature: [
+      "Study 10 · Northern Ghana",
+      "Can electrical surveys help rank well flow?",
+      "We looked back at 46 producing wells. All 12 shortlisted by a simple electrical rule reached 60 litres per minute in their initial tests.",
+      "Which well produced more water?",
+      "Terrain and drainage",
+      "Astra on electrical plots",
+      "Lower resistivity",
+      "Explore the results",
+      "Correct pair rankings across 46 producing wells. Random ordering averages 50%.",
+      "Which sites should a survey team prioritize?"
+    ],
     sensing: ['How AI reads ground vibrations', 'Study 08', 'Ground vibration and salinity'],
     latest: [
       'Study 05 · New York',
@@ -46,6 +58,18 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    feature: [
+      "Étude 10 · Nord du Ghana",
+      "Peut-on classer les forages par débit grâce aux sondages électriques ?",
+      "Dans deux districts, les 12 forages retenus par un critère électrique simple ont tous atteint 60 litres par minute au premier essai.",
+      "Quel forage a fourni le plus d’eau ?",
+      "Relief et drainage",
+      "Astra sur les graphiques",
+      "Résistivité plus faible",
+      "Voir les résultats",
+      "Classements corrects par paire sur 46 forages productifs. Le hasard donne 50 % en moyenne.",
+      "Quels sites examiner en priorité ?"
+    ],
     sensing: ['Comment l’IA interprète les vibrations du sol', 'Étude 08', 'Vibrations du sol et salinité'],
     latest: [
       'Étude 05 · État de New York',
@@ -90,6 +114,18 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    feature: [
+      "الدراسة 10 · شمال غانا",
+      "هل يساعد السبر الكهربائي في ترتيب الآبار حسب التدفّق؟",
+      "في منطقتين، بلغ تدفّق كلّ بئر من الآبار الـ12 التي اختارها معيار كهربائي بسيط 60 لترًا في الدقيقة على الأقل في الاختبار الأولي.",
+      "أيّ البئرين أعطت مياهًا أكثر؟",
+      "التضاريس والتصريف",
+      "قراءة أسترا للرسوم الكهربائية",
+      "المقاومية الأقل",
+      "استكشف النتائج",
+      "نسبة المقارنات الصحيحة بين أزواج من 46 بئرًا منتجة. يبلغ متوسط الترتيب العشوائي 50٪.",
+      "أيّ المواقع تستحقّ الأولوية في المسح؟"
+    ],
     sensing: ['كيف يقرأ الذكاء الاصطناعي اهتزازات الأرض؟', 'الدراسة 08', 'اهتزازات الأرض والملوحة'],
     latest: [
       'الدراسة 05 · ولاية نيويورك',
@@ -141,21 +177,33 @@ export function seriesLibrary(w, x, view = 'overview') {
   const values = (x.ground.signalMetrics ?? []).map((v, i) => x.dec(v * 100, i === 1 ? 0 : 1) + '%');
   const home = view === 'home';
   const latest = `<div class="landscape-lead">
-<div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${home ? w.homeStudy : t.latest[2]}</p>
+<div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${t.latest[2]}</p>
 <a class="textLink" href="${seriesBase}study-05.html">${t.latest[7]}${x.icon('out', 15)}</a></div>
 <figure><figcaption>${t.latest[3]}</figcaption>
 ${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
-${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
-  const newStudy = `<a class="textLink" href="${seriesBase}study-08.html">${t.sensing[1]} · ${t.sensing[0]}${x.icon('out', 15)}</a>`;
-  if (home) return `<section class="series home-study">${latest}${newStudy}</section>`;
+<p>${t.latest[6]}</p></figure></div>`;
+  const f = t.feature;
+  const feature = `<div class="landscape-lead">
+<div><small>${f[0]}</small><h2>${f[1]}</h2><p>${f[2]}</p>
+<div class="study-links"><a class="textLink" href="${seriesBase}study-10.html">${f[7]}${x.icon('out',15)}</a>
+<a class="textLink" href="${seriesBase}study-10.pdf">PDF${x.icon('out',15)}</a></div></div>
+<figure><figcaption>${f[3]}</figcaption>
+${[42.3,48.9,84.9].map((v,i)=>`<div><span>${f[4+i]}</span><bdi dir="ltr">${x.dec(v,1)}%</bdi></div><div class="yield-track"><i style="width:${v}%"></i></div>`).join('')}
+<p>${f[8]}</p></figure></div>`;
+  if (home) return `<section class="series home-study">${feature}</section>`;
   const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
   const titles = [...t.studies.slice(0, 4), t.latest[8], t.dry];
   const rows = [
+    ['study-10', '10', f[1]],
+    ['study-09', '09', f[9]],
     ['study-08', '08', t.sensing[0]],
     ...titles.map((title, i) => ['study-0' + (i + 1), '0' + (i + 1), title]),
     ['tunisia-field', t.field, t.studies[4]],
   ].map(([slug, num, title]) =>
     `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${num}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`
+  ).join('');
+  const recent = [['19_study10_benchmark','study10',f[1]],['18_study09_report','study09',f[9]]].map(([book,dir,title]) =>
+    `<div class="series-row">${link(projectRepo+'/blob/main/notebooks/'+book+'.ipynb', `<small>${book.slice(0,2)}</small><span>${title}</span>`)}<div>${link(projectRepo+'/tree/main/research/'+dir,t.code)}${link(projectRepo+'/tree/main/results/groundwater/'+dir,t.results)}</div></div>`
   ).join('');
   const fieldStudy = `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/12_field_benchmarks.ipynb', `<small>12</small><span>${t.sensing[2]}</span>`)}<div>${link(projectRepo + '/tree/main/research/fieldbench/astra', t.code)}${link(projectRepo + '/tree/main/results/groundwater/fieldbench/astra', t.results)}${link(projectRepo + '/blob/main/test/test_fieldbench.py', t.tests)}</div></div>`;
   const resources = ['fusion', 'raw', 'duration', 'landscape']
@@ -170,13 +218,13 @@ ${home ? '' : `<p>${t.latest[6]}</p>`}</figure></div>`;
       return `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/' + file + '.ipynb', `<small>${String(i + 7).padStart(2, '0')}</small><span>${t.books[i] ?? t.latest[8]}</span>`)}<div>${link(projectRepo + '/tree/main/research/' + folder, t.code)}${link(projectRepo + '/tree/main/results/groundwater/' + folder, t.results)}${link(projectRepo + '/blob/main/research/' + folder + '/' + testfile + '.py', t.tests)}</div></div>`;
     })
     .join('');
-  if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${fieldStudy}${resources}</section>`;
+  if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${recent}${fieldStudy}${resources}</section>`;
   return `<section class="series">${
     view === 'overview'
-      ? `${latest}
+      ? `${feature}
 <div class="series-top"><div><small>${t.label}</small><h2>${t.title}</h2></div><p>${t.intro}</p></div>
     <div class="series-stats">${t.metrics.map((s, i) => `<a href="${seriesBase}study-0${i === 2 ? 4 : 3}.html" target="_blank" rel="noopener"><bdi dir="ltr">${values[i]}</bdi><span>${s}</span></a>`).join('')}</div>
     <p class="series-note">${t.limits}</p>`
       : ''
-  }<h3>${t.tag}</h3>${rows}</section>`;
+  }<h3>${t.tag}</h3>${rows}${view === 'overview' ? latest : ''}</section>`;
 }

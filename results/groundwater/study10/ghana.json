@@ -1,0 +1,1033 @@
+{
+  "protocol": "f7bc20240704894f5b0e7d006804bd209640a0b73a36decfe2316a63ee72589e",
+  "table_rows": 49,
+  "primary": 46,
+  "readers": {
+    "profile": {
+      "valid": 46,
+      "model": [
+        "gpt-6.3-astra"
+      ],
+      "usage": {
+        "calls": 45,
+        "input": 22050,
+        "output": 2079,
+        "cacheWrite": 0,
+        "cached": 0
+      },
+      "brier": 0.2502173913043479
+    },
+    "landscape": {
+      "valid": 46,
+      "model": [
+        "gpt-6.3-astra"
+      ],
+      "usage": {
+        "calls": 46,
+        "input": 24612,
+        "output": 2146,
+        "cacheWrite": 0,
+        "cached": 0
+      },
+      "brier": 0.260904347826087
+    }
+  },
+  "transfer": {
+    "districts": {
+      "Garu Tempane": {
+        "n": 30,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8447867298578199,
+            "unequal_pairs": 422,
+            "tied_scores": 9,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8341232227488151,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "map": {
+            "concordance": 0.4431279620853081,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 6,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 3,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 1,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.7654028436018958,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 4,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "scrambled": {
+            "concordance": 0.34123222748815163,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 6,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 3,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 1,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "profile": {
+            "concordance": 0.4443127962085308,
+            "unequal_pairs": 422,
+            "tied_scores": 27,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 7,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 4,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 0,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "landscape": {
+            "concordance": 0.4597156398104265,
+            "unequal_pairs": 422,
+            "tied_scores": 14,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 4,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 1,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "hybrid": {
+            "concordance": 0.6789099526066351,
+            "unequal_pairs": 422,
+            "tied_scores": 5,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 6,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 2,
+                "expected_hits": 1.6
+              }
+            }
+          }
+        }
+      },
+      "Bawku West": {
+        "n": 16,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 3,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 1,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "map": {
+            "concordance": 0.40336134453781514,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 1,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 1,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.8067226890756303,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 3,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "scrambled": {
+            "concordance": 0.2857142857142857,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 1,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 0,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "profile": {
+            "concordance": 0.5336134453781513,
+            "unequal_pairs": 119,
+            "tied_scores": 3,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 3,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 1,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "landscape": {
+            "concordance": 0.5042016806722689,
+            "unequal_pairs": 119,
+            "tied_scores": 4,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 3,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 2,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 1,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "hybrid": {
+            "concordance": 0.7436974789915967,
+            "unequal_pairs": 119,
+            "tied_scores": 5,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 2,
+                "expected_hits": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "macro": {
+      "resistivity": 0.8488639531642042,
+      "numeric": 0.8435321996097017,
+      "map": 0.4232446533115616,
+      "combined": 0.786062766338763,
+      "scrambled": 0.31347325660121866,
+      "profile": 0.48896312079334103,
+      "landscape": 0.4819586602413477,
+      "hybrid": 0.7113037157991159
+    },
+    "site_intervals": {
+      "resistivity": [
+        0.7930927349030085,
+        0.8954269619611787
+      ],
+      "numeric": [
+        0.7876385351732504,
+        0.8916589847209462
+      ],
+      "map": [
+        0.3026572100986393,
+        0.5480299525453346
+      ],
+      "combined": [
+        0.6987252660999593,
+        0.8579389031575962
+      ],
+      "scrambled": [
+        0.2046616668769988,
+        0.4455272998352168
+      ],
+      "profile": [
+        0.3617964814957002,
+        0.6104439626697881
+      ],
+      "landscape": [
+        0.3585668108796301,
+        0.6120460278062754
+      ],
+      "hybrid": [
+        0.6225227248697996,
+        0.7906714823492965
+      ]
+    },
+    "contrasts": {
+      "combined_minus_map": {
+        "delta": 0.36281811302720146,
+        "interval": [
+          0.23982806933164974,
+          0.48826875049956725
+        ]
+      },
+      "hybrid_minus_numeric": {
+        "delta": -0.13222848381058583,
+        "interval": [
+          -0.22761198360360638,
+          -0.04842702565915557
+        ]
+      },
+      "numeric_minus_resistivity": {
+        "delta": -0.005331753554502439,
+        "interval": [
+          -0.053264317785402616,
+          0.04877789713870084
+        ]
+      },
+      "profile_minus_resistivity": {
+        "delta": -0.3599008323708631,
+        "interval": [
+          -0.5008790604010888,
+          -0.22194999435820736
+        ]
+      },
+      "combined_minus_numeric": {
+        "delta": -0.057469433270938675,
+        "interval": [
+          -0.1435022470689604,
+          0.02643566062246107
+        ]
+      },
+      "landscape_minus_profile": {
+        "delta": -0.00700446055199333,
+        "interval": [
+          -0.08856308350760124,
+          0.08830283153394212
+        ]
+      },
+      "resistivity_minus_map": {
+        "delta": 0.4256192998526426,
+        "interval": [
+          0.2898247330936216,
+          0.5532042063513624
+        ]
+      }
+    },
+    "one_sided_permutation_p_rule": 0.0001999600079984003
+  },
+  "local": {
+    "districts": {
+      "Garu Tempane": {
+        "n": 30,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8447867298578199,
+            "unequal_pairs": 422,
+            "tied_scores": 9,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "map": {
+            "concordance": 0.43364928909952605,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 4,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 1,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8151658767772512,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 4,
+                "expected_hits": 1.6
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.8341232227488151,
+            "unequal_pairs": 422,
+            "tied_scores": 0,
+            "slots": 8,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 28,
+                "hits": 8,
+                "expected_hits": 7.466666666666667
+              },
+              "60": {
+                "eligible_hits": 16,
+                "hits": 8,
+                "expected_hits": 4.266666666666667
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6
+              }
+            }
+          }
+        }
+      },
+      "Bawku West": {
+        "n": 16,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 3,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "map": {
+            "concordance": 0.3445378151260504,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 3,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 1,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 1,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.7815126050420168,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.6134453781512605,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 3,
+                "expected_hits": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "macro": {
+      "resistivity": 0.8488639531642042,
+      "map": 0.38909355211278823,
+      "numeric": 0.7983392409096339,
+      "combined": 0.7237843004500378
+    },
+    "blocks": 26,
+    "smallest_training_set": 13
+  },
+  "distinct_pegs": {
+    "districts": {
+      "Garu Tempane": {
+        "n": 28,
+        "scores": {
+          "map": {
+            "concordance": 0.42349726775956287,
+            "unequal_pairs": 366,
+            "tied_scores": 0,
+            "slots": 7,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 26,
+                "hits": 6,
+                "expected_hits": 6.5
+              },
+              "60": {
+                "eligible_hits": 14,
+                "hits": 3,
+                "expected_hits": 3.5
+              },
+              "120": {
+                "eligible_hits": 5,
+                "hits": 1,
+                "expected_hits": 1.25
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8224043715846995,
+            "unequal_pairs": 366,
+            "tied_scores": 0,
+            "slots": 7,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 26,
+                "hits": 7,
+                "expected_hits": 6.5
+              },
+              "60": {
+                "eligible_hits": 14,
+                "hits": 7,
+                "expected_hits": 3.5
+              },
+              "120": {
+                "eligible_hits": 5,
+                "hits": 4,
+                "expected_hits": 1.25
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.7486338797814207,
+            "unequal_pairs": 366,
+            "tied_scores": 0,
+            "slots": 7,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 26,
+                "hits": 7,
+                "expected_hits": 6.5
+              },
+              "60": {
+                "eligible_hits": 14,
+                "hits": 7,
+                "expected_hits": 3.5
+              },
+              "120": {
+                "eligible_hits": 5,
+                "hits": 3,
+                "expected_hits": 1.25
+              }
+            }
+          },
+          "resistivity": {
+            "concordance": 0.8387978142076502,
+            "unequal_pairs": 366,
+            "tied_scores": 8,
+            "slots": 7,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 26,
+                "hits": 7,
+                "expected_hits": 6.5
+              },
+              "60": {
+                "eligible_hits": 14,
+                "hits": 7,
+                "expected_hits": 3.5
+              },
+              "120": {
+                "eligible_hits": 5,
+                "hits": 4,
+                "expected_hits": 1.25
+              }
+            }
+          }
+        }
+      },
+      "Bawku West": {
+        "n": 16,
+        "scores": {
+          "map": {
+            "concordance": 0.3949579831932773,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 1,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 0,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 1,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "combined": {
+            "concordance": 0.7563025210084033,
+            "unequal_pairs": 119,
+            "tied_scores": 0,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 3,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 3,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "resistivity": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 3,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "macro": {
+      "map": 0.4092276254764201,
+      "numeric": 0.837672774027644,
+      "combined": 0.752468200394912,
+      "resistivity": 0.8458694953391193
+    }
+  },
+  "all_rows_electrical": {
+    "districts": {
+      "Garu Tempane": {
+        "n": 33,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8223300970873786,
+            "unequal_pairs": 515,
+            "tied_scores": 9,
+            "slots": 9,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 31,
+                "hits": 9,
+                "expected_hits": 8.454545454545455
+              },
+              "60": {
+                "eligible_hits": 17,
+                "hits": 8,
+                "expected_hits": 4.636363636363637
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6363636363636365
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.829126213592233,
+            "unequal_pairs": 515,
+            "tied_scores": 0,
+            "slots": 9,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 31,
+                "hits": 9,
+                "expected_hits": 8.454545454545455
+              },
+              "60": {
+                "eligible_hits": 17,
+                "hits": 9,
+                "expected_hits": 4.636363636363637
+              },
+              "120": {
+                "eligible_hits": 6,
+                "hits": 5,
+                "expected_hits": 1.6363636363636365
+              }
+            }
+          }
+        }
+      },
+      "Bawku West": {
+        "n": 16,
+        "scores": {
+          "resistivity": {
+            "concordance": 0.8529411764705883,
+            "unequal_pairs": 119,
+            "tied_scores": 3,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          },
+          "numeric": {
+            "concordance": 0.8613445378151261,
+            "unequal_pairs": 119,
+            "tied_scores": 1,
+            "slots": 4,
+            "cutoffs_lpm": {
+              "1m3h": {
+                "eligible_hits": 15,
+                "hits": 4,
+                "expected_hits": 3.75
+              },
+              "60": {
+                "eligible_hits": 9,
+                "hits": 4,
+                "expected_hits": 2.25
+              },
+              "120": {
+                "eligible_hits": 4,
+                "hits": 4,
+                "expected_hits": 1.0
+              }
+            }
+          }
+        }
+      }
+    },
+    "macro": {
+      "resistivity": 0.8376356367789835,
+      "numeric": 0.8452353757036796
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "integrity": {
+    "garu_rate_table_rows": 33,
+    "same_layer3_in_drill_log_and_ves": 33,
+    "districts": [
+      {
+        "correct": 352,
+        "incorrect": 61,
+        "tied": 9,
+        "slots": 8,
+        "top_hits_range": [
+          8,
+          8
+        ]
+      },
+      {
+        "correct": 100,
+        "incorrect": 16,
+        "tied": 3,
+        "slots": 4,
+        "top_hits_range": [
+          4,
+          4
+        ]
+      }
+    ]
+  },
+  "turkana": {
+    "source": "77e0713267183762c4e3895ee08b8938494721d46c5ce4cc362c9444587c63e0",
+    "scheduled": 25,
+    "unique_schedule_positions": 23,
+    "withhold": 2,
+    "planned_depth_m": [
+      70,
+      320
+    ],
+    "scored": 0,
+    "status": "No as-built records in the schedule. Two locations share a reference point. All require field confirmation."
+  }
+}
