@@ -1,0 +1,1075 @@
+{
+  "status": "Exploratory transfer only. No known planned-depth outcomes. No formal advancement.",
+  "test_campaigns": 1,
+  "training_campaigns": 1,
+  "distance_rule_m": 200,
+  "sources": {
+    "reports": [
+      "https://www.dws.gov.za/ghreport/reports/2.2%282747%29.pdf#page=24",
+      "https://www.dws.gov.za/ghreport/reports/2.2%281272%29.pdf#page=18"
+    ],
+    "terrain": [
+      "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S30/S30E031.hgt.gz",
+      "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S33/S33E026.hgt.gz"
+    ],
+    "input_sha256": {
+      "drilling.tsv": "0afa546d841d750a174e78a16f0e77e59d04f358096f3bf5c8fb4040853aed07",
+      "S30E031.hgt.gz": "a6d21a5a6f36edbef771b67c338f7e55d350dbbd6cc5013e890ff2d2169c01de",
+      "S33E026.hgt.gz": "7e0368843844f0a9636151832553f610ec3cff548a4d710f0d76985e33f91146"
+    },
+    "report_hash_scope": "Normalized private transcription only. PDF origin returned 403.",
+    "protocol_sha256": "0e36db1ebf4dfb0ecd15a5248767e09d156220b92b1980b301c8ac5293f77208",
+    "script_sha256": "dac6d974a8cc648afcf529ec8cc8dee7bc0cff814d6550e49a1378f0eac95d80",
+    "ranking_sha256": "66de50c224b8dc46cc71c7278828c175150c85b9382c6a8f0cb0a4fe791a3466",
+    "audit_sha256": "a5e4e4da5d28931e662a1783f0030cc20511d435a1bbca3c30bcf2fa7a5ca5b9"
+  },
+  "inventory": {
+    "Adelaide": {
+      "reported": 18,
+      "within_town": 18,
+      "counts_reported": {
+        "airlift_positive": {
+          "positive": 15,
+          "negative": 3,
+          "unresolved": 0
+        },
+        "strike_by_reached_depth": {
+          "positive": 15,
+          "negative": 0,
+          "unresolved": 3
+        }
+      },
+      "counts_geolocated": {
+        "airlift_positive": {
+          "positive": 15,
+          "negative": 3,
+          "unresolved": 0
+        },
+        "strike_by_reached_depth": {
+          "positive": 15,
+          "negative": 0,
+          "unresolved": 3
+        }
+      }
+    },
+    "Bedford": {
+      "reported": 12,
+      "within_town": 9,
+      "counts_reported": {
+        "airlift_positive": {
+          "positive": 6,
+          "negative": 6,
+          "unresolved": 0
+        },
+        "strike_by_reached_depth": {
+          "positive": 6,
+          "negative": 2,
+          "unresolved": 4
+        }
+      },
+      "counts_geolocated": {
+        "airlift_positive": {
+          "positive": 4,
+          "negative": 5,
+          "unresolved": 0
+        },
+        "strike_by_reached_depth": {
+          "positive": 4,
+          "negative": 1,
+          "unresolved": 4
+        }
+      }
+    },
+    "Mapumulo": {
+      "reported": 6,
+      "within_town": 6,
+      "counts_reported": {
+        "airlift_positive": {
+          "positive": 3,
+          "negative": 1,
+          "unresolved": 2
+        },
+        "strike_by_reached_depth": {
+          "positive": 4,
+          "negative": 1,
+          "unresolved": 1
+        }
+      },
+      "counts_geolocated": {
+        "airlift_positive": {
+          "positive": 3,
+          "negative": 1,
+          "unresolved": 2
+        },
+        "strike_by_reached_depth": {
+          "positive": 4,
+          "negative": 1,
+          "unresolved": 1
+        }
+      }
+    }
+  },
+  "local_examples": {
+    "Bedford_airlift_positive": {
+      "available_up_to_five": 4,
+      "eligible": false,
+      "earliest_query_gap_days": null,
+      "minimum_gap_m": null
+    },
+    "Bedford_strike_by_reached_depth": {
+      "available_up_to_five": 1,
+      "eligible": false,
+      "earliest_query_gap_days": null,
+      "minimum_gap_m": null
+    },
+    "Adelaide_airlift_positive": {
+      "available_up_to_five": 5,
+      "eligible": true,
+      "earliest_query_gap_days": 44,
+      "minimum_gap_m": 485.7
+    },
+    "Adelaide_strike_by_reached_depth": {
+      "available_up_to_five": 5,
+      "eligible": true,
+      "earliest_query_gap_days": 44,
+      "minimum_gap_m": 485.7
+    }
+  },
+  "results": [
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 18,
+      "constant_scores": false,
+      "quota": 5,
+      "confirmed": 4,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 18,
+      "constant_scores": false,
+      "quota": 5,
+      "confirmed": 4,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 5,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 18,
+      "constant_scores": true,
+      "quota": 5,
+      "confirmed": 5,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        20.0,
+        20.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 18,
+      "constant_scores": true,
+      "quota": 5,
+      "confirmed": 5,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        20.0,
+        20.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 18,
+      "constant_scores": false,
+      "quota": 5,
+      "confirmed": 4,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 18,
+      "constant_scores": false,
+      "quota": 5,
+      "confirmed": 4,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 5,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 18,
+      "constant_scores": true,
+      "quota": 5,
+      "confirmed": 5,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 18,
+      "constant_scores": true,
+      "quota": 5,
+      "confirmed": 5,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 9,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        33.3333,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 9,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 3,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 9,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        33.3333,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 9,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        33.3333,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 9,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 3,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 2,
+      "gain_per_100_bounds": [
+        33.3333,
+        66.6667
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 9,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 1,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 3,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 9,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        66.6667
+      ]
+    },
+    {
+      "scenario": "all",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 9,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        66.6667
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "local_distance",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "logistic_local",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": -1,
+      "gain_per_100_bounds": [
+        -50.0,
+        -50.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 6,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 6,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "trees_local",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": -1,
+      "gain_per_100_bounds": [
+        -50.0,
+        -50.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "local_distance",
+      "candidates": 6,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic_local",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": -1,
+      "gain_per_100_bounds": [
+        -50.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 6,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 6,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees_local",
+      "candidates": 6,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": -1,
+      "gain_per_100_bounds": [
+        -50.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 4,
+      "constant_scores": false,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 4,
+      "constant_scores": false,
+      "quota": 1,
+      "confirmed": 0,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 4,
+      "constant_scores": true,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 4,
+      "constant_scores": true,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 4,
+      "constant_scores": false,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 4,
+      "constant_scores": false,
+      "quota": 1,
+      "confirmed": 0,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 4,
+      "constant_scores": true,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "april",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 4,
+      "constant_scores": true,
+      "quota": 1,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 0,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 11,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 11,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 3,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 11,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 3,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        33.3333,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 11,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 3,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        33.3333,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 11,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 11,
+      "constant_scores": false,
+      "quota": 3,
+      "confirmed": 2,
+      "unknown_selected": 1,
+      "overlap_with_terrain": 3,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 11,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 3,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Adelaide",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 11,
+      "constant_scores": true,
+      "quota": 3,
+      "confirmed": 3,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        0.0,
+        33.3333
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "logistic",
+      "candidates": 7,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "lower_than_surroundings",
+      "candidates": 7,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "seeded_random",
+      "candidates": 7,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        50.0,
+        50.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "airlift_positive",
+      "method": "trees",
+      "candidates": 7,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        50.0,
+        50.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "logistic",
+      "candidates": 7,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        50.0,
+        50.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "lower_than_surroundings",
+      "candidates": 7,
+      "constant_scores": false,
+      "quota": 2,
+      "confirmed": 1,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 2,
+      "additional_confirmed": 0,
+      "gain_per_100_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "seeded_random",
+      "candidates": 7,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        50.0,
+        50.0
+      ]
+    },
+    {
+      "scenario": "first_per_cluster",
+      "town": "Bedford",
+      "outcome": "strike_by_reached_depth",
+      "method": "trees",
+      "candidates": 7,
+      "constant_scores": true,
+      "quota": 2,
+      "confirmed": 2,
+      "unknown_selected": 0,
+      "overlap_with_terrain": 1,
+      "additional_confirmed": 1,
+      "gain_per_100_bounds": [
+        50.0,
+        50.0
+      ]
+    }
+  ],
+  "uniform_reference": {
+    "scope": "Post hoc exact random selection, all eligible attempts, positive airlift only",
+    "expected_count": 5.5,
+    "logistic_count": 6,
+    "chance_of_at_least_logistic_count": 0.509804,
+    "pmf_by_count": [
+      0.0,
+      0.0,
+      0.00145892,
+      0.02480159,
+      0.13713819,
+      0.32679739,
+      0.34517974,
+      0.14793417,
+      0.01669001
+    ]
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "audit": {
+    "drilling_attempts": 30,
+    "exact_coordinates": 12,
+    "excluded": {
+      "beyond_100m": 11,
+      "chronology": 1,
+      "conflicting_station": 2
+    },
+    "matched": 16,
+    "max_offset_m": 37.61,
+    "min_lead_days": 26,
+    "protocol_sha256": "854682b516e1401b4111d1e73fd6861774cb13674fe3c4251007aa798a90bd80",
+    "regions": 5,
+    "sources": {
+      "ch5": {
+        "sha256": "173bccc9de7ce91bc2730b39b15b1379078948ec17a979fa097e73fc80b17fea",
+        "url": "https://openjicareport.jica.go.jp/pdf/11873395_02.pdf"
+      },
+      "ch6": {
+        "sha256": "a3758ff614f0b3594dea232ac8da6be3e886cef63b80f438b08bc571a9a8cad6",
+        "url": "https://openjicareport.jica.go.jp/pdf/11873395_03.pdf"
+      },
+      "db6": {
+        "sha256": "b20c203343adba4cb282cb86e6c6f9dd0bb9084530bf591f88364bf2748342fc",
+        "url": "https://openjicareport.jica.go.jp/pdf/11873403_06.pdf"
+      },
+      "terrain": {
+        "compressed_tile_sha256": [
+          "20bd2792fc2425e97de9844c3d89075da5d05ed99bdef817b24ff100d660bb16",
+          "2a35281dd06704db1ba86eb79b9a80d4b0dee57b1fbf529423cd937a9860c09b",
+          "2d5c8cf28fa9771aaf9af5ae78b9bc7559b7958b1570d164b70656b6cda92bf4",
+          "3f7ce155ea79332397d9c2299fc361ae34afd2ab53c790402fec3d5857cfacc8",
+          "5520e8f69509a73e6d6026507eab1e0d0413ee9c5ef117ef1d0625d86dd1cdd6",
+          "a5234c2f224e8f9951c91bcf0a4f3295011047c99ee8a6093c8ec61481d4eb52",
+          "b7f81679f3705cca9ccba7ed9f889c9123c2bbd8f9fe50bdd88111357ccc3601",
+          "c4ac9bd0c70a21dfe7eb2519ec0cf90b7fc518cee35955d2418e0e7f83d7a3a3",
+          "c7d02b515cd0530624327a5da9c734587a2681e2ba70d4a14a207a00dfb4e0fa",
+          "f4cd18418bfbd66def85ed4444564f5e68190d170e3c7d100f09b1a668ef00ff",
+          "f6c818644a38402383fe34d5c5b9f031995da6624f28bbd9a5eb40b0c623d57c",
+          "f870362819f78fb6bc7ea6bca878777b8fdf7e43faaef894e9664d7719cad07f"
+        ],
+        "url_root": "https://s3.amazonaws.com/elevation-tiles-prod/skadi"
+      }
+    }
+  },
+  "comparisons": {
+    "chronological_encounter": {
+      "candidates": 5,
+      "combined_minus_hits": {
+        "more_conductive": [
+          0.8,
+          0.8
+        ],
+        "terrain": [
+          0.0,
+          0.0
+        ]
+      },
+      "folds": 1,
+      "methods": {
+        "combined": {
+          "brier": 0.6,
+          "expected_hit_bounds": [
+            0.8,
+            0.8
+          ],
+          "mean_group_auc": 0.5
+        },
+        "electrical": {
+          "brier": 0.6,
+          "expected_hit_bounds": [
+            0.8,
+            0.8
+          ],
+          "mean_group_auc": 0.5
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.83333
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean_group_auc": 0.33333
+        },
+        "terrain": {
+          "brier": 0.6,
+          "expected_hit_bounds": [
+            0.8,
+            0.8
+          ],
+          "mean_group_auc": 0.5
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.8,
+            0.8
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 1,
+      "selected": 2,
+      "shortlist_group_sizes": [
+        5
+      ],
+      "single_class_training_folds": 1,
+      "test_labels": 5,
+      "test_sites": 5
+    },
+    "chronological_level": {
+      "candidates": 5,
+      "combined_minus_hits": {
+        "more_conductive": [
+          1.0,
+          1.0
+        ],
+        "terrain": [
+          0.0,
+          0.0
+        ]
+      },
+      "folds": 1,
+      "methods": {
+        "combined": {
+          "brier": 0.43395,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.66667
+        },
+        "electrical": {
+          "brier": 0.44041,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.66667
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.83333
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.0,
+            0.0
+          ],
+          "mean_group_auc": 0.33333
+        },
+        "terrain": {
+          "brier": 0.40545,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.5
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.8,
+            0.8
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 1,
+      "selected": 2,
+      "shortlist_group_sizes": [
+        5
+      ],
+      "single_class_training_folds": 0,
+      "test_labels": 5,
+      "test_sites": 5
+    },
+    "exact_encounter": {
+      "candidates": 4,
+      "combined_minus_hits": {
+        "more_conductive": [
+          0.0,
+          0.0
+        ],
+        "terrain": [
+          0.0,
+          0.0
+        ]
+      },
+      "folds": 5,
+      "methods": {
+        "combined": {
+          "brier": 0.35093,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.5
+        },
+        "electrical": {
+          "brier": 0.35151,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.5
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 1.0
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.0
+        },
+        "terrain": {
+          "brier": 0.3289,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.5
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.75,
+            1.0
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 1,
+      "selected": 1,
+      "shortlist_group_sizes": [
+        4
+      ],
+      "single_class_training_folds": 1,
+      "test_labels": 8,
+      "test_sites": 12
+    },
+    "exact_level": {
+      "candidates": 4,
+      "combined_minus_hits": {
+        "more_conductive": [
+          0.0,
+          0.0
+        ],
+        "terrain": [
+          0.0,
+          0.0
+        ]
+      },
+      "folds": 5,
+      "methods": {
+        "combined": {
+          "brier": 0.24878,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.72222
+        },
+        "electrical": {
+          "brier": 0.24771,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.72222
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.44444
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.27778
+        },
+        "terrain": {
+          "brier": 0.23847,
+          "expected_hit_bounds": [
+            1.0,
+            1.0
+          ],
+          "mean_group_auc": 0.55556
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            0.75,
+            0.75
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 3,
+      "selected": 1,
+      "shortlist_group_sizes": [
+        4
+      ],
+      "single_class_training_folds": 0,
+      "test_labels": 12,
+      "test_sites": 12
+    },
+    "within_100m_encounter": {
+      "candidates": 12,
+      "combined_minus_hits": {
+        "more_conductive": [
+          -0.75,
+          0.25
+        ],
+        "terrain": [
+          0.0,
+          0.0
+        ]
+      },
+      "folds": 5,
+      "methods": {
+        "combined": {
+          "brier": 0.34208,
+          "expected_hit_bounds": [
+            1.25,
+            2.25
+          ],
+          "mean_group_auc": 0.5
+        },
+        "electrical": {
+          "brier": 0.33343,
+          "expected_hit_bounds": [
+            1.25,
+            2.25
+          ],
+          "mean_group_auc": 0.5
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            2.0,
+            3.0
+          ],
+          "mean_group_auc": 1.0
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            2.0,
+            2.0
+          ],
+          "mean_group_auc": 0.33333
+        },
+        "terrain": {
+          "brier": 0.32572,
+          "expected_hit_bounds": [
+            1.25,
+            2.25
+          ],
+          "mean_group_auc": 0.5
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            1.75,
+            2.25
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 1,
+      "selected": 3,
+      "shortlist_group_sizes": [
+        4,
+        4,
+        4
+      ],
+      "single_class_training_folds": 1,
+      "test_labels": 12,
+      "test_sites": 16
+    },
+    "within_100m_level": {
+      "candidates": 12,
+      "combined_minus_hits": {
+        "more_conductive": [
+          0.0,
+          0.0
+        ],
+        "terrain": [
+          -1.0,
+          -1.0
+        ]
+      },
+      "folds": 5,
+      "methods": {
+        "combined": {
+          "brier": 0.28747,
+          "expected_hit_bounds": [
+            2.0,
+            2.0
+          ],
+          "mean_group_auc": 0.61111
+        },
+        "electrical": {
+          "brier": 0.28809,
+          "expected_hit_bounds": [
+            2.0,
+            2.0
+          ],
+          "mean_group_auc": 0.72222
+        },
+        "lower_relief": {
+          "brier": null,
+          "expected_hit_bounds": [
+            3.0,
+            3.0
+          ],
+          "mean_group_auc": 0.44444
+        },
+        "more_conductive": {
+          "brier": null,
+          "expected_hit_bounds": [
+            2.0,
+            2.0
+          ],
+          "mean_group_auc": 0.38889
+        },
+        "terrain": {
+          "brier": 0.26669,
+          "expected_hit_bounds": [
+            3.0,
+            3.0
+          ],
+          "mean_group_auc": 0.66667
+        },
+        "uniform": {
+          "brier": null,
+          "expected_hit_bounds": [
+            2.0,
+            2.0
+          ],
+          "mean_group_auc": 0.5
+        }
+      },
+      "mixed_label_groups_for_auc": 3,
+      "selected": 3,
+      "shortlist_group_sizes": [
+        4,
+        4,
+        4
+      ],
+      "single_class_training_folds": 0,
+      "test_labels": 16,
+      "test_sites": 16
+    }
+  },
+  "decision": "Exploratory only. No field advancement.",
+  "implementation_sha256": "f418913194fd22ef5b315df7ae52ffacfdaa14d4a33a2cc082b5a74ea5a9ceaf",
+  "labels": {
+    "confirmed_water": 9,
+    "critical_yield_available": 9,
+    "critical_yield_range_m3_h": [
+      2.4,
+      33.1
+    ],
+    "explicit_no_groundwater": 3,
+    "positive_level": 11,
+    "regions_with_confirmed_dry": 1,
+    "unresolved": 4
+  },
+  "limits": [
+    "One campaign. No independent survey replication or verified survey cost.",
+    "Water at attained depth only. An absent water level alone is unresolved for discovery.",
+    "Location, dates and selected stations checked against published tables and drilling logs.",
+    "Interpreted layer version history and historical availability of terrain not verified.",
+    "No collocated three-axis recording. Vertical profiles cannot test lateral anomaly width.",
+    "Hit bounds reflect missing outcomes, not confidence intervals. Selection averages over ties."
+  ],
+  "prediction_lock_sha256": "c73f2dfe4e18b49f7cce744e2b5e9efc17807549938a194cbf5b9f5e99ffb9c8",
+  "study": "09B partial electrical pilot, Tanzania"
+}

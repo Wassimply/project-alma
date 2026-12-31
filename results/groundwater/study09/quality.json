@@ -1,0 +1,553 @@
+{
+  "by_screen": {
+    "ec": {
+      "expected_hits": {
+        "deeper": 16.0,
+        "higher": 16.0,
+        "raw_depth": 10.30188679245283,
+        "raw_depth_elevation": 7.714285714285714,
+        "raw_elevation": 10.0,
+        "relative_depth": 16.0,
+        "relative_depth_elevation": 14.0,
+        "relative_elevation": 14.0,
+        "shallower": 5.0,
+        "uniform": 9.345454545454544
+      },
+      "included": 71,
+      "passes": 37,
+      "quota": 18,
+      "units": "\u00b5S/cm"
+    },
+    "tds": {
+      "expected_hits": {
+        "deeper": 2.0,
+        "raw_depth": 3.427692307692308,
+        "relative_depth": 4.0,
+        "shallower": 5.0,
+        "uniform": 3.488421052631579
+      },
+      "included": 82,
+      "passes": 13,
+      "quota": 22,
+      "units": "mg/L"
+    }
+  },
+  "predictions_sha256": "c1bd044e470f4f0ff0570dccdd19d7eaa966d2a02b2df680a283c36d767f964f",
+  "protocol_sha256": "81df2c2e88951e0c7d26abe88de331c471ca01974ab10b6bda6dfec84440a2ee",
+  "sources": {
+    "N31E046.hgt.gz": "19918c41113bd92c3569c31d8885c1fe3712b08c4e5932b2f2717c90ab7182d1",
+    "N31E047.hgt.gz": "c17900bf8c04b3c4e3edb9e66052c985b7a208a8fe9d56501a549bf912f33400",
+    "N32E046.hgt.gz": "0988efccd0e08ba53f8d3c5099397106a9fab2621ff41e410e750f8110a7eb70",
+    "N32E047.hgt.gz": "ccd9dab8f7691fb3ef51f6f1120992b688b9444eacd7c01c67f6e172a1b11539",
+    "ci.pdf": "9c888a198134eded9fd333f44ae9890f6390aa4cb8b440a6d8d0e646414de7a6",
+    "erbil.pdf": "21f5a1eb71eb64c9f5f8d0968729282a0ae1a6b1f3543ad163e02e29e6c12b36",
+    "maysan.zip": "edc11dc7d489acbb09cecea3e50f9fc1e62696b82d71e95e9963b2ee7a1bb0c3",
+    "ouss.pdf": "f88fc10d8cb05892c43308370d054e93dc3f54b27e2366792d3eb9b5a5bf2558",
+    "rejim.pdf": "499bfe401ccc810f662c0f9e1e9c36d5e7361ba4864dde55bc364a5a83cf7d44",
+    "sbz.pdf": "17ee56b3bcb47d120f40f0f72d85acf45d27e2e4eb4ce654a6579b29a889e5d6"
+  },
+  "surveys": {
+    "Continental Intercalaire": {
+      "included": 25,
+      "methods": {
+        "deeper": {
+          "auc": 0.34523809523809523,
+          "distinct_scores": 25,
+          "expected_hits": 1.0,
+          "pair_order": 0.5666666666666667,
+          "possible_hits": [
+            1,
+            1
+          ],
+          "shared_weight_with_raw_depth": 1.9600000000000002
+        },
+        "raw_depth": {
+          "auc": 0.5,
+          "brier": 0.35600518312537793,
+          "distinct_scores": 1,
+          "expected_hits": 1.12,
+          "mae": 1294.9705157061392,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            4
+          ],
+          "shared_weight_with_raw_depth": 7.000000000000001
+        },
+        "relative_depth": {
+          "auc": 0.4642857142857143,
+          "brier": 0.1682588669126777,
+          "distinct_scores": 25,
+          "expected_hits": 1.0,
+          "mae": 1043.4852926419546,
+          "pair_order": 0.5833333333333334,
+          "possible_hits": [
+            1,
+            1
+          ],
+          "shared_weight_with_raw_depth": 1.9600000000000002
+        },
+        "shallower": {
+          "auc": 0.6547619047619048,
+          "distinct_scores": 25,
+          "expected_hits": 3.0,
+          "pair_order": 0.43333333333333335,
+          "possible_hits": [
+            3,
+            3
+          ],
+          "shared_weight_with_raw_depth": 1.9600000000000002
+        },
+        "uniform": {
+          "auc": 0.5,
+          "brier": 0.13470343392299688,
+          "distinct_scores": 1,
+          "expected_hits": 1.12,
+          "mae": 1114.84,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            4
+          ],
+          "shared_weight_with_raw_depth": 7.000000000000001
+        }
+      },
+      "outside_training_depth": 24,
+      "passes": 4,
+      "predictor_sha256": "4cee78f6d0b23840b0e782113da7558b99632f2071732ecaf0799cc7f85c81f9",
+      "quota": 7,
+      "rows": 25,
+      "screen": 2000,
+      "target": "tds"
+    },
+    "Erbil": {
+      "included": 16,
+      "methods": {
+        "deeper": {
+          "auc": null,
+          "distinct_scores": 11,
+          "expected_hits": 4.0,
+          "pair_order": 0.6458333333333334,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.0
+        },
+        "higher": {
+          "auc": null,
+          "distinct_scores": 14,
+          "expected_hits": 4.0,
+          "pair_order": 0.55,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.25
+        },
+        "raw_depth": {
+          "auc": null,
+          "brier": 0.11996553592448819,
+          "distinct_scores": 1,
+          "expected_hits": 4.0,
+          "mae": 1079.4521280234794,
+          "pair_order": 0.5,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 4.0
+        },
+        "raw_depth_elevation": {
+          "auc": null,
+          "brier": 0.19632845996095571,
+          "distinct_scores": 1,
+          "expected_hits": 4.0,
+          "mae": 1365.941764379169,
+          "pair_order": 0.5,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 4.0
+        },
+        "raw_elevation": {
+          "auc": null,
+          "brier": 0.24524012656042593,
+          "distinct_scores": 1,
+          "expected_hits": 4.0,
+          "mae": 1609.5075322883508,
+          "pair_order": 0.5,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 4.0
+        },
+        "relative_depth": {
+          "auc": null,
+          "brier": 0.6435087111282538,
+          "distinct_scores": 11,
+          "expected_hits": 4.0,
+          "mae": 3388.2368625189856,
+          "pair_order": 0.6041666666666666,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.25
+        },
+        "relative_depth_elevation": {
+          "auc": null,
+          "brier": 0.6469911952295577,
+          "distinct_scores": 16,
+          "expected_hits": 4.0,
+          "mae": 3379.294128340831,
+          "pair_order": 0.6333333333333333,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.0
+        },
+        "relative_elevation": {
+          "auc": null,
+          "brier": 0.693909855310187,
+          "distinct_scores": 14,
+          "expected_hits": 4.0,
+          "mae": 3437.7612826675568,
+          "pair_order": 0.6583333333333333,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.0
+        },
+        "shallower": {
+          "auc": null,
+          "distinct_scores": 11,
+          "expected_hits": 3.9999999999999996,
+          "pair_order": 0.3541666666666667,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 1.5
+        },
+        "uniform": {
+          "auc": null,
+          "brier": 0.6374219562955254,
+          "distinct_scores": 1,
+          "expected_hits": 4.0,
+          "mae": 4025.0625,
+          "pair_order": 0.5,
+          "possible_hits": [
+            4,
+            4
+          ],
+          "shared_weight_with_raw_depth": 4.0
+        }
+      },
+      "outside_training_depth": 14,
+      "passes": 16,
+      "predictor_sha256": "90ee31eb6e5013829b847f55c8a9845b9e074dd3f0c7e60884cd0301b593a4a4",
+      "quota": 4,
+      "rows": 16,
+      "screen": 3000,
+      "target": "ec"
+    },
+    "Oussja": {
+      "included": 55,
+      "methods": {
+        "deeper": {
+          "auc": 0.8361344537815126,
+          "distinct_scores": 55,
+          "expected_hits": 12.0,
+          "pair_order": 0.708502024291498,
+          "possible_hits": [
+            12,
+            12
+          ],
+          "shared_weight_with_raw_depth": 4.716981132075471
+        },
+        "higher": {
+          "auc": 0.8606442577030813,
+          "distinct_scores": 35,
+          "expected_hits": 12.0,
+          "pair_order": 0.7108636977058029,
+          "possible_hits": [
+            12,
+            12
+          ],
+          "shared_weight_with_raw_depth": 4.716981132075471
+        },
+        "raw_depth": {
+          "auc": 0.5476190476190477,
+          "brier": 0.3289908667711768,
+          "distinct_scores": 3,
+          "expected_hits": 6.301886792452829,
+          "mae": 3577.822302535288,
+          "pair_order": 0.5323886639676113,
+          "possible_hits": [
+            2,
+            14
+          ],
+          "shared_weight_with_raw_depth": 14.000000000000005
+        },
+        "raw_depth_elevation": {
+          "auc": 0.25910364145658266,
+          "brier": 0.30719563519881155,
+          "distinct_scores": 19,
+          "expected_hits": 3.7142857142857144,
+          "mae": 3167.3961741053995,
+          "pair_order": 0.3849527665317139,
+          "possible_hits": [
+            2,
+            7
+          ],
+          "shared_weight_with_raw_depth": 9.924528301886795
+        },
+        "raw_elevation": {
+          "auc": 0.3585434173669468,
+          "brier": 0.2874728294316621,
+          "distinct_scores": 19,
+          "expected_hits": 6.0,
+          "mae": 2212.595719182102,
+          "pair_order": 0.44568151147098517,
+          "possible_hits": [
+            5,
+            10
+          ],
+          "shared_weight_with_raw_depth": 10.132075471698112
+        },
+        "relative_depth": {
+          "auc": 0.7689075630252101,
+          "brier": 0.20005119640712093,
+          "distinct_scores": 51,
+          "expected_hits": 12.0,
+          "mae": 1658.6234961434936,
+          "pair_order": 0.6879217273954116,
+          "possible_hits": [
+            12,
+            12
+          ],
+          "shared_weight_with_raw_depth": 4.716981132075471
+        },
+        "relative_depth_elevation": {
+          "auc": 0.7549019607843137,
+          "brier": 0.2079947418766919,
+          "distinct_scores": 55,
+          "expected_hits": 10.0,
+          "mae": 1704.9630680802613,
+          "pair_order": 0.6619433198380567,
+          "possible_hits": [
+            10,
+            10
+          ],
+          "shared_weight_with_raw_depth": 4.716981132075471
+        },
+        "relative_elevation": {
+          "auc": 0.7177871148459384,
+          "brier": 0.23498112471293478,
+          "distinct_scores": 35,
+          "expected_hits": 10.0,
+          "mae": 1831.0781851799554,
+          "pair_order": 0.6366396761133604,
+          "possible_hits": [
+            10,
+            10
+          ],
+          "shared_weight_with_raw_depth": 4.716981132075471
+        },
+        "shallower": {
+          "auc": 0.1638655462184874,
+          "distinct_scores": 55,
+          "expected_hits": 1.0,
+          "pair_order": 0.291497975708502,
+          "possible_hits": [
+            1,
+            1
+          ],
+          "shared_weight_with_raw_depth": 3.1698113207547176
+        },
+        "uniform": {
+          "auc": 0.5,
+          "brier": 0.26850700028379537,
+          "distinct_scores": 1,
+          "expected_hits": 5.345454545454545,
+          "mae": 2178.7272727272725,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            14
+          ],
+          "shared_weight_with_raw_depth": 12.509090909090913
+        }
+      },
+      "outside_training_depth": 53,
+      "passes": 21,
+      "predictor_sha256": "60f934bbaac670a7dbb31e93a24ca2b16afe341016b682678a558a6d9a5de762",
+      "quota": 14,
+      "rows": 70,
+      "screen": 3000,
+      "target": "ec"
+    },
+    "Rejim Maatoug": {
+      "included": 19,
+      "methods": {
+        "deeper": {
+          "auc": null,
+          "distinct_scores": 11,
+          "expected_hits": 0.0,
+          "pair_order": 0.4269005847953216,
+          "possible_hits": [
+            0,
+            0
+          ],
+          "shared_weight_with_raw_depth": 1.3157894736842106
+        },
+        "raw_depth": {
+          "auc": null,
+          "brier": 0.3978450541822755,
+          "distinct_scores": 1,
+          "expected_hits": 0.0,
+          "mae": 969.5638971439002,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            0
+          ],
+          "shared_weight_with_raw_depth": 5.000000000000001
+        },
+        "relative_depth": {
+          "auc": null,
+          "brier": 0.08280325075138321,
+          "distinct_scores": 11,
+          "expected_hits": 0.0,
+          "mae": 1309.7298729436932,
+          "pair_order": 0.3508771929824561,
+          "possible_hits": [
+            0,
+            0
+          ],
+          "shared_weight_with_raw_depth": 1.3157894736842104
+        },
+        "shallower": {
+          "auc": null,
+          "distinct_scores": 11,
+          "expected_hits": 0.0,
+          "pair_order": 0.5730994152046783,
+          "possible_hits": [
+            0,
+            0
+          ],
+          "shared_weight_with_raw_depth": 2.789473684210526
+        },
+        "uniform": {
+          "auc": null,
+          "brier": 0.031477627471383975,
+          "distinct_scores": 1,
+          "expected_hits": 0.0,
+          "mae": 1048.2105263157894,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            0
+          ],
+          "shared_weight_with_raw_depth": 5.000000000000001
+        }
+      },
+      "outside_training_depth": 19,
+      "passes": 0,
+      "predictor_sha256": "55d8f83d778f3c88d8b0975f09589bc6abca514690df8c0104e79636fbb952ed",
+      "quota": 5,
+      "rows": 31,
+      "screen": 2000,
+      "target": "tds"
+    },
+    "Sidi Bouzid": {
+      "included": 38,
+      "methods": {
+        "deeper": {
+          "auc": 0.4521072796934866,
+          "distinct_scores": 30,
+          "expected_hits": 1.0,
+          "pair_order": 0.45874822190611664,
+          "possible_hits": [
+            1,
+            1
+          ],
+          "shared_weight_with_raw_depth": 7.923076923076923
+        },
+        "raw_depth": {
+          "auc": 0.5019157088122606,
+          "brier": 0.26552198000457383,
+          "distinct_scores": 9,
+          "expected_hits": 2.307692307692308,
+          "mae": 1710.1229649165182,
+          "pair_order": 0.45376955903271693,
+          "possible_hits": [
+            0,
+            3
+          ],
+          "shared_weight_with_raw_depth": 10.0
+        },
+        "relative_depth": {
+          "auc": 0.446360153256705,
+          "brier": 0.2541612523387432,
+          "distinct_scores": 29,
+          "expected_hits": 3.0,
+          "mae": 1327.7577743376414,
+          "pair_order": 0.465149359886202,
+          "possible_hits": [
+            3,
+            3
+          ],
+          "shared_weight_with_raw_depth": 7.692307692307693
+        },
+        "shallower": {
+          "auc": 0.5478927203065134,
+          "distinct_scores": 30,
+          "expected_hits": 2.0,
+          "pair_order": 0.5412517780938834,
+          "possible_hits": [
+            2,
+            2
+          ],
+          "shared_weight_with_raw_depth": 0.0
+        },
+        "uniform": {
+          "auc": 0.5,
+          "brier": 0.1842789857056794,
+          "distinct_scores": 1,
+          "expected_hits": 2.3684210526315788,
+          "mae": 1387.2105263157894,
+          "pair_order": 0.5,
+          "possible_hits": [
+            0,
+            9
+          ],
+          "shared_weight_with_raw_depth": 3.4210526315789473
+        }
+      },
+      "outside_training_depth": 17,
+      "passes": 9,
+      "predictor_sha256": "75b8d6eecadf2e547ceed7c097975f16f0a179b169339292b95f4ba1d4bc049c",
+      "quota": 10,
+      "rows": 38,
+      "screen": 2000,
+      "target": "tds"
+    }
+  },
+  "training_depth_limits_m": [
+    40.0,
+    130.0
+  ],
+  "training_n": 124,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "2.3.3",
+    "pypdf": "7.4.2",
+    "scikit_learn": "1.10.0"
+  }
+}

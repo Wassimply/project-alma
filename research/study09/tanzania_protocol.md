@@ -1,0 +1,17 @@
+# Study 09B · Tanzania electrical pilot
+
+We inspected the source reports, date conflicts, profiles and some outcomes before fixing this exploratory protocol. No comparison had been scored. The lock is local and has no third-party timestamp. The setting is one survey programme in Tanzania's Internal Drainage Basin.
+
+## Eligibility
+
+Use JICA Table 6-1 for the drilled point. Within each drilling area find the closest test sounding in Table 5-6 by great-circle distance, requiring at most 100 m. Collapse the pair of perpendicular soundings at a common station to the nearest. Require agreement with the named station where the narrative selects one. Exclude station-code disputes, conflicting location evidence beyond 100 m in the scanned drilling log and absent or non-earlier sounding dates. Compare the exact printed-coordinate subset as a sensitivity test. Same coordinates do not establish independent GPS measurements.
+
+The primary discovery screen uses a documented water encounter (a positive critical yield or recorded water strike) versus an explicit statement of no groundwater down to the reached depth. An absent water level alone is unresolved. The broader diagnostic uses a water level versus an explicit no-level entry, in agreement with the drilling narrative. Keep unresolved primary cases on the shortlist, omit their labels from training, and bound the paired gains allowing either outcome at each such site. Never infer dry from missing production. Count available reported critical yields in cubic metres per hour separately. Do not infer sustainable flow or usable salinity.
+
+## Locked test
+
+Hold out one administrative region at a time, with a 5 km exclusion around all target sites. Never pool the held-out predictions for ranking across regions. Select the highest-scoring quarter, rounded up, in each region of at least four candidates. Average across ties, including for uniform selection. Report fractional expected hits, within-region AUC when both labels exist, and Brier score only for probability estimates. Include all regions in descriptive probability errors, including singletons. Show a separate chronological check on the 2007 drilling logs trained only on the 2006 logs, with one pooled shortlist. This check confounds geography and time. It cannot establish the benefit of previous local records.
+
+Compare uniform selection, lower relative elevation at about 1.5 km, lower mean log resistivity between 10 and 100 m, and fixed ridge logistic regression on each of terrain, electrical profile and both. Use map elevation, mean-centred relief and standard deviation at about 0.45 km and 1.5 km. Read the interpreted layer model as mean log10 resistivity in each of nine successive ten-metre bands. Use training-only standardisation and C = 0.1, with training prevalence if there is only one class. No model selection. No drilling depth, borehole logging, post-drilling interpretation, water levels or chemistry as predictors. Test the combined model against terrain and the simple electrical rule on identical candidates.
+
+These are associations in a single, small historical survey. The interpreted layer tables have no independent pre-drilling version history, and the modern terrain mosaic is retrospective. No confirmatory inference, cost claim, transfer claim or field advancement. The vertical layers do not reproduce the lateral anomaly-width feature used in Study 08.

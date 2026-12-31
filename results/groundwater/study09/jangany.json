@@ -1,0 +1,261 @@
+{
+  "line_sizes": [
+    10,
+    7,
+    6,
+    7,
+    5
+  ],
+  "methods": {
+    "training_median": {
+      "mae_log": 0.47877686660495744,
+      "mae_equal_line": 0.4397954636029865,
+      "line_mae": [
+        0.7096896633038332,
+        0.46860702784737374,
+        0.2497196490998886,
+        0.5134608598925242,
+        0.25750011787131255
+      ],
+      "lines_improved": 0,
+      "change_vs_median_pct": 0.0,
+      "change_omit_line_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "curve_250": {
+      "mae_log": 0.4609050775051221,
+      "mae_equal_line": 0.4414783372056837,
+      "line_mae": [
+        0.6075976774326988,
+        0.28993741986570865,
+        0.49958566541338767,
+        0.48863519511444325,
+        0.3216357282021801
+      ],
+      "lines_improved": 3,
+      "change_vs_median_pct": -3.7328012998133153,
+      "change_omit_line_pct": [
+        6.275830808649285,
+        13.316066404984861,
+        -14.011460546445953,
+        -7.446687821692521,
+        -5.154053456529262
+      ],
+      "rotated_median_mae": 0.49987751845681494,
+      "rotated_as_good_fraction": 0.13393303348325838
+    },
+    "curve_600": {
+      "mae_log": 0.47042487769915675,
+      "mae_equal_line": 0.4545098633595314,
+      "line_mae": [
+        0.5919798738721216,
+        0.3114443473127994,
+        0.5343372073263466,
+        0.4924994320848213,
+        0.34228845620156845
+      ],
+      "lines_improved": 3,
+      "change_vs_median_pct": -1.7444428685590596,
+      "change_omit_line_pct": [
+        8.023145654298936,
+        15.255475703676979,
+        -13.08205314796016,
+        -4.961974686130022,
+        -3.703405057590836
+      ],
+      "rotated_median_mae": 0.5005982374678069,
+      "rotated_as_good_fraction": 0.1889055472263868
+    },
+    "curve_1200": {
+      "mae_log": 0.4574515140197605,
+      "mae_equal_line": 0.44209901741275903,
+      "line_mae": [
+        0.5820073288466211,
+        0.3099765406627408,
+        0.511246750495145,
+        0.4585455396594523,
+        0.3487189273998362
+      ],
+      "lines_improved": 3,
+      "change_vs_median_pct": -4.454131783019644,
+      "change_omit_line_pct": [
+        5.376323781687753,
+        11.574380089775982,
+        -14.452254556788136,
+        -3.9421496911842158,
+        -7.35454301413011
+      ],
+      "rotated_median_mae": 0.49858744589186554,
+      "rotated_as_good_fraction": 0.1199400299850075
+    },
+    "peak_250": {
+      "mae_log": 0.47278927033743373,
+      "mae_equal_line": 0.4352069537936745,
+      "line_mae": [
+        0.7071111531249015,
+        0.5166017791614941,
+        0.2595231696111842,
+        0.41958406170481694,
+        0.2732146053659757
+      ],
+      "lines_improved": 2,
+      "change_vs_median_pct": -1.2506026679990234,
+      "change_omit_line_pct": [
+        6.412702986218632,
+        -0.4998244808743002,
+        -0.5363318137221351,
+        6.800335452863315,
+        -2.4839673007359897
+      ],
+      "rotated_median_mae": 0.48332421466552167,
+      "rotated_as_good_fraction": 0.2283858070964518
+    },
+    "peak_600": {
+      "mae_log": 0.4847984568875277,
+      "mae_equal_line": 0.4517506513730254,
+      "line_mae": [
+        0.7110236771519469,
+        0.4733989508221148,
+        0.25062577710062967,
+        0.4608188211166212,
+        0.3628860306738141
+      ],
+      "lines_improved": 1,
+      "change_vs_median_pct": 1.2577028471049134,
+      "change_omit_line_pct": [
+        5.0497019848760205,
+        3.03790475646617,
+        1.7920875012728876,
+        0.26662912588759635,
+        -4.154424852095239
+      ],
+      "rotated_median_mae": 0.48507856907057134,
+      "rotated_as_good_fraction": 0.4897551224387806
+    },
+    "peak_1200": {
+      "mae_log": 0.49302190400178103,
+      "mae_equal_line": 0.45893941761211066,
+      "line_mae": [
+        0.7094405397021893,
+        0.5149395673544755,
+        0.25054890986345796,
+        0.4773252283381083,
+        0.3424428428023222
+      ],
+      "lines_improved": 2,
+      "change_vs_median_pct": 2.9752977619483145,
+      "change_omit_line_pct": [
+        8.058524879993678,
+        3.111193430042558,
+        3.729718710102392,
+        1.7620042685122739,
+        -1.010617185031193
+      ],
+      "rotated_median_mae": 0.48566481455001753,
+      "rotated_as_good_fraction": 0.7306346826586707
+    },
+    "astra_audio_600": {
+      "mae_log": 0.4752399721772882,
+      "mae_equal_line": 0.436625218984641,
+      "line_mae": [
+        0.7184741917943278,
+        0.44476984894368343,
+        0.18629238070138765,
+        0.5247827570143353,
+        0.30880691646947056
+      ],
+      "lines_improved": 2,
+      "change_vs_median_pct": -0.7387354474224339,
+      "change_omit_line_pct": [
+        4.748113278338129,
+        3.0365258373877824,
+        4.676261280124261,
+        -2.424790603751248,
+        -4.749065717478739
+      ],
+      "rotated_median_mae": 0.4937180589613891,
+      "rotated_as_good_fraction": 0.14592703648175911
+    },
+    "astra_plot_600": {
+      "mae_log": 0.4435603999164645,
+      "mae_equal_line": 0.4059774607397917,
+      "line_mae": [
+        0.736087030949925,
+        0.315955831271617,
+        0.35156196006404405,
+        0.35563435061228116,
+        0.2706481308010912
+      ],
+      "lines_improved": 2,
+      "change_vs_median_pct": -7.355507156854824,
+      "change_omit_line_pct": [
+        -17.602663787017725,
+        -1.3305950556537827,
+        -9.543893042012662,
+        -0.34136086275513566,
+        -10.30583719905257
+      ],
+      "rotated_median_mae": 0.4825351428963524,
+      "rotated_as_good_fraction": 0.025487256371814093
+    },
+    "hybrid_600": {
+      "mae_log": 0.44249991471464856,
+      "mae_equal_line": 0.41575093795649964,
+      "line_mae": [
+        0.6640334524110234,
+        0.26256890830385593,
+        0.44294958369519516,
+        0.4027344518710941,
+        0.30646829350132954
+      ],
+      "lines_improved": 3,
+      "change_vs_median_pct": -7.5770059960397536,
+      "change_omit_line_pct": [
+        -5.420009049263619,
+        5.568424047271803,
+        -17.968571498091578,
+        -3.022946521781633,
+        -11.378091822510827
+      ],
+      "rotated_median_mae": 0.4836386710055804,
+      "rotated_as_good_fraction": 0.044977511244377814
+    }
+  },
+  "rotation_seed": 902023,
+  "rotations": 2000,
+  "qc": {
+    "waveforms": 38,
+    "sampling_hz": 200,
+    "samples_per_axis": 240000,
+    "max_repeated_extrema": 1,
+    "electrical_models": 37,
+    "matched": 35,
+    "unmatched_waveforms": 3,
+    "lines": 5,
+    "archive_sha256": "e516ffadbd8484ac8d0ae652d587132870e4ea0c5d40192fd896b13102422548",
+    "archive_url": "https://zenodo.org/records/12570786/files/Supplementary_materials.zip?download=1",
+    "verified_astra_records": 76,
+    "used_astra_records": 70,
+    "new_calls": 0,
+    "model": "gpt-6.3-astra"
+  },
+  "inputs": {
+    "research/study09/jangany.md": "bf4b4f6f740b5c98e7bd792b2bbd110f48964528e87d92f7a474e2ff6dc3508e",
+    "research/study09/jangany.py": "d8f4a8b1031521aae21f3d88611a9ba94faedb1b1fb4eec1973612f17fe3b0c9",
+    "research/fieldbench/sensors.py": "fefffbec39196aa9e83dfd000e3713e934cf67d27450262c975eda70e534f30f",
+    "research/fieldbench/instruments.py": "c1d53392a9eeba3468745d8a5657a44d610750119b2973b4eccdffead12ba21f",
+    "research/fieldbench/astra/run.mjs": "02de9e6010f91378aa6f0955ed97aa4187940b79922e1e7c1b3e08daa7f6fbc5",
+    "research/fieldbench/sources.json": "5d7e4cb8ca14ef3d1e15a9edf97a8ec53bc1694b0dacf3dd22f2f617918bc98a",
+    "results/groundwater/fieldbench/astra/madagascar.csv": "92fe0a39e16ec743e24b635220be5ddc4cba63eaf27426a8438577c49cf756f8",
+    "results/groundwater/fieldbench/astra/responses.json": "6698b2cee20af297fd73cafd542f36b397230ea15afc7f8eb4d01b927caaca91",
+    "results/groundwater/fieldbench/astra/plan.json": "cc9d9e88bdbd60a75b0918810ac9049ca244493f2863d72ee689a4be1209e555"
+  },
+  "primary": "curve_600",
+  "endpoint": "Natural log of 10-40 m resistivity estimate (ohm m)",
+  "status": "One campaign. Exploratory instrument comparison. No water labels."
+}

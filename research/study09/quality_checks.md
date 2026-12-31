@@ -1,0 +1,7 @@
+# Additional conductivity checks after the five-survey pilot
+
+These are post hoc tests prompted by Oussja. This note precedes scoring the checks. Several published Mosul values, table formats and dates were visible during source review. All comparisons are exploratory.
+
+1. Restore every Oussja record with known depth and elevation, even when the conductivity is unknown. Recompute percentile features from this whole eligible inventory. Show best and worst possible successes with missing outcomes. Use the same model and selection quota. Measure the rank correlation between the two predictors and the overlap of the highest and deepest lists.
+2. Leave the original complete-case predictions fixed. Evaluate Oussja at 2,700 and 3,300 µS/cm to show sensitivity around the 3,000 µS/cm boundary. These hypothetical limits test stability. No temperature correction is inferred.
+3. Apply both Iraqi-trained depth models, deepest-first, shallowest-first and uniform selection to a new set of eight Mosul wells. Use depth from Table 1, field conductivity from Tables 2–5, and test each seasonal round separately at 3,000 µS/cm. Keep the same two picks per method for four campaigns. Eight wells provide eight independent site candidates at most, regardless of replicates or sampling season. No elevation is tabulated. No training on any Mosul outcome. Log the score fingerprint before scoring. Keep this check separate from the first five surveys.

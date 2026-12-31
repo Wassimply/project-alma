@@ -1,0 +1,598 @@
+{
+  "files": {
+    "S14E033.hgt.gz": {
+      "sha256": "87e533e7d572087b09d805e12c30b2e4799e1ba90539b0d95f63b9eab8d37b3f",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S14/S14E033.hgt.gz"
+    },
+    "S15E033.hgt.gz": {
+      "sha256": "91be6fa3f4f118ec82ffb05c8bfcf5dd51e6384e1e6c6f79fce22a7271c452f9",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S15/S15E033.hgt.gz"
+    },
+    "S15E035.hgt.gz": {
+      "sha256": "e43ec0dc407c3c972e7733fd085996c1408606d1dc148f88ec0edee6636a7ba5",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S15/S15E035.hgt.gz"
+    },
+    "S16E035.hgt.gz": {
+      "sha256": "825f4e60fd373f06499ebc5dc0494aaf6551b4e7c9c1d8067f896d1536f498a3",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S16/S16E035.hgt.gz"
+    },
+    "S17E034.hgt.gz": {
+      "sha256": "cd7b8b938c099945909afc240ba8c13e4975a3ebcbcbdbf55e3e511179ca0913",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S17/S17E034.hgt.gz"
+    },
+    "S17E035.hgt.gz": {
+      "sha256": "cee6629ad298577fecf8a11bba57a7519595e71ed1381d123d97278082d545d9",
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/S17/S17E035.hgt.gz"
+    },
+    "chirps-v2.0.2014.01.tif.gz": {
+      "sha256": "71c94f8f3ca5674b8e771ddc58aeb770c95bc3e57ae99fcbcf534e82ba03ffdb",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.01.tif.gz"
+    },
+    "chirps-v2.0.2014.02.tif.gz": {
+      "sha256": "2b79317da32f22727f3b83081e5a2f5937af438040f6c1171223d907f972a68a",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.02.tif.gz"
+    },
+    "chirps-v2.0.2014.03.tif.gz": {
+      "sha256": "e923da7ed90c146bcb4600cbce465d27a73194fc792d51f21b251c192ee949c4",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.03.tif.gz"
+    },
+    "chirps-v2.0.2014.04.tif.gz": {
+      "sha256": "0d7c5c6aa38f6b8f80dac631a4c8fef5acd889aac5c59aee89c5739dbf451d6c",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.04.tif.gz"
+    },
+    "chirps-v2.0.2014.05.tif.gz": {
+      "sha256": "73cc71b83eff0be79c9ef4d2264f8a5174bdf1c1abecefe5a02a11c095bb4960",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.05.tif.gz"
+    },
+    "chirps-v2.0.2014.06.tif.gz": {
+      "sha256": "181cec66b0d92b82ee2ef793d65b94219104449f724061c7df8bd6e0578c8bb7",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.06.tif.gz"
+    },
+    "chirps-v2.0.2014.07.tif.gz": {
+      "sha256": "122c7cfb5b4b912936f5240903f0efe120107395676e7d80649f0bc4fed88514",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.07.tif.gz"
+    },
+    "chirps-v2.0.2014.08.tif.gz": {
+      "sha256": "f10e2c3ffd7ba0dcbd437eaf00235645411e6440dba4a922c8d46b836991dbc2",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.08.tif.gz"
+    },
+    "chirps-v2.0.2014.09.tif.gz": {
+      "sha256": "edeec16f5408294d86fb4a23049f1ea3dd08979f7d0d0af8fcdc1f50ee66b383",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.09.tif.gz"
+    },
+    "chirps-v2.0.2014.10.tif.gz": {
+      "sha256": "75d1fe5f280aee70e58ee4834c9833e52fbc067b49714accc569d1f65f1755b3",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.10.tif.gz"
+    },
+    "chirps-v2.0.2014.11.tif.gz": {
+      "sha256": "df6ddd330ad7377133de3deea7323b777f53b9814c8844f089b2aa08abe29c7d",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.11.tif.gz"
+    },
+    "chirps-v2.0.2014.12.tif.gz": {
+      "sha256": "842087135f22e363c89b89abd29463799cc682b1dd1b2ce106f5755c57c061c3",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2014.12.tif.gz"
+    },
+    "chirps-v2.0.2015.01.tif.gz": {
+      "sha256": "5deda3b98056e294a62f1f86d1a1a9c9207ee1654c7c438ed62975ed879670ac",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.01.tif.gz"
+    },
+    "chirps-v2.0.2015.02.tif.gz": {
+      "sha256": "fd7f2a4257dcc6f7994854e8750682953e510368d9a0d3cb5770ea53ba2579b9",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.02.tif.gz"
+    },
+    "chirps-v2.0.2015.03.tif.gz": {
+      "sha256": "534932784aadb5e217051818f59219cc386cf577cc270ce771411c5d33f05fba",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.03.tif.gz"
+    },
+    "chirps-v2.0.2015.04.tif.gz": {
+      "sha256": "8b0a30d61b9fb26a5ffe9cd94e0ec4fff04cee434e131072ba563e18d2dd7e35",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.04.tif.gz"
+    },
+    "chirps-v2.0.2015.05.tif.gz": {
+      "sha256": "1ae88ee23db2376dc37512ff486dec8707dfec30c2bff85230c1449227e385db",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.05.tif.gz"
+    },
+    "chirps-v2.0.2015.06.tif.gz": {
+      "sha256": "0cc02054ce3332fbdf41ac84d8670ffb6780f569b6991bab16d3f094377275ec",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.06.tif.gz"
+    },
+    "chirps-v2.0.2015.07.tif.gz": {
+      "sha256": "820a659c06473ee10662e7bf860a84899fab50687e6c2fc13a6aa1b3d6515b06",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.07.tif.gz"
+    },
+    "chirps-v2.0.2015.08.tif.gz": {
+      "sha256": "ec1a687458229ca8041f1c07ca1630fdd5be3d739090e3eb5bad40febce639a6",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.08.tif.gz"
+    },
+    "chirps-v2.0.2015.09.tif.gz": {
+      "sha256": "62545c974772c445ad430eaebda382753e1b15674899449041ef450834d84a89",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.09.tif.gz"
+    },
+    "chirps-v2.0.2015.10.tif.gz": {
+      "sha256": "33986d42c9389a9612fc367f71d39c9b21070da469c40ba0f7013f71d3c30b3c",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.10.tif.gz"
+    },
+    "chirps-v2.0.2015.11.tif.gz": {
+      "sha256": "975e77fae3355c659de500ca3ccf4d40d5bfa9acc1a7a31da8e5f18cd0da8f46",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.11.tif.gz"
+    },
+    "chirps-v2.0.2015.12.tif.gz": {
+      "sha256": "604481f048db87ab99246810444137bd49c442f74ea7ad407239b9085585e84a",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2015.12.tif.gz"
+    },
+    "chirps-v2.0.2016.01.tif.gz": {
+      "sha256": "ba400d5b8642f141b3e4bf50f3878b2ed431564d4de4348a0d3ed221c105cdd3",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.01.tif.gz"
+    },
+    "chirps-v2.0.2016.02.tif.gz": {
+      "sha256": "710adbc8d189294fabb948277de4fd24d97f0b1636b85fc92bc1afac1953d935",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.02.tif.gz"
+    },
+    "chirps-v2.0.2016.03.tif.gz": {
+      "sha256": "72a96270e19e1d68326a0178bb5cfe6ebba3933c15543177e2f31a9b03c8e4c3",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.03.tif.gz"
+    },
+    "chirps-v2.0.2016.04.tif.gz": {
+      "sha256": "fa3c57ee84df1d87f26797d499f9e7ba7500198185b83a2c1209cd6aea1ca277",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.04.tif.gz"
+    },
+    "chirps-v2.0.2016.05.tif.gz": {
+      "sha256": "423c53ddfc1c5f4d55bb94ec1f78ada616bfce665a4bd1dba4808075b590731c",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.05.tif.gz"
+    },
+    "chirps-v2.0.2016.06.tif.gz": {
+      "sha256": "dbaffc711f7d98731e2e9e5bc2961867a8c7caeb6d27bb7279c20041e2713ddd",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.06.tif.gz"
+    },
+    "chirps-v2.0.2016.07.tif.gz": {
+      "sha256": "b56b05edf45f76a6351e48e92603f58cd632ec299dfb10cfc8f95c44bb7e9df0",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.07.tif.gz"
+    },
+    "chirps-v2.0.2016.08.tif.gz": {
+      "sha256": "57ceef8141829032bf165c5be1efa029ad2cd60ce510ca429d37706be2b20e1a",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.08.tif.gz"
+    },
+    "chirps-v2.0.2016.09.tif.gz": {
+      "sha256": "43fdd13a2e9983c4040884e4c03f37bf8024382f355730350d8704b504f7bd22",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.09.tif.gz"
+    },
+    "chirps-v2.0.2016.10.tif.gz": {
+      "sha256": "0b564aec436236a0553a0fdf692bfbb0490161805ea779b11f2a7aa61cb5003b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.10.tif.gz"
+    },
+    "chirps-v2.0.2016.11.tif.gz": {
+      "sha256": "e6f249720702e43955878bebb8c907ffbf1095440c90cfda47cf08caf6d594d7",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.11.tif.gz"
+    },
+    "chirps-v2.0.2016.12.tif.gz": {
+      "sha256": "d390cbbe7131bcdf13b9fa402342518956a18e940f2501dea4023eda080ee5a2",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2016.12.tif.gz"
+    },
+    "chirps-v2.0.2017.01.tif.gz": {
+      "sha256": "177ad6b00a0cd20f54387bb13110329103c2170765f3104400ccf1931866a0cf",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.01.tif.gz"
+    },
+    "chirps-v2.0.2017.02.tif.gz": {
+      "sha256": "dc956e8de90ad7265023f2ad45e9be42fa59c71071e5dbc6330dba498cd09c77",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.02.tif.gz"
+    },
+    "chirps-v2.0.2017.03.tif.gz": {
+      "sha256": "d5cdf863fc8d3caf65d0ccae9f73b4fe663779802089d8b1e5a6220666aff0c7",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.03.tif.gz"
+    },
+    "chirps-v2.0.2017.04.tif.gz": {
+      "sha256": "d4e39c8033fc1032d4728caa4cf3c16b8204b919d3b01bb5010374cda13a84d6",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.04.tif.gz"
+    },
+    "chirps-v2.0.2017.05.tif.gz": {
+      "sha256": "c7e5f850233edb571b880953359a90892825b2723dfdebf293acc4e2222f175b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.05.tif.gz"
+    },
+    "chirps-v2.0.2017.06.tif.gz": {
+      "sha256": "414580b9c3e81b518a0bcb89c9b9ca7a05bc19e34b5b07815baf2bcb73eb3627",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.06.tif.gz"
+    },
+    "chirps-v2.0.2017.07.tif.gz": {
+      "sha256": "7ec3bb7ebdb05f761b85733a079b507ba3eb7782e54ebfd979f73bdd5684461b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.07.tif.gz"
+    },
+    "chirps-v2.0.2017.08.tif.gz": {
+      "sha256": "cf784138f1bdcbd9061edb3d19e6fe979600f32a9cfd41dd6bece4e684373e40",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.08.tif.gz"
+    },
+    "chirps-v2.0.2017.09.tif.gz": {
+      "sha256": "b67a0bf5cbde99a62070ac718b50b96b2c6209c5ba7066b2023708ead4550b53",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.09.tif.gz"
+    },
+    "chirps-v2.0.2017.10.tif.gz": {
+      "sha256": "836b3fd7e3479dbb55cd2fd864fa8974a0a8f7794c707298be78ebd9425d2704",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.10.tif.gz"
+    },
+    "chirps-v2.0.2017.11.tif.gz": {
+      "sha256": "15d50f1e802f2a020af6a1aac670ecc0e35931c141bc6438d94f87678a5ca927",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.11.tif.gz"
+    },
+    "chirps-v2.0.2017.12.tif.gz": {
+      "sha256": "6c51d1810b022eac6f95cbf1a2c6629683d1b4f4c35212db26ef82234271375a",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2017.12.tif.gz"
+    },
+    "chirps-v2.0.2018.01.tif.gz": {
+      "sha256": "320a305513f29ee2b4b2fd4e623f6b8de42a5f7bac7ee53078efaf5f8231204f",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.01.tif.gz"
+    },
+    "chirps-v2.0.2018.02.tif.gz": {
+      "sha256": "9709ce4cf2718e0ddcdcc93942d4bcda68d65720e3ded2484a1cee23692c94ad",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.02.tif.gz"
+    },
+    "chirps-v2.0.2018.03.tif.gz": {
+      "sha256": "15a9582ddb29edaf337ece3da6634c9290a93e5d44d33100f1a20b975d2fb451",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.03.tif.gz"
+    },
+    "chirps-v2.0.2018.04.tif.gz": {
+      "sha256": "eb9695326eeef975b1f668e2a6cab564d7a7fedad2aac89b7fedd5c1ef16b524",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.04.tif.gz"
+    },
+    "chirps-v2.0.2018.05.tif.gz": {
+      "sha256": "ec5b93db177b1b04c73ae6c9c6446fd174576d4eff00cb287b0866ccb77d5847",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.05.tif.gz"
+    },
+    "chirps-v2.0.2018.06.tif.gz": {
+      "sha256": "8f597717ddd36636f40b66b9635722e7a57cbbfa4baecc43ebeddb36308e3ae1",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.06.tif.gz"
+    },
+    "chirps-v2.0.2018.07.tif.gz": {
+      "sha256": "0f8019ad542862f4e09877df1c8969d3d9f52ea0c06cc0e668de1385d6f130db",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.07.tif.gz"
+    },
+    "chirps-v2.0.2018.08.tif.gz": {
+      "sha256": "85e47719694c1d527081a08a201c0dff050e5b5d8b1e2bbc706c5f4010713cf8",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.08.tif.gz"
+    },
+    "chirps-v2.0.2018.09.tif.gz": {
+      "sha256": "bf7ac97c31abd01f4eaa9279294e8b20b57b47155f39b944fd752c4f31794e38",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.09.tif.gz"
+    },
+    "chirps-v2.0.2018.10.tif.gz": {
+      "sha256": "d7115c5e1768cf417b709d8ad95dd47f993d455e73caf2c6d37a72c1a944e657",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.10.tif.gz"
+    },
+    "chirps-v2.0.2018.11.tif.gz": {
+      "sha256": "104bdaa854be9ada4f2fb64fddc4813742d7f6ade562ac26c979a6c005e5a05c",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.11.tif.gz"
+    },
+    "chirps-v2.0.2018.12.tif.gz": {
+      "sha256": "8c89e3e3ade37333bdd013bfab2ced0c4ac671fb7de21e75710fa26e0f7eb5c9",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2018.12.tif.gz"
+    },
+    "chirps-v2.0.2019.01.tif.gz": {
+      "sha256": "3e6c4bb775249ad5b317d1318fb183e880b473f09ffa4aabae422a50ca63a1db",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.01.tif.gz"
+    },
+    "chirps-v2.0.2019.02.tif.gz": {
+      "sha256": "ede47458be61b7df7bab3063bd4a2d99b77b7fb3f99ed9e1c9b41eb4ab2712bf",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.02.tif.gz"
+    },
+    "chirps-v2.0.2019.03.tif.gz": {
+      "sha256": "3d0756427517ab3910a692eca0c2399cfd8c5d52e2523626de52f8280b4bd9f4",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.03.tif.gz"
+    },
+    "chirps-v2.0.2019.04.tif.gz": {
+      "sha256": "99584d5ad97780c99a7df30e0ad8884efbbc750d3599efd31c1f9c35babadcdb",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.04.tif.gz"
+    },
+    "chirps-v2.0.2019.05.tif.gz": {
+      "sha256": "1ccd679f1c7201611ebdd1ff3528f5e15c6c669fc1a634dac84cdfd68e8bbc22",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.05.tif.gz"
+    },
+    "chirps-v2.0.2019.06.tif.gz": {
+      "sha256": "a456e81c7ac8ca1fc4758af94ccfc2e50832b13cda1e2b006bf7607cee0f6516",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.06.tif.gz"
+    },
+    "chirps-v2.0.2019.07.tif.gz": {
+      "sha256": "b9a2d785516d1a4ccb6443973f97e75b8f631c35492881b270fdbca82405ce7f",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.07.tif.gz"
+    },
+    "chirps-v2.0.2019.08.tif.gz": {
+      "sha256": "25fcc035e779fbb7d3c5b55e29a6c93b3bc59cc92021dbb9b76a6ea7e214b362",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.08.tif.gz"
+    },
+    "chirps-v2.0.2019.09.tif.gz": {
+      "sha256": "9b7f52bdb3f7134f8f06a69c87675cdf0d2ac01a6ebfd156cf2bdc5174e82b7e",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.09.tif.gz"
+    },
+    "chirps-v2.0.2019.10.tif.gz": {
+      "sha256": "0bbd22cc45b4ad33c9f0295d9259377a9529fd548cc3fcbfdba252c074a5dd54",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.10.tif.gz"
+    },
+    "chirps-v2.0.2019.11.tif.gz": {
+      "sha256": "8eb64900dbb68481c27aebc1192204be82b06347777fa65c0e7bd3f9c632e9fd",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.11.tif.gz"
+    },
+    "chirps-v2.0.2019.12.tif.gz": {
+      "sha256": "fbb67443ac958f76b9d7c7996930fbc63dc4ac734d51eecfba49bfb27c0ab1dd",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2019.12.tif.gz"
+    },
+    "chirps-v2.0.2020.01.tif.gz": {
+      "sha256": "fab55243a6ce589eb9ff1e4a11b3316c73dece4f448326dcef8e58fd4adca9af",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.01.tif.gz"
+    },
+    "chirps-v2.0.2020.02.tif.gz": {
+      "sha256": "0a8ba071265cb454858ce3751161b58b23c01ddec6742198dcd1163a05fd2c61",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.02.tif.gz"
+    },
+    "chirps-v2.0.2020.03.tif.gz": {
+      "sha256": "1ae54fef7677606ad0dee6a8558fd932f24c704595af65512efc0fba156cfd26",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.03.tif.gz"
+    },
+    "chirps-v2.0.2020.04.tif.gz": {
+      "sha256": "25f351404479fa2844cebc1e9460d5efbc857152c607869d3b5de5e3c82b5fe0",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.04.tif.gz"
+    },
+    "chirps-v2.0.2020.05.tif.gz": {
+      "sha256": "3da6a7a69d72c7dc97f63ee147dd9dc46a8e2bbe092439d77063b37932500a1a",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.05.tif.gz"
+    },
+    "chirps-v2.0.2020.06.tif.gz": {
+      "sha256": "21cd2a0097ff1b17c9369121a6f94dc8dbb1054d31147d3c28a6642231ae8564",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.06.tif.gz"
+    },
+    "chirps-v2.0.2020.07.tif.gz": {
+      "sha256": "b5709554a6804573811499197e9b271f056f796d4d29a8b594e01e447c6f0ad8",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.07.tif.gz"
+    },
+    "chirps-v2.0.2020.08.tif.gz": {
+      "sha256": "bd21c7a77554adf575dd0355c7b5155e7e8d07c39352f02dac4c7b0aaf9084e6",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.08.tif.gz"
+    },
+    "chirps-v2.0.2020.09.tif.gz": {
+      "sha256": "1ff9cbbc5db2425786ace5d5a4c3faa28c1f6b3fcf766817e366f601fb278123",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.09.tif.gz"
+    },
+    "chirps-v2.0.2020.10.tif.gz": {
+      "sha256": "c17162462d715f03f8c6f71c0e453afed295b10346a3b7eb83d725d04ba65402",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.10.tif.gz"
+    },
+    "chirps-v2.0.2020.11.tif.gz": {
+      "sha256": "58544e8bfb41ad943e68801c43bda2906ba46a5451a2d162b9a3ecf9b74651e8",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.11.tif.gz"
+    },
+    "chirps-v2.0.2020.12.tif.gz": {
+      "sha256": "b98ad0cdacf32f497bdea6331efde17556e4057b20bc570cf56fd5bbb6e0f42b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2020.12.tif.gz"
+    },
+    "chirps-v2.0.2021.01.tif.gz": {
+      "sha256": "1af2f78624ef088a90e7e000895a5de4bbab0ea3741d8bde810f5045b2a2036d",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.01.tif.gz"
+    },
+    "chirps-v2.0.2021.02.tif.gz": {
+      "sha256": "354ca1aec2130e17cec671c3a5372c44cbcc492faa69039a4b418fb8b4f65ca6",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.02.tif.gz"
+    },
+    "chirps-v2.0.2021.03.tif.gz": {
+      "sha256": "cfd25c302cf3db0e85be7f5649fb9cc5e1177bc3eadd335a91d151c34db718ab",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.03.tif.gz"
+    },
+    "chirps-v2.0.2021.04.tif.gz": {
+      "sha256": "51b39a5dc4464d9eb59d104dbde3de7683ce1e7ec24f53ee0afd4862f3506ec8",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.04.tif.gz"
+    },
+    "chirps-v2.0.2021.05.tif.gz": {
+      "sha256": "80be36bf3f2f31e7c95c83199c3dd5265834c3c536402898ab92ceb5eb655d06",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.05.tif.gz"
+    },
+    "chirps-v2.0.2021.06.tif.gz": {
+      "sha256": "b89293974103269f855559e67f1d8a547a757f3394a386d53712a97efa8fd5a1",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.06.tif.gz"
+    },
+    "chirps-v2.0.2021.07.tif.gz": {
+      "sha256": "1af64e2c7121d37c93d735afb19a599c262ec65554ae434bbe3949859953cb13",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.07.tif.gz"
+    },
+    "chirps-v2.0.2021.08.tif.gz": {
+      "sha256": "886c11344178c4eabf6b7b93b3199969bedfe1c8e2bfe5993b1a7b75c0ddfdff",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.08.tif.gz"
+    },
+    "chirps-v2.0.2021.09.tif.gz": {
+      "sha256": "3b267ab8e046f97f1bdb70f68efe777e97ec7a0c4f7be547c252c6adb1d69316",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.09.tif.gz"
+    },
+    "chirps-v2.0.2021.10.tif.gz": {
+      "sha256": "d4e16c3bb32c300643b76ed27990696a2969623cdbf67dec0b2c7566fdd28038",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.10.tif.gz"
+    },
+    "chirps-v2.0.2021.11.tif.gz": {
+      "sha256": "b21379263de50ece90d97362c814b3ff2c8d8ee76036ac4d15baaaf1f312bacf",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.11.tif.gz"
+    },
+    "chirps-v2.0.2021.12.tif.gz": {
+      "sha256": "80b9017642791baa0c26c50f345c2fe9af31b6ceb4281f48f02b8b9b9d0a01b1",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2021.12.tif.gz"
+    },
+    "chirps-v2.0.2022.01.tif.gz": {
+      "sha256": "141239905b3215184658b000c57606bcb9011436c9244c8e83969328461a68c6",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.01.tif.gz"
+    },
+    "chirps-v2.0.2022.02.tif.gz": {
+      "sha256": "ea931a5382d71f7af6cfe3087018ccfc7afc1a051024f770e83c2bd2f70b45da",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.02.tif.gz"
+    },
+    "chirps-v2.0.2022.03.tif.gz": {
+      "sha256": "ce5ff350554974e4eaa25658ac4e6e7645b37f214816bdd27b28c8b97b1e2acc",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.03.tif.gz"
+    },
+    "chirps-v2.0.2022.04.tif.gz": {
+      "sha256": "7d89bcffe7502b8260d5a8a9083e1c1ba6e37744644fecd9090e849fb1865720",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.04.tif.gz"
+    },
+    "chirps-v2.0.2022.05.tif.gz": {
+      "sha256": "076c8fdee03aea014cce521c497f77e7bafc6b4e4cf58e84ab213194e17eb1b2",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.05.tif.gz"
+    },
+    "chirps-v2.0.2022.06.tif.gz": {
+      "sha256": "873d54ea5edf4f78b1458c0239ca6a2b145101b4fdfacad5647e562cebc1c40b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.06.tif.gz"
+    },
+    "chirps-v2.0.2022.07.tif.gz": {
+      "sha256": "10bc557d2f034a20134783ce1cdd1cfab8780bd7492a69b9d33bf98d9fa51193",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.07.tif.gz"
+    },
+    "chirps-v2.0.2022.08.tif.gz": {
+      "sha256": "2a9cc38925cf8c2f2756ffb78621fb9b9d74bc2a8e4bcb107c14c8e22e2e9a79",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.08.tif.gz"
+    },
+    "chirps-v2.0.2022.09.tif.gz": {
+      "sha256": "d3fa1505c4e08c54cbbd59185a507cfe9ecb5afbb869dbf3db66815e701ec100",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.09.tif.gz"
+    },
+    "chirps-v2.0.2022.10.tif.gz": {
+      "sha256": "9f5f40d64988e22cc088ec807eb51e69cb9893850bbc4f3fcea50f5e4c6fd74b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.10.tif.gz"
+    },
+    "chirps-v2.0.2022.11.tif.gz": {
+      "sha256": "34d85745b76b39ca0edf398b0abfa76aba5d347948f94088cd3659a9269fcf97",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.11.tif.gz"
+    },
+    "chirps-v2.0.2022.12.tif.gz": {
+      "sha256": "07f250f410ccd95f11955c7ff54451f675f235eace420defe6e961004f42cf59",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2022.12.tif.gz"
+    },
+    "chirps-v2.0.2023.01.tif.gz": {
+      "sha256": "dec6ece0cad6a2b508957bbd60e3b4f8d8f98f1124c642715154452e2de72d4b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.01.tif.gz"
+    },
+    "chirps-v2.0.2023.02.tif.gz": {
+      "sha256": "adc22776780e28063ac1e0d175a78e960b854ef4cfc3ac8981f0692a6fbee600",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.02.tif.gz"
+    },
+    "chirps-v2.0.2023.03.tif.gz": {
+      "sha256": "0ddbc35d3ef6306d25e0b4453a1535d894db42c09ad757609f01dba59e93ae1b",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.03.tif.gz"
+    },
+    "chirps-v2.0.2023.04.tif.gz": {
+      "sha256": "9136f76068902400cb45f93c5d853847b97354df7b8d2c14c62102a9ce78ea75",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.04.tif.gz"
+    },
+    "chirps-v2.0.2023.05.tif.gz": {
+      "sha256": "39791731187b19097cda63b90de22b2ebc13f46c6ff67089d1ec3806ab4882e2",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.05.tif.gz"
+    },
+    "chirps-v2.0.2023.06.tif.gz": {
+      "sha256": "5eaf9e603abcb4a23bfa833e584561061c6341a6ee54eb9a612764465388a759",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.06.tif.gz"
+    },
+    "chirps-v2.0.2023.07.tif.gz": {
+      "sha256": "9cf5d076e94798e3493c517946f3533af2bf7e83242f90619160fd2ce92b45a5",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.07.tif.gz"
+    },
+    "chirps-v2.0.2023.08.tif.gz": {
+      "sha256": "ed951f2e17034e81d3fcaa6bf751cbd1a9baeb35c99688decd18504566f80e54",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.08.tif.gz"
+    },
+    "chirps-v2.0.2023.09.tif.gz": {
+      "sha256": "7c14fa8be28a1c608e64d7d39ca2d2cb444a3db77e4099232c1e28e4c46d5225",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.09.tif.gz"
+    },
+    "chirps-v2.0.2023.10.tif.gz": {
+      "sha256": "0dd76a3465a9dedb8835428f750693249e4c870ba5102189ee5aac1902d95aa4",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.10.tif.gz"
+    },
+    "chirps-v2.0.2023.11.tif.gz": {
+      "sha256": "b7f45b9dbb3cc80a3a79ea2a0d7b43aa31579c2560b79d20c4e2dd42a1707544",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.11.tif.gz"
+    },
+    "chirps-v2.0.2023.12.tif.gz": {
+      "sha256": "28b978357406f884beff613f824e0d3415af6fc0ec4146cb02bcdb0509b4bcb0",
+      "url": "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/africa_monthly/tifs/chirps-v2.0.2023.12.tif.gz"
+    },
+    "drillingdata.csv": {
+      "sha256": "c27042b52983391cfd9dc807e6f0d74dbb048898c6be5162031f7e63e711494b",
+      "url": "https://raw.githubusercontent.com/openwashdata/drillingdata/main/inst/extdata/drillingdata.csv"
+    }
+  },
+  "scenes": {
+    "S2A_36KXG_20190228_0_L2A": {
+      "bounds": "ba2e65112447adec5a04e3a3f4c6d4a7eeade8f0005c1f01f3275fd55f611861",
+      "nir": "1f1383b96b9cc59e1f83606ba754c88d3bd0127a74a59ddb17afc0d2ab83d622",
+      "red": "82df0eb483e7822f10e01e856a63108961ad738cc08ce5f915d2641474952dfe",
+      "scl": "5d6ab61aed119c6ab862812f5cd34157c69f9104ed2f8236f89a2368cc68f8ef",
+      "swir16": "84d0d780abced0a2856cb6458bae6e54b5e5abcf19aad7f15dd607842f020a83"
+    },
+    "S2A_36KXG_20190827_1_L2A": {
+      "bounds": "ba2e65112447adec5a04e3a3f4c6d4a7eeade8f0005c1f01f3275fd55f611861",
+      "nir": "92f6a18e900a27862ae04f88f45f6388761a5340ad4ef3f0a3952ac5897f0f04",
+      "red": "d0114fcd8679c4120b8989a5899f6a22cdec0f2a25ff08e233c842e6a878aa51",
+      "scl": "b138f1fe3d65612bc75b40c0e47f34b50604e6f8d7ac9f6c8b9e70013bcdec91",
+      "swir16": "101243846da64f8597da1e500e88b2d3fc493c4d5e9eb9dfd7bc8947ca62a8cc"
+    },
+    "S2A_36KYG_20190225_0_L2A": {
+      "bounds": "fadd3206a1a471c2a20c3a738578b411cf4ac868e12fe186fb6aabae3b95d00f",
+      "nir": "9e783b5793406767554d6e07d900d66f166f73dc6ddfb4ecbcc0235ccdfb7b03",
+      "red": "77e3588877f4ea5d334095fc574af03966d8155e1c9247731f2b53320a11c3ea",
+      "scl": "0b28b28ee1bc776790d58b8f4c623d4cf77859691f93a80cfd6753167dd66223",
+      "swir16": "6f1350a150fb9ad4fcdf3254e7ed2f0fd78cc232dfa96c54206c6a825aba2f94"
+    },
+    "S2A_36LWK_20190228_0_L2A": {
+      "bounds": "df1ac18260e7c3cd94f9ca4dc7336c7e932e562c5778d5511705c22a855f7ce4",
+      "nir": "b4e5de63fb057acc7c8469567ce104ef78801eb16f831e1303e27a929f9ceee0",
+      "red": "9df97a5fe13c0e42bace0bda6615207144401acba5359e7306295e1972201eb5",
+      "scl": "1fefcf34bd5408330ac2d75b07b3583ded3368d64d25f889764c27a6f49d55e8",
+      "swir16": "3ae2d2068867efee046d40cce522bbc1194711aefe9984d2fb1e61cad3bb13ba"
+    },
+    "S2A_36LWK_20190827_1_L2A": {
+      "bounds": "df1ac18260e7c3cd94f9ca4dc7336c7e932e562c5778d5511705c22a855f7ce4",
+      "nir": "05abf617a180c6ae4803befcc41df8ae835414c4e2215edc05770842541b7b77",
+      "red": "25f622e0dfbaaaaa9ffe0cfcd6e7ab7dd48c952470dfa955a9c1a68c67532529",
+      "scl": "49bab23e5697df4bd4558b4c766c4b5bb9b91008caac1322ff16789703f1dbd1",
+      "swir16": "dba162b95cde6b05fbe717b262e8a7f97d5dd5b991f4a58725c7ff6c7ec3fa4e"
+    },
+    "S2A_36LXH_20190228_0_L2A": {
+      "bounds": "0432bdd3544ef1051a73f1ce812e1cddf11d7c0fc2cae49c59ccc683229c9b53",
+      "nir": "d1110666b98e9dbfac144a1174b1b3b5f010f09b78a5014b55219f0a557f9a12",
+      "red": "d4e7a7173d5f6755ac4d3d0668f1f6c0a466ea11ee5b1134f666f17eb6182e0f",
+      "scl": "b071306cea9013f38f17980d8d4f19e1f34cbc560beebd821c1e4c0b710e9e46",
+      "swir16": "3df5941bf46ec6fe742fd1f8752fa45f3d754a944a33e909f6679baa45bb71c0"
+    },
+    "S2A_36LXH_20190827_1_L2A": {
+      "bounds": "0432bdd3544ef1051a73f1ce812e1cddf11d7c0fc2cae49c59ccc683229c9b53",
+      "nir": "93d3b85c85a00786efe0381acfe1665c38e869c69698daa7b3911b8137d437bf",
+      "red": "e1036956850423feec50a6a5fd17db70184bca55e7febc57f0f1d8d17841eb00",
+      "scl": "572e7fe225bafc3a5d959d02ecbea3cd9144259658ccae17ece0fae5301cc51a",
+      "swir16": "2c02dca1daba33c7a90e19ed1d013c3d65cd5b152a201965b5bf7414ad57cc2d"
+    },
+    "S2A_36LYH_20190225_0_L2A": {
+      "bounds": "57158ceca4f303360d6551722b47f311f7a7934687fe1005e44029d1dc9557a7",
+      "nir": "06396357848a5db178e3618adba04d9c9483649a01f0cac08f57e85bcb33a1ce",
+      "red": "b5eda61af0c7f45fa6aca21712746847ea94081bc8e4842dbfc744723e2512e8",
+      "scl": "b59c4fb4b85df06523ff919d540d2c7352176d0c5ec6e518d24cfbafd1d32c7d",
+      "swir16": "0a31c306f455a45cae85549a3b54e1e1a0816d21e15f3537789340061970f7cd"
+    },
+    "S2A_36LYJ_20190228_0_L2A": {
+      "bounds": "9cd11c5fbc373b1a53d4dabfc0cec8a94b7089ea8621804203f01139cbad35b1",
+      "nir": "496b38636f98034299535e1e01bc7ddd836065c647fa6baf504cc0435abe60f7",
+      "red": "01ecc4dfd023087618041e06954bbf35e8a279d09d01c5af334fc935d22a3605",
+      "scl": "d73cbbc948a0edddcfec15aa85183cf4918072d0dd56bc6a3ae396d2f23b9da5",
+      "swir16": "d934f52755fe5d2e91d837135790dd48c2d80777c623544df147889c6efcb4b7"
+    },
+    "S2A_36LYJ_20190827_0_L2A": {
+      "bounds": "9cd11c5fbc373b1a53d4dabfc0cec8a94b7089ea8621804203f01139cbad35b1",
+      "nir": "1573c06486ec0a33d23ac2bd4607174cce2ca7f9be32ce31fb8e684f0a2d53b1",
+      "red": "037fa79e1a5246a8ebe29371a742a1f257f5d9966cb8257263db0ca52840671f",
+      "scl": "e7260111df984758912e41b29d1d9b11b2a81fe7605b6a1f9599bd2484b13308",
+      "swir16": "9ecc1305f788237a7d28b5db3f6cd106ff56b4ac842648acc63e9e37d55ae99b"
+    },
+    "S2B_36KYG_20190829_0_L2A": {
+      "bounds": "fadd3206a1a471c2a20c3a738578b411cf4ac868e12fe186fb6aabae3b95d00f",
+      "nir": "c4fbb56008ab246cb6c734bafe26d52d95ce8efed61a87e0a9fb975fab1e2c4e",
+      "red": "3d1bbab5aa66e485373afb1a14b78b9b6e55c77136cc7b9cf99a7b41dc667b05",
+      "scl": "8d518ddfaa1b9f6f76f8d79ba61263c3a7c5205d4ab0c71e98fd96937a9ec950",
+      "swir16": "a3ba075f5a9f80a79760e42cd9e62e6d5ff3d6c829cfaf0414b12111fb35b18e"
+    },
+    "S2B_36LYH_20190829_0_L2A": {
+      "bounds": "57158ceca4f303360d6551722b47f311f7a7934687fe1005e44029d1dc9557a7",
+      "nir": "7f4028092c5a55aa316f545662acc521ac5f758622073c3280f53dcb957a12bd",
+      "red": "822545578c2d5d1ddbc7a4a9dbe14c51d8339817cafe6a634b6dabb0a89db30c",
+      "scl": "10ee83b11b658b81389e512b384f80a1a0ab68d04ec05f4a541e13523150e3e3",
+      "swir16": "9f784e9f0f8ba46854338311f9ca729f91fcb162cc40529ef30c8929dff32619"
+    }
+  }
+}

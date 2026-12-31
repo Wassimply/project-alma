@@ -1,0 +1,3378 @@
+{
+  "electrical": {
+    "confirmed": 61,
+    "methods": {
+      "astra": {
+        "ap": 0.9131940180505665,
+        "auc": 0.8247462919594066,
+        "brier": 0.1700817073170732,
+        "calibration": [
+          {
+            "actual": 0.0,
+            "bin": 2,
+            "mean_p": 0.512,
+            "n": 5
+          },
+          {
+            "actual": 0.7922077922077922,
+            "bin": 3,
+            "mean_p": 0.6907792207792207,
+            "n": 77
+          }
+        ],
+        "common": 15,
+        "confirmed": 20,
+        "confirmed_break_even_ratio": 0.9523809523809523,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.05,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0957894736842106,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              19,
+              21
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.25625,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              16,
+              21
+            ],
+            "net_bounds": [
+              -5.0,
+              -5.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -4.761904761904762,
+          -4.761904761904762
+        ],
+        "picks": 21,
+        "tie_range": [
+          19,
+          21
+        ],
+        "unresolved": 0
+      },
+      "hybrid": {
+        "ap": 0.9712657158419612,
+        "auc": 0.919984387197502,
+        "brier": 0.13127797893232274,
+        "calibration": [
+          {
+            "actual": 0.0,
+            "bin": 1,
+            "mean_p": 0.3368316711872965,
+            "n": 6
+          },
+          {
+            "actual": 0.3684210526315789,
+            "bin": 2,
+            "mean_p": 0.5097572423966202,
+            "n": 19
+          },
+          {
+            "actual": 0.9285714285714286,
+            "bin": 3,
+            "mean_p": 0.7099546695668809,
+            "n": 42
+          },
+          {
+            "actual": 1.0,
+            "bin": 4,
+            "mean_p": 0.8162730784216805,
+            "n": 15
+          }
+        ],
+        "common": 20,
+        "confirmed": 21,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              21,
+              21
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.041,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.25625,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              16,
+              21
+            ],
+            "net_bounds": [
+              -5.0,
+              -5.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 21,
+        "tie_range": [
+          21,
+          21
+        ],
+        "unresolved": 0
+      },
+      "logistic": {
+        "ap": 0.9688712047352775,
+        "auc": 0.9192037470725996,
+        "brier": 0.10834196126015389,
+        "calibration": [
+          {
+            "actual": 0.0,
+            "bin": 0,
+            "mean_p": 0.09478845861286941,
+            "n": 8
+          },
+          {
+            "actual": 0.3333333333333333,
+            "bin": 1,
+            "mean_p": 0.29624775299077116,
+            "n": 12
+          },
+          {
+            "actual": 0.8181818181818182,
+            "bin": 2,
+            "mean_p": 0.44697704076389005,
+            "n": 11
+          },
+          {
+            "actual": 0.8333333333333334,
+            "bin": 3,
+            "mean_p": 0.7297027835073133,
+            "n": 12
+          },
+          {
+            "actual": 0.9743589743589743,
+            "bin": 4,
+            "mean_p": 0.9650065534133448,
+            "n": 39
+          }
+        ],
+        "common": 20,
+        "confirmed": 21,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              21,
+              21
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.041,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.25625,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              16,
+              21
+            ],
+            "net_bounds": [
+              -5.0,
+              -5.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 21,
+        "tie_range": [
+          21,
+          21
+        ],
+        "unresolved": 0
+      },
+      "product": {
+        "ap": 0.9639300430478199,
+        "auc": 0.9004683840749413,
+        "common": 21,
+        "confirmed": 21,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              21,
+              21
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.041,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.25625,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              16,
+              21
+            ],
+            "net_bounds": [
+              -5.0,
+              -5.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 21,
+        "tie_range": [
+          21,
+          21
+        ],
+        "unresolved": 0
+      },
+      "tree": {
+        "ap": 0.9744998627895082,
+        "auc": 0.9277907884465262,
+        "brier": 0.11333275751258721,
+        "calibration": [
+          {
+            "actual": 0.0,
+            "bin": 0,
+            "mean_p": 0.14366334237459305,
+            "n": 6
+          },
+          {
+            "actual": 0.4166666666666667,
+            "bin": 1,
+            "mean_p": 0.31347089283234625,
+            "n": 12
+          },
+          {
+            "actual": 0.6153846153846154,
+            "bin": 2,
+            "mean_p": 0.5057726137850854,
+            "n": 13
+          },
+          {
+            "actual": 0.8636363636363636,
+            "bin": 3,
+            "mean_p": 0.6998954648049431,
+            "n": 22
+          },
+          {
+            "actual": 1.0,
+            "bin": 4,
+            "mean_p": 0.8686470651185161,
+            "n": 29
+          }
+        ],
+        "common": 20,
+        "confirmed": 21,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              21,
+              21
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.041,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.25625,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              16,
+              21
+            ],
+            "net_bounds": [
+              -5.0,
+              -5.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 21,
+        "tie_range": [
+          21,
+          21
+        ],
+        "unresolved": 0
+      },
+      "width": {
+        "ap": 0.9420898288415688,
+        "auc": 0.8743169398907104,
+        "common": 18,
+        "confirmed": 20,
+        "confirmed_break_even_ratio": 0.9523809523809523,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              21.0,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.05,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              20,
+              21
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              21,
+              21
+            ]
+          },
+          "0.01": {
+            "cost": [
+              20.82,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.0957894736842106,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              19,
+              21
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              20,
+              21
+            ]
+          },
+          "0.05": {
+            "cost": [
+              20.1,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.34,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              15,
+              21
+            ],
+            "net_bounds": [
+              -6.0,
+              -6.0
+            ],
+            "picks": [
+              16,
+              21
+            ]
+          },
+          "0.1": {
+            "cost": [
+              20.200000000000003,
+              21.0
+            ],
+            "cost_per_confirmed": [
+              1.6833333333333336,
+              1.0
+            ],
+            "feasible": true,
+            "hits": [
+              12,
+              21
+            ],
+            "net_bounds": [
+              -9.0,
+              -9.0
+            ],
+            "picks": [
+              12,
+              21
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -4.761904761904762,
+          -4.761904761904762
+        ],
+        "picks": 21,
+        "tie_range": [
+          20,
+          20
+        ],
+        "unresolved": 0
+      }
+    },
+    "missing": 0,
+    "n": 82,
+    "outcomes": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "prediction_sha256": "0be3e9e5b38c326b57dd420c582b3780587e70ee572f045f981b3a741fcb2633",
+    "reader_valid": 82,
+    "reference": "product",
+    "scope": "single-survey exploratory proxy",
+    "uniform_expected_confirmed": 15.621951219512194,
+    "usage": {
+      "cacheWrite": 0,
+      "cached": 0,
+      "calls": 79,
+      "estimatedUSD": 0.209312,
+      "input": 11224,
+      "output": 2988
+    }
+  },
+  "malawi": {
+    "audit": {
+      "clear_wet_dry": 29,
+      "distinct_groups": 103,
+      "n_raw": 152,
+      "nonempty": {
+        "discharge_rate": 0,
+        "discharge_rate_1": 0,
+        "ec_ms_cm_1": 0,
+        "ec_ms_cm_3": 0,
+        "tds_mg_l_2": 0,
+        "tds_mgl_1": 0,
+        "water_strike_in_miters": 0
+      },
+      "one_missing_date": 1,
+      "scenes": 12,
+      "support": 5
+    },
+    "confirmed": 15,
+    "methods": {
+      "external_all": {
+        "ap": 0.5449697996723168,
+        "auc": 0.5155555555555555,
+        "brier": 0.34019127132274485,
+        "calibration": [
+          {
+            "actual": 0.47058823529411764,
+            "bin": 3,
+            "mean_p": 0.7618938200280114,
+            "n": 17
+          },
+          {
+            "actual": 0.5384615384615384,
+            "bin": 4,
+            "mean_p": 0.8465871585012208,
+            "n": 13
+          }
+        ],
+        "common": 1,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "external_astra": {
+        "ap": 0.4355443322109989,
+        "auc": 0.3666666666666667,
+        "brier": 0.29627666666666663,
+        "calibration": [
+          {
+            "actual": 0.3333333333333333,
+            "bin": 2,
+            "mean_p": 0.58,
+            "n": 3
+          },
+          {
+            "actual": 0.5185185185185185,
+            "bin": 3,
+            "mean_p": 0.6907407407407408,
+            "n": 27
+          }
+        ],
+        "common": 5,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              5.3,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.5,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              null,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              0,
+              3
+            ],
+            "net_bounds": [
+              -3.0,
+              -3.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          4
+        ],
+        "unresolved": 0
+      },
+      "external_hybrid": {
+        "ap": 0.45468421584175467,
+        "auc": 0.4177777777777778,
+        "brier": 0.31338083411706186,
+        "calibration": [
+          {
+            "actual": 0.5357142857142857,
+            "bin": 3,
+            "mean_p": 0.7336499410962302,
+            "n": 28
+          },
+          {
+            "actual": 0.0,
+            "bin": 4,
+            "mean_p": 0.8158578249007935,
+            "n": 2
+          }
+        ],
+        "common": 2,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              null,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              0,
+              3
+            ],
+            "net_bounds": [
+              -3.0,
+              -3.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              null,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              0,
+              3
+            ],
+            "net_bounds": [
+              -3.0,
+              -3.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              null,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              0,
+              3
+            ],
+            "net_bounds": [
+              -3.0,
+              -3.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "external_logistic": {
+        "ap": 0.6371950499143482,
+        "auc": 0.6799999999999999,
+        "brier": 0.34492299941676013,
+        "calibration": [
+          {
+            "actual": 0.3333333333333333,
+            "bin": 1,
+            "mean_p": 0.21636181388043774,
+            "n": 3
+          },
+          {
+            "actual": 0.25,
+            "bin": 2,
+            "mean_p": 0.5692872999499126,
+            "n": 4
+          },
+          {
+            "actual": 0.25,
+            "bin": 3,
+            "mean_p": 0.7613927318032145,
+            "n": 4
+          },
+          {
+            "actual": 0.631578947368421,
+            "bin": 4,
+            "mean_p": 0.9710739994347687,
+            "n": 19
+          }
+        ],
+        "common": 2,
+        "confirmed": 6,
+        "confirmed_break_even_ratio": 2.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.3333333333333333,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              6,
+              3
+            ],
+            "net_bounds": [
+              3.0,
+              3.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.7666666666666666,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.1666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          37.5,
+          37.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          6,
+          6
+        ],
+        "unresolved": 0
+      },
+      "external_neighbors": {
+        "ap": 0.5270161450907401,
+        "auc": 0.4311111111111111,
+        "brier": 0.32514071334784844,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.7735319383623459,
+            "n": 30
+          }
+        ],
+        "common": 2,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      },
+      "external_position": {
+        "ap": 0.5110457516339869,
+        "auc": 0.42000000000000004,
+        "brier": 0.3182354296999775,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.7599974276366346,
+            "n": 30
+          }
+        ],
+        "common": 2,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              5.3,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.5,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          5
+        ],
+        "unresolved": 0
+      },
+      "external_rainfall": {
+        "ap": 0.6168103761123427,
+        "auc": 0.5022222222222222,
+        "brier": 0.35229927926013416,
+        "calibration": [
+          {
+            "actual": 0.45454545454545453,
+            "bin": 3,
+            "mean_p": 0.763667263134593,
+            "n": 11
+          },
+          {
+            "actual": 0.5263157894736842,
+            "bin": 4,
+            "mean_p": 0.8414408565210375,
+            "n": 19
+          }
+        ],
+        "common": 1,
+        "confirmed": 4,
+        "confirmed_break_even_ratio": 1.3333333333333333,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              4,
+              3
+            ],
+            "net_bounds": [
+              1.0,
+              1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.7666666666666666,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.1666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          12.5,
+          12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          4,
+          4
+        ],
+        "unresolved": 0
+      },
+      "external_satellite": {
+        "ap": 0.5436597651362761,
+        "auc": 0.52,
+        "brier": 0.34483419817204586,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.7590538711144184,
+            "n": 16
+          },
+          {
+            "actual": 0.5,
+            "bin": 4,
+            "mean_p": 0.8517786281179138,
+            "n": 14
+          }
+        ],
+        "common": 1,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "external_terrain": {
+        "ap": 0.60818685590651,
+        "auc": 0.5066666666666667,
+        "brier": 0.352636343713938,
+        "calibration": [
+          {
+            "actual": 0.45454545454545453,
+            "bin": 3,
+            "mean_p": 0.7555874304026683,
+            "n": 11
+          },
+          {
+            "actual": 0.5263157894736842,
+            "bin": 4,
+            "mean_p": 0.8468768126653837,
+            "n": 19
+          }
+        ],
+        "common": 1,
+        "confirmed": 4,
+        "confirmed_break_even_ratio": 1.3333333333333333,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              4,
+              3
+            ],
+            "net_bounds": [
+              1.0,
+              1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.7666666666666666,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.1666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          12.5,
+          12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          4,
+          4
+        ],
+        "unresolved": 0
+      },
+      "local_all": {
+        "ap": 0.4710847126082016,
+        "auc": 0.4311111111111111,
+        "brier": 0.29327922370729387,
+        "calibration": [
+          {
+            "actual": 0.25,
+            "bin": 2,
+            "mean_p": 0.5606528779380335,
+            "n": 4
+          },
+          {
+            "actual": 0.56,
+            "bin": 3,
+            "mean_p": 0.6938507898351643,
+            "n": 25
+          },
+          {
+            "actual": 0.0,
+            "bin": 4,
+            "mean_p": 0.8753186050061051,
+            "n": 1
+          }
+        ],
+        "common": 2,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "local_astra": {
+        "ap": 0.4903881310260621,
+        "auc": 0.4911111111111111,
+        "brier": 0.2758733333333333,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 2,
+            "mean_p": 0.5433333333333333,
+            "n": 12
+          },
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.6888888888888888,
+            "n": 18
+          }
+        ],
+        "common": 3,
+        "confirmed": 4,
+        "confirmed_break_even_ratio": 1.3333333333333333,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              4,
+              3
+            ],
+            "net_bounds": [
+              1.0,
+              1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          12.5,
+          12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          5
+        ],
+        "unresolved": 0
+      },
+      "local_hybrid": {
+        "ap": 0.4840654317668302,
+        "auc": 0.49777777777777776,
+        "brier": 0.2802683076883721,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 2,
+            "mean_p": 0.5800686972171344,
+            "n": 6
+          },
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.6754869895006611,
+            "n": 24
+          }
+        ],
+        "common": 1,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      },
+      "local_logistic": {
+        "ap": 0.5505588318567858,
+        "auc": 0.5644444444444445,
+        "brier": 0.29982164204242356,
+        "calibration": [
+          {
+            "actual": 0.375,
+            "bin": 0,
+            "mean_p": 0.03435860605728371,
+            "n": 8
+          },
+          {
+            "actual": 0.25,
+            "bin": 1,
+            "mean_p": 0.3360833457222271,
+            "n": 4
+          },
+          {
+            "actual": 0.7777777777777778,
+            "bin": 2,
+            "mean_p": 0.5246252545241867,
+            "n": 9
+          },
+          {
+            "actual": 0.4,
+            "bin": 3,
+            "mean_p": 0.6959484050413367,
+            "n": 5
+          },
+          {
+            "actual": 0.5,
+            "bin": 4,
+            "mean_p": 0.8824268407591815,
+            "n": 4
+          }
+        ],
+        "common": 0,
+        "confirmed": 5,
+        "confirmed_break_even_ratio": 1.6666666666666667,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.6,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              5,
+              3
+            ],
+            "net_bounds": [
+              2.0,
+              2.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.325,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              4,
+              3
+            ],
+            "net_bounds": [
+              1.0,
+              1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              1.625,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              4,
+              3
+            ],
+            "net_bounds": [
+              1.0,
+              1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          25.0,
+          25.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          5,
+          5
+        ],
+        "unresolved": 0
+      },
+      "local_neighbors": {
+        "ap": 0.43436785838086733,
+        "auc": 0.3511111111111111,
+        "brier": 0.28857108312312457,
+        "calibration": [
+          {
+            "actual": 1.0,
+            "bin": 1,
+            "mean_p": 0.32187078510219114,
+            "n": 2
+          },
+          {
+            "actual": 0.5294117647058824,
+            "bin": 2,
+            "mean_p": 0.5669568267583902,
+            "n": 17
+          },
+          {
+            "actual": 0.36363636363636365,
+            "bin": 3,
+            "mean_p": 0.6430119363918001,
+            "n": 11
+          }
+        ],
+        "common": 1,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      },
+      "local_position": {
+        "ap": 0.558095238095238,
+        "auc": 0.528888888888889,
+        "brier": 0.2690803691345677,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 3,
+            "mean_p": 0.6364827678970649,
+            "n": 30
+          }
+        ],
+        "common": 3,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              5.3,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.5,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      },
+      "local_rainfall": {
+        "ap": 0.5310171765968867,
+        "auc": 0.5244444444444445,
+        "brier": 0.28415811964488147,
+        "calibration": [
+          {
+            "actual": 0.5,
+            "bin": 2,
+            "mean_p": 0.5694237764550255,
+            "n": 6
+          },
+          {
+            "actual": 0.5217391304347826,
+            "bin": 3,
+            "mean_p": 0.6893701419856304,
+            "n": 23
+          },
+          {
+            "actual": 0.0,
+            "bin": 4,
+            "mean_p": 0.801687461843712,
+            "n": 1
+          }
+        ],
+        "common": 1,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      },
+      "local_satellite": {
+        "ap": 0.46816668266608,
+        "auc": 0.40444444444444444,
+        "brier": 0.3256016907042012,
+        "calibration": [
+          {
+            "actual": 0.6666666666666666,
+            "bin": 2,
+            "mean_p": 0.5960648148148144,
+            "n": 3
+          },
+          {
+            "actual": 0.47368421052631576,
+            "bin": 3,
+            "mean_p": 0.7132768395103918,
+            "n": 19
+          },
+          {
+            "actual": 0.5,
+            "bin": 4,
+            "mean_p": 0.8314290129719817,
+            "n": 8
+          }
+        ],
+        "common": 2,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              5.3,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.5,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "local_terrain": {
+        "ap": 0.45887943974815243,
+        "auc": 0.38666666666666666,
+        "brier": 0.3366683465387291,
+        "calibration": [
+          {
+            "actual": 0.5789473684210527,
+            "bin": 3,
+            "mean_p": 0.6935318868846188,
+            "n": 19
+          },
+          {
+            "actual": 0.36363636363636365,
+            "bin": 4,
+            "mean_p": 0.8434296132636838,
+            "n": 11
+          }
+        ],
+        "common": 1,
+        "confirmed": 2,
+        "confirmed_break_even_ratio": 0.6666666666666666,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              4.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              5.3,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.5,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              6.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              1,
+              3
+            ],
+            "net_bounds": [
+              -2.0,
+              -2.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          -12.5,
+          -12.5
+        ],
+        "picks": 8,
+        "tie_range": [
+          2,
+          2
+        ],
+        "unresolved": 0
+      },
+      "relief": {
+        "ap": 0.5172216467854702,
+        "auc": 0.40444444444444444,
+        "common": 8,
+        "confirmed": 3,
+        "confirmed_break_even_ratio": 1.0,
+        "equal_budget": {
+          "0.0": {
+            "cost": [
+              8.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.6666666666666665,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              3,
+              3
+            ],
+            "net_bounds": [
+              0.0,
+              0.0
+            ],
+            "picks": [
+              8,
+              8
+            ]
+          },
+          "0.01": {
+            "cost": [
+              5.3,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              2.65,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.05": {
+            "cost": [
+              6.5,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.25,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              5,
+              8
+            ]
+          },
+          "0.1": {
+            "cost": [
+              6.0,
+              8.0
+            ],
+            "cost_per_confirmed": [
+              3.0,
+              2.6666666666666665
+            ],
+            "feasible": true,
+            "hits": [
+              2,
+              3
+            ],
+            "net_bounds": [
+              -1.0,
+              -1.0
+            ],
+            "picks": [
+              3,
+              8
+            ]
+          }
+        },
+        "gain_bounds_per100": [
+          0.0,
+          0.0
+        ],
+        "picks": 8,
+        "tie_range": [
+          3,
+          3
+        ],
+        "unresolved": 0
+      }
+    },
+    "missing": 0,
+    "n": 30,
+    "outcomes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "prediction_sha256": "d5b548d36bb375a66cc6b7538f22b021947cca1d99a532862b41eb48ad9a0d92",
+    "reader_valid": 60,
+    "reference": "relief",
+    "scope": "single-survey exploratory proxy",
+    "uniform_expected_confirmed": 3.935064935064935,
+    "usage": {
+      "cacheWrite": 0,
+      "cached": 0,
+      "calls": 60,
+      "estimatedUSD": 0.415968,
+      "input": 42216,
+      "output": 1956
+    },
+    "year_counts": {
+      "2022": {
+        "known_positive": 5,
+        "n": 11
+      },
+      "2023": {
+        "known_positive": 2,
+        "n": 7
+      },
+      "2024": {
+        "known_positive": 8,
+        "n": 12
+      }
+    }
+  }
+}

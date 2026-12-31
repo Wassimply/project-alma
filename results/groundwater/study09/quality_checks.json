@@ -1,0 +1,287 @@
+{
+  "mosul": {
+    "summer_2022": {
+      "hits": {
+        "deeper": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "raw_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "relative_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "shallower": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "uniform": {
+          "lower": 1.0,
+          "upper": 1.0
+        }
+      },
+      "n": 8,
+      "passes": 4,
+      "quota": 2,
+      "unknown": 0
+    },
+    "summer_2023": {
+      "hits": {
+        "deeper": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "raw_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "relative_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "shallower": {
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "uniform": {
+          "lower": 1.25,
+          "upper": 1.25
+        }
+      },
+      "n": 8,
+      "passes": 5,
+      "quota": 2,
+      "unknown": 0
+    },
+    "winter_2022": {
+      "hits": {
+        "deeper": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "raw_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "relative_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "shallower": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "uniform": {
+          "lower": 1.25,
+          "upper": 1.25
+        }
+      },
+      "n": 8,
+      "passes": 5,
+      "quota": 2,
+      "unknown": 0
+    },
+    "winter_2023": {
+      "hits": {
+        "deeper": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "raw_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "relative_depth": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "shallower": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "uniform": {
+          "lower": 1.5,
+          "upper": 1.5
+        }
+      },
+      "n": 8,
+      "passes": 6,
+      "quota": 2,
+      "unknown": 0
+    }
+  },
+  "mosul_sha256": "622589244ceba037b7fa0d3608ccd7f88c608a81e23957ffbd649be531e0c98a",
+  "oussja_depth_elevation_spearman": 0.9046722000109072,
+  "oussja_missing": {
+    "hits": {
+      "deeper": {
+        "lower": 12.0,
+        "upper": 14.0
+      },
+      "higher": {
+        "lower": 12.0,
+        "upper": 14.0
+      },
+      "raw_depth": {
+        "lower": 6.116666666666667,
+        "upper": 8.633333333333333
+      },
+      "raw_depth_elevation": {
+        "lower": 3.7105263157894735,
+        "upper": 5.7368421052631575
+      },
+      "raw_elevation": {
+        "lower": 6.052631578947368,
+        "upper": 7.684210526315789
+      },
+      "relative_depth": {
+        "lower": 11.0,
+        "upper": 14.0
+      },
+      "relative_depth_elevation": {
+        "lower": 10.0,
+        "upper": 13.0
+      },
+      "relative_elevation": {
+        "lower": 8.0,
+        "upper": 10.0
+      },
+      "shallower": {
+        "lower": 1.0,
+        "upper": 3.0
+      },
+      "uniform": {
+        "lower": 5.333333333333333,
+        "upper": 7.365079365079365
+      }
+    },
+    "n": 63,
+    "passes": 21,
+    "quota": 16,
+    "unknown": 8
+  },
+  "oussja_overlap_deep_high": 11.0,
+  "oussja_relative_depth_minus_comparator": {
+    "deeper": {
+      "lower": -1.0,
+      "upper": 0.0
+    },
+    "higher": {
+      "lower": -1.0,
+      "upper": 0.0
+    },
+    "raw_depth": {
+      "lower": 3.7999999999999994,
+      "upper": 6.449999999999999
+    },
+    "uniform": {
+      "lower": 4.396825396825397,
+      "upper": 7.904761904761905
+    }
+  },
+  "oussja_sensitivity": {
+    "2700": {
+      "hits": {
+        "deeper": {
+          "lower": 12.0,
+          "upper": 12.0
+        },
+        "higher": {
+          "lower": 11.0,
+          "upper": 11.0
+        },
+        "raw_depth": {
+          "lower": 6.0754716981132075,
+          "upper": 6.0754716981132075
+        },
+        "raw_depth_elevation": {
+          "lower": 3.7142857142857144,
+          "upper": 3.7142857142857144
+        },
+        "raw_elevation": {
+          "lower": 6.0,
+          "upper": 6.0
+        },
+        "relative_depth": {
+          "lower": 12.0,
+          "upper": 12.0
+        },
+        "relative_depth_elevation": {
+          "lower": 10.0,
+          "upper": 10.0
+        },
+        "relative_elevation": {
+          "lower": 10.0,
+          "upper": 10.0
+        },
+        "shallower": {
+          "lower": 1.0,
+          "upper": 1.0
+        },
+        "uniform": {
+          "lower": 5.09090909090909,
+          "upper": 5.09090909090909
+        }
+      },
+      "n": 55,
+      "passes": 20,
+      "quota": 14,
+      "unknown": 0
+    },
+    "3300": {
+      "hits": {
+        "deeper": {
+          "lower": 13.0,
+          "upper": 13.0
+        },
+        "higher": {
+          "lower": 13.0,
+          "upper": 13.0
+        },
+        "raw_depth": {
+          "lower": 6.981132075471698,
+          "upper": 6.981132075471698
+        },
+        "raw_depth_elevation": {
+          "lower": 4.4,
+          "upper": 4.4
+        },
+        "raw_elevation": {
+          "lower": 7.4,
+          "upper": 7.4
+        },
+        "relative_depth": {
+          "lower": 13.0,
+          "upper": 13.0
+        },
+        "relative_depth_elevation": {
+          "lower": 11.0,
+          "upper": 11.0
+        },
+        "relative_elevation": {
+          "lower": 11.0,
+          "upper": 11.0
+        },
+        "shallower": {
+          "lower": 2.0,
+          "upper": 2.0
+        },
+        "uniform": {
+          "lower": 6.1090909090909085,
+          "upper": 6.1090909090909085
+        }
+      },
+      "n": 55,
+      "passes": 24,
+      "quota": 14,
+      "unknown": 0
+    }
+  },
+  "parent_sha256": "c1bd044e470f4f0ff0570dccdd19d7eaa966d2a02b2df680a283c36d767f964f",
+  "predictions_sha256": "94209b940075aea656d68bbadd9efb53a37f6d81d41aef43c8b9ca445a86b58a",
+  "protocol_sha256": "33790823fbff9bf6e5fa572a8dca312fd8bea1ddf1c14dd38814374f57a1864d",
+  "status": "exploratory_after_initial_comparison"
+}

@@ -1,0 +1,635 @@
+{
+  "electrical": {
+    "astra": {
+      "by_year": {
+        "0": {
+          "credit": 1056.5,
+          "hits": 20,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1056.5,
+      "ordering": 0.8247462919594067,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.007809098276492209
+    },
+    "hybrid": {
+      "by_year": {
+        "0": {
+          "credit": 1178.5,
+          "hits": 21,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1178.5,
+      "ordering": 0.919984387197502,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.0006642593969630302
+    },
+    "logistic": {
+      "by_year": {
+        "0": {
+          "credit": 1177.5,
+          "hits": 21,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1177.5,
+      "ordering": 0.9192037470725996,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.0006642593969630302
+    },
+    "product": {
+      "by_year": {
+        "0": {
+          "credit": 1153.5,
+          "hits": 21,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1153.5,
+      "ordering": 0.9004683840749415,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.0006642593969630302
+    },
+    "tree": {
+      "by_year": {
+        "0": {
+          "credit": 1188.5,
+          "hits": 21,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1188.5,
+      "ordering": 0.9277907884465262,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.0006642593969630302
+    },
+    "width": {
+      "by_year": {
+        "0": {
+          "credit": 1120.0,
+          "hits": 20,
+          "pairs": 1281,
+          "quota": 21
+        }
+      },
+      "credit": 1120.0,
+      "ordering": 0.8743169398907104,
+      "pairs": 1281,
+      "uniform_same_or_more": 0.007809098276492209
+    }
+  },
+  "malawi": {
+    "external_all": {
+      "by_year": {
+        "2022": {
+          "credit": 10.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 12.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 29.0,
+      "ordering": 0.4027777777777778,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "external_astra": {
+      "by_year": {
+        "2022": {
+          "credit": 11.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 4.5,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 8.5,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 24.0,
+      "ordering": 0.3333333333333333,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "external_hybrid": {
+      "by_year": {
+        "2022": {
+          "credit": 9.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 5.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 9.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 23.0,
+      "ordering": 0.3194444444444444,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "external_logistic": {
+      "by_year": {
+        "2022": {
+          "credit": 13.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 10.0,
+          "hits": 2,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 25.0,
+          "hits": 3,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 48.0,
+      "ordering": 0.6666666666666666,
+      "pairs": 72,
+      "uniform_same_or_more": 0.0950282041191132
+    },
+    "external_neighbors": {
+      "by_year": {
+        "2022": {
+          "credit": 14.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 16.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 37.0,
+      "ordering": 0.5138888888888888,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "external_position": {
+      "by_year": {
+        "2022": {
+          "credit": 11.5,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 16.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 34.5,
+      "ordering": 0.4791666666666667,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "external_rainfall": {
+      "by_year": {
+        "2022": {
+          "credit": 11.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 4.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 17.0,
+          "hits": 3,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 32.0,
+      "ordering": 0.4444444444444444,
+      "pairs": 72,
+      "uniform_same_or_more": 0.6403778040141677
+    },
+    "external_satellite": {
+      "by_year": {
+        "2022": {
+          "credit": 12.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 12.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 31.0,
+      "ordering": 0.4305555555555556,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "external_terrain": {
+      "by_year": {
+        "2022": {
+          "credit": 15.0,
+          "hits": 2,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 4.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 17.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 36.0,
+      "ordering": 0.5,
+      "pairs": 72,
+      "uniform_same_or_more": 0.6403778040141677
+    },
+    "local_all": {
+      "by_year": {
+        "2022": {
+          "credit": 6.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 6.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 12.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 24.0,
+      "ordering": 0.3333333333333333,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "local_astra": {
+      "by_year": {
+        "2022": {
+          "credit": 11.5,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 4.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 24.0,
+          "hits": 3,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 39.5,
+      "ordering": 0.5486111111111112,
+      "pairs": 72,
+      "uniform_same_or_more": 0.6403778040141677
+    },
+    "local_hybrid": {
+      "by_year": {
+        "2022": {
+          "credit": 8.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 6.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 22.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 36.0,
+      "ordering": 0.5,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "local_logistic": {
+      "by_year": {
+        "2022": {
+          "credit": 8.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 5.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 23.0,
+          "hits": 3,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 36.0,
+      "ordering": 0.5,
+      "pairs": 72,
+      "uniform_same_or_more": 0.3196641742096287
+    },
+    "local_neighbors": {
+      "by_year": {
+        "2022": {
+          "credit": 5.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 13.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 25.0,
+      "ordering": 0.3472222222222222,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "local_position": {
+      "by_year": {
+        "2022": {
+          "credit": 11.0,
+          "hits": 1,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 4.5,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 16.5,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 32.0,
+      "ordering": 0.4444444444444444,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "local_rainfall": {
+      "by_year": {
+        "2022": {
+          "credit": 10.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 5.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 20.0,
+          "hits": 3,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 35.0,
+      "ordering": 0.4861111111111111,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    },
+    "local_satellite": {
+      "by_year": {
+        "2022": {
+          "credit": 5.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 7.0,
+          "hits": 1,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 11.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 23.0,
+      "ordering": 0.3194444444444444,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "local_terrain": {
+      "by_year": {
+        "2022": {
+          "credit": 1.0,
+          "hits": 0,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 6.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 14.0,
+          "hits": 2,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 21.0,
+      "ordering": 0.2916666666666667,
+      "pairs": 72,
+      "uniform_same_or_more": 0.9813721631903449
+    },
+    "relief": {
+      "by_year": {
+        "2022": {
+          "credit": 12.0,
+          "hits": 2,
+          "pairs": 30,
+          "quota": 3
+        },
+        "2023": {
+          "credit": 3.0,
+          "hits": 0,
+          "pairs": 10,
+          "quota": 2
+        },
+        "2024": {
+          "credit": 10.0,
+          "hits": 1,
+          "pairs": 32,
+          "quota": 3
+        }
+      },
+      "credit": 25.0,
+      "ordering": 0.3472222222222222,
+      "pairs": 72,
+      "uniform_same_or_more": 0.8849796667978486
+    }
+  },
+  "reverse_malawi": {
+    "candidates": 23,
+    "confirmed": 20,
+    "methods": {
+      "all": {
+        "auc": 0.75,
+        "confirmed": 6,
+        "picks": 6,
+        "tie_range": [
+          6,
+          6
+        ],
+        "unresolved": 0
+      },
+      "logistic": {
+        "auc": 0.43333333333333335,
+        "confirmed": 5,
+        "picks": 6,
+        "tie_range": [
+          5,
+          5
+        ],
+        "unresolved": 0
+      },
+      "relief": {
+        "auc": 0.38333333333333336,
+        "confirmed": 5,
+        "picks": 6,
+        "tie_range": [
+          5,
+          5
+        ],
+        "unresolved": 0
+      },
+      "terrain": {
+        "auc": 0.7166666666666667,
+        "confirmed": 6,
+        "picks": 6,
+        "tie_range": [
+          6,
+          6
+        ],
+        "unresolved": 0
+      }
+    },
+    "missing": 0,
+    "separation_m": 215206,
+    "training": 32,
+    "uniform": 5.217391304347826
+  },
+  "status": "Descriptive checks added after reviewing initial results. No new model selection or paid calls."
+}
