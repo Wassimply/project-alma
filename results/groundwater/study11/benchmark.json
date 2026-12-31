@@ -1,0 +1,295 @@
+{
+  "scope": "GW4E retrospective audit, development only. No encounter-rate validation.",
+  "planning": {
+    "main_rows": 50,
+    "field_rows": 50,
+    "rank_differences": 6,
+    "first_differences": 2,
+    "table_disagreements": 6,
+    "final_locations_changed": 11,
+    "final_over_50m": 7,
+    "final_over_local_radius": 7,
+    "first_over_local_radius": 3,
+    "final_over_100m": 6,
+    "access_flags": 4
+  },
+  "electrical": {
+    "usable_profiles": 25,
+    "exclusions": {
+      "no_unique_table_within_50m": 22,
+      "station_id_disagrees": 1,
+      "paired_station": 1,
+      "range": 1
+    },
+    "within_50m": {
+      "complete_lists": 5,
+      "candidates": 15,
+      "first_choice_matches": 2,
+      "pairs": 15,
+      "tied_pairs": 1,
+      "agreement_credit": 7.5
+    },
+    "exact": {
+      "complete_lists": 4,
+      "candidates": 12,
+      "first_choice_matches": 2,
+      "pairs": 12,
+      "tied_pairs": 1,
+      "agreement_credit": 6.5
+    }
+  },
+  "primary": 14,
+  "observations": {
+    "pumping": 12,
+    "dry_at_depth": 1,
+    "early_stop": 1
+  },
+  "scenarios": {
+    "documented_datum": {
+      "sensitivity": {
+        "25": {
+          "main": 6,
+          "field": 7,
+          "either": 7
+        },
+        "50": {
+          "main": 6,
+          "field": 7,
+          "either": 7
+        },
+        "100": {
+          "main": 6,
+          "field": 7,
+          "either": 7
+        },
+        "local": {
+          "main": 6,
+          "field": 7,
+          "either": 7
+        }
+      },
+      "by_version": {
+        "main": {
+          "attempts": 6,
+          "single": 4,
+          "single_first": 4,
+          "single_sizes": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "uniform_expected": 1.333333,
+          "multiple": 1,
+          "earliest": 5,
+          "earliest_first": 4
+        },
+        "field": {
+          "attempts": 7,
+          "single": 5,
+          "single_first": 4,
+          "single_sizes": [
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uniform_expected": 1.666667,
+          "multiple": 1,
+          "earliest": 6,
+          "earliest_first": 4
+        }
+      },
+      "same_station": 6,
+      "common_single": {
+        "lists": 4,
+        "list_sizes": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "main_first": 4,
+        "field_first": 3,
+        "electrical_first": null,
+        "uniform_expected": 1.333333
+      },
+      "common_earliest": {
+        "lists": 5,
+        "list_sizes": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "main_first": 4,
+        "field_first": 3,
+        "electrical_first": null,
+        "uniform_expected": 1.666667
+      },
+      "common_electrical": {
+        "lists": 3,
+        "list_sizes": [
+          3,
+          3,
+          3
+        ],
+        "main_first": 3,
+        "field_first": 2,
+        "electrical_first": 1,
+        "uniform_expected": 1.0
+      },
+      "matched_bounds": {
+        "lists": 3,
+        "known_main_water": 3,
+        "known_electrical_water": 1,
+        "electrical_minus_main": [
+          -2,
+          0
+        ]
+      },
+      "full_bounds": {
+        "lists": 5,
+        "known_main_water": 3,
+        "known_electrical_water": 1,
+        "electrical_minus_main": [
+          -3,
+          1
+        ]
+      },
+      "resolved_water_dry_lists": 0
+    },
+    "assumed_grid": {
+      "sensitivity": {
+        "25": {
+          "main": 8,
+          "field": 8,
+          "either": 9
+        },
+        "50": {
+          "main": 8,
+          "field": 8,
+          "either": 9
+        },
+        "100": {
+          "main": 8,
+          "field": 8,
+          "either": 9
+        },
+        "local": {
+          "main": 8,
+          "field": 8,
+          "either": 9
+        }
+      },
+      "by_version": {
+        "main": {
+          "attempts": 8,
+          "single": 6,
+          "single_first": 6,
+          "single_sizes": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uniform_expected": 2.0,
+          "multiple": 1,
+          "earliest": 7,
+          "earliest_first": 6
+        },
+        "field": {
+          "attempts": 8,
+          "single": 6,
+          "single_first": 5,
+          "single_sizes": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          "uniform_expected": 2.0,
+          "multiple": 1,
+          "earliest": 7,
+          "earliest_first": 5
+        }
+      },
+      "same_station": 7,
+      "common_single": {
+        "lists": 5,
+        "list_sizes": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "main_first": 5,
+        "field_first": 4,
+        "electrical_first": null,
+        "uniform_expected": 1.666667
+      },
+      "common_earliest": {
+        "lists": 6,
+        "list_sizes": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "main_first": 5,
+        "field_first": 4,
+        "electrical_first": null,
+        "uniform_expected": 2.0
+      },
+      "common_electrical": {
+        "lists": 3,
+        "list_sizes": [
+          3,
+          3,
+          3
+        ],
+        "main_first": 3,
+        "field_first": 2,
+        "electrical_first": 1,
+        "uniform_expected": 1.0
+      },
+      "matched_bounds": {
+        "lists": 3,
+        "known_main_water": 3,
+        "known_electrical_water": 1,
+        "electrical_minus_main": [
+          -2,
+          0
+        ]
+      },
+      "full_bounds": {
+        "lists": 5,
+        "known_main_water": 3,
+        "known_electrical_water": 1,
+        "electrical_minus_main": [
+          -3,
+          1
+        ]
+      },
+      "resolved_water_dry_lists": 0
+    }
+  },
+  "independent_benchmark": {
+    "eligible": false,
+    "reasons": [
+      "No signed operational order or complete register",
+      "No matched shortlist with both confirmed water and dry outcomes",
+      "No comparable cost, depth, flow and conductivity protocols",
+      "Opened development records excluded from independent evaluation"
+    ]
+  }
+}

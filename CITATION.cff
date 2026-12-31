@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite this software with the commit you ran. Cite the relevant ALMA paper and the primary data providers separately."
+title: "Project ALMA"
+type: software
+authors:
+  - family-names: Zoghlami
+    given-names: Wassim
+repository-code: "https://github.com/Wassimply/project-alma"
+url: "https://wassimply.github.io/project-alma/"
+license: MIT
+keywords:
+  - groundwater
+  - geophysics
+  - hydrogeology
+  - water security
+  - reproducible research

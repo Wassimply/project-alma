@@ -1,0 +1,21 @@
+{
+  "lead": "Which recommendations made it from the survey report to the drill rig? We traced 50 proposed sites across 17 local shortlists and checked 14 drilling attempts in Ethiopia’s GW4E archive.",
+  "caption": "What did the drilling records show?",
+  "scale": 14,
+  "charts": [
+    {"tab":"Drilling outcomes","rows":[["Water pumped",12,"12 of 14"],["Dry at 408 m",1,"1 of 14"],["Stopped at 45 m",1,"1 of 14"]]},
+    {"tab":"Location checks","rows":[["Same map datum",7,"7 of 14"],["Datum unconfirmed",2,"2 of 14"],["Location unresolved",5,"5 of 14"]]}
+  ],
+  "foot": "Each bar counts primary drilling attempts. Pumping confirms that water was present. A lasting supply of suitable water requires separate tests.",
+  "sections": [
+    ["From survey to drilling","Seven drilling records match a proposed or field-marked site within 50 metres on the same recorded map datum. Two more line up if we assume the same grid. Changing the radius from 25 to 100 metres leaves both counts unchanged."],
+    ["Why the field record matters","The field annex changes the top choice on two of 17 shortlists. Eleven locations differ between the two plans, seven by more than the survey team’s local tolerance. A single map would miss these changes."],
+    ["Three ways to choose a site","Three shortlists had a single matching drilling record in both plans and comparable electrical readings for all three options. The main report’s first choice matched the drilled location on all three lists. The field order matched twice. Choosing the lowest estimated resistivity matched once, the same count expected from a uniform draw."],
+    ["What we can test next","Only one shortlist has two clearly linked attempts. Crews pumped water at one and stopped early at the other. To learn which method finds water more often for the same budget, ALMA is seeking a separate campaign with original recommendations, costs and records for successful and unsuccessful attempts."]
+  ],
+  "sources": [
+    ["GW4E archive","https://gw4e.acaciadata.com/"],
+    ["Phase 2 survey recommendations","https://gw4e.acaciadata.com/media/cluster0/AW_077.2_AV_180856_MAIN_Report_Phase_2-01092020.pdf#page=60"],
+    ["Field marking annex","https://gw4e.acaciadata.com/media/cluster0/AW_138.2_DB_180856_Annex_14_Drilling_site_marking_-280820_KG.pdf#page=4"]
+  ]
+}

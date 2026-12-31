@@ -1,6 +1,5 @@
 """Only planning calculations and inventory checks. No site outcomes."""
 import unittest
-from pathlib import Path
 
 from research.study11.power import areas_needed
 
@@ -16,14 +15,3 @@ class Planning(unittest.TestCase):
         for gain, sd, decisions in [(0, 5, 6), (10, 0, 6), (5, 10, 0), (5, 10, 2.5)]:
             with self.assertRaises(ValueError):
                 areas_needed(gain, sd, decisions=decisions)
-
-    def test_plan_and_site_share_text(self):
-        root = Path(__file__).resolve().parents[1]
-        plan = (root / "research/study11/PLAN.md").read_text()
-        site = (root / "docs/study-11.html").read_text()
-        for heading in plan.splitlines():
-            if heading.startswith("#"):
-                self.assertIn(heading.lstrip("# "), site)
-        self.assertNotIn("study-11.pdf", site)
-        self.assertIn("0.4 m³/h", site)
-        self.assertIn("before drilling", site)

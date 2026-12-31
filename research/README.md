@@ -2,13 +2,13 @@
 
 **Open research for water security in MENA and Africa.** A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Research status, December 2026.** The [publication library](https://wassimply.github.io/project-alma/publications.html) includes nine numbered studies, the foundational papers, proposals, a Tunisia protocol and earlier ALMA Flow work. Study 07 remains a development pilot. The next comparison needs dated electrical measurements and independent drilling records.
+> **Research status, December 2026.** The [publication library](https://wassimply.github.io/project-alma/publications.html) includes ten numbered studies, the foundational papers, proposals, a Tunisia protocol and earlier ALMA Flow work. Study 07 remains a development pilot. The next comparison needs dated electrical measurements and independent drilling records.
 
 [Groundwater Prospectivity Mapping with SI and Earth Observation](../output/pdf/ALMA-prospectivity.pdf) is the Study 05 working paper. It compares reported flows at 3,016 held-out New York wells and proposes an independent test in Tunisia.
 
 ## Field research series
 
-- [Study 11 · Proposed independent pre-drilling test](study11/PLAN.md) · [Analysis design](study11/DESIGN.md)
+- [Study 11 · Which groundwater survey sites were drilled in Ethiopia?](https://wassimply.github.io/project-alma/study-11.html) · [Paper](../docs/study-11.pdf) · [Methods and results](study11/README.md) · [Notebook 20](../notebooks/20_study11_ethiopia.ipynb)
 - [Study 10 · Electrical surveys and borehole flow](study10/README.md) · [Paper](../docs/study-10.pdf)
 - [Study 09 · Groundwater surveys across MENA and Africa](study09/README.md) · [Paper](../docs/study-09.pdf)
 - [Study 08 · How multimodal AI reads ground vibrations](fieldbench/astra/README.md) · [Paper](../docs/study-08.pdf) · [Six-country benchmarks](fieldbench/README.md) · [Interactive results](../results/groundwater/fieldbench/study-08.html) · [Notebook](../notebooks/12_field_benchmarks.ipynb)
@@ -32,6 +32,7 @@
 
 ## Checks made so far
 
+- **Ethiopia.** We fixed the [retrospective protocol](study11/ETHIOPIA_PROTOCOL.md) locally before opening the drilling reports. Of 14 primary attempts, 12 had pumping evidence, one was dry at 408 m and one stopped at 45 m with the outcome unresolved. Nine attempts provisionally match a planned site within 50 m if both sources use the same grid. These records now support method development. Independent validation requires fresh outcomes.
 - **Tug Hill, New York.** We processed professional ground recordings, historical satellite imagery and surficial geology, then tested GPT-6.3 Astra and a random forest against reported discharge at 20 nearby wells. All produced water. Site ranking was weak. See the [pilot report](fusion/README.md), [notebook](../notebooks/07_groundwater_fusion.ipynb) and [scores](../results/groundwater/fusion/summary.json).
 
 The following earlier checks use well records and simulations alone.

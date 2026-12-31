@@ -1,0 +1,3613 @@
+{
+ "queries": [
+  {
+   "key": "openalex00",
+   "query": "electrical resistivity borehole",
+   "url": "https://api.openalex.org/works?search=electrical%20resistivity%20borehole&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "537f46046354c20840056593cd8865e92d7d2306bd5e059aa9b16e3e4bb4f863",
+   "returned": 100
+  },
+  {
+   "key": "openalex01",
+   "query": "borehole yield geophysical survey",
+   "url": "https://api.openalex.org/works?search=borehole%20yield%20geophysical%20survey&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "77289eea4667a50509038ac62c555b9afb2d9c0462ab615dec127a133cca94aa",
+   "returned": 16
+  },
+  {
+   "key": "openalex02",
+   "query": "vertical electrical sounding groundwater drilling",
+   "url": "https://api.openalex.org/works?search=vertical%20electrical%20sounding%20groundwater%20drilling&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "ece954267e68504f53a0601419f4569a75366396a3a6da68faca64f35e2286e7",
+   "returned": 21
+  },
+  {
+   "key": "openalex03",
+   "query": "groundwater dry boreholes",
+   "url": "https://api.openalex.org/works?search=groundwater%20dry%20boreholes&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "205e8d19ded1218b6020ad96de2cc7078e6261168ef809e81f4b76f782b93f8e",
+   "returned": 35
+  },
+  {
+   "key": "openalex04",
+   "query": "borehole siting geophysics",
+   "url": "https://api.openalex.org/works?search=borehole%20siting%20geophysics&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "d4e888b6ea2d9ebf32395210cd95fbf6badbe8789225c039258b1d99c4c5591d",
+   "returned": 38
+  },
+  {
+   "key": "openalex05",
+   "query": "electromagnetic groundwater well yield",
+   "url": "https://api.openalex.org/works?search=electromagnetic%20groundwater%20well%20yield&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "dd36dd24e74c2aa17e993e2147e77c197628eebab28ef74ab4f9de204e1cb0af",
+   "returned": 13
+  },
+  {
+   "key": "openalex06",
+   "query": "forages prospection géophysique",
+   "url": "https://api.openalex.org/works?search=forages%20prospection%20g%C3%A9ophysique&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "08d855c7a680e50c919893e70e77353f7db9adf9b2a3fa848a7ae1a5c9599a96",
+   "returned": 0
+  },
+  {
+   "key": "openalex07",
+   "query": "poços resistividade vazão",
+   "url": "https://api.openalex.org/works?search=po%C3%A7os%20resistividade%20vaz%C3%A3o&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "c6e1ff28eafd0895cfc7bcb49b607d0575a785c981e9d76041d51812881b6710",
+   "returned": 0
+  },
+  {
+   "key": "openalex08",
+   "query": "groundwater prospecting unsuccessful wells",
+   "url": "https://api.openalex.org/works?search=groundwater%20prospecting%20unsuccessful%20wells&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "20d965193fae27efa0bd94f8cc5d67563f0537c5bcd32c5269ab1d01ce2e81c4",
+   "returned": 5
+  },
+  {
+   "key": "openalex09",
+   "query": "electrical resistivity well salinity",
+   "url": "https://api.openalex.org/works?search=electrical%20resistivity%20well%20salinity&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "b90b5bfd4ed4236c5a8596c45cd344b46935f39bbe6160ce8029db4faf7dbd17",
+   "returned": 28
+  },
+  {
+   "key": "openalex10",
+   "query": "groundwater borehole failure",
+   "url": "https://api.openalex.org/works?search=groundwater%20borehole%20failure&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "3530ea4ce0a652e35745e924349200b0ff1512f6a292493af2d6d6199c2569fb",
+   "returned": 28
+  },
+  {
+   "key": "openalex11",
+   "query": "geoelectrical groundwater exploitation",
+   "url": "https://api.openalex.org/works?search=geoelectrical%20groundwater%20exploitation&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "a72bed3bafe60e080584c28953d07f84280398b5829c236ea7ee1221cbfc4ae0",
+   "returned": 5
+  },
+  {
+   "key": "openalex12",
+   "query": "borehole drilling database groundwater Africa",
+   "url": "https://api.openalex.org/works?search=borehole%20drilling%20database%20groundwater%20Africa&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "bf532c4c358751c950e9125586d6039a2ffcb94f9441a2cefc1658ff0650bbcd",
+   "returned": 4
+  },
+  {
+   "key": "openalex13",
+   "query": "geophysical water well productivity",
+   "url": "https://api.openalex.org/works?search=geophysical%20water%20well%20productivity&filter=type:dataset&per_page=100&select=id,doi,title,abstract_inverted_index",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "b4ca1f043051a1c2ee965a441907c1f064354baeecfded63f4283fca07cdd0bd",
+   "returned": 100
+  },
+  {
+   "key": "datacite00",
+   "query": "\"vertical electrical sounding\"",
+   "url": "https://api.datacite.org/dois?query=%22vertical%20electrical%20sounding%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "497a68e843d71e5ed869da6f3f690d799383a6cd1c19cd4c20e978682dc4471f",
+   "returned": 34
+  },
+  {
+   "key": "datacite01",
+   "query": "\"borehole yield\" AND resistivity",
+   "url": "https://api.datacite.org/dois?query=%22borehole%20yield%22%20AND%20resistivity&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "ae69c4d8817c6b4bf31e822d0223a5b12082b491607b92a77b8b751bc314c569",
+   "returned": 0
+  },
+  {
+   "key": "datacite02",
+   "query": "\"dry boreholes\"",
+   "url": "https://api.datacite.org/dois?query=%22dry%20boreholes%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "dac744088deca84f434fa65f48125329a9223baaf16b4c9be2c2355910e8c6b6",
+   "returned": 3
+  },
+  {
+   "key": "datacite03",
+   "query": "\"borehole siting\"",
+   "url": "https://api.datacite.org/dois?query=%22borehole%20siting%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "9c8857f6c2ca5f09d9a2a7808b8275f95a859de1933dc412cc388f56a4722b4d",
+   "returned": 0
+  },
+  {
+   "key": "datacite04",
+   "query": "\"electrical profiling\" AND groundwater",
+   "url": "https://api.datacite.org/dois?query=%22electrical%20profiling%22%20AND%20groundwater&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "772fe87810367e0c1f7289b36c88841324a02c5d00b3e6366889965a74dda6c4",
+   "returned": 7
+  },
+  {
+   "key": "datacite05",
+   "query": "\"borehole drilling\" AND geophysics",
+   "url": "https://api.datacite.org/dois?query=%22borehole%20drilling%22%20AND%20geophysics&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "c8178fe7d61fb74da5c68c3f4ddcf10acc053cc523444e7f6b53ea8ee6875a78",
+   "returned": 3
+  },
+  {
+   "key": "datacite06",
+   "query": "\"failed boreholes\"",
+   "url": "https://api.datacite.org/dois?query=%22failed%20boreholes%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "e468720069827b6e1bb2dd14ee0aa008dac885864f3c14349c6c6c83906de6a4",
+   "returned": 0
+  },
+  {
+   "key": "datacite07",
+   "query": "\"dry wells\" AND groundwater",
+   "url": "https://api.datacite.org/dois?query=%22dry%20wells%22%20AND%20groundwater&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "f4d2fb91241e15e7f19e2b99d2989a3cf178a50ded71c55304c35ef7b7b2200f",
+   "returned": 0
+  },
+  {
+   "key": "datacite08",
+   "query": "\"sondages électriques\" AND forage",
+   "url": "https://api.datacite.org/dois?query=%22sondages%20%C3%A9lectriques%22%20AND%20forage&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "f6486be175a6949887055cb1c5493626885d8e4520e62507189bede1916a554b",
+   "returned": 0
+  },
+  {
+   "key": "datacite09",
+   "query": "\"water well\" AND \"resistivity\" AND \"drilling\"",
+   "url": "https://api.datacite.org/dois?query=%22water%20well%22%20AND%20%22resistivity%22%20AND%20%22drilling%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "7296f506f66f483321629f0d8d4b567d10159145ef8c767b1a22f57bc063c8d5",
+   "returned": 0
+  },
+  {
+   "key": "datacite10",
+   "query": "\"well siting\" AND groundwater",
+   "url": "https://api.datacite.org/dois?query=%22well%20siting%22%20AND%20groundwater&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "a38d4b58160c599537774e8293cb7aa5edbfbf8057afac6527d14332c94f2368",
+   "returned": 4
+  },
+  {
+   "key": "datacite11",
+   "query": "\"vertical electrical soundings\"",
+   "url": "https://api.datacite.org/dois?query=%22vertical%20electrical%20soundings%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "71b7eae3acc0f884a7cefb955b42bfb95c9f6d1276819af5e39bb1327869aef1",
+   "returned": 8
+  },
+  {
+   "key": "datacite12",
+   "query": "\"borehole\" AND \"groundwater prospectivity\"",
+   "url": "https://api.datacite.org/dois?query=%22borehole%22%20AND%20%22groundwater%20prospectivity%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "d790bc2334441953ddcc27e59010bc0c6e9a33c9a4f01809b789005653e7daf6",
+   "returned": 1
+  },
+  {
+   "key": "datacite13",
+   "query": "\"borehole\" AND \"electrical sounding\"",
+   "url": "https://api.datacite.org/dois?query=%22borehole%22%20AND%20%22electrical%20sounding%22&resource-type-id=dataset&page%5Bsize%5D=100",
+   "status": "retrieved",
+   "accessed": "2026-12-31",
+   "sha256": "7b5c323b9a92a8eef5feb6a7f26dc0ca8f47ba9388cd325a2ebe964a4ebbee21",
+   "returned": 11
+  }
+ ],
+ "records": [
+  {
+   "id": "10.1037/e495882006-001",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1037/e512142015-535",
+   "via": [
+    "openalex08"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.11575/prism/30228",
+   "via": [
+    "openalex00",
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1163/9789004322714_cclc_2015-0142-007",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "siting"
+   ]
+  },
+  {
+   "id": "10.1163/9789004322714_cclc_2019-0181-686",
+   "via": [
+    "openalex08"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.1163/9789004322714_cclc_2021-0258-876",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1190/course20191009",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1190/e-learning_20191009",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.13020/d65p4c",
+   "via": [
+    "openalex02"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.13093/permos-2025-01",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.13093/permos-2026-01",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.13140/rg.2.2.30838.91202",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.14324/000.rp.10190562",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.14324/000.rp.10199658",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.14324/000.wp.10116036",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.14457/cu.the.2014.1403",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.14459/2026mp1845035",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1148774",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1214129",
+   "via": [
+    "openalex01",
+    "openalex03",
+    "openalex04",
+    "openalex10"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1261949",
+   "via": [
+    "openalex01",
+    "openalex02",
+    "openalex08",
+    "openalex10",
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1770749",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1869828",
+   "via": [
+    "openalex02",
+    "openalex03",
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.15121/1881307",
+   "via": [
+    "openalex01",
+    "openalex04"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1974786",
+   "via": [
+    "openalex08"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1989203",
+   "via": [
+    "openalex01",
+    "openalex03",
+    "openalex04",
+    "openalex13"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.15121/1989942",
+   "via": [
+    "openalex01"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/1991675",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.15121/2008491",
+   "via": [
+    "openalex01",
+    "openalex04"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.15121/2448432",
+   "via": [
+    "openalex03",
+    "openalex04",
+    "openalex10",
+    "openalex12"
+   ],
+   "flags": [
+    "chemistry",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1515/energyo.0063.00003",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1515/nano.bjneah.6.135",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "flow"
+   ]
+  },
+  {
+   "id": "10.15473/2403528",
+   "via": [
+    "openalex03",
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.15485/1650355",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15485/2202344",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.15485/2283406",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/10825",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/10829",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/23629",
+   "via": [
+    "openalex01",
+    "openalex04",
+    "openalex13"
+   ],
+   "flags": [
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/24293",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/6794",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.661557.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.661659.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.729480.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.737163.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.737393.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.753594.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.754885.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.767391.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.767641.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.770818.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.771474.2",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.780127.1",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.780248.1",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.780261.1",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1575/1912/bco-dmo.805653.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.761655",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "electrical",
+    "failure"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.805397",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.819346",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.819954",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.842707",
+   "via": [
+    "openalex04",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.858484",
+   "via": [
+    "openalex02"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.859265",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.874696",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.877346",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.883604",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.886048",
+   "via": [
+    "openalex04",
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.908091",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.911574",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.915747",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.929158",
+   "via": [
+    "openalex03",
+    "openalex04",
+    "openalex09",
+    "openalex11",
+    "openalex12"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.1594/pangaea.995767",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.995769",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.1594/pangaea.997642",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.17603/ds2-shsp-hf28",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/6k4556y76v",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/6k4556y76v.1",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/75h5xwx8wm",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "chemistry",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/b38th3cswk",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.17632/chffyvyrpc",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/chffyvyrpc.1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/dkf4mjkm5b",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/dkf4mjkm5b.1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/f4wc23kyr4",
+   "via": [
+    "datacite05"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/f4wc23kyr4.2",
+   "via": [
+    "datacite05"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/g7gzd8jfyn",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/j3bwsb7grg",
+   "via": [
+    "openalex00",
+    "openalex04",
+    "datacite00",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/j3bwsb7grg.1",
+   "via": [
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/jkrfp9dn5g",
+   "via": [
+    "datacite10"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/jkrfp9dn5g.1",
+   "via": [
+    "datacite10"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/jkrfp9dn5g.2",
+   "via": [
+    "datacite10"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/jkrfp9dn5g.3",
+   "via": [
+    "datacite10"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/mph6p2f2xn",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/mph6p2f2xn.1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.17632/pw438yj59s",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/zcxj4z822c",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.17632/zcxj4z822c.1",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.18141/1433092",
+   "via": [
+    "openalex10"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "10.18141/1887287",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.19038/sac/vedas/himalayan_glacier01",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.20383/101.0178",
+   "via": [
+    "openalex03"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.21220/v5vg67",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.22541/au.158800171.18842353",
+   "via": [
+    "openalex01",
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.24416/uu01-3oi1o7",
+   "via": [
+    "openalex00",
+    "openalex01",
+    "openalex02",
+    "openalex03",
+    "openalex04",
+    "openalex09",
+    "openalex11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.25773/j6es-ym72",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "10.26008/1912/bco-dmo.1002908.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.26008/1912/bco-dmo.1004720.1",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.26008/1912/bco-dmo.945724.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.26008/1912/bco-dmo.988873.1",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "10.26023/f9rz-s4kh-y60j",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.26182/5eabb885884db",
+   "via": [
+    "openalex02",
+    "openalex04",
+    "openalex09",
+    "openalex11"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "siting"
+   ]
+  },
+  {
+   "id": "10.26186/151190",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.26186/151254",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.26208/a575-1k65",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.31905/04qkyp55",
+   "via": [
+    "openalex01",
+    "openalex02",
+    "openalex04",
+    "openalex05",
+    "openalex10",
+    "openalex12"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2023.2518-170x.291",
+   "via": [
+    "openalex02",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2023.2518-170x.294",
+   "via": [
+    "openalex03"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2023.2518-170x.306",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2023.2518-170x.327",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.366",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.368",
+   "via": [
+    "openalex03",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.370",
+   "via": [
+    "openalex04",
+    "openalex09"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32014/2024.2518-170x.371",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.379",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.454",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.460",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.461",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2024.2518-170x.471",
+   "via": [
+    "openalex03",
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "siting"
+   ]
+  },
+  {
+   "id": "10.32014/2025.2518-170x.451",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.452",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.453",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2025.2518-170x.457",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.475",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.480",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.483",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.507",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.527",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.529",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2025.2518-170x.534",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.546",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.549",
+   "via": [
+    "openalex02",
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.552",
+   "via": [
+    "openalex01",
+    "openalex03",
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.558",
+   "via": [
+    "openalex02"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32014/2025.2518-170x.560",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.563",
+   "via": [
+    "openalex03",
+    "openalex10",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.574",
+   "via": [
+    "openalex10",
+    "openalex12"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2025.2518-170x.581",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.587",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.588",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.592",
+   "via": [
+    "openalex02",
+    "openalex03",
+    "openalex10",
+    "openalex13"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.598",
+   "via": [
+    "openalex05",
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.603",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.605",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.618",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.632",
+   "via": [
+    "openalex10"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.637",
+   "via": [
+    "openalex03",
+    "openalex05",
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.640",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.651",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.652",
+   "via": [
+    "openalex00",
+    "openalex02",
+    "openalex03",
+    "openalex04",
+    "openalex13"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.655",
+   "via": [
+    "openalex02"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.657",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.660",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.665",
+   "via": [
+    "openalex03",
+    "openalex09"
+   ],
+   "flags": [
+    "electrical",
+    "siting"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.666",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.669",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.670",
+   "via": [
+    "openalex02",
+    "openalex05",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.673",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.676",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.681",
+   "via": [
+    "openalex02",
+    "openalex09"
+   ],
+   "flags": [
+    "electrical",
+    "siting"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.683",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.684",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.686",
+   "via": [
+    "openalex05",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.713",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.716",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.718",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.723",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.32014/2026.2518-170x.726",
+   "via": [
+    "openalex02"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.729",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.32014/2026.2518-170x.732",
+   "via": [
+    "openalex02",
+    "openalex03",
+    "openalex10"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.32614/cran.package.bigleaf",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.33009/fsu_44ec1e9d-91bd-4e2a-9f58-ea60b6b5ee9e",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/cdiac/otg.ndp091",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/312",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/370",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/429",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/430",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/513",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.3334/ornldaac/515",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.34737/v9x0x",
+   "via": [
+    "openalex03"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.35482/ccranp.rep.09.2019",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.37238/2960-1371.2960-138x.2026.102(2).32",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.37238/2960-1371.2960-138x.2026.102(2).36",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.3791/64997-v",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "siting"
+   ]
+  },
+  {
+   "id": "10.3791/65674-v",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.3791/66584-v",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "failure",
+    "siting"
+   ]
+  },
+  {
+   "id": "10.4121/14701947",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4121/14701947.v1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4121/56438e46-0b04-415b-b7c7-9cfe047c3730",
+   "via": [
+    "openalex00",
+    "openalex09",
+    "openalex11"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4121/uuid:192e2343-8038-474d-893f-e0f4436c0c12",
+   "via": [
+    "openalex03",
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.4211/hs.26e8238f0be14fa1a49641cd8a455e29",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry",
+    "flow"
+   ]
+  },
+  {
+   "id": "10.4211/hs.31b908b569b64beabfd9e7762c060110",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.8207c26f492e49f0be33e7a2427ccfea",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.9a799ca306954c049457472e263470ae",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.bc4300176d58468daa693c2c3cd469af",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.bcbbc43ca978423b941c6e58e39b0688",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.cf3c2633962b4121a231110d4be0d7a5",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.d2481d34e4414494a24a0be0f14bd3a1",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.4211/hs.e5631c5a603b4140a4eace5328315ea0",
+   "via": [
+    "openalex10"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.4231/dwgz-1a44",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5061/dryad.8kprr4z20",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5061/dryad.9s4mw6mwt",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5061/dryad.q2bvq83zn",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5066/f75m63zf",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "flow"
+   ]
+  },
+  {
+   "id": "10.5270/esa-20835d4",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5270/esa-50a3dd4",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.1241649",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.1256674",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.15770068",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.16911146",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.16911147",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.19879697",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20210176",
+   "via": [
+    "openalex00",
+    "datacite00",
+    "datacite13"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20210177",
+   "via": [
+    "datacite00",
+    "datacite13"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20247979",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20247980",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20439400",
+   "via": [
+    "datacite02"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "failure",
+    "flow",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20439401",
+   "via": [
+    "datacite02"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "failure",
+    "flow",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.20442194",
+   "via": [
+    "datacite02"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "failure",
+    "flow",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.22874284",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.23203325",
+   "via": [
+    "openalex10"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.24345989",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.24879930",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "failure",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25028828",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25028829",
+   "via": [
+    "datacite00",
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25364651",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25386637",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "chemistry",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25787334",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.25787335",
+   "via": [
+    "datacite12"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3249030",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3568092",
+   "via": [
+    "openalex09"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.3635062",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3752721",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "chemistry",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3939402",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3939471",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3941822",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3941921",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3941948",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3941983",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942210",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942284",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942288",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942293",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942325",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942343",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3942406",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945270",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945277",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945317",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945327",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945347",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3945359",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3946866",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948591",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948595",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948609",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948645",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948716",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948728",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948763",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948777",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948779",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3948866",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950139",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950143",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950167",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950231",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950237",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950396",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.3950453",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4125708",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.4590183",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5281/zenodo.4721457",
+   "via": [
+    "openalex02",
+    "openalex03",
+    "openalex10"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4896713",
+   "via": [
+    "openalex00",
+    "openalex02",
+    "datacite00",
+    "datacite04",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4896714",
+   "via": [
+    "datacite00",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4896758",
+   "via": [
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4896775",
+   "via": [
+    "datacite00",
+    "datacite04",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4896783",
+   "via": [
+    "datacite00",
+    "datacite04",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4897072",
+   "via": [
+    "datacite00",
+    "datacite04",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4898807",
+   "via": [
+    "datacite00",
+    "datacite04",
+    "datacite13"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4906227",
+   "via": [
+    "openalex09"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.4975633",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.5007541",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.5560936",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.5560937",
+   "via": [
+    "datacite04"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.5571534",
+   "via": [
+    "datacite04"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.5669147",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.6119827",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.7695167",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.7695463",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.7818510",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5281/zenodo.7867650",
+   "via": [
+    "openalex02",
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5284/1052202",
+   "via": [
+    "datacite05"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5284/1081997",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/0a810fd3-ec24-4b41-bbc2-cbe429b3065a",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/22656519-bb7f-4a73-8ea2-00e3ac6cb668",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/2441da51-ad2d-4ed3-86b6-98d1c9208067",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/35d3731b-1440-4f0b-ad13-8b4e3018eee4",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/5278ec04-57aa-46e3-96d8-4a1b87ed84cc",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.5285/54a9edf6-3efc-4479-b15f-d93d440797ca",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/5a4c8d84-a3a8-4ab8-8c1f-6aa70111f9dd",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/5d2ec007-bfa1-4328-aed7-fc6a5bbfb9be",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/634b436b-cbed-4ade-bbd0-50188e5b4e3f",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/6c35fa7d-6983-4faa-a9b5-1af88e0a7223",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/73944aca-e860-4e0b-b961-e8f8172767ba",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/7e392559-9eb1-4776-a69b-fe7b2d53f3d1",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/831ba60b-09ff-4a38-bb88-b8312c943234",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/a7f99d6b-0177-422a-a817-9c82ba84cf35",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/b1d33371-e111-41d6-bd3b-071826b7b66a",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5285/b677d111-9679-458e-ace9-ec7139fa5631",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/cdb346fe-d1ca-461c-99a4-82133e161807",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/e5966f9d-58e7-4bdd-9609-9a190bafba77",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/ebb70ce0-7f84-43d7-b513-8866b0067d66",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5285/f7182faa-c57f-4f40-929d-fdc5d6d9c348",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5287/ora-zbpp6env0",
+   "via": [
+    "datacite11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5440/1108686",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.54985/peeref.2602a8292028",
+   "via": [
+    "openalex11"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.5878/m8y9-v263",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "failure"
+   ]
+  },
+  {
+   "id": "10.5880/fidgeo.2025.072",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.5880/gfz.6.2.2018.002",
+   "via": [
+    "openalex01"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.60521/333013",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.60767/fk2/xk7n9r",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.1179419",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.11889069",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical",
+    "failure",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.1344546",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.1344546.v1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.1344550",
+   "via": [
+    "openalex00"
+   ],
+   "flags": [
+    "electrical",
+    "flow",
+    "siting",
+    "well"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.157078",
+   "via": [
+    "openalex04"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.6084/m9.figshare.21153586",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.21153586.v1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "chemistry",
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.22639615",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.6084/m9.figshare.22639615.v1",
+   "via": [
+    "datacite00"
+   ],
+   "flags": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "10.63253/5bwrnem8",
+   "via": [
+    "openalex03"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.63253/abmwhekm",
+   "via": [
+    "openalex01",
+    "openalex10",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.63253/huckykxe",
+   "via": [
+    "openalex08"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.63253/r2yrjane",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "10.63253/vdd32hnp",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.63253/ybxce75o",
+   "via": [
+    "openalex01"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.68512/npdc.ncpor.2020.09",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "10.68512/npdc.ncpor.2020.20",
+   "via": [
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "10.7278/v6m04-vv167",
+   "via": [
+    "openalex10"
+   ],
+   "flags": [
+    "failure",
+    "flow",
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W108891884",
+   "via": [
+    "openalex04",
+    "openalex10"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2290417298",
+   "via": [
+    "openalex04",
+    "openalex10"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2565047849",
+   "via": [
+    "openalex10",
+    "openalex13"
+   ],
+   "flags": []
+  },
+  {
+   "id": "https://openalex.org/W2736396594",
+   "via": [
+    "openalex13"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3009948913",
+   "via": [
+    "openalex01"
+   ],
+   "flags": []
+  },
+  {
+   "id": "https://openalex.org/W3024269953",
+   "via": [
+    "openalex04"
+   ],
+   "flags": [
+    "electrical",
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3082268225",
+   "via": [
+    "openalex03"
+   ],
+   "flags": [
+    "electrical",
+    "failure",
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7220751249",
+   "via": [
+    "openalex03",
+    "openalex10"
+   ],
+   "flags": [
+    "well"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7225767192",
+   "via": [
+    "openalex03",
+    "openalex10"
+   ],
+   "flags": [
+    "chemistry",
+    "failure",
+    "siting"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7235829205",
+   "via": [
+    "openalex02",
+    "openalex03"
+   ],
+   "flags": [
+    "chemistry"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7250580563",
+   "via": [
+    "openalex05"
+   ],
+   "flags": []
+  },
+  {
+   "id": "https://openalex.org/W830385225",
+   "via": [
+    "openalex01"
+   ],
+   "flags": []
+  }
+ ]
+}

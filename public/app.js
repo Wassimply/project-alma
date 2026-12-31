@@ -1,4 +1,4 @@
-import {researchNav, publicationList, pubText, mountLibrary, planFeature} from './publications.js';
+import {researchNav, publicationList, pubText, mountLibrary, partnerFeature} from './publications.js';
 import { mountTour } from './tour.js';
 import { setMark } from './mark.js';
 import { mountHero } from './hero.js';
@@ -227,7 +227,7 @@ function papers(){
     ${researchNav(g,x,'papers')}
     <header class="research-intro"><h1>${g.papersTitle}</h1><p>${pubText(g).sub}</p></header>
     ${publicationList(g,x)}
-    ${planFeature(g,x)}</article>`;
+    ${partnerFeature(g,x)}</article>`;
 }
 
 function contribute(){

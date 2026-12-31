@@ -1,0 +1,87 @@
+[
+  {
+    "records": [
+      "10.17603/ds2-shsp-hf28",
+      "10.26186/151190",
+      "10.4211/hs.31b908b569b64beabfd9e7762c060110",
+      "10.4211/hs.bc4300176d58468daa693c2c3cd469af",
+      "10.4211/hs.d2481d34e4414494a24a0be0f14bd3a1",
+      "10.5281/zenodo.19879697",
+      "10.5281/zenodo.20439400",
+      "10.5281/zenodo.20439401",
+      "10.5281/zenodo.20442194",
+      "10.5281/zenodo.22874284",
+      "10.5281/zenodo.3635062",
+      "10.5281/zenodo.7695167",
+      "10.5281/zenodo.7695463",
+      "10.6084/m9.figshare.11889069",
+      "https://openalex.org/W3082268225"
+    ],
+    "group": "Different research question",
+    "decision": "C",
+    "basis": "Titles concern hazards, borehole core, self-potential maps, tracer, thermal state, infrastructure or minerals. No candidate and completion series established by this title screen."
+  },
+  {
+    "records": [
+      "10.17632/jkrfp9dn5g",
+      "10.17632/jkrfp9dn5g.1",
+      "10.17632/jkrfp9dn5g.2",
+      "10.17632/jkrfp9dn5g.3"
+    ],
+    "group": "Brazil, fractured urban aquifers",
+    "decision": "C",
+    "basis": "GIS and mapping deposit with version records. Request the original site choices, dated survey sheets and exhaustive drilling returns."
+  },
+  {
+    "records": [
+      "10.5281/zenodo.20210176",
+      "10.5281/zenodo.20210177"
+    ],
+    "group": "India, Haryana and Punjab",
+    "decision": "C",
+    "basis": "Embargoed. Verify links between soundings, test records and attempts on release."
+  },
+  {
+    "records": [
+      "10.5281/zenodo.24879930"
+    ],
+    "group": "Morocco, High Plateaus",
+    "decision": "C",
+    "basis": "Access by request. Quality and geology opportunity. Electrical conductivity of a water sample does not establish a prior geophysical survey."
+  },
+  {
+    "records": [
+      "10.5281/zenodo.25787334",
+      "10.5281/zenodo.25787335"
+    ],
+    "group": "Malaysia, Batu Gajah",
+    "decision": "C",
+    "basis": "Borehole-constrained sections. Request pre-drilling lines, independent sites, dated choices and failed attempts."
+  },
+  {
+    "records": [
+      "10.5281/zenodo.4896713",
+      "10.5281/zenodo.4896714",
+      "10.5281/zenodo.4896758",
+      "10.5281/zenodo.4896775",
+      "10.5281/zenodo.4896783",
+      "10.5281/zenodo.4897072",
+      "10.5281/zenodo.4898807",
+      "10.5281/zenodo.5560936",
+      "10.5281/zenodo.5560937",
+      "10.5281/zenodo.5571534"
+    ],
+    "group": "Côte d’Ivoire, Bagoué",
+    "decision": "C",
+    "basis": "Related versions or records of a previously examined study. Exclude from independent testing."
+  },
+  {
+    "records": [
+      "10.6084/m9.figshare.1179419",
+      "10.6084/m9.figshare.1344550"
+    ],
+    "group": "Nigeria, Maiduguri and Kumbotso",
+    "decision": "C",
+    "basis": "Siting and delineation sources. Request original profiles and linked completion registers for all attempts."
+  }
+]

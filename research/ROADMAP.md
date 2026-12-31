@@ -1,6 +1,12 @@
 # Phased roadmap
 
-Draft, 22 December 2026. **Phase 0 is starting. No experiment has run.**
+**Current priority · independent validation.** [Study 11](https://wassimply.github.io/project-alma/study-11.html) traced 14 primary drilling attempts in Ethiopia. The [retrospective benchmark](study11/README.md) gives partners a way to check how well expert recommendations align with actual drilling. We will use the reviewed reports for development and reserve a fresh campaign for an independent test of groundwater discovery.
+
+[Paper](../docs/study-11.pdf) · [Notebook](../notebooks/20_study11_ethiopia.ipynb) · [Completed work](README.md) · [Partner brief](study11/PARTNERS.md)
+
+## Original roadmap of 22 December 2026
+
+The sections below preserve the initial research sequence and historical cost assumptions for reference. For current stages, funding needs and governance see [the application outline](study11/PARTNERS.md).
 
 There are no dates. The phases depend on replies from other institutions, and we have no basis for guessing how long those take. Each phase has a gate instead: something that must be true before the next one begins.
 

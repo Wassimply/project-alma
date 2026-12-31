@@ -8,9 +8,11 @@ Can more map data, better learners and an AI model's reading of geology rank the
 
 ## Result in one paragraph
 
-On 15,953 sealed dryland wells in 49 areas (50 km squares the method never trained on), the new method ranks 56.3% of well pairs inside an area correctly. The Study 05 recipe gets 55.3%, position alone 53.3%, chance is 50%. The gain over Study 05 is +1.0 point (95% range +0.1 to +2.1). It is real by the test set in advance, and it is small. Of the wells the new method puts in the best tenth of an area, 38% are in that area's best fifth by yield (Study 05 recipe 35%, position 31%, chance 20%). In the truly arid part (aridity index under 0.2; 2,175 wells) no method is reliably better than chance inside an area: new 51.6% (48.5 to 55.1).
+On 15,871 of 15,953 sealed dryland wells in 49 eligible areas (50 km squares the method never trained on), the new method ranks 56.3% of well pairs inside an area correctly. The Study 05 recipe gets 55.3%, position alone 53.3%, chance is 50%. The gain over Study 05 is +1.0 point (95% range +0.1 to +2.1). It is real by the test set in advance, and it is small. Of the wells the new method puts in the best tenth of an area, 38% are in that area's best fifth by yield (Study 05 recipe 35%, position 31%, chance 20%). In the truly arid part (aridity index under 0.2; 2,175 wells) no method is reliably better than chance inside an area: new 51.6% (48.5 to 55.1).
 
 ## The sealed scores
+
+**Denominator clarification, 31 December 2026.** The original brief gives the full sealed inventories. Within-area rankings require an eligible square. For drylands, 15,871 of 15,953 wells contributed. For the arid subset, 2,098 of 2,175 contributed in 30 squares. See [the scored counts](../../results/groundwater/arid/sealed.json) and [calculation](final.py). This clarification leaves all estimates unchanged.
 
 Share of pairs ranked correctly inside 50 km squares, sealed dryland wells (aridity index under 0.5). Ranges come from resampling whole squares 4,000 times.
 

@@ -5,6 +5,7 @@ import {groundCopy} from './groundcopy.js';
 const pubBase = 'https://wassimply.github.io/project-alma/';
 const pubRows = [
   // file stem, group, pages, original title, format, signed author, optional HTML brief
+  ['study-11',1,6,'Which groundwater survey sites were drilled in Ethiopia?',0],
   ['study-10',1,6,'Can electrical surveys help rank borehole flow?',0],
   ['study-09',1,6,'Choosing where to look for groundwater in MENA and Africa',0],
   ['study-08',1,5,'How multimodal AI reads ground vibrations',0],
@@ -48,15 +49,15 @@ const publicationText=[
     recent:'Recent papers', collection:'All publications', list:'Search by title, country or topic',
     sub:'Browse the complete collection. Papers are in English. Each entry includes a PDF and a BibTeX citation.',
     read:'Read study',cite:'Cite',noResults:'No papers match. Try another term or select all categories.',reset:'Show all papers',
-    next:'Study 11 · Research plan', question:'Can electrical surveys improve site selection before drilling?',
-    plan:'Read the plan', planNote:'We’ll test an electrical rule against independent drilling records, including dry holes, across MENA and Africa.',
+    partner:'Independent validation', partnerTitle:'Can your archive help test a survey method?',
+    partnerAction:'Partner with ALMA', partnerNote:'We welcome records linking dated survey recommendations to drilling attempts, including dry holes. Start by describing the records. Keep well locations private.',
     archive:'Earlier results and methods',notes:'Study 07 is a development pilot. Its results are outside this published series.',
-    highlights:['In Ghana, a simple electrical rule ranked higher-flow wells correctly in 84.9% of comparisons, averaged across two districts.','In Tunisia, 12 of the 16 deepest wells met a conductivity screen. Two had no reading.','Across 160 stations, the AI reader matched the reported resonance 85.6% of the time on plots and 10.6% on audio.'],
-    titles:['Can electrical surveys help rank borehole flow?', 'Choosing where to look for groundwater in MENA and Africa','How multimodal AI reads ground vibrations'],
-    scope:['Ghana, Kenya and Iraq','MENA and Africa','Madagascar and the US','South Australia','New York','New York','Tunisia and New York','New York','New York'],
-    related:'Related studies', openPlan:'Study 11 plan',
+    highlights:['Seven of 14 drilling records match planned sites within 50 metres. Two more match if they share the same map datum.','In Ghana, a simple electrical rule ranked higher-flow wells correctly in 84.9% of comparisons, averaged across two districts.','In Tunisia, 12 of the 16 deepest wells met a conductivity screen. Two had no reading.'],
+    titles:[publications[0].title,'Can electrical surveys help rank borehole flow?', 'Choosing where to look for groundwater in MENA and Africa'],
+    scope:['Ethiopia','Ghana, Kenya and Iraq','MENA and Africa','Madagascar and the US','South Australia','New York','New York','Tunisia and New York','New York','New York'],
+    related:'Related studies', openStudy:'Study 11 · Ethiopia', tunisia:'Tunisia',
     earthIntro:'Our map tests span New York, South Australia and Kenya. Terrain helped in some areas. In Turkana, adding rainfall, drainage, faults and rock type selected fewer sites with reported yield.',
-    senseIntro:'ALMA compares ground vibrations and electrical surveys with drilling records. The next test asks which measurements can improve a decision before drilling.',
+    senseIntro:'ALMA compares ground vibrations and electrical surveys with drilling records. In Ethiopia we traced the path from an expert’s recommendation to the drilling report.',
   },
   {
     nav:['Synthèse','Articles','Notebooks'], label:'Navigation de la recherche',
@@ -65,15 +66,15 @@ const publicationText=[
     recent:'Articles récents',collection:'Toutes les publications',list:'Rechercher par titre, pays ou sujet',
     sub:'Les documents sont en anglais. Chaque référence comprend le PDF et une citation BibTeX.',
     read:'Lire l’étude',cite:'Citer',noResults:'Aucun document trouvé. Essayez un autre terme ou affichez toutes les catégories.',reset:'Tout afficher',
-    next:'Étude 11 · Projet de recherche',question:'Les sondages électriques aident-ils à choisir un site avant le forage ?',
-    plan:'Lire le protocole',planNote:'Nous testerons un critère électrique sur des relevés indépendants de la région MENA et d’Afrique, y compris les forages secs.',
+    partner:'Validation indépendante', partnerTitle:'Vos archives peuvent-elles aider à évaluer une méthode de prospection ?',
+    partnerAction:'Collaborer avec ALMA', partnerNote:'Nous recherchons des recommandations datées et les rapports de forage correspondants, y compris les forages secs. Décrivez les dossiers disponibles sans publier les coordonnées des puits.',
     archive:'Résultats antérieurs et méthodes',notes:'L’étude 07 reste une étude pilote interne, en dehors de la série publiée.',
-    highlights:['Au Ghana, un critère électrique a classé correctement les débits dans 84,9 % des comparaisons en moyenne sur deux districts.','En Tunisie, 12 des 16 puits les plus profonds respectaient un seuil de conductivité. Deux mesures manquaient.','Sur 160 stations, l’IA a retrouvé la résonance publiée dans 85,6 % des cas avec les courbes et 10,6 % avec le son.'],
-    titles:['Les sondages électriques permettent-ils de classer les débits ?','Où chercher de l’eau souterraine dans la région MENA et en Afrique ?','Comment l’IA multimodale lit les vibrations du sol'],
-    scope:['Ghana, Kenya et Irak','Région MENA et Afrique','Madagascar et États-Unis','Australie-Méridionale','New York','New York','Tunisie et New York','New York','New York'],
-    related:'Études associées', openPlan:'Plan de l’étude 11',
+    highlights:['Sept des 14 forages correspondent à un site prévu à 50 mètres près. Deux autres correspondances dépendent du référentiel géodésique.','Au Ghana, un critère électrique a classé correctement les débits dans 84,9 % des comparaisons en moyenne sur deux districts.','En Tunisie, 12 des 16 puits les plus profonds respectaient un seuil de conductivité. Deux mesures manquaient.'],
+    titles:['En Éthiopie, quels sites de prospection ont fait l’objet d’un forage ?','Les sondages électriques permettent-ils de classer les débits ?','Où chercher de l’eau souterraine dans la région MENA et en Afrique ?'],
+    scope:['Éthiopie','Ghana, Kenya et Irak','Région MENA et Afrique','Madagascar et États-Unis','Australie-Méridionale','New York','New York','Tunisie et New York','New York','New York'],
+    related:'Études associées', openStudy:'Étude 11 · Éthiopie', tunisia:'Tunisie',
     earthIntro:'Nos tests couvrent New York, l’Australie-Méridionale et le Kenya. Au Turkana, le relief seul a sélectionné plus de sites avec débit déclaré que la carte enrichie.',
-    senseIntro:'ALMA compare les vibrations du sol et les sondages électriques aux données de forage. La prochaine étude portera sur le choix du site avant le forage.',
+    senseIntro:'ALMA compare les vibrations du sol et les sondages électriques aux données de forage. En Éthiopie, nous avons suivi les décisions depuis la recommandation des experts jusqu’au rapport de forage.',
   },
   {
     nav:['نظرة عامة','الأوراق','دفاتر التحليل'],label:'تصفّح الأبحاث',
@@ -82,34 +83,34 @@ const publicationText=[
     recent:'أحدث الأوراق',collection:'جميع المنشورات',list:'ابحث بالعنوان أو البلد أو الموضوع',
     sub:'المنشورات باللغة الإنجليزية. يتوفر لكل منها ملف PDF ومرجع بصيغة BibTeX.',
     read:'اقرأ الدراسة',cite:'اقتباس',noResults:'لا توجد نتائج مطابقة. جرّب عبارة أخرى أو اعرض كل الفئات.',reset:'عرض الكل',
-    next:'الدراسة 11 · خطة البحث',question:'هل يحسّن السبر الكهربائي اختيار المواقع قبل الحفر؟',
-    plan:'اقرأ الخطة',planNote:'سنختبر معيارًا كهربائيًا باستخدام سجلات حفر مستقلة تشمل الآبار الجافة في الشرق الأوسط وشمال أفريقيا وسائر القارة الأفريقية.',
+    partner:'تحقّق مستقلّ', partnerTitle:'هل يمكن لأرشيفكم أن يساعد في تقييم طرق التنقيب؟',
+    partnerAction:'تعاونوا مع ألما', partnerNote:'نبحث عن توصيات مؤرّخة وتقارير الحفر المرتبطة بها، بما فيها الآبار الجافة. ابدؤوا بوصف السجلات المتاحة من دون نشر إحداثيات الآبار.',
     archive:'نتائج سابقة ومنهجية البحث',notes:'الدراسة 07 تجربة داخلية قيد التطوير وخارج سلسلة المنشورات الحالية.',
-    highlights:['في غانا، رتّب معيار كهربائي بسيط الآبار حسب التدفّق بشكل صحيح في 84.9٪ من المقارنات في المتوسط عبر منطقتين.','في تونس، استوفت 12 بئرًا من أعمق 16 بئرًا معيار التوصيل الكهربائي، وغابت القياسات عن بئرين.','في 160 محطة، طابق الذكاء الاصطناعي تردّد الرنين المنشور في 85.6٪ من الرسوم و10.6٪ من التسجيلات الصوتية.'],
-    titles:['هل يساعد السبر الكهربائي في ترتيب الآبار حسب التدفّق؟','أين نبحث عن المياه الجوفية في الشرق الأوسط وأفريقيا؟','كيف يقرأ الذكاء الاصطناعي متعدّد الوسائط اهتزازات الأرض؟'],
-    scope:['غانا وكينيا والعراق','الشرق الأوسط وأفريقيا','مدغشقر والولايات المتحدة','جنوب أستراليا','نيويورك','نيويورك','تونس ونيويورك','نيويورك','نيويورك'],
-    related:'دراسات مرتبطة', openPlan:'خطة الدراسة 11',
+    highlights:['تطابقت 7 مواقع حفر من أصل 14 مع المواقع المقترحة ضمن مسافة 50 مترًا. ويتوقف تطابق موقعين آخرين على تأكيد المرجع الجغرافي.','في غانا، رتّب معيار كهربائي بسيط الآبار حسب التدفّق بشكل صحيح في 84.9٪ من المقارنات في المتوسط عبر منطقتين.','في تونس، استوفت 12 بئرًا من أعمق 16 بئرًا معيار التوصيل الكهربائي، وغابت القياسات عن بئرين.'],
+    titles:['في أيّ من مواقع التنقيب عن المياه الجوفية في إثيوبيا حُفرت آبار؟','هل يساعد السبر الكهربائي في ترتيب الآبار حسب التدفّق؟','أين نبحث عن المياه الجوفية في الشرق الأوسط وأفريقيا؟'],
+    scope:['إثيوبيا','غانا وكينيا والعراق','الشرق الأوسط وأفريقيا','مدغشقر والولايات المتحدة','جنوب أستراليا','نيويورك','نيويورك','تونس ونيويورك','نيويورك','نيويورك'],
+    related:'دراسات مرتبطة', openStudy:'الدراسة 11 · إثيوبيا', tunisia:'تونس',
     earthIntro:'تشمل اختباراتنا نيويورك وجنوب أستراليا وكينيا. في توركانا، اختارت خريطة التضاريس وحدها مواقع أكثر ذات تدفّق مسجّل مقارنة بالخريطة الموسّعة.',
-    senseIntro:'يقارن مشروع ألما اهتزازات الأرض وقياسات السبر الكهربائي بسجلات الحفر. وتختبر الدراسة المقبلة دور هذه القياسات في اختيار المواقع قبل الحفر.',
+    senseIntro:'يقارن مشروع ألما اهتزازات الأرض وقياسات السبر الكهربائي بسجلات الحفر. وفي إثيوبيا تتبّعنا القرارات من توصيات الخبراء إلى تقارير الحفر.',
   },
 ];
 
 export const pubText = w => publicationText[groundCopy.indexOf(w)] ?? publicationText[0];
-export const planURL = pubBase+'study-11.html';
+export const recentStudies = publications.filter(p=>p.study).slice(0,3);
 export function researchNav(w,x,current) {
   const t=pubText(w);
   return `<nav class="research-nav" aria-label="${t.label}"><div>${['research','papers','notebooks'].map((key,i)=>
     `<a href="#${key}" ${key===current?'aria-current="page"':''}>${t.nav[i]}${i===1?`<bdi>${publications.length}</bdi>`:''}</a>`).join('')}</div>
-    <a class="plan-nav" href="${planURL}">${t.openPlan}${x.icon('out',14)}</a></nav>`;
+    <a class="plan-nav" href="${recentStudies[0].html}">${t.openStudy}${x.icon('out',14)}</a></nav>`;
 }
-export function planFeature(w,x) {
+export function partnerFeature(w,x) {
   const t=pubText(w);
-  return `<section class="study-plan"><div><small>${t.next}</small><h2>${t.question}</h2><p>${t.planNote}</p></div><a class="secondary" href="${planURL}">${t.plan}${x.icon('arrow',17)}</a></section>`;
+  return `<section class="study-plan"><div><small>${t.partner}</small><h2>${t.partnerTitle}</h2><p>${t.partnerNote}</p></div><a class="secondary" href="#contribute">${t.partnerAction}${x.icon('arrow',17)}</a></section>`;
 }
 export function recentPapers(w,x) {
   const t=pubText(w);
-  return `<section class="recent-papers" aria-labelledby="latest-papers"><div class="recent-title"><h2 id="latest-papers">${t.recent}</h2><a href="${planURL}">${t.openPlan}${x.icon('out',14)}</a></div>
-  <div class="paper-grid">${publications.slice(0,3).map((p,i)=>`<article>
+  return `<section class="recent-papers" aria-labelledby="latest-papers"><div class="recent-title"><h2 id="latest-papers">${t.recent}</h2><a href="#papers">${t.collection}${x.icon('arrow',14)}</a></div>
+  <div class="paper-grid">${recentStudies.map((p,i)=>`<article>
     <a href="${p.pdf}" target="_blank" rel="noopener" class="journal-cover" aria-label="PDF · ${p.title}"><img width="580" height="820" alt="" src="${x.art.paperCovers?.[p.study]??'cover-'+p.study+'.jpg'}"></a>
     <div><small><bdi>${p.study}</bdi> / ${t.scope[i]}</small>
     <h3><a href="${p.html}">${t.titles[i]}</a></h3><p>${t.highlights[i]}</p></div>
@@ -121,11 +122,12 @@ export function relatedPapers(w,x,ids) {
   return `<section class="pub-related"><h2>${t.related}</h2><div>${ids.map(id=>{
     const p=publications.find(v=>v.study===id);
     return `<a href="${p.html}" dir="ltr" lang="en"><bdi>${id}</bdi><span>${p.title}</span>${x.icon('out',15)}</a>`;
-  }).join('')}<a href="${planURL}"><bdi>11</bdi><span>${t.question}</span>${x.icon('arrow',15)}</a></div></section>`;
+  }).join('')}</div></section>`;
 }
 
 // Metadata, including alternate spellings and countries, participates in the search.
 const pubKeywords = [
+  'Ethiopia Éthiopie إثيوبيا GW4E drilling records boreholes site selection expert recommendations geophysics electrical VES forage sites hydrogéologie حفر الآبار السبر الكهربائي',
   'Ghana Kenya Iraq resistivity electrical VES flow hydraulic yield salinity conductivity Turkana Mosul Lodwar توركانا الموصل لودوار résistivité débit مقاومية التدفّق',
   'Tunisia Iraq South Africa Malawi Madagascar Tanzania Côte d’Ivoire salinity conductivity Oussja electrical Tunisie Tanzanie Irak Afrique du Sud ملوحة تونس تنزانيا',
   'Madagascar California New York acoustic seismic audio resonance salinity electrical vibrations séisme رنين',
@@ -151,7 +153,7 @@ export function publicationList(w,x){
     `<button type="button" data-category="${i}" aria-pressed="${i===0}">${label}</button>`).join('')}</div>
     <output dir="ltr" aria-live="polite">${publications.length} / ${publications.length}</output></div>
   <div class="publication-rows">${publications.map((p,i)=>{
-    const label=p.study ? t.scope[i] : p.group===4?'ALMA Flow':p.id==='tunisia-field'?t.scope[6]:'ALMA';
+    const label=p.study ? t.scope[i] : p.group===4?'ALMA Flow':p.id==='tunisia-field'?t.tunisia:'ALMA';
     return `<article class="pub-row" data-publication="${i}">
     <bdi class="doc-serial">${p.study||`<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h6"/></svg>`}</bdi>
     <div><h3 lang="en" dir="ltr"><a href="${p.html||p.pdf}" ${p.html?'':'target="_blank" rel="noopener"'}>${p.title}</a></h3>

@@ -1,4 +1,4 @@
-import {researchNav, recentPapers, publicationList, planFeature, pubText, relatedPapers} from './publications.js';
+import {researchNav, recentPapers, publicationList, partnerFeature, pubText, relatedPapers} from './publications.js';
 import {seriesLibrary} from './series.js';
 import {groundSources,projectRepo} from './groundcopy.js';
 // The groundwater pages. Every statement about results carries one of four labels.
@@ -187,7 +187,7 @@ export function experimentsPage(w,x){
   return `<article class="research ground-page research-hub">${researchNav(w,x,'research')}
     <header class="research-intro"><h1>${w.researchTitle}</h1><p>${w.researchDeck}</p></header>
     ${recentPapers(w,x)}
-    ${planFeature(w,x)}
+    ${partnerFeature(w,x)}
     ${publicationList(w,x)}
     <details class="past-research"><summary>${pubText(w).archive}</summary>
     ${seriesLibrary(w,x)}
@@ -208,14 +208,14 @@ export function experimentsPage(w,x){
 export function earthPage(w,x){
   return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.earthTitle}</h1><p class="lead">${pubText(w).earthIntro}</p></div>
     ${explorer(w,x,w.layerLabel,Object.entries(w.layers).map(([key,[name]])=>[key,name]))}
-    ${relatedPapers(w,x,['10','06','05'])}
+    ${relatedPapers(w,x,['11','10','06','05'])}
     <section class="split"><div>${groundTag(w,'proposed')}<h2>${w.methodTitle}</h2><p>${w.methodText}</p></div><ol class="step-list">${w.method.map(t=>`<li>${t}</li>`).join('')}</ol></section>
     <section class="full"><div class="full-head"><h2>${w.wellsTitle}</h2><p>${w.wellsText}</p></div>${simpleTable(w.wellsHead,w.wells)}${outward(x,projectRepo+'/tree/main/research/study10',w.wellsLink)}</section>
     <section class="split"><div><h2>${w.mapRulesTitle}</h2></div><ul class="plain-list">${w.mapRules.map(t=>`<li>${t}</li>`).join('')}</ul></section></article>`;
 }
 export function sensePage(w,x){
   return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.senseTitle}</h1><p class="lead">${pubText(w).senseIntro}</p></div>
-    ${relatedPapers(w,x,['10','09','08'])}
+    ${relatedPapers(w,x,['11','10','09','08'])}
     ${explorer(w,x,w.methodLabel,Object.entries(w.methods).map(([key,[name]])=>[key,name]))}
     <section class="full"><div class="full-head"><h2>${w.tableTitle}</h2></div>${simpleTable(w.tableHead,w.table)}${outward(x,groundSources.sensing,w.tableLink)}</section>
     <section class="kit" id="kit"><div class="kit-view"><canvas tabindex="0" role="img" aria-label="${w.kitLabel}"></canvas><img class="explore-still" src="${x.art.fieldKit}" alt="${w.kitLabel}"><div class="stage-marks" aria-hidden="true"></div>${viewTools(w,x)}</div>
@@ -230,7 +230,7 @@ export function sensePage(w,x){
 export function openPage(w,x,books){
   return `<article class="research ground-page"><h1>${w.openTitle}</h1><p class="lead">${w.openDeck}</p>
     <ul class="open-list">${w.openRows.map(([key,name,text])=>{const away=key==='folder';return `<li><a href="${away?groundSources.folder:'#'+key}"${away?' target="_blank" rel="noopener"':''}><strong>${name}${x.icon(away?'out':'arrow',20)}</strong><span>${text}</span></a></li>`;}).join('')}</ul>
-    ${planFeature(w,x)}
+    ${partnerFeature(w,x)}
     ${prospectivityPaper(w,x,true)}
     ${workingPaper(w,x)}<section class="full"><div class="full-head"><h2>${w.booksTitle}</h2><p>${w.booksText}</p></div>${books}</section></article>`;
 }

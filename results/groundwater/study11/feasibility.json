@@ -1,0 +1,59 @@
+{
+  "scope": "Planning only. No attempt outcomes, realized drill counts or model scores.",
+  "inventory_sha256": "15b25ab8c4212a88a659cea831e5debe1027857a28a52fc9f0f904296b806237",
+  "sequences": 17,
+  "list_size_counts": {
+    "2": 1,
+    "3": 16
+  },
+  "administrative_clusters": 8,
+  "sets_eligible_for_four_candidate_diagnostic": 0,
+  "documented_conflicts_only": [
+    {
+      "table": "6.3",
+      "first_changed": true,
+      "discordant_pairs": 2,
+      "possible_pairs": 3
+    },
+    {
+      "table": "6.17",
+      "first_changed": true,
+      "discordant_pairs": 2,
+      "possible_pairs": 3
+    }
+  ],
+  "ascertainment_scenarios": [
+    {
+      "verifiable_ranks_per_list_up_to": 1,
+      "candidate_rows": 17,
+      "lists_with_two_or_more": 0,
+      "within_list_pairs_before_ties": 0,
+      "complete_lists": 0
+    },
+    {
+      "verifiable_ranks_per_list_up_to": 2,
+      "candidate_rows": 34,
+      "lists_with_two_or_more": 17,
+      "within_list_pairs_before_ties": 17,
+      "complete_lists": 1
+    },
+    {
+      "verifiable_ranks_per_list_up_to": 3,
+      "candidate_rows": 50,
+      "lists_with_two_or_more": 17,
+      "within_list_pairs_before_ties": 49,
+      "complete_lists": 17
+    }
+  ],
+  "illustrative_planning": {
+    "sd_per_100": 15,
+    "power": 0.8,
+    "decisions": 6,
+    "areas_needed_by_gain_per_100": {
+      "5": 109,
+      "10": 28,
+      "15": 13
+    }
+  },
+  "decision": "Preserve the local expert lists. Seek budget and as-built coverage. Do not pool unrelated alternatives to meet a minimum group size."
+}

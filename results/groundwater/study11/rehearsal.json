@@ -1,0 +1,168 @@
+{
+  "role": "Previously seen Study 09 observations. Retrospective pipeline check only.",
+  "source_lock": "c73f2dfe4e18b49f7cce744e2b5e9efc17807549938a194cbf5b9f5e99ffb9c8",
+  "source_rows": "9b5f8fcddfd4e18406dc6bd4b43151a6c728863a231aca9302634a2a97f2c28a",
+  "attempts": 30,
+  "linked": 16,
+  "eligible_groups": 3,
+  "quota_candidates": 12,
+  "ties_per_group": 24,
+  "unit_attempt_cost": 100,
+  "scenario": "Fictional costs. All four candidates surveyed. Full tie enumeration.",
+  "scenarios": [
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 0,
+      "electrical_plus_terrain_slots": 3,
+      "terrain_slots": 3,
+      "shared_slots": 2,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 1,
+      "electrical_plus_terrain_slots": 3,
+      "terrain_slots": 3,
+      "shared_slots": 2,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 2,
+      "electrical_plus_terrain_slots": 3,
+      "terrain_slots": 3,
+      "shared_slots": 2,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 3,
+      "electrical_plus_terrain_slots": 0,
+      "terrain_slots": 3,
+      "shared_slots": 0,
+      "incremental_encounters": [
+        -2.25,
+        -1.25
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 5,
+      "electrical_plus_terrain_slots": 0,
+      "terrain_slots": 3,
+      "shared_slots": 0,
+      "incremental_encounters": [
+        -2.25,
+        -1.25
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 6,
+      "electrical_plus_terrain_slots": 0,
+      "terrain_slots": 3,
+      "shared_slots": 0,
+      "incremental_encounters": [
+        -2.25,
+        -1.25
+      ]
+    },
+    {
+      "budget_per_group": 110,
+      "survey_fee_per_candidate": 10,
+      "electrical_plus_terrain_slots": 0,
+      "terrain_slots": 3,
+      "shared_slots": 0,
+      "incremental_encounters": [
+        -2.25,
+        -1.25
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 0,
+      "electrical_plus_terrain_slots": 6,
+      "terrain_slots": 6,
+      "shared_slots": 6,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 1,
+      "electrical_plus_terrain_slots": 6,
+      "terrain_slots": 6,
+      "shared_slots": 6,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 2,
+      "electrical_plus_terrain_slots": 6,
+      "terrain_slots": 6,
+      "shared_slots": 6,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 3,
+      "electrical_plus_terrain_slots": 6,
+      "terrain_slots": 6,
+      "shared_slots": 6,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 5,
+      "electrical_plus_terrain_slots": 6,
+      "terrain_slots": 6,
+      "shared_slots": 6,
+      "incremental_encounters": [
+        0,
+        0
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 6,
+      "electrical_plus_terrain_slots": 3,
+      "terrain_slots": 6,
+      "shared_slots": 3,
+      "incremental_encounters": [
+        -2.25,
+        -2.25
+      ]
+    },
+    {
+      "budget_per_group": 220,
+      "survey_fee_per_candidate": 10,
+      "electrical_plus_terrain_slots": 3,
+      "terrain_slots": 6,
+      "shared_slots": 3,
+      "incremental_encounters": [
+        -2.25,
+        -2.25
+      ]
+    }
+  ]
+}

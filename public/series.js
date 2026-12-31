@@ -1,7 +1,15 @@
 import { groundCopy, projectRepo } from './groundcopy.js';
+import { pubText, recentStudies } from './publications.js';
 
 const seriesLanguages = [
   {
+    drilling: [
+      'What happened at the 14 boreholes?',
+      'Water flowed during testing',
+      'Dry at 408 m',
+      'Drilling stopped early',
+      'To compare siting methods, we also need drilling records for the alternative sites.'
+    ],
     feature: [
       "Study 10 · Northern Ghana",
       "Can electrical surveys help rank well flow?",
@@ -48,6 +56,13 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    drilling: [
+      'Quels résultats pour les 14 forages ?',
+      'Débit mesuré lors des essais',
+      'Forage sec à 408 m',
+      'Forage interrompu',
+      'Pour comparer les méthodes de sélection, il faut aussi connaître les résultats des autres sites envisagés.'
+    ],
     feature: [
       "Étude 10 · Nord du Ghana",
       "Peut-on classer les forages par débit grâce aux sondages électriques ?",
@@ -94,6 +109,13 @@ const seriesLanguages = [
     tests: 'Tests',
   },
   {
+    drilling: [
+      'ماذا سجّلت تقارير الحفر الأربعة عشر؟',
+      'تدفّقت المياه أثناء الاختبار',
+      'بئر جافّة على عمق 408 أمتار',
+      'توقّف الحفر مبكّرًا',
+      'لمقارنة طرق اختيار المواقع نحتاج أيضًا إلى نتائج الحفر في المواقع البديلة.'
+    ],
     feature: [
       "الدراسة 10 · شمال غانا",
       "هل يساعد السبر الكهربائي في ترتيب الآبار حسب التدفّق؟",
@@ -145,21 +167,22 @@ export const seriesText = (w) => seriesLanguages[groundCopy.indexOf(w)] ?? serie
 export function seriesLibrary(w, x, view = 'overview') {
   const t = seriesText(w);
   if (view === 'home') {
-    const f = t.feature;
-    const feature = `<div class="landscape-lead">
-  <div><small>${f[0]}</small><h2>${f[1]}</h2><p>${f[2]}</p>
-  <div class="study-links"><a class="textLink" href="${seriesBase}study-10.html">${f[7]}${x.icon('out',15)}</a>
-  <a class="textLink" href="${seriesBase}study-10.pdf">PDF${x.icon('out',15)}</a></div></div>
-  <figure><figcaption>${f[3]}</figcaption>
-  ${[42.3,48.9,84.9].map((v,i)=>`<div><span>${f[4+i]}</span><bdi dir="ltr">${x.dec(v,1)}%</bdi></div><div class="yield-track"><i style="width:${v}%"></i></div>`).join('')}
-  <p>${f[8]}</p></figure></div>`;
-    return `<section class="series home-study">${feature}</section>`;
+    const paper = recentStudies[0], text = pubText(w), labels = t.drilling;
+    const counts = [12, 1, 1], total = counts.reduce((sum, n) => sum + n, 0);
+    return `<section class="series home-study"><div class="landscape-lead">
+  <div><small>${text.openStudy}</small><h2>${text.titles[0]}</h2><p>${text.highlights[0]}</p>
+  <div class="study-links"><a class="textLink" href="${paper.html}">${text.read}${x.icon('out',15)}</a>
+  <a class="textLink" href="${paper.pdf}">PDF${x.icon('out',15)}</a></div></div>
+  <figure><figcaption>${labels[0]}</figcaption>
+  ${counts.map((count,i)=>`<div><span>${labels[i+1]}</span><bdi dir="ltr">${count}</bdi></div><div class="yield-track"><i style="width:${(100*count/total).toFixed(2)}%"></i></div>`).join('')}
+  <p>${labels[4]}</p></figure></div></section>`;
   }
   if (view === 'lab') {
     const f = t.feature;
     const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
     const n = Math.max(0,groundCopy.indexOf(w));
     const recent = [
+      ['20_study11_ethiopia', 'study11', pubText(w).titles[0]],
       ['19_study10_benchmark', 'study10', f[1]],
       ['18_study09_report', 'study09', f[9]],
       ['17_validation_and_cost','study09',['Validation and cost','Validation et coûts','التحقّق والتكلفة'][n]],
@@ -185,6 +208,14 @@ export function seriesLibrary(w, x, view = 'overview') {
       .reverse().join('');
     return `<section class="series"><h2>${t.lab}</h2>${recent}${fieldStudy}${resources}</section>`;
   }
+  const f = t.feature;
+  const ghana = `<div class="landscape-lead">
+  <div><small>${f[0]}</small><h2>${f[1]}</h2><p>${f[2]}</p>
+  <div class="study-links"><a class="textLink" href="${seriesBase}study-10.html">${f[7]}${x.icon('out',15)}</a>
+  <a class="textLink" href="${seriesBase}study-10.pdf">PDF${x.icon('out',15)}</a></div></div>
+  <figure><figcaption>${f[3]}</figcaption>
+  ${[42.3,48.9,84.9].map((v,i)=>`<div><span>${f[4+i]}</span><bdi dir="ltr">${x.dec(v,1)}%</bdi></div><div class="yield-track"><i style="width:${v}%"></i></div>`).join('')}
+  <p>${f[8]}</p></figure></div>`;
   const values = (x.ground.signalMetrics ?? []).map((v, i) => x.dec(v * 100, i === 1 ? 0 : 1) + '%');
   const latest = `<div class="landscape-lead">
 <div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${t.latest[2]}</p>
@@ -192,7 +223,7 @@ export function seriesLibrary(w, x, view = 'overview') {
 <figure><figcaption>${t.latest[3]}</figcaption>
 ${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
 <p>${t.latest[6]}</p></figure></div>`;
-  return `<section class="series archive-results">${latest}
+  return `<section class="series archive-results">${ghana}${latest}
 <div class="series-top"><div><small>${t.label}</small><h2>${t.title}</h2></div><p>${t.intro}</p></div>
     <div class="series-stats">${t.metrics.map((s, i) => `<a href="${seriesBase}study-0${i === 2 ? 4 : 3}.html" target="_blank" rel="noopener"><bdi dir="ltr">${values[i]}</bdi><span>${s}</span></a>`).join('')}</div>
     <p class="series-note">${t.limits}</p></section>`;

@@ -2,17 +2,19 @@
 
 **Open research for water security in MENA and across Africa.**
 
-[Website](https://wassimply.github.io/project-alma/) · [Latest study](research/study10/README.md) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
+[Website](https://wassimply.github.io/project-alma/) · [Latest study](https://wassimply.github.io/project-alma/study-11.html) · [Experiments](https://wassimply.github.io/project-alma/#research) · [Featured paper](output/pdf/ALMA-prospectivity.pdf) · [Position baseline](output/pdf/ALMA-groundwater.pdf) · [Research plan](research/README.md) · [Notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Manifesto](https://wassimply.github.io/project-alma/#manifesto) · [Contribute](CONTRIBUTING.md)
 
-Project ALMA brings together open-source research on water security across the Middle East and Africa. Our first question is where communities could find new sources of groundwater.
+Project ALMA is an independent open-source initiative working to make groundwater exploration more reliable, affordable and accessible worldwide, especially in water-scarce regions across MENA and Africa. We compare expert practice, geophysics, Earth observation and AI using the same sites and budgets.
 
-A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+[Research review](research/study11/REVIEW.md) · [Partner outline](research/study11/PARTNERS.md) · [Reproduce the evidence](research/study11/README.md#reproduce)
 
-## Study 11 · Research plan
+## Study 11 · Which groundwater survey sites were drilled in Ethiopia?
 
-Can electrical surveys improve site selection before drilling? We will first check whether dated surveys can be linked to independent drilling outcomes, including dry holes. Water encounter, sustained flow and conductivity each have a separate decision rule.
+We traced **14 primary drilling attempts** in Ethiopia’s GW4E reports. Twelve had evidence of pumping, one was dry at 408 m and one stopped at 45 m with the outcome unresolved.
 
-[Plan](https://wassimply.github.io/project-alma/study-11.html) · [Design and source register](research/study11/DESIGN.md) · [All publications](https://wassimply.github.io/project-alma/publications.html)
+Seven attempts matched a proposed or marked site within 50 m on a documented map datum. Two more matched assuming the same grid. On three comparable shortlists, the main recommendations matched the drilled option three times, the field order twice and the electrical rule once. Measuring whether ALMA improves groundwater discovery requires a fresh, independent comparison.
+
+[Read the study](https://wassimply.github.io/project-alma/study-11.html) · [Paper](docs/study-11.pdf) · [Methods and results](research/study11/README.md) · [Notebook](notebooks/20_study11_ethiopia.ipynb) · [Global search](research/study11/SEARCH.md)
 
 ## Study 10 · Can electrical surveys help rank borehole flow?
 
@@ -42,7 +44,7 @@ The strongest lead came from terrain, drainage and geology. Ground recordings sh
 
 [Explore Study 05](https://wassimply.github.io/project-alma/study-05.html) · [Methods and corrections](research/landscape/README.md) · [Results](results/groundwater/landscape/)
 
-A follow-up in South Australian drylands retrained the method and scored it once on **15,953 sealed wells**. It ranked **56.3%** of pairs correctly inside an area, against **55.3%** for the Study 05 recipe (gain 1.0 point, 95% range +0.1 to +2.1). The gain is fragile, the New York model did not transfer (50.0%), and in arid country no method beat chance. [Explore Study 06](https://wassimply.github.io/project-alma/study-06.html) · [Methods and independent check](research/arid/README.md)
+A follow-up in South Australian drylands retrained the method and scored it once on **15,871 wells in 49 eligible areas** from a pool of 15,953. It ranked **56.3%** of pairs correctly inside an area, against **55.3%** for the Study 05 recipe (gain 1.0 point, 95% range +0.1 to +2.1). The gain is fragile, the New York model did not transfer (50.0%), and in arid country no method beat chance. [Explore Study 06](https://wassimply.github.io/project-alma/study-06.html) · [Methods and independent check](research/arid/README.md)
 
 ## What longer ground recordings revealed
 
@@ -63,6 +65,7 @@ In New York, vibration measurements correctly ranked bedrock depth in **75%** of
 | [08 · Reading ground vibration and electrical surveys](https://wassimply.github.io/project-alma/study-08.html) | [Notebook 12](notebooks/12_field_benchmarks.ipynb) | [PDF](docs/study-08.pdf) |
 | [09 · Groundwater surveys in MENA and Africa](https://wassimply.github.io/project-alma/study-09.html) | [Notebooks 13–18](research/study09/README.md#reproduce-the-results) | [Draft PDF](output/pdf/ALMA-Study-09.pdf) |
 | [10 · Electrical surveys and borehole flow](https://wassimply.github.io/project-alma/study-10.html) | [Notebook 19](notebooks/19_study10_benchmark.ipynb) | [PDF](docs/study-10.pdf) |
+| [11 · Ethiopian survey choices and drilling records](https://wassimply.github.io/project-alma/study-11.html) | [Notebook 20](notebooks/20_study11_ethiopia.ipynb) | [PDF](docs/study-11.pdf) |
 | [Proposed Tunisia field programme](https://wassimply.github.io/project-alma/tunisia-field.html) | [Protocol](research/duration/FIELD.md) | [PDF](docs/tunisia-field.pdf) |
 
 All 99 matched New York wells in Studies 01–04 produced water. Testing whether ALMA can identify usable water in MENA requires independent drilling outcomes, including dry holes and salinity measurements. [Contribute to the field study](CONTRIBUTING.md).
@@ -95,19 +98,19 @@ The later wells form a smaller, different sample, so their score is not directly
 
 **How much evidence will we need?** We simulated the planned comparisons to estimate how often each could detect an improvement and when the results would remain inconclusive. [Notebook](notebooks/06_test_strength.ipynb) · [Stored results](results/groundwater/strength.json)
 
-## Five planned experiments
+## The five original research questions
 
 | | What we ask | Compared with |
 | --- | --- | --- |
 | **A** | Do satellite, terrain and climate layers predict yield better than simple rules? | The best simple rule, such as position, rainfall or elevation alone |
-| **B** | Does adding rock types and faults improve the satellite baseline? This is the first study’s primary comparison. | The layers from A |
+| **B** | Does adding rock types and faults improve the satellite baseline? This was the original map comparison. | The layers from A |
 | **C** | Do airborne electromagnetic surveys add more? | Everything in B |
 | **D** | Can an affordable sensor pick the fresher of two wells? | Luck, and the crew's own guesses |
 | **E** | Does multimodal AI beat a good simple model? | Gradient boosting with the same information |
 
-Each has a rule for *supported*, *rejected* and *no answer*, written before any result. The first tests use open well records from Australia and California, because we found no open file for the region that holds position, yield and failed wells at a useful scale. A result there may not hold in the Middle East and North Africa. [Proposal](research/PROPOSAL.md) · [Evaluation rules](research/EVALUATION.md) · [Datasets](research/DATASETS.md) · [Literature](research/LITERATURE.md) · [Roadmap](research/ROADMAP.md)
+These questions motivated the original programme. Use [the current study register](research/README.md) for completed work and [Study 11](research/study11/README.md) for the next comparisons. [Proposal](research/PROPOSAL.md) · [Evaluation rules](research/EVALUATION.md) · [Datasets](research/DATASETS.md) · [Literature](research/LITERATURE.md) · [Roadmap](research/ROADMAP.md)
 
-## Help find groundwater records in Tunisia
+## Help find groundwater records in MENA and Africa
 
 The [Gafsa drilling records](https://catalog.agridata.tn/dataset/les-puits-profonds-realises-en-2018-dans-la-region-de-gafsa) include three boreholes marked as failed. The files we checked lack coordinates, which we need to compare drilling outcomes with satellite imagery and geological maps.
 
@@ -140,13 +143,11 @@ The field kit is a design concept for comparing ground measurements with records
 
 [See it in 3D](https://wassimply.github.io/project-alma/#sense/case) · [Print files and build notes](hardware/sensor-case/README.md) · [Download GLB](docs/sensor-case.glb)
 
-The case would hold three vibration sensors at right angles for bench tests. **It has never been printed or tested, and it does not find groundwater.** Its low-cost sensors suit layers down to about 17 m in firm soil, not the project's 100 m target. The shaking in the animation is exaggerated.
+The proposed case holds three vibration sensors at right angles. The first milestone is a printed prototype tested against a reference instrument. The design estimate is about 17 m of shallow structure in firm soil. Reaching the 100 m research target would require a different sensor and field calibration. The shaking in the animation is exaggerated.
 
-## Papers
+## Papers and technical reports
 
-- [Where the Wells Already Are](output/pdf/ALMA-groundwater.pdf), a position-only baseline and the strength of planned tests for groundwater mapping, by [Wassim Zoghlami](https://de.linkedin.com/in/wassimzoghlami). Working paper, not peer reviewed
-- [Groundwater research proposal](output/pdf/ALMA-groundwater-proposal.pdf). Draft, not peer reviewed
-- ALMA Flow: [Let each pipe be its own control](output/pdf/ALMA-paper.pdf) and [earlier drafts](docs/FLOW.md#what-we-measured)
+The [complete library](docs/publications.html) includes ten numbered studies, three foundational documents, a Tunisia protocol and four ALMA Flow publications. The [searchable edition](https://wassimply.github.io/project-alma/#papers) includes citations. Study 07 remains an unpublished development pilot. The [evidence review](research/study11/REVIEW.md) covers the studies that informed the Ethiopia comparison.
 
 ## What we will not do
 
@@ -157,7 +158,7 @@ The case would hold three vibration sensors at right angles for bench tests. **I
 
 ## Maintainers and contributors
 
-[Wassim Zoghlami](https://www.linkedin.com/in/wassimzoghlami/) is ALMA’s founding researcher and maintainer. See [all contributors](https://github.com/Wassimply/project-alma/graphs/contributors) or [join the research](CONTRIBUTING.md). We welcome field observations, reproducibility checks and improvements to the open-source tools.
+[Wassim Zoghlami](https://www.linkedin.com/in/wassimzoghlami/) is ALMA’s founding researcher and maintainer. ALMA is independent, with no registered legal entity, institutional affiliation or confirmed funding. See [all contributors](https://github.com/Wassimply/project-alma/graphs/contributors) or [join the research](CONTRIBUTING.md). We welcome field observations, reproducibility checks and improvements to the open-source tools.
 
 ## Start the app
 
@@ -213,18 +214,16 @@ node evals/survey/plan.js
 python3 -m unittest discover -s test
 ```
 
-The runner verifies that the byte representation of each request matches the stored digest. The scorer checks every required field and compares the computed table with the stored scores. Every notebook can be read on the [website](https://wassimply.github.io/project-alma/#notebooks) without an account. On Google Colab the first cell fetches this repository. To rerun them on your computer, use Python 3.12.
+The runner verifies that the byte representation of each request matches the stored digest. The scorer checks every required field and compares the computed table with the stored scores. The [library](https://wassimply.github.io/project-alma/#notebooks) links to the public notebooks. Notebooks 01–06 can fetch the repository from Colab. For the whole series use Python 3.12 and a trusted checkout.
+
+The replay uses a clean export of Git HEAD. It runs the notebooks in the [offline list](scripts/replay_notebooks.py) from saved material. Notebook 07 omits sections that depend on local observations. Notebook 05 needs the original WaterConnect cache for offline execution. Fresh acquisition and model refits are separate procedures.
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/jupyter-execute --inplace notebooks/01_evaluation.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/02_pumps.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/03_pipe_transfer.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/04_layout_shift.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/05_position_baseline.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/06_test_strength.ipynb
-.venv/bin/jupyter-execute --inplace notebooks/10_landscape.ipynb
+.venv/bin/python scripts/replay_notebooks.py
+# Optional with the matching local snapshot
+.venv/bin/python scripts/replay_notebooks.py --position-cache data/cache/south-australia-wells.json
 ```
 
 [Environment snapshot](requirements-lock.txt) records the original macOS notebook packages. Use `requirements.txt` for other systems. To regenerate the PDF drafts, install ReportLab 4.4.10, FontTools and Brotli, then run `python evals/papers.py`, `python evals/paper.py`, `python evals/paper.py groundwater` and `python evals/proposal_pdf.py`. Regenerating fixture images with other plotting versions may change the PNG bytes. Use the committed stimuli for exact request checks.

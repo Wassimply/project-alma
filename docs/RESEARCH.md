@@ -2,7 +2,7 @@
 
 **Open research for water security in MENA and Africa.** We assess water encounter, useful flow and water quality separately. We compare expert practice, geospatial models, electrical measurements and AI on the same decisions.
 
-[Search publications](https://wassimply.github.io/project-alma/#papers) · [Research notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Study 11 plan](../research/study11/PLAN.md)
+[Search publications](https://wassimply.github.io/project-alma/#papers) · [Research notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Study 11 · Ethiopia](https://wassimply.github.io/project-alma/study-11.html) · [Paper](study-11.pdf) · [Methods](../research/study11/README.md) · [Notebook](../notebooks/20_study11_ethiopia.ipynb)
 
 ## Groundwater
 
@@ -11,7 +11,8 @@
 | Can maps rank well flow? | [New York](study-05.html), [South Australia](study-06.html) and [Kenya](study-10.html) gave different results | Compare new regions with local calibration |
 | How can AI interpret vibration measurements? | [Study 08](study-08.html) compared plots and audio at 160 stations | Check whether any interpretation improves an actual site choice |
 | Which sites merit further study? | [Study 09](study-09.html) compared decisions across seven countries | Separate dry holes, low flow and unresolved attempts |
-| Can an electrical survey guide drilling? | [Study 10](study-10.html) found a strong ranking among producing wells in Ghana | [Study 11](study-11.html) will first audit the independence of pre-drilling evidence |
+| Can an electrical survey guide drilling? | [Study 10](study-10.html) found a strong ranking among producing wells in Ghana | Test the rule on independent drilling attempts, including dry holes |
+| Which recommended sites were drilled? | [Study 11](study-11.html) found nine provisional matches within 50 m among 14 Ethiopian attempts, assuming a shared coordinate grid | Verify field identifiers and compare outcomes on a fresh set of sites |
 | How would a low-cost instrument compare? | [Proposed kit](https://wassimply.github.io/project-alma/#sense/kit) | Compare with professional measurements on the same sites |
 
 The [research guide](../research/README.md) links to the methods, evidence and protocols.
