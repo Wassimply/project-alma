@@ -37,16 +37,6 @@ const seriesLanguages = [
     ],
     limits:
       'Across the first four studies we used records from 99 producing wells in New York. We still need dry holes and salinity measurements to assess water discovery in MENA.',
-    studies: [
-      'Satellite imagery, geology and ground motion',
-      'Does the signal travel across aquifers?',
-      'How long should we record?',
-      'Predicting flow at 50 unseen wells',
-      'A field protocol for Tunisia',
-    ],
-    tag: 'Research briefs · English',
-    dry: 'Does the method hold up in dry country?',
-    field: 'Next',
     lab: 'Open research laboratory',
     books: [
       'Satellite and vibration pilot',
@@ -93,16 +83,6 @@ const seriesLanguages = [
     ],
     limits:
       'Nos quatre premières études utilisent les données de 99 puits productifs de l’État de New York. Il faut aussi des forages secs et des mesures de salinité pour évaluer cette approche dans la région MENA.',
-    studies: [
-      'Images satellite, géologie et vibrations',
-      'Le signal se généralise-t-il à d’autres aquifères ?',
-      'Combien de temps faut-il enregistrer ?',
-      'Prévoir le débit de 50 nouveaux puits',
-      'Protocole de terrain pour la Tunisie',
-    ],
-    tag: 'Notes de recherche · en anglais',
-    dry: 'La méthode tient-elle en milieu aride ?',
-    field: 'Suite',
     lab: 'Laboratoire de recherche ouvert',
     books: [
       'Images satellite et vibrations',
@@ -149,16 +129,6 @@ const seriesLanguages = [
     ],
     limits:
       'استخدمنا في الدراسات الأربع الأولى سجلات 99 بئرًا منتجة في ولاية نيويورك. نحتاج إلى بيانات الآبار الجافة وقياسات الملوحة لتقييم قدرة هذه الطريقة على تحديد مصادر المياه في المنطقة.',
-    studies: [
-      'صور الأقمار الصناعية والجيولوجيا واهتزازات الأرض',
-      'هل تتكرّر النتائج في أحواض أخرى؟',
-      'كم من الوقت ينبغي أن نسجّل؟',
-      'توقّع التدفّق في 50 بئرًا جديدة',
-      'بروتوكول الدراسة الميدانية في تونس',
-    ],
-    tag: 'ملخّصات بحثية · بالإنجليزية',
-    dry: 'هل تصمد الطريقة في المناطق الجافة؟',
-    field: 'لاحقًا',
     lab: 'مختبر الأبحاث المفتوح',
     books: [
       'تجربة صور الأقمار الصناعية والاهتزازات',
@@ -174,57 +144,56 @@ const seriesBase = 'https://wassimply.github.io/project-alma/';
 export const seriesText = (w) => seriesLanguages[groundCopy.indexOf(w)] ?? seriesLanguages[0];
 export function seriesLibrary(w, x, view = 'overview') {
   const t = seriesText(w);
+  if (view === 'home') {
+    const f = t.feature;
+    const feature = `<div class="landscape-lead">
+  <div><small>${f[0]}</small><h2>${f[1]}</h2><p>${f[2]}</p>
+  <div class="study-links"><a class="textLink" href="${seriesBase}study-10.html">${f[7]}${x.icon('out',15)}</a>
+  <a class="textLink" href="${seriesBase}study-10.pdf">PDF${x.icon('out',15)}</a></div></div>
+  <figure><figcaption>${f[3]}</figcaption>
+  ${[42.3,48.9,84.9].map((v,i)=>`<div><span>${f[4+i]}</span><bdi dir="ltr">${x.dec(v,1)}%</bdi></div><div class="yield-track"><i style="width:${v}%"></i></div>`).join('')}
+  <p>${f[8]}</p></figure></div>`;
+    return `<section class="series home-study">${feature}</section>`;
+  }
+  if (view === 'lab') {
+    const f = t.feature;
+    const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
+    const n = Math.max(0,groundCopy.indexOf(w));
+    const recent = [
+      ['19_study10_benchmark', 'study10', f[1]],
+      ['18_study09_report', 'study09', f[9]],
+      ['17_validation_and_cost','study09',['Validation and cost','Validation et coûts','التحقّق والتكلفة'][n]],
+      ['16_multimodal_astra','study09',['Multimodal AI comparisons','Comparaisons des modèles multimodaux','مقارنة نماذج الذكاء الاصطناعي متعدّدة الوسائط'][n]],
+      ['15_regional_benchmark','study09',['Regional benchmarks','Comparaisons régionales','المقارنات الإقليمية'][n]],
+      ['14_study09_design','study09',['Study 09 design','Protocole de l’étude 09','تصميم الدراسة 09'][n]],
+      ['13_sources_and_cohorts','study09',['Data sources and eligibility','Sources et critères de sélection','مصادر البيانات ومعايير الاختيار'][n]],
+    ].map(([book,dir,title]) =>
+      `<div class="series-row">${link(projectRepo+'/blob/main/notebooks/'+book+'.ipynb', `<small>${book.slice(0,2)}</small><span>${title}</span>`)}<div>${link(projectRepo+'/tree/main/research/'+dir,t.code)}${link(projectRepo+'/tree/main/results/groundwater/'+dir,t.results)}</div></div>`
+    ).join('');
+    const fieldStudy = `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/12_field_benchmarks.ipynb', `<small>12</small><span>${t.sensing[2]}</span>`)}<div>${link(projectRepo + '/tree/main/research/fieldbench/astra', t.code)}${link(projectRepo + '/tree/main/results/groundwater/fieldbench/astra', t.results)}${link(projectRepo + '/blob/main/test/test_fieldbench.py', t.tests)}</div></div>`;
+    const resources = ['fusion', 'raw', 'duration', 'landscape']
+      .map((folder, i) => {
+        const file = [
+          '07_groundwater_fusion',
+          '08_raw_ground_motion',
+          '09_duration_and_transfer',
+          '10_landscape',
+        ][i];
+        const testfile = ['test_fusion', 'test_raw', 'test_duration', 'test_landscape'][i];
+        return `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/' + file + '.ipynb', `<small>${String(i + 7).padStart(2, '0')}</small><span>${t.books[i] ?? t.latest[8]}</span>`)}<div>${link(projectRepo + '/tree/main/research/' + folder, t.code)}${link(projectRepo + '/tree/main/results/groundwater/' + folder, t.results)}${link(projectRepo + '/blob/main/research/' + folder + '/' + testfile + '.py', t.tests)}</div></div>`;
+      })
+      .reverse().join('');
+    return `<section class="series"><h2>${t.lab}</h2>${recent}${fieldStudy}${resources}</section>`;
+  }
   const values = (x.ground.signalMetrics ?? []).map((v, i) => x.dec(v * 100, i === 1 ? 0 : 1) + '%');
-  const home = view === 'home';
   const latest = `<div class="landscape-lead">
 <div><small>${t.latest[0]}</small><h2>${t.latest[1]}</h2><p>${t.latest[2]}</p>
 <a class="textLink" href="${seriesBase}study-05.html">${t.latest[7]}${x.icon('out', 15)}</a></div>
 <figure><figcaption>${t.latest[3]}</figcaption>
 ${[3, 4].map((i) => `<div><span>${t.latest[i + 1]}</span><bdi dir="ltr">${values[i]}</bdi></div><div class="yield-track"><i style="width:${100 * x.ground.signalMetrics[i]}%"></i></div>`).join('')}
 <p>${t.latest[6]}</p></figure></div>`;
-  const f = t.feature;
-  const feature = `<div class="landscape-lead">
-<div><small>${f[0]}</small><h2>${f[1]}</h2><p>${f[2]}</p>
-<div class="study-links"><a class="textLink" href="${seriesBase}study-10.html">${f[7]}${x.icon('out',15)}</a>
-<a class="textLink" href="${seriesBase}study-10.pdf">PDF${x.icon('out',15)}</a></div></div>
-<figure><figcaption>${f[3]}</figcaption>
-${[42.3,48.9,84.9].map((v,i)=>`<div><span>${f[4+i]}</span><bdi dir="ltr">${x.dec(v,1)}%</bdi></div><div class="yield-track"><i style="width:${v}%"></i></div>`).join('')}
-<p>${f[8]}</p></figure></div>`;
-  if (home) return `<section class="series home-study">${feature}</section>`;
-  const link = (url, txt) => `<a href="${url}" target="_blank" rel="noopener">${txt}${x.icon('out', 15)}</a>`;
-  const titles = [...t.studies.slice(0, 4), t.latest[8], t.dry];
-  const rows = [
-    ['study-10', '10', f[1]],
-    ['study-09', '09', f[9]],
-    ['study-08', '08', t.sensing[0]],
-    ...titles.map((title, i) => ['study-0' + (i + 1), '0' + (i + 1), title]),
-    ['tunisia-field', t.field, t.studies[4]],
-  ].map(([slug, num, title]) =>
-    `<div class="series-row">${link(seriesBase + slug + '.html', `<small>${num}</small><span>${title}</span>`)}${link(seriesBase + slug + '.pdf', 'PDF')}</div>`
-  ).join('');
-  const recent = [['19_study10_benchmark','study10',f[1]],['18_study09_report','study09',f[9]]].map(([book,dir,title]) =>
-    `<div class="series-row">${link(projectRepo+'/blob/main/notebooks/'+book+'.ipynb', `<small>${book.slice(0,2)}</small><span>${title}</span>`)}<div>${link(projectRepo+'/tree/main/research/'+dir,t.code)}${link(projectRepo+'/tree/main/results/groundwater/'+dir,t.results)}</div></div>`
-  ).join('');
-  const fieldStudy = `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/12_field_benchmarks.ipynb', `<small>12</small><span>${t.sensing[2]}</span>`)}<div>${link(projectRepo + '/tree/main/research/fieldbench/astra', t.code)}${link(projectRepo + '/tree/main/results/groundwater/fieldbench/astra', t.results)}${link(projectRepo + '/blob/main/test/test_fieldbench.py', t.tests)}</div></div>`;
-  const resources = ['fusion', 'raw', 'duration', 'landscape']
-    .map((folder, i) => {
-      const file = [
-        '07_groundwater_fusion',
-        '08_raw_ground_motion',
-        '09_duration_and_transfer',
-        '10_landscape',
-      ][i];
-      const testfile = ['test_fusion', 'test_raw', 'test_duration', 'test_landscape'][i];
-      return `<div class="series-row">${link(projectRepo + '/blob/main/notebooks/' + file + '.ipynb', `<small>${String(i + 7).padStart(2, '0')}</small><span>${t.books[i] ?? t.latest[8]}</span>`)}<div>${link(projectRepo + '/tree/main/research/' + folder, t.code)}${link(projectRepo + '/tree/main/results/groundwater/' + folder, t.results)}${link(projectRepo + '/blob/main/research/' + folder + '/' + testfile + '.py', t.tests)}</div></div>`;
-    })
-    .join('');
-  if (view === 'lab') return `<section class="series"><h2>${t.lab}</h2>${recent}${fieldStudy}${resources}</section>`;
-  return `<section class="series">${
-    view === 'overview'
-      ? `${feature}
+  return `<section class="series archive-results">${latest}
 <div class="series-top"><div><small>${t.label}</small><h2>${t.title}</h2></div><p>${t.intro}</p></div>
     <div class="series-stats">${t.metrics.map((s, i) => `<a href="${seriesBase}study-0${i === 2 ? 4 : 3}.html" target="_blank" rel="noopener"><bdi dir="ltr">${values[i]}</bdi><span>${s}</span></a>`).join('')}</div>
-    <p class="series-note">${t.limits}</p>`
-      : ''
-  }<h3>${t.tag}</h3>${rows}${view === 'overview' ? latest : ''}</section>`;
+    <p class="series-note">${t.limits}</p></section>`;
 }

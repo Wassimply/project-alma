@@ -1,3 +1,4 @@
+import {researchNav, recentPapers, publicationList, planFeature, pubText, relatedPapers} from './publications.js';
 import {seriesLibrary} from './series.js';
 import {groundSources,projectRepo} from './groundcopy.js';
 // The groundwater pages. Every statement about results carries one of four labels.
@@ -81,7 +82,7 @@ export function workingPaper(w,x){
   const download=`<a class="primary" ${x.paper('groundwater')}>${x.icon('export',16)}${w.download}</a>`;
   return `<section class="paper-feature">${cover}
     <div><h2 lang="en" dir="ltr">${w.paperTitle}</h2><p class="paper-sub" lang="en" dir="ltr">${w.paperSub}</p>
-      <p class="paper-author"><a href="https://de.linkedin.com/in/wassimzoghlami" target="_blank" rel="noopener author">Wassim Zoghlami</a><span>${w.paperState}</span></p>
+      <p class="paper-author"><a href="https://www.linkedin.com/in/wassimzoghlami/" target="_blank" rel="noopener author">Wassim Zoghlami</a><span>${w.paperState}</span></p>
       <p>${w.paperText}</p>
       <div class="line">${download}<a class="secondary" ${x.paper('groundwater-proposal')}>${w.proposal}</a><button type="button" class="textLink" id="cite-ground">${w.cite}</button></div></div></section>`;
 }
@@ -183,7 +184,12 @@ export function groundHomePage(w,x){
 }
 export function experimentsPage(w,x){
   const {position}=x.ground;
-  return `<article class="research ground-page"><h1>${w.researchTitle}</h1><p class="lead">${w.researchDeck}</p>
+  return `<article class="research ground-page research-hub">${researchNav(w,x,'research')}
+    <header class="research-intro"><h1>${w.researchTitle}</h1><p>${w.researchDeck}</p></header>
+    ${recentPapers(w,x)}
+    ${planFeature(w,x)}
+    ${publicationList(w,x)}
+    <details class="past-research"><summary>${pubText(w).archive}</summary>
     ${seriesLibrary(w,x)}
   ${pilotStudy(w,x)}
     <details class="research-background"><summary>${w.backgroundTitle}</summary>
@@ -192,25 +198,24 @@ export function experimentsPage(w,x){
   <section class="known"><div><h2>${w.knownTitle}</h2><ul>${w.known.map(([text,source,name])=>`<li>${groundTag(w,source==='review'?'result':'established')}<p>${text}</p>${outward(x,groundSources[source],name)}</li>`).join('')}</ul></div>
     <div><h2>${w.unknownTitle}</h2><ul>${w.unknown.map(text=>`<li>${groundTag(w,'hypothesis')}<p>${text}</p></li>`).join('')}</ul></div></section>
     </details>
-    <dl class="tag-key"><dt class="sr">${w.labelTitle}</dt>${Object.keys(w.labels).map(key=>`<div><dt>${groundTag(w,key)}</dt><dd>${w.labelNotes[key]}</dd></div>`).join('')}</dl>
-    <div class="trials">${w.tests.map(([code,name,ask,against,where,yes,no],i)=>`<section class="trial-row"><div><h2><b class="code">${code}</b>${name}</h2><p class="trial-state">${groundTag(w,'proposed')}<span>${w.notStarted}</span>${i===1?`<strong>${w.mainTest}</strong>`:''}</p></div>
-      <div><p class="trial-ask">${ask}</p><dl><div><dt>${w.against}</dt><dd>${against}</dd></div><div><dt>${w.where}</dt><dd>${where}</dd></div><div><dt>${w.passes}</dt><dd>${yes}</dd></div><div><dt>${w.rejects}</dt><dd>${no}</dd></div></dl></div></section>`).join('')}</div>
     <section class="split"><div><h2>${w.ruleTitle}</h2><p>${w.ruleText}</p></div><dl class="rules">${w.rules.map(([name,text])=>`<div><dt>${name}</dt><dd>${text}</dd></div>`).join('')}</dl></section>
     <section class="split"><div><h2>${w.strengthTitle}</h2><p>${w.strengthText}</p>${onward(x,'#notebooks/strength',w.strengthBook)}</div>${strengthFigure(w,x)}</section>
     <section class="split" id="pair-test"><div><h2>${w.pairTitle}</h2><p>${w.pairText}</p></div>${pairFigure(w)}</section>
-    <section class="split" id="intelligence"><div>${groundTag(w,'proposed')}<h2><bdi>${w.intelTitle}</bdi></h2><p>${w.intelText}</p></div><dl class="rules">${w.intel.map(([name,text])=>`<div><dt>${name}</dt><dd>${text}</dd></div>`).join('')}</dl></section>
+    <section class="split" id="intelligence"><div><h2><bdi>${w.intelTitle}</bdi></h2><p>${w.intelText}</p></div><dl class="rules">${w.intel.map(([name,text])=>`<div><dt>${name}</dt><dd>${text}</dd></div>`).join('')}</dl></section>
     <section class="split"><div><h2>${w.limitsTitle}</h2></div><ul class="plain-list">${w.limits.map(t=>`<li>${t}</li>`).join('')}</ul></section>
-    <section class="split"><div><h2>${w.documents}</h2></div><div class="doc-links">${w.docs.map(([key,name])=>outward(x,groundSources[key],name)).join('')}</div></section></article>`;
+    <section class="split"><div><h2>${w.documents}</h2></div><div class="doc-links">${w.docs.map(([key,name])=>outward(x,groundSources[key],name)).join('')}</div></section></details></article>`;
 }
 export function earthPage(w,x){
-  return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.earthTitle}</h1><p class="lead">${w.earthDeck}</p></div>
+  return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.earthTitle}</h1><p class="lead">${pubText(w).earthIntro}</p></div>
     ${explorer(w,x,w.layerLabel,Object.entries(w.layers).map(([key,[name]])=>[key,name]))}
+    ${relatedPapers(w,x,['10','06','05'])}
     <section class="split"><div>${groundTag(w,'proposed')}<h2>${w.methodTitle}</h2><p>${w.methodText}</p></div><ol class="step-list">${w.method.map(t=>`<li>${t}</li>`).join('')}</ol></section>
-    <section class="full"><div class="full-head"><h2>${w.wellsTitle}</h2><p>${w.wellsText}</p></div>${simpleTable(w.wellsHead,w.wells)}${outward(x,groundSources.datasets,w.wellsLink)}</section>
+    <section class="full"><div class="full-head"><h2>${w.wellsTitle}</h2><p>${w.wellsText}</p></div>${simpleTable(w.wellsHead,w.wells)}${outward(x,projectRepo+'/tree/main/research/study10',w.wellsLink)}</section>
     <section class="split"><div><h2>${w.mapRulesTitle}</h2></div><ul class="plain-list">${w.mapRules.map(t=>`<li>${t}</li>`).join('')}</ul></section></article>`;
 }
 export function sensePage(w,x){
-  return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.senseTitle}</h1><p class="lead">${w.senseDeck}</p></div>
+  return `<article class="ground-page wide-page"><div class="page-head"><h1>${w.senseTitle}</h1><p class="lead">${pubText(w).senseIntro}</p></div>
+    ${relatedPapers(w,x,['10','09','08'])}
     ${explorer(w,x,w.methodLabel,Object.entries(w.methods).map(([key,[name]])=>[key,name]))}
     <section class="full"><div class="full-head"><h2>${w.tableTitle}</h2></div>${simpleTable(w.tableHead,w.table)}${outward(x,groundSources.sensing,w.tableLink)}</section>
     <section class="kit" id="kit"><div class="kit-view"><canvas tabindex="0" role="img" aria-label="${w.kitLabel}"></canvas><img class="explore-still" src="${x.art.fieldKit}" alt="${w.kitLabel}"><div class="stage-marks" aria-hidden="true"></div>${viewTools(w,x)}</div>
@@ -225,6 +230,7 @@ export function sensePage(w,x){
 export function openPage(w,x,books){
   return `<article class="research ground-page"><h1>${w.openTitle}</h1><p class="lead">${w.openDeck}</p>
     <ul class="open-list">${w.openRows.map(([key,name,text])=>{const away=key==='folder';return `<li><a href="${away?groundSources.folder:'#'+key}"${away?' target="_blank" rel="noopener"':''}><strong>${name}${x.icon(away?'out':'arrow',20)}</strong><span>${text}</span></a></li>`;}).join('')}</ul>
+    ${planFeature(w,x)}
     ${prospectivityPaper(w,x,true)}
     ${workingPaper(w,x)}<section class="full"><div class="full-head"><h2>${w.booksTitle}</h2><p>${w.booksText}</p></div>${books}</section></article>`;
 }

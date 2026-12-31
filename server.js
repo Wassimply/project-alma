@@ -1,3 +1,4 @@
+import {publications} from './public/publications.js';
 import {pipes,survey} from './lib/pipes.js';
 import {notebooks} from './lib/notebooks.js';
 import { createServer } from 'node:http';
@@ -17,9 +18,12 @@ import strength from './results/groundwater/strength.json' with { type: 'json' }
 
 const files = { '/':'index.html', '/app.js':'app.js', '/farm.js':'farm.js', '/copy.js':'copy.js', '/styles.css':'styles.css', '/mark.svg':'mark.svg' };
 const types = {html:'text/html', js:'text/javascript', css:'text/css', svg:'image/svg+xml'};
-for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark','ground','groundmaps','groundcopy','series','groundpages','groundtour','fieldkit','kitview','casemesh','sensorcase','caseview'])files[`/${name}.js`]=name+'.js';
+for(const name of ['plate','research','solids','unit','light','scene','survey','tour','tourcopy','figures','hero','findings','landing','landingcopy','notebook','mark','ground','groundmaps','groundcopy','publications','series','groundpages','groundtour','fieldkit','kitview','casemesh','sensorcase','caseview'])files[`/${name}.js`]=name+'.js';
 const resources = {
-  ...Object.fromEntries(['about.html','about-fr.html','about-ar.html','groundwater-prospectivity.html','studies.css','sitemap.xml'].map(name=>['/'+name,['docs/'+name,name.endsWith('.css')?'text/css':name.endsWith('.xml')?'application/xml':'text/html']])),
+  ...Object.fromEntries(publications.flatMap(p=>[[p.id+'.pdf','application/pdf'],...(p.study||p.id==='tunisia-field'?[[p.id+'.html','text/html']]:[])])
+    .map(([name,type])=>['/'+name,['docs/'+name,type]])),
+  ...Object.fromEntries(['08','09','10'].map(no=>['/cover-'+no+'.jpg',['docs/cover-'+no+'.jpg','image/jpeg']])),
+  ...Object.fromEntries(['about.html','about-fr.html','about-ar.html','groundwater-prospectivity.html','publications.html','study-11.html','studies.css','sitemap.xml'].map(name=>['/'+name,['docs/'+name,name.endsWith('.css')?'text/css':name.endsWith('.xml')?'application/xml':'text/html']])),
   '/tug-hill.png':['results/groundwater/fusion/comparison.png','image/png'],
   '/valley.jpg':['docs/valley.jpg','image/jpeg'],
   '/field-kit.jpg':['docs/field-kit.jpg','image/jpeg'],

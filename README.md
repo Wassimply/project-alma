@@ -8,6 +8,12 @@ Project ALMA brings together open-source research on water security across the M
 
 A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
+## Study 11 · Research plan
+
+Can electrical surveys improve site selection before drilling? We will first check whether dated surveys can be linked to independent drilling outcomes, including dry holes. Water encounter, sustained flow and conductivity each have a separate decision rule.
+
+[Plan](https://wassimply.github.io/project-alma/study-11.html) · [Design and source register](research/study11/DESIGN.md) · [All publications](https://wassimply.github.io/project-alma/publications.html)
+
 ## Study 10 · Can electrical surveys help rank borehole flow?
 
 In northern Ghana, a rule from a local thesis ranked the higher-flow well first **84.9%** of the time, averaged across two districts. All 12 shortlisted wells reached 60 L/min. The test covered 46 producing wells. The next step is to repeat it with independent electrical interpretations recorded before drilling and include dry holes.

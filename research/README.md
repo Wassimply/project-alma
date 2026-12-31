@@ -1,19 +1,22 @@
 # Groundwater research
 
-**Open research for water security in MENA.** A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+**Open research for water security in MENA and Africa.** A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
 
-> **Research status, December 2026.** We have run a position baseline in South Australia, simulated planned comparisons and tested real ground vibrations, satellite imagery and geology against nearby well discharges in New York. A retrained version gained one point on sealed dryland wells in South Australia and stayed at chance in arid country. Field validation in MENA and testing of the proposed instruments are still ahead.
+> **Research status, December 2026.** The [publication library](https://wassimply.github.io/project-alma/publications.html) includes nine numbered studies, the foundational papers, proposals, a Tunisia protocol and earlier ALMA Flow work. Study 07 remains a development pilot. The next comparison needs dated electrical measurements and independent drilling records.
 
 [Groundwater Prospectivity Mapping with SI and Earth Observation](../output/pdf/ALMA-prospectivity.pdf) is the Study 05 working paper. It compares reported flows at 3,016 held-out New York wells and proposes an independent test in Tunisia.
 
 ## Field research series
 
-- [Study 01 · Satellite imagery, geology and ground vibration](fusion/README.md)
-- [Study 02 · Audio transfer to new areas](raw/README.md)
-- [Studies 03 and 04 · Tunisian recording duration, bedrock depth and testing on 50 new wells](duration/README.md)
-- [Study 05 · Terrain, geology and flow across 3,016 held-out wells](landscape/README.md)
-- [Study 06 · A sealed test on 15,953 dryland wells in South Australia](arid/README.md)
+- [Study 11 · Proposed independent pre-drilling test](study11/PLAN.md) · [Analysis design](study11/DESIGN.md)
+- [Study 10 · Electrical surveys and borehole flow](study10/README.md) · [Paper](../docs/study-10.pdf)
+- [Study 09 · Groundwater surveys across MENA and Africa](study09/README.md) · [Paper](../docs/study-09.pdf)
 - [Study 08 · How multimodal AI reads ground vibrations](fieldbench/astra/README.md) · [Paper](../docs/study-08.pdf) · [Six-country benchmarks](fieldbench/README.md) · [Interactive results](../results/groundwater/fieldbench/study-08.html) · [Notebook](../notebooks/12_field_benchmarks.ipynb)
+- [Study 06 · A sealed test on 15,953 dryland wells in South Australia](arid/README.md)
+- [Study 05 · Terrain, geology and flow across 3,016 held-out wells](landscape/README.md)
+- [Studies 03 and 04 · Tunisian recording duration, bedrock depth and testing on 50 new wells](duration/README.md)
+- [Study 02 · Audio transfer to new areas](raw/README.md)
+- [Study 01 · Satellite imagery, geology and ground vibration](fusion/README.md)
 - [Proposed Tunisia field comparison](duration/FIELD.md)
 
 ## Start here

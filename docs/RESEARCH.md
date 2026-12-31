@@ -1,20 +1,20 @@
 # Project ALMA research agenda
 
-**Open research for water security in MENA.** Project ALMA brings together open-source research on water security across the Middle East and North Africa. Our first question is where communities could find new sources of groundwater.
+**Open research for water security in MENA and Africa.** We assess water encounter, useful flow and water quality separately. We compare expert practice, geospatial models, electrical measurements and AI on the same decisions.
 
-A promising well needs to deliver enough water at a usable depth and salinity. We’re studying whether AI can combine satellite imagery, geological maps and affordable ground measurements to identify places worth investigating. We’ll compare predictions with drilling records, including dry and saline wells.
+[Search publications](https://wassimply.github.io/project-alma/#papers) · [Research notebooks](https://wassimply.github.io/project-alma/#notebooks) · [Study 11 plan](../research/study11/PLAN.md)
 
 ## Groundwater
 
-| Experiment | What it adds | Main comparison | State |
-| --- | --- | --- | --- |
-| A | Satellites, terrain and climate | The best simple rule, such as position, rainfall or elevation alone | Not started |
-| B, main result | Mapped rock and faults | The layers from A | Not started |
-| C | Airborne electromagnetic surveys | Everything in B | Not started |
-| D | An affordable ground sensor | Luck, and the crew's own guesses | Not started |
-| E | Multimodal AI | Gradient boosting with the same information | Not started |
+| Research question | Current evidence | Next comparison |
+| --- | --- | --- |
+| Can maps rank well flow? | [New York](study-05.html), [South Australia](study-06.html) and [Kenya](study-10.html) gave different results | Compare new regions with local calibration |
+| How can AI interpret vibration measurements? | [Study 08](study-08.html) compared plots and audio at 160 stations | Check whether any interpretation improves an actual site choice |
+| Which sites merit further study? | [Study 09](study-09.html) compared decisions across seven countries | Separate dry holes, low flow and unresolved attempts |
+| Can an electrical survey guide drilling? | [Study 10](study-10.html) found a strong ranking among producing wells in Ghana | [Study 11](study-11.html) will first audit the independence of pre-drilling evidence |
+| How would a low-cost instrument compare? | [Proposed kit](https://wassimply.github.io/project-alma/#sense/kit) | Compare with professional measurements on the same sites |
 
-The full plan is in [research/](../research/README.md): the [proposal](../research/PROPOSAL.md), the [evaluation rules](../research/EVALUATION.md), the [datasets](../research/DATASETS.md), the [ground sensing review](../research/SENSING.md), the [literature](../research/LITERATURE.md) and the [roadmap](../research/ROADMAP.md). The [working paper](../output/pdf/ALMA-groundwater.pdf) reports the two planning checks made so far.
+The [research guide](../research/README.md) links to the methods, evidence and protocols.
 
 ## ALMA Flow: irrigation and leaks
 

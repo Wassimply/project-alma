@@ -148,13 +148,16 @@ test('every groundwater page fills its text and shows the stored scores',()=>{
 test('claims about groundwater stay within the evidence',()=>{
   const pages=groundPages(groundCopy[0],context('en')),all=Object.values(pages).join(' ');
   assert.match(pages.home,/Open research for water security in MENA/);
-  assert.match(pages.home,/Help test ALMA in Tunisia/);
-  assert.match(pages.open,/Working paper, December 2026. Not peer reviewed/);
+  assert.match(pages.home,/Help test ALMA in MENA and Africa/);
+  assert.match(pages.open,/Working paper · December 2026/);
   assert.doesNotMatch(all,/no hydrogeologist has reviewed|nobody has reviewed|not yet reviewed by/i);
   assert.match(pages.home,/Illustrated cross-section/);
   assert.doesNotMatch(pages.home,/not peer reviewed|the valley is invented|nothing was measured/i);
   assert.match(pages.sense,/This kit does not find groundwater/);
-  assert.equal((pages.research.match(/<span>Planned</g)??[]).length,5);
+  assert.doesNotMatch(pages.research,/trial-state|<span>Planned<|Not started/);
+  assert.match(pages.research,/study-11\.html/);
+  assert.match(pages.earth,/Turkana/);
+  assert.match(pages.sense,/study-10\.html/);
   assert.doesNotMatch(all,/dig here|detects? (?:ground)?water|(?<!No sensor )finds water|proven|breakthrough|guarantee/i);
   for(const copy of groundCopy)assert.doesNotMatch(JSON.stringify(copy),/Creusez ici|احفر هنا/);
   for(const link of Object.values(groundSources).flat())assert.match(typeof link==='string'?link:link.href??'https://',/^https:\/\//);
@@ -204,7 +207,8 @@ test('published URLs expose canonical research content without JavaScript',()=>{
   assert.ok(Buffer.byteLength(html)<2_000_000,'Keep the homepage within Googlebot’s crawl limit');
   assert.ok(html.indexOf('<main')<html.indexOf('<script type="module">'));
   const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(new Set(urls).size,16);
+  assert.equal(new Set(urls).size,18);
+  for(const name of ['study-11.html','publications.html'])assert.ok(urls.some(url=>url.endsWith('/'+name)));
   for(const url of urls){
     assert.ok(!url.includes('#'));
     const page=read(url.split('/').pop()||'index.html');

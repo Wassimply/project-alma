@@ -1,3 +1,4 @@
+import {researchNav, publicationList, pubText, mountLibrary, planFeature} from './publications.js';
 import { mountTour } from './tour.js';
 import { setMark } from './mark.js';
 import { mountHero } from './hero.js';
@@ -221,16 +222,12 @@ function research(index){
   </article>`;
 }
 function papers(){
-  const w=t.land,g=t.ground;
-  return `<article class="research library">
-    <h1>${g.papersTitle}</h1>${prospectivityPaper(g,scene(),true)}${seriesLibrary(g,scene(),"papers")}${workingPaper(g,scene())}
-    <div class="group-head"><h2>${g.flowPapers}</h2><p>${g.flowPapersText}</p></div>${paperFeature(w,{icon,paper,cover:paperCover})}
-    <section class="research-row"><div><h2>${t.papers}</h2><p class="fine">${t.reports}</p></div>
-      <div>${[['proposal','Research proposal','Four stages to test the survey, with a stopping rule at each'],['evaluation','Technical report','Testing irrigation reasoning across records, charts and sound'],['trial','Proposed field protocol','Measuring irrigation savings while preserving tomato yield']].map(([key,kind,title])=>
-        `<a class="paper" dir="ltr" lang="en" ${paper(key)}><span><small>${kind} · PDF</small>${title}</span>${icon('export',22)}</a>`).join('')}</div>
-    </section>
-    ${seriesLibrary(g,scene(),'lab')}<section class="research-row"><h2>${w.notebooks}</h2><div>${bookList(w,icon,[...groundBooks,'shift','pipes','pumps','controls'])}</div></section>
-  </article>`;
+  const g=t.ground, x=scene();
+  return `<article class="research ground-page research-hub library">
+    ${researchNav(g,x,'papers')}
+    <header class="research-intro"><h1>${g.papersTitle}</h1><p>${pubText(g).sub}</p></header>
+    ${publicationList(g,x)}
+    ${planFeature(g,x)}</article>`;
 }
 
 function contribute(){
@@ -279,7 +276,7 @@ function startDraft(){
 const clipPair=()=>['A','B'].map((k,i)=>demo?.pumpClips[i]??'/pump-'+k+'.wav');
 const paperCover=demo?.paperCover??'paper.jpg';
 // What the groundwater pages need from this file.
-const groundArt={prospectivityCover:demo?.prospectivityCover??'prospectivity.jpg',pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg',film:demo?.film??'film.mp4',filmTall:demo?.filmTall??'film-tall.mp4',filmCover:demo?.filmCover??'film.jpg',filmTallCover:demo?.filmTallCover??'film-tall.jpg'};
+const groundArt={paperCovers:demo?.paperCovers,prospectivityCover:demo?.prospectivityCover??'prospectivity.jpg',pilotChart:demo?.pilotChart??'tug-hill.png',valley:demo?.valley??'valley.jpg',fieldKit:demo?.fieldKitArt??'field-kit.jpg',fieldKitModel:demo?.fieldKitModel??'field-kit.glb',sensorCase:demo?.sensorCase??'sensor-case.jpg',sensorCaseModel:demo?.sensorCaseModel??'sensor-case.glb',groundCover:demo?.groundCover??'groundwater-paper.jpg',film:demo?.film??'film.mp4',filmTall:demo?.filmTall??'film-tall.mp4',filmCover:demo?.filmCover??'film.jpg',filmTallCover:demo?.filmTallCover??'film-tall.jpg'};
 const scene=()=>({icon,paper,num,dec,ground,art:groundArt});
 function flowHome(){
   return landingPage(t.land,{icon,paper,pipes,clips:clipPair(),cover:paperCover,farmArt:surveyArt,words:t});
@@ -297,7 +294,7 @@ const groupedBooks=()=>[groundBooks,undefined].map((keys,i)=>`<h2 class="book-gr
 let bookCache={};
 function notebooksPage(key){
   const w=t.land;
-  if(!Object.hasOwn(bookFiles,key))return `<article class="research books"><h1>${t.ground.booksTitle}</h1><p class="lead">${t.ground.booksText}</p>${seriesLibrary(t.ground,scene(),'lab')}${groupedBooks()}
+  if(!Object.hasOwn(bookFiles,key))return `<article class="research ground-page research-hub books">${researchNav(t.ground,scene(),'notebooks')}<header class="research-intro"><h1>${t.ground.booksTitle}</h1><p>${t.ground.booksText}</p></header>${seriesLibrary(t.ground,scene(),'lab')}${groupedBooks()}
     <section class="research-row"><h2>${t.replication}</h2><div><p>${t.reproduceNote}</p><div class="line resources">${external(repo+'#reproduce-the-evaluation',t.studyGuide)}
       ${['/tree/main/results','/tree/main/evals','/tree/main/test'].map((path,i)=>external(repo+path,t.resources[i+2])).join('')}</div></div></section></article>`;
   return `<div id="book" aria-busy="true"></div>`;
@@ -593,7 +590,7 @@ function render(){
   const [route,study]=showModel?['recorder']:location.hash.slice(1).split('/');
   const page=[...pages,...openRoutes,...flowRoutes].includes(route)?route:'home';
   const index=Math.max(0,studies.indexOf(study)),oldStudy=page==='research'&&studies.includes(study),ledger=page==='flow'&&study==='results',oldManifesto=page==='manifesto'&&study==='flow';
-  const inFlow=page==='flow'||flowRoutes.includes(page)||oldStudy||oldManifesto,section=inFlow?'flow':openRoutes.includes(page)?'open':page;
+  const inFlow=page==='flow'||flowRoutes.includes(page)||oldStudy||oldManifesto,section=inFlow?'flow':['papers','notebooks'].includes(page)?'research':openRoutes.includes(page)?'open':page;
   const titles={home:g.title,research:oldStudy?t.studyTitles[index]:g.researchTitle,earth:g.earthTitle,sense:g.senseTitle,flow:ledger?t.land.ledgerTitle:g.flowName,open:g.openTitle,
     papers:g.papersTitle,notebooks:Object.hasOwn(bookFiles,study)?t.land.books[study][0]:t.land.notebooks,manifesto:g.manifestoTitle,contribute:g.joinTitle,recorder:t.land.survey,overview:t.land.farm,about:t.about,analysis:t.sample};
   document.title='Project ALMA — '+String(titles[page]??t[page]).replace(/<[^>]+>/g,'');
@@ -633,6 +630,7 @@ function render(){
   }
   if(page==='notebooks'&&$('#book'))openBook(study);
   const citing=(button,text,name)=>{if(button)button.onclick=async()=>{try{await navigator.clipboard.writeText(text);toast(t.land.cited);}catch{download(text,name);}};};
+  mountLibrary($('#main'),citing);
   citing($('#cite-prospectivity'),prospectivityCitation,'zoghlami2026prospectivity.bib');
   citing($('#cite'),paperCitation,'zoghlami2026.bib');citing($('#cite-ground'),groundCitation,'zoghlami2026wells.bib');
   if(page==='recorder')disposePlate=mountTour($('.fieldwork'),t,pipes,lang==='ar',num);
@@ -644,7 +642,7 @@ function render(){
   if(page==='assistant')startAssistant();
 }
 // #research/intelligence, #sense/kit and #sense/case open the page at that part.
-const jumpTo=()=>{const part=location.hash.slice(1).split('/')[1],target=part&&/^(research|sense)\//.test(location.hash.slice(1))&&document.getElementById(part);if(!target)return false;target.scrollIntoView();target.tabIndex=-1;target.focus({preventScroll:true});return true;};
+const jumpTo=()=>{const part=location.hash.slice(1).split('/')[1],target=part&&/^(research|sense)\//.test(location.hash.slice(1))&&document.getElementById(part);if(!target)return false;const details=target.closest('details');if(details)details.open=true;target.scrollIntoView();target.tabIndex=-1;target.focus({preventScroll:true});return true;};
 $('.brand').onpointerenter=()=>{if(!$('.lead')){setMark(0);setTimeout(()=>setMark(1),420);}};
 $('#export').onclick=()=>download(reportText(location.hash==='#analysis'?sample:result),`ALMA-${farm.farm_id}-${lang}.md`);
 $('#language').onchange=e=>{lang=e.target.value;t=wordsFor(lang);render();};
